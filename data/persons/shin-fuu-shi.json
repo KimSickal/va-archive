@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shin-fuu-shi",
+  "slug": "shin-fuu-shi",
+  "name": {
+    "original_lang": "ja",
+    "original": "森風子",
+    "aliases": {
+      "ja": [
+        "もりふうこ"
+      ]
+    },
+    "translated": {
+      "ko": "모리 후코",
+      "en": "Fuko Mori"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E9%A2%A8%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E9%A2%A8%E5%AD%90",
+      "title": "森風子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shu-oku-kyou-kou",
+  "slug": "shu-oku-kyou-kou",
+  "name": {
+    "original_lang": "ja",
+    "original": "守屋亨香",
+    "aliases": {
+      "ja": [
+        "もりやきょうか"
+      ]
+    },
+    "translated": {
+      "ko": "모리야 쿄카",
+      "en": "Kyoka Moriya"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1995-05-22",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%AE%88%E5%B1%8B%E4%BA%A8%E9%A6%99"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%88%E5%B1%8B%E4%BA%A8%E9%A6%99",
+      "title": "守屋亨香",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

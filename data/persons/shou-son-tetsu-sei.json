@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-son-tetsu-sei",
+  "slug": "shou-son-tetsu-sei",
+  "name": {
+    "original_lang": "ja",
+    "original": "小村哲生",
+    "aliases": {
+      "ja": [
+        "こむらてつお"
+      ]
+    },
+    "translated": {
+      "ko": "코무라 테츠오",
+      "en": "Tetsuo Komura"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1954-07-31",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9D%91%E5%93%B2%E7%94%9F"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9D%91%E5%93%B2%E7%94%9F",
+      "title": "小村哲生",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

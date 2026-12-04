@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "i-tou-yuu-ki",
+  "slug": "i-tou-yuu-ki",
+  "name": {
+    "original_lang": "ja",
+    "original": "伊藤雄貴",
+    "aliases": {
+      "ja": [
+        "いとうゆうき"
+      ]
+    },
+    "translated": {
+      "ko": "이토 유키",
+      "en": "Yuki Ito"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%97%A4%E9%9B%84%E8%B2%B4"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%97%A4%E9%9B%84%E8%B2%B4",
+      "title": "伊藤雄貴",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

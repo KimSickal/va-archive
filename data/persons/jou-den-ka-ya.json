@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "jou-den-ka-ya",
+  "slug": "jou-den-ka-ya",
+  "name": {
+    "original_lang": "ja",
+    "original": "上田佳耶",
+    "aliases": {
+      "ja": [
+        "うえだかや"
+      ]
+    },
+    "translated": {
+      "ko": "우에다 카야",
+      "en": "Kaya Ueda"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%B0%E4%BD%B3%E8%80%B6"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%B0%E4%BD%B3%E8%80%B6",
+      "title": "上田佳耶",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

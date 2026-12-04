@@ -1,0 +1,1372 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "gaikotsu-kishi-sama",
+  "title": {
+    "original_lang": "ja",
+    "original": "骸骨騎士様、只今異世界へお出掛け中",
+    "official": {
+      "ko": "해골기사님은 지금 이세계 모험 중",
+      "en": "Skeleton Knight in Another World"
+    },
+    "aliases": {
+      "ja": [
+        "がいこつきしさまただいまいせかいへおでかけちゅう"
+      ]
+    }
+  },
+  "original_media": "light_novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%AA%B8%E9%AA%A8%E9%A8%8E%E5%A3%AB%E6%A7%98%E3%80%81%E5%8F%AA%E4%BB%8A%E7%95%B0%E4%B8%96%E7%95%8C%E3%81%B8%E3%81%8A%E5%87%BA%E6%8E%9B%E3%81%91%E4%B8%AD",
+    "ko": "https://ko.wikipedia.org/wiki/%ED%95%B4%EA%B3%A8%EA%B8%B0%EC%82%AC%EB%8B%98%EC%9D%80_%EC%A7%80%EA%B8%88_%EC%9D%B4%EC%84%B8%EA%B3%84_%EB%AA%A8%ED%97%98_%EC%A4%91",
+    "en": "https://en.wikipedia.org/wiki/Skeleton_Knight_in_Another_World"
+  },
+  "characters": [
+    {
+      "id": "aku",
+      "name": {
+        "original_lang": "ja",
+        "original": "アーク",
+        "aliases": {
+          "en": [
+            "Arc"
+          ]
+        },
+        "translated": {
+          "ko": "아크"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "arian-gurenisu-mepuru",
+      "name": {
+        "original_lang": "ja",
+        "original": "アリアン・グレニス・メープル",
+        "aliases": {
+          "en": [
+            "Ariane Glenys Maple"
+          ]
+        },
+        "translated": {
+          "ko": "아리안 글레니스 메이플"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "chiyome",
+      "name": {
+        "original_lang": "ja",
+        "original": "チヨメ",
+        "aliases": {
+          "en": [
+            "Chiyome"
+          ]
+        },
+        "translated": {
+          "ko": "치요메"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "ponta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ポンタ",
+        "aliases": {
+          "en": [
+            "Ponta"
+          ]
+        },
+        "translated": {
+          "ko": "폰타"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "danka-niru-mepuru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダンカ・ニール・メープル",
+        "aliases": {
+          "en": [
+            "Danka"
+          ]
+        },
+        "translated": {
+          "ko": "단카 닐 메이플"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "diran-tagu-raratoia",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディラン・ターグ・ララトイア",
+        "aliases": {
+          "en": [
+            "Dillan"
+          ]
+        },
+        "translated": {
+          "ko": "딜런 타그 라라토이아"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "gurenisu-aruna-raratoia",
+      "name": {
+        "original_lang": "ja",
+        "original": "グレニス・アルナ・ララトイア",
+        "aliases": {
+          "en": [
+            "Glenys"
+          ]
+        },
+        "translated": {
+          "ko": "글레니스 아르나 라라토이아"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "ibin-gurenisu-mepuru",
+      "name": {
+        "original_lang": "ja",
+        "original": "イビン・グレニス・メープル",
+        "aliases": {
+          "en": [
+            "Eevin"
+          ]
+        },
+        "translated": {
+          "ko": "이빈 글레니스 메이플"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "burian-boido-evanjerin-mepuru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブリアン・ボイド・エヴァンジェリン・メープル",
+        "translated": {
+          "ko": "부리안 보이도 에반제린 메푸루",
+          "en": "Burian Boido Evanjerin Mepuru"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "fangasu-furan-mepuru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファンガス・フラン・メープル",
+        "translated": {
+          "ko": "판가스 후란 메푸루",
+          "en": "Fangasu Furan Mepuru"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "karuron-derufurito-roden-oravu",
+      "name": {
+        "original_lang": "ja",
+        "original": "カルロン・デルフリト・ローデン・オーラヴ",
+        "translated": {
+          "ko": "카루론 데루후리토 로덴 오라브",
+          "en": "Karuron Derufurito Roden Oravu"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "sekuto-rondaru-karuron-roden-sadie",
+      "name": {
+        "original_lang": "ja",
+        "original": "セクト・ロンダル・カルロン・ローデン・サディエ",
+        "aliases": {
+          "en": [
+            "Sekt"
+          ]
+        },
+        "translated": {
+          "ko": "섹트 론달 카를론 로덴 사디에"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "dakaresu-shishie-karuron-roden-vetoran",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダカレス・シシエ・カルロン・ローデン・ヴェトラン",
+        "aliases": {
+          "en": [
+            "Dakares"
+          ]
+        },
+        "translated": {
+          "ko": "다카레스 시시에 카를론 로덴 베트란"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "yuriana-meroru-merissa-roden-oravu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユリアーナ・メロル・メリッサ・ローデン・オーラヴ",
+        "aliases": {
+          "en": [
+            "Yuriarna"
+          ]
+        },
+        "translated": {
+          "ko": "유리아나 메롤 멜리사 로덴 올라브"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "feruna",
+      "name": {
+        "original_lang": "ja",
+        "original": "フェルナ",
+        "translated": {
+          "ko": "페루나",
+          "en": "Feruna"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "setorion",
+      "name": {
+        "original_lang": "ja",
+        "original": "セトリオン",
+        "aliases": {
+          "en": [
+            "Cetrion"
+          ]
+        },
+        "translated": {
+          "ko": "세트리온"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "toraiton-du-diento",
+      "name": {
+        "original_lang": "ja",
+        "original": "トライトン・ドゥ・ディエント",
+        "translated": {
+          "ko": "토라이톤 두 디엔토",
+          "en": "Toraiton Du Diento"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "udoran",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウドラン",
+        "translated": {
+          "ko": "우도란",
+          "en": "Udoran"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "serushika-doman",
+      "name": {
+        "original_lang": "ja",
+        "original": "セルシカ・ドーマン",
+        "translated": {
+          "ko": "세루시카 도만",
+          "en": "Serushika Doman"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "kashi",
+      "name": {
+        "original_lang": "ja",
+        "original": "カーシー",
+        "translated": {
+          "ko": "카시",
+          "en": "Kashi"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "roren-raraia-du-rubierute",
+      "name": {
+        "original_lang": "ja",
+        "original": "ローレン・ラーライア・ドゥ・ルビエルテ",
+        "translated": {
+          "ko": "로렌 라라이아 두 루비에루테",
+          "en": "Roren Raraia Du Rubierute"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "rita",
+      "name": {
+        "original_lang": "ja",
+        "original": "リタ",
+        "translated": {
+          "ko": "리타",
+          "en": "Rita"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "maruka",
+      "name": {
+        "original_lang": "ja",
+        "original": "マルカ",
+        "translated": {
+          "ko": "마루카",
+          "en": "Maruka"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "seona",
+      "name": {
+        "original_lang": "ja",
+        "original": "セオナ",
+        "translated": {
+          "ko": "세오나",
+          "en": "Seona"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "herina",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヘリナ",
+        "translated": {
+          "ko": "헤리나",
+          "en": "Herina"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "domitianusu-reburan-varetiaferube",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドミティアヌス・レブラン・ヴァレティアフェルベ",
+        "aliases": {
+          "en": [
+            "Domitianus"
+          ]
+        },
+        "translated": {
+          "ko": "도미티아누스 레브란 발레티아페르베"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "verumoasu-du-raizeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴェルモアス・ドゥ・ライゼール",
+        "translated": {
+          "ko": "베루모아스 두 라이제루",
+          "en": "Verumoasu Du Raizeru"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "funba-sudu-rozobanya",
+      "name": {
+        "original_lang": "ja",
+        "original": "フンバ・スドゥ・ロゾバンヤ",
+        "translated": {
+          "ko": "훈바 스두 로조반야",
+          "en": "Funba Sudu Rozobanya"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "seriana-meria-du-oravu-tishiento",
+      "name": {
+        "original_lang": "ja",
+        "original": "セリアーナ・メリア・ドゥ・オーラヴ・ティシエント",
+        "translated": {
+          "ko": "세리아나 메리아 두 오라브 티시엔토",
+          "en": "Seriana Meria Du Oravu Tishiento"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "goemon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴエモン",
+        "aliases": {
+          "en": [
+            "Goemon"
+          ]
+        },
+        "translated": {
+          "ko": "고에몬"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      }
+    },
+    {
+      "id": "you-hei-so-gou-sho-no-shin-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "傭兵組合所の親父",
+        "translated": {
+          "ko": "용병 조합소 주인",
+          "en": "Mercenary guild owner"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "erufu-shu-ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "エルフ狩り",
+        "translated": {
+          "ko": "엘프 사냥꾼",
+          "en": "Elf hunter"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "兵士",
+        "translated": {
+          "ko": "병사",
+          "en": "Soldier"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "zoku-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "族長",
+        "translated": {
+          "ko": "족장",
+          "en": "Chieftain"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "娼婦",
+        "translated": {
+          "ko": "창부",
+          "en": "Prostitute"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shuu-geki-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "襲撃者",
+        "translated": {
+          "ko": "습격자",
+          "en": "Attacker"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "女将",
+        "translated": {
+          "ko": "여주인",
+          "en": "Proprietress"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jou-hou-oku",
+      "name": {
+        "original_lang": "ja",
+        "original": "情報屋",
+        "translated": {
+          "ko": "정보상",
+          "en": "Informant"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "go-ei",
+      "name": {
+        "original_lang": "ja",
+        "original": "護衛",
+        "translated": {
+          "ko": "호위",
+          "en": "Guard"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "do-rei-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "奴隷商",
+        "translated": {
+          "ko": "노예상",
+          "en": "Slave trader"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "手下",
+        "translated": {
+          "ko": "부하",
+          "en": "Henchman"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tou-zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "盗賊",
+        "translated": {
+          "ko": "도적",
+          "en": "Bandit"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mon-ban",
+      "name": {
+        "original_lang": "ja",
+        "original": "門番",
+        "translated": {
+          "ko": "문지기",
+          "en": "Gatekeeper"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "erufu",
+      "name": {
+        "original_lang": "ja",
+        "original": "エルフ",
+        "translated": {
+          "ko": "엘프",
+          "en": "Elf"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人",
+        "translated": {
+          "ko": "마을 사람",
+          "en": "Villager"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ro-ten-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "露天商",
+        "translated": {
+          "ko": "노점상",
+          "en": "Street vendor"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "you-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "傭兵",
+        "translated": {
+          "ko": "용병",
+          "en": "Mercenary"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "uiriasufimu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウィリアースフィム",
+        "translated": {
+          "ko": "위리아스피무",
+          "en": "Wiriasufimu"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "sasuke",
+      "name": {
+        "original_lang": "ja",
+        "original": "サスケ",
+        "aliases": {
+          "en": [
+            "Sasuke"
+          ]
+        },
+        "translated": {
+          "ko": "사스케"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "tsubone",
+      "name": {
+        "original_lang": "ja",
+        "original": "ツボネ",
+        "translated": {
+          "ko": "츠보네",
+          "en": "Tsubone"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "tanatosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "タナトス",
+        "translated": {
+          "ko": "타나토스",
+          "en": "Tanatosu"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "parurumo",
+      "name": {
+        "original_lang": "ja",
+        "original": "パルルモ",
+        "translated": {
+          "ko": "파루루모",
+          "en": "Parurumo"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "barutodo",
+      "name": {
+        "original_lang": "ja",
+        "original": "バルトード",
+        "translated": {
+          "ko": "바루토도",
+          "en": "Barutodo"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "gi-arian",
+      "name": {
+        "original_lang": "ja",
+        "original": "偽アリアン",
+        "translated": {
+          "ko": "가짜 아리안",
+          "en": "Fake Ariane"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gi-aku",
+      "name": {
+        "original_lang": "ja",
+        "original": "偽アーク",
+        "translated": {
+          "ko": "가짜 아크",
+          "en": "Fake Arc"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gi-ponta",
+      "name": {
+        "original_lang": "ja",
+        "original": "偽ポンタ",
+        "translated": {
+          "ko": "가짜 폰타",
+          "en": "Fake Ponta"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "daigoremu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダイゴーレム",
+        "translated": {
+          "ko": "다이고레무",
+          "en": "Daigoremu"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "aku-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "悪党",
+        "translated": {
+          "ko": "악당",
+          "en": "Villain"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tai-tako-no-nin-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "大凧の忍者",
+        "translated": {
+          "ko": "큰 연의 닌자",
+          "en": "Giant kite ninja"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dorifutopusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドリフトプス",
+        "translated": {
+          "ko": "도리후토푸스",
+          "en": "Dorifutopusu"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "shi-den",
+      "name": {
+        "original_lang": "ja",
+        "original": "紫電",
+        "translated": {
+          "ko": "시덴",
+          "en": "Shiden"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "mashurano-shu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "マシュラの手下",
+        "translated": {
+          "ko": "마슈라의 부하",
+          "en": "Mashura's henchman"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "村娘",
+        "translated": {
+          "ko": "마을 처녀",
+          "en": "Village girl"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "nin-no-ri-no-dan-no-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "忍の里の男の子",
+        "translated": {
+          "ko": "닌자 마을의 남자아이",
+          "en": "Ninja village boy"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chiyomeno-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "チヨメの母",
+        "translated": {
+          "ko": "치요메의 어머니",
+          "en": "Chiyome's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "22-dai-moku-hanzou",
+      "name": {
+        "original_lang": "ja",
+        "original": "22代目ハンゾウ",
+        "translated": {
+          "ko": "22대째 한조",
+          "en": "Hanzo the 22nd"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "sen-dai-ryou-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "先代領主",
+        "translated": {
+          "ko": "선대 영주",
+          "en": "Former lord"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "charosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "チャロス",
+        "translated": {
+          "ko": "차로스",
+          "en": "Charosu"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "roverisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロヴェリス",
+        "translated": {
+          "ko": "로베리스",
+          "en": "Roverisu"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "mashura",
+      "name": {
+        "original_lang": "ja",
+        "original": "マシュラ",
+        "translated": {
+          "ko": "마슈라",
+          "en": "Mashura"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "shia",
+      "name": {
+        "original_lang": "ja",
+        "original": "シア",
+        "translated": {
+          "ko": "시아",
+          "en": "Shia"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "ein",
+      "name": {
+        "original_lang": "ja",
+        "original": "エイン",
+        "translated": {
+          "ko": "에인",
+          "en": "Ein"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "udoranno-shu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウドランの手下",
+        "translated": {
+          "ko": "우드란의 부하",
+          "en": "Udoran's henchman"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ma-jin-zoku-no-sen-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔人族の戦士",
+        "translated": {
+          "ko": "마인족 전사",
+          "en": "Demon warrior"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bato",
+      "name": {
+        "original_lang": "ja",
+        "original": "バート",
+        "translated": {
+          "ko": "바토",
+          "en": "Bato"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "sen-no-an-dai-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "船の案内人",
+        "translated": {
+          "ko": "배 안내인",
+          "en": "Ship guide"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "pamera",
+      "name": {
+        "original_lang": "ja",
+        "original": "パメラ",
+        "translated": {
+          "ko": "파메라",
+          "en": "Pamera"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "petorosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ペトロス",
+        "translated": {
+          "ko": "페토로스",
+          "en": "Petorosu"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "yakkofu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤッコフ",
+        "translated": {
+          "ko": "얏코후",
+          "en": "Yakkofu"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "shiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "シル",
+        "translated": {
+          "ko": "시루",
+          "en": "Shiru"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "toreasa",
+      "name": {
+        "original_lang": "ja",
+        "original": "トレアサ",
+        "translated": {
+          "ko": "토레아사",
+          "en": "Toreasa"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "yaku-oku-no-ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "薬屋の店主",
+        "translated": {
+          "ko": "약방 주인",
+          "en": "Apothecary owner"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sunojaianto",
+      "name": {
+        "original_lang": "ja",
+        "original": "スノージャイアント",
+        "translated": {
+          "ko": "스노 자이언트",
+          "en": "Snow Giant"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jamianto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャミアント",
+        "translated": {
+          "ko": "자미안토",
+          "en": "Jamianto"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      }
+    },
+    {
+      "id": "son-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "村長",
+        "translated": {
+          "ko": "촌장",
+          "en": "Village chief"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sen-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "船員",
+        "translated": {
+          "ko": "선원",
+          "en": "Sailor"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sui-ton-no-nin-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "水遁の忍者",
+        "translated": {
+          "ko": "수둔 닌자",
+          "en": "Water-style ninja"
+        }
+      },
+      "first_appearance": {
+        "work": "gaikotsu-kishi-sama-s2"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AA%B8%E9%AA%A8%E9%A8%8E%E5%A3%AB%E6%A7%98%E3%80%81%E5%8F%AA%E4%BB%8A%E7%95%B0%E4%B8%96%E7%95%8C%E3%81%B8%E3%81%8A%E5%87%BA%E6%8E%9B%E3%81%91%E4%B8%AD",
+      "title": "骸骨騎士様、只今異世界へお出掛け中",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%B4%EA%B3%A8%EA%B8%B0%EC%82%AC%EB%8B%98%EC%9D%80_%EC%A7%80%EA%B8%88_%EC%9D%B4%EC%84%B8%EA%B3%84_%EB%AA%A8%ED%97%98_%EC%A4%91",
+      "title": "해골기사님은 지금 이세계 모험 중",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/Skeleton_Knight_in_Another_World",
+      "title": "Skeleton Knight in Another World",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

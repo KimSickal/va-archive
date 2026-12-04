@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "jou-han-sumire",
+  "slug": "jou-han-sumire",
+  "name": {
+    "original_lang": "ja",
+    "original": "上坂すみれ",
+    "aliases": {
+      "ja": [
+        "うえさかすみれ"
+      ]
+    },
+    "translated": {
+      "ko": "우에사카 스미레",
+      "en": "Sumire Uesaka"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1991-12-19",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%9D%82%E3%81%99%E3%81%BF%E3%82%8C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%9D%82%E3%81%99%E3%81%BF%E3%82%8C",
+      "title": "上坂すみれ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sei-den-ken-ta",
+  "slug": "sei-den-ken-ta",
+  "name": {
+    "original_lang": "ja",
+    "original": "細田健太",
+    "aliases": {
+      "ja": [
+        "ほそだけんた"
+      ]
+    },
+    "translated": {
+      "ko": "호소다 켄타",
+      "en": "Kenta Hosoda"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1995-05-30",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%B4%B0%E7%94%B0%E5%81%A5%E5%A4%AA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B4%B0%E7%94%B0%E5%81%A5%E5%A4%AA",
+      "title": "細田健太",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

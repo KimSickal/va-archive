@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kou-ya-tai-ka",
+  "slug": "kou-ya-tai-ka",
+  "name": {
+    "original_lang": "ja",
+    "original": "高野大河",
+    "aliases": {
+      "ja": [
+        "たかのたいが"
+      ]
+    },
+    "translated": {
+      "ko": "타카노 타이가",
+      "en": "Taiga Takano"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1999-09-01",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%87%8E%E5%A4%A7%E6%B2%B3"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%87%8E%E5%A4%A7%E6%B2%B3",
+      "title": "高野大河",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

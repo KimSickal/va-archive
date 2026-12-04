@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hachi-kan-anna",
+  "slug": "hachi-kan-anna",
+  "name": {
+    "original_lang": "ja",
+    "original": "八巻アンナ",
+    "aliases": {
+      "ja": [
+        "やまきあんな"
+      ]
+    },
+    "translated": {
+      "ko": "야마키 안나",
+      "en": "Anna Yamaki"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B7%BB%E3%82%A2%E3%83%B3%E3%83%8A"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B7%BB%E3%82%A2%E3%83%B3%E3%83%8A",
+      "title": "八巻アンナ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
