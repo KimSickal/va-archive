@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "den-chuu-kei-ta-rou",
+  "slug": "keitaro-tanaka",
+  "name": {
+    "original_lang": "ja",
+    "original": "田中啓太郎",
+    "latin": "Keitaro Tanaka",
+    "aliases": {
+      "ja": [
+        "たなかけいたろう"
+      ]
+    },
+    "translated": {
+      "ko": "타나카 케이타로",
+      "en": "Keitaro Tanaka"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E5%95%93%E5%A4%AA%E9%83%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E5%95%93%E5%A4%AA%E9%83%8E",
+      "title": "田中啓太郎",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.9.0"
+  }
+}

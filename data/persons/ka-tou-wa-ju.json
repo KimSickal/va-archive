@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ka-tou-wa-ju",
+  "slug": "kazuki-kato",
+  "name": {
+    "original_lang": "ja",
+    "original": "加藤和樹",
+    "latin": "Kazuki Kato",
+    "aliases": {
+      "ja": [
+        "かとうかずき"
+      ]
+    },
+    "translated": {
+      "ko": "카토 카즈키",
+      "en": "Kazuki Kato"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1984-10-07",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E5%92%8C%E6%A8%B9"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E5%92%8C%E6%A8%B9",
+      "title": "加藤和樹",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.9.0"
+  }
+}

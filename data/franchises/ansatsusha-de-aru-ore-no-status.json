@@ -1,0 +1,710 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "ansatsusha-de-aru-ore-no-status",
+  "title": {
+    "original_lang": "ja",
+    "original": "暗殺者である俺のステータスが勇者よりも明らかに強いのだが",
+    "official": {
+      "ko": "암살자인 내 스테이터스가 용사보다도 훨씬 강한데요",
+      "en": "My Status as an Assassin Obviously Exceeds the Hero's"
+    },
+    "aliases": {
+      "ja": [
+        "ステつよ"
+      ]
+    }
+  },
+  "original_media": "web_novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9A%97%E6%AE%BA%E8%80%85%E3%81%A7%E3%81%82%E3%82%8B%E4%BF%BA%E3%81%AE%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9%E3%81%8C%E5%8B%87%E8%80%85%E3%82%88%E3%82%8A%E3%82%82%E6%98%8E%E3%82%89%E3%81%8B%E3%81%AB%E5%BC%B7%E3%81%84%E3%81%AE%E3%81%A0%E3%81%8C",
+    "en": "https://en.wikipedia.org/wiki/My_Status_as_an_Assassin_Obviously_Exceeds_the_Hero%27s"
+  },
+  "characters": [
+    {
+      "id": "shoku-den-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "織田晶",
+        "latin": "Akira Oda",
+        "aliases": {
+          "ja": [
+            "おだあきら"
+          ],
+          "en": [
+            "Akira Oda"
+          ]
+        },
+        "translated": {
+          "ko": "오다 아키라"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "ameria-rozukotsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アメリア・ローズクォーツ",
+        "aliases": {
+          "en": [
+            "Amelia Rose Quartz"
+          ]
+        },
+        "translated": {
+          "ko": "아멜리아 로즈쿼츠"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "夜",
+        "latin": "Yoru",
+        "aliases": {
+          "ja": [
+            "よる"
+          ],
+          "en": [
+            "Yoru"
+          ]
+        },
+        "translated": {
+          "ko": "요루"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "sa-tou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "佐藤司",
+        "latin": "Tsukasa Sato",
+        "aliases": {
+          "ja": [
+            "さとうつかさ"
+          ],
+          "en": [
+            "Tsukasa Sato"
+          ]
+        },
+        "translated": {
+          "ko": "사토 츠카사"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "chou-hi-na-kyou-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "朝比奈京介",
+        "latin": "Kyosuke Asahina",
+        "aliases": {
+          "ja": [
+            "あさひなきょうすけ"
+          ],
+          "en": [
+            "Kyosuke Asahina"
+          ]
+        },
+        "translated": {
+          "ko": "아사히나 쿄스케"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "shichi-rai-rin-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "七瀬麟太郎",
+        "latin": "Rintaro Nanase",
+        "aliases": {
+          "ja": [
+            "ななせりんたろう"
+          ],
+          "en": [
+            "Rintaro Nanase"
+          ]
+        },
+        "translated": {
+          "ko": "나나세 린타로"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "shin-den-yuu-ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "津田友也",
+        "latin": "Tomoya Tsuda",
+        "aliases": {
+          "ja": [
+            "つだともや"
+          ],
+          "en": [
+            "Tomoya Tsuda"
+          ]
+        },
+        "translated": {
+          "ko": "츠다 토모야"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "wa-boku-tai-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "和木大輔",
+        "latin": "Daisuke Waki",
+        "aliases": {
+          "ja": [
+            "わきだいすけ"
+          ],
+          "en": [
+            "Daisuke Waki"
+          ]
+        },
+        "translated": {
+          "ko": "와키 다이스케"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "sei-san-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "細山栞",
+        "latin": "Shiori Hosoyama",
+        "aliases": {
+          "ja": [
+            "ほそやましおり"
+          ],
+          "en": [
+            "Shiori Hosoyama"
+          ]
+        },
+        "translated": {
+          "ko": "호소야마 시오리"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "jou-ya-yuu-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "上野悠希",
+        "latin": "Yuki Ueno",
+        "aliases": {
+          "ja": [
+            "うえのゆうき"
+          ],
+          "en": [
+            "Yuki Ueno"
+          ]
+        },
+        "translated": {
+          "ko": "우에노 유키"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "sa-ya-miko",
+      "name": {
+        "original_lang": "ja",
+        "original": "佐野ミコ",
+        "latin": "Miko Sano",
+        "aliases": {
+          "ja": [
+            "さのみこ"
+          ],
+          "en": [
+            "Miko Sano"
+          ]
+        },
+        "translated": {
+          "ko": "사노 미코"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "edomondo",
+      "name": {
+        "original_lang": "ja",
+        "original": "エドモンド",
+        "translated": {
+          "ko": "에드먼드",
+          "en": "Edmond"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "maria",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリア",
+        "translated": {
+          "ko": "마리아",
+          "en": "Maria"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "saran-misurei",
+      "name": {
+        "original_lang": "ja",
+        "original": "サラン・ミスレイ",
+        "translated": {
+          "ko": "사란 미스레이",
+          "en": "Saran Misley"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "jiru-asuti",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジール・アスティ",
+        "translated": {
+          "ko": "질 아스티",
+          "en": "Zeal Asty"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "oribu-rozukotsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "オリーブ・ローズクォーツ",
+        "translated": {
+          "ko": "올리브 로즈쿼츠",
+          "en": "Olive Rose Quartz"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "kirika-rozukotsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "キリカ・ローズクォーツ",
+        "translated": {
+          "ko": "키리카 로즈쿼츠",
+          "en": "Kirika Rose Quartz"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "riamu-gurajiorasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "リアム・グラジオラス",
+        "translated": {
+          "ko": "리암 글라디올러스",
+          "en": "Liam Gladiolus"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "igusamu-ragun",
+      "name": {
+        "original_lang": "ja",
+        "original": "イグサム・ラグーン",
+        "translated": {
+          "ko": "이그삼 라군",
+          "en": "Igsam Lagoon"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "ria-ragun",
+      "name": {
+        "original_lang": "ja",
+        "original": "リア・ラグーン",
+        "translated": {
+          "ko": "리아 라군",
+          "en": "Ria Lagoon"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "vikuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴィクター",
+        "translated": {
+          "ko": "빅터",
+          "en": "Victor"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "keria",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケリア",
+        "translated": {
+          "ko": "케리아",
+          "en": "Keria"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "rauru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラウル",
+        "translated": {
+          "ko": "라울",
+          "en": "Raul"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "kurou",
+      "name": {
+        "original_lang": "ja",
+        "original": "クロウ",
+        "translated": {
+          "ko": "크로우",
+          "en": "Crow"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "guramu-kurasuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "グラム・クラスター",
+        "translated": {
+          "ko": "그램 클러스터",
+          "en": "Gram Cluster"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "aurumu-toresu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アウルム・トレース",
+        "translated": {
+          "ko": "아우룸 트레이스",
+          "en": "Aurum Trace"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "a-bu-shin-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "阿部真尋",
+        "latin": "Mahiro Abe",
+        "aliases": {
+          "ja": [
+            "あべまひろ"
+          ]
+        },
+        "translated": {
+          "ko": "아베 마히로",
+          "en": "Mahiro Abe"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "ratisuneiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラティスネイル",
+        "translated": {
+          "ko": "라티스네일",
+          "en": "Latisnail"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "shoku-den-yui",
+      "name": {
+        "original_lang": "ja",
+        "original": "織田唯",
+        "translated": {
+          "ko": "오다 유이",
+          "en": "Yui Oda"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "shoku-den-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "織田紫",
+        "translated": {
+          "ko": "오다 유카리",
+          "en": "Yukari Oda"
+        }
+      },
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "dou-gyou-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "同業者",
+        "translated": {
+          "ko": "동업자",
+          "en": "Fellow assassin"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "ji-juu",
+      "name": {
+        "original_lang": "ja",
+        "original": "侍従",
+        "translated": {
+          "ko": "시종",
+          "en": "Chamberlain"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "juu-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "従者",
+        "translated": {
+          "ko": "종자",
+          "en": "Attendant"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "hei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "兵士",
+        "translated": {
+          "ko": "병사",
+          "en": "Soldier"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "賊",
+        "translated": {
+          "ko": "도적",
+          "en": "Bandit"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "erufu-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "エルフ兵",
+        "translated": {
+          "ko": "엘프 병사",
+          "en": "Elf soldier"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "ju-fu-jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "受付嬢",
+        "translated": {
+          "ko": "접수원",
+          "en": "Receptionist"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "juu-jin-bou-ken-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "獣人冒険者",
+        "translated": {
+          "ko": "수인 모험가",
+          "en": "Beastfolk adventurer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "shi-kai-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "司会者",
+        "translated": {
+          "ko": "사회자",
+          "en": "Host"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    },
+    {
+      "id": "erufu-shou-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "エルフ少女",
+        "translated": {
+          "ko": "엘프 소녀",
+          "en": "Elf girl"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ansatsusha-de-aru-ore-no-status-tv"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9A%97%E6%AE%BA%E8%80%85%E3%81%A7%E3%81%82%E3%82%8B%E4%BF%BA%E3%81%AE%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9%E3%81%8C%E5%8B%87%E8%80%85%E3%82%88%E3%82%8A%E3%82%82%E6%98%8E%E3%82%89%E3%81%8B%E3%81%AB%E5%BC%B7%E3%81%84%E3%81%AE%E3%81%A0%E3%81%8C",
+      "title": "暗殺者である俺のステータスが勇者よりも明らかに強いのだが",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://sutetsuyo-anime.com/character",
+      "title": "CHARACTER | TVアニメ『暗殺者である俺のステータスが勇者よりも明らかに強いのだが』公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,714 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "kaito-queen",
+  "title": {
+    "original_lang": "ja",
+    "original": "怪盗クイーン",
+    "official": {
+      "en": "Mirage Queen"
+    },
+    "aliases": {
+      "ja": [
+        "怪盗クイーンシリーズ"
+      ],
+      "en": [
+        "Kaitō Queen"
+      ]
+    },
+    "translated": {
+      "ko": "괴도 퀸"
+    }
+  },
+  "original_media": "novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%80%AA%E7%9B%97%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA",
+    "en": "https://en.wikipedia.org/wiki/Kait%C5%8D_Queen"
+  },
+  "characters": [
+    {
+      "id": "kuin",
+      "name": {
+        "original_lang": "ja",
+        "original": "クイーン",
+        "aliases": {
+          "en": [
+            "Queen"
+          ]
+        },
+        "translated": {
+          "ko": "퀸"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "joka",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョーカー",
+        "aliases": {
+          "en": [
+            "Joker"
+          ]
+        },
+        "translated": {
+          "ko": "조커"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "rd",
+      "name": {
+        "original_lang": "ja",
+        "original": "RD",
+        "aliases": {
+          "ja": [
+            "あーるでぃー"
+          ],
+          "en": [
+            "RD"
+          ]
+        },
+        "translated": {
+          "ko": "RD"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "jou-etsu-kei-bu",
+      "name": {
+        "original_lang": "ja",
+        "original": "上越警部",
+        "aliases": {
+          "ja": [
+            "じょうえつけいぶ"
+          ]
+        },
+        "translated": {
+          "ko": "조에츠 경감",
+          "en": "Inspector Joetsu"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "gan-sei-sui-shin-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "岩清水慎太郎",
+        "latin": "Shintaro Iwashimizu",
+        "aliases": {
+          "ja": [
+            "いわしみずしんたろう"
+          ]
+        },
+        "translated": {
+          "ko": "이와시미즈 신타로",
+          "en": "Shintaro Iwashimizu"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "howaitofeisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ホワイトフェイス",
+        "translated": {
+          "ko": "화이트페이스",
+          "en": "White Face"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "shamon-sai-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャモン斎藤",
+        "translated": {
+          "ko": "샤몬 사이토",
+          "en": "Shamon Saito"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "shirubakyatto-dou",
+      "name": {
+        "original_lang": "ja",
+        "original": "シルバーキャット瞳",
+        "translated": {
+          "ko": "실버캣 히토미",
+          "en": "Silver Cat Hitomi"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "jo-sesami",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョー・セサミ",
+        "translated": {
+          "ko": "조 세사미",
+          "en": "Joe Sesame"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "sutairi-sei-jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "スタイリー井上",
+        "translated": {
+          "ko": "스타일리 이노우에",
+          "en": "Styly Inoue"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "purizumupurizumu",
+      "name": {
+        "original_lang": "ja",
+        "original": "プリズムプリズム",
+        "translated": {
+          "ko": "프리즘프리즘",
+          "en": "Prism Prism"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "bisuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ビースト",
+        "translated": {
+          "ko": "비스트",
+          "en": "Beast"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "jan-poru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャン・ポール",
+        "translated": {
+          "ko": "장 폴",
+          "en": "Jean Paul"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "rokettoman",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロケットマン",
+        "translated": {
+          "ko": "로켓맨",
+          "en": "Rocket Man"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "tai-shaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "大石",
+        "translated": {
+          "ko": "오이시",
+          "en": "Oishi"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "sei-en-ji-kou-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "西遠寺考太郎",
+        "translated": {
+          "ko": "사이온지 코타로",
+          "en": "Kotaro Saionji"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "i-tou-shin-ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "伊藤真里",
+        "translated": {
+          "ko": "이토 마리",
+          "en": "Mari Ito"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "tou-ou-no-shou-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "東欧の少女",
+        "translated": {
+          "ko": "동유럽 소녀",
+          "en": "Eastern European girl"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "gan-ki-bi-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "岩崎美衣",
+        "translated": {
+          "ko": "이와사키 미이",
+          "en": "Mii Iwasaki"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "translated": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "translated": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 3",
+        "translated": {
+          "ko": "이름 없는 캐릭터 3",
+          "en": "Unnamed character 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaito-queen-wa-circus-ga-osuki"
+      }
+    },
+    {
+      "id": "iruma",
+      "name": {
+        "original_lang": "ja",
+        "original": "イルマ",
+        "translated": {
+          "ko": "이르마",
+          "en": "Irma"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "satchimo",
+      "name": {
+        "original_lang": "ja",
+        "original": "サッチモ",
+        "translated": {
+          "ko": "사치모",
+          "en": "Satchmo"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "mei-bi",
+      "name": {
+        "original_lang": "ja",
+        "original": "冥美",
+        "aliases": {
+          "ja": [
+            "めいび"
+          ]
+        },
+        "translated": {
+          "ko": "메이비",
+          "en": "Meibi"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "jiotto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジオット",
+        "translated": {
+          "ko": "지오토",
+          "en": "Giotto"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "roshi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロシ",
+        "translated": {
+          "ko": "로시",
+          "en": "Roshi"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "roku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロク",
+        "translated": {
+          "ko": "로쿠",
+          "en": "Roku"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "zuyu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ズユ",
+        "translated": {
+          "ko": "즈유",
+          "en": "Zuyu"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "zukia",
+      "name": {
+        "original_lang": "ja",
+        "original": "ズキア",
+        "translated": {
+          "ko": "즈키아",
+          "en": "Zukia"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "shisuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "シスター",
+        "translated": {
+          "ko": "시스터",
+          "en": "Sister"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "kurasa",
+      "name": {
+        "original_lang": "ja",
+        "original": "クラサ",
+        "translated": {
+          "ko": "쿠라사",
+          "en": "Kurasa"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "cha-ma",
+      "name": {
+        "original_lang": "ja",
+        "original": "茶魔",
+        "translated": {
+          "ko": "차마",
+          "en": "Chama"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "dokutamajikku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドクターマジック",
+        "translated": {
+          "ko": "닥터 매직",
+          "en": "Doctor Magic"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "maku",
+      "name": {
+        "original_lang": "ja",
+        "original": "マーク",
+        "translated": {
+          "ko": "마크",
+          "en": "Mark"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "chari",
+      "name": {
+        "original_lang": "ja",
+        "original": "チャーリー",
+        "translated": {
+          "ko": "찰리",
+          "en": "Charlie"
+        }
+      },
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "juu-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "従者",
+        "translated": {
+          "ko": "종자",
+          "en": "Attendant"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "ko": "아이",
+          "en": "Child"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "jinguru-cm",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジングルCM",
+        "translated": {
+          "ko": "징글 CM",
+          "en": "Jingle commercial"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "jou-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "乗客",
+        "translated": {
+          "ko": "승객",
+          "en": "Passenger"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "kuru",
+      "name": {
+        "original_lang": "ja",
+        "original": "クルー",
+        "translated": {
+          "ko": "크루",
+          "en": "Crew"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-1-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "translated": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-2-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "translated": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaito-queen-no-yuga-na-kyuka"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%80%AA%E7%9B%97%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA",
+      "title": "怪盗クイーンシリーズ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://miragequeen.jp/staff/",
+      "title": "Staff&Cast | 怪盗クイーンの優雅な休暇",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.9.0"
+  }
+}

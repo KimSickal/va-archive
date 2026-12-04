@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ou-koku-fuu",
+  "slug": "kaede-okutani",
+  "name": {
+    "original_lang": "ja",
+    "original": "奥谷楓",
+    "latin": "Kaede Okutani",
+    "aliases": {
+      "ja": [
+        "おくたにかえで"
+      ]
+    },
+    "translated": {
+      "ko": "오쿠타니 카에데",
+      "en": "Kaede Okutani"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1993-09-14",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E8%B0%B7%E6%A5%93"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E8%B0%B7%E6%A5%93",
+      "title": "奥谷楓",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.9.0"
+  }
+}
