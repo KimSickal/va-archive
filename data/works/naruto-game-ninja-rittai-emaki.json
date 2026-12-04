@@ -1,0 +1,92 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "naruto-game-ninja-rittai-emaki",
+  "franchise_id": "naruto",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "NARUTO -ナルト- 疾風伝 忍立体絵巻! 最強忍界決戦!!",
+    "official": {
+      "en": "Naruto Shippuden 3D: The New Era"
+    },
+    "translated": {
+      "ko": "나루토 질풍전 닌 입체 에마키! 최강 인계 결전!!"
+    }
+  },
+  "order": 239,
+  "status": "released",
+  "start_date": "2011-03-31",
+  "platforms": [
+    "other"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "タカラトミー",
+      "latin": "Takara Tomy",
+      "official": {
+        "en": "Takara Tomy"
+      }
+    }
+  ],
+  "cast_follows_anime": true,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2011-03-31",
+      "credits": [
+        {
+          "character": "marisu",
+          "person": "taku-kai-you-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%28%E3%82%B2%E3%83%BC%E3%83%A0%29",
+      "title": "NARUTO -ナルト- (ゲーム)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%A2%E6%B5%B7%E9%99%BD%E5%AD%90",
+      "title": "沢海陽子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

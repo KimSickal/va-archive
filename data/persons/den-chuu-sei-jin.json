@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "den-chuu-sei-jin",
+  "slug": "den-chuu-sei-jin",
+  "name": {
+    "original_lang": "ja",
+    "original": "田中誠人",
+    "aliases": {
+      "ja": [
+        "たなかまさと"
+      ]
+    },
+    "translated": {
+      "ko": "다나카 마사토",
+      "en": "Masato Tanaka"
+    }
+  },
+  "gender": "male",
+  "birth": "1991-05-03",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E8%AA%A0%E4%BA%BA_%281991%E5%B9%B4%E7%94%9F%29"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E8%AA%A0%E4%BA%BA_%281991%E5%B9%B4%E7%94%9F%29",
+      "title": "田中誠人 (1991年生)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

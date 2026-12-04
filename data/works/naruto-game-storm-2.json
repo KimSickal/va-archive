@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "naruto-game-storm-2",
+  "franchise_id": "naruto",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "NARUTO -ナルト- 疾風伝 ナルティメットストーム2",
+    "official": {
+      "en": "Naruto Shippuden: Ultimate Ninja Storm 2",
+      "ko": "나루토 질풍전: 나루티밋 스톰 2"
+    }
+  },
+  "order": 237,
+  "status": "released",
+  "start_date": "2010-10-21",
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "サイバーコネクトツー",
+      "latin": "CyberConnect2",
+      "official": {
+        "en": "CyberConnect2"
+      }
+    }
+  ],
+  "platforms": [
+    "other",
+    "pc",
+    "ps4",
+    "switch",
+    "xbox_one"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "バンダイナムコゲームス",
+      "latin": "Namco Bandai Games",
+      "official": {
+        "en": "Namco Bandai Games"
+      }
+    }
+  ],
+  "cast_follows_anime": true,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2010-10-21",
+      "credits": [
+        {
+          "character": "boku-no-you-no-jou",
+          "person": "shou-den-hen-sen-jin",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%28%E3%82%B2%E3%83%BC%E3%83%A0%29",
+      "title": "NARUTO -ナルト- (ゲーム)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%E3%83%8A%E3%83%AB%E3%83%86%E3%82%A3%E3%83%A1%E3%83%83%E3%83%88%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC",
+      "title": "NARUTO -ナルト- ナルティメットヒーロー",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E9%82%8A%E5%8D%83%E5%B0%8B",
+      "title": "小田邊千尋",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.gamemeca.com/view.php?gid=89031",
+      "title": "나루토 나루티밋 스톰2, PS3 및 Xbox360 버전 발매일 결정",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "naruto-game-storm-4",
+  "franchise_id": "naruto",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "NARUTO -ナルト- 疾風伝 ナルティメットストーム4",
+    "official": {
+      "en": "Naruto Shippuden: Ultimate Ninja Storm 4",
+      "ko": "나루토 -질풍전- 나루티밋 스톰 4"
+    }
+  },
+  "order": 245,
+  "status": "released",
+  "start_date": "2016-02-04",
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "サイバーコネクトツー",
+      "latin": "CyberConnect2",
+      "official": {
+        "en": "CyberConnect2"
+      }
+    }
+  ],
+  "platforms": [
+    "ps4",
+    "xbox_one",
+    "pc"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "バンダイナムコエンターテインメント",
+      "latin": "Bandai Namco Entertainment",
+      "official": {
+        "en": "Bandai Namco Entertainment"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%E7%96%BE%E9%A2%A8%E4%BC%9D_%E3%83%8A%E3%83%AB%E3%83%86%E3%82%A3%E3%83%A1%E3%83%83%E3%83%88%E3%82%B9%E3%83%88%E3%83%BC%E3%83%A04"
+  },
+  "cast_follows_anime": true,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2016-02-04",
+      "credits": [
+        {
+          "character": "tai-tou-boku-kaguya",
+          "person": "shou-san-matsu-bi",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "character": "boku-no-you-no-nin-13",
+          "person": "ka-gou-minoru",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%28%E3%82%B2%E3%83%BC%E3%83%A0%29",
+      "title": "NARUTO -ナルト- (ゲーム)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%E7%96%BE%E9%A2%A8%E4%BC%9D_%E3%83%8A%E3%83%AB%E3%83%86%E3%82%A3%E3%83%A1%E3%83%83%E3%83%88%E3%82%B9%E3%83%88%E3%83%BC%E3%83%A04",
+      "title": "NARUTO -ナルト- 疾風伝 ナルティメットストーム4",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%E3%83%8A%E3%83%AB%E3%83%86%E3%82%A3%E3%83%A1%E3%83%83%E3%83%88%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC",
+      "title": "NARUTO -ナルト- ナルティメットヒーロー",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B1%B1%E8%8C%89%E7%BE%8E",
+      "title": "小山茉美",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%90%88%E3%81%BF%E3%81%AE%E3%82%8B",
+      "title": "河合みのる",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

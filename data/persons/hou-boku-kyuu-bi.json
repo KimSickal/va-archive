@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hou-boku-kyuu-bi",
+  "slug": "hou-boku-kyuu-bi",
+  "name": {
+    "original_lang": "ja",
+    "original": "宝木久美",
+    "aliases": {
+      "ja": [
+        "たからぎくみ"
+      ]
+    },
+    "translated": {
+      "ko": "타카라기 쿠미",
+      "en": "Kumi Takaragi"
+    }
+  },
+  "gender": "female",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%AE%9D%E6%9C%A8%E4%B9%85%E7%BE%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%9D%E6%9C%A8%E4%B9%85%E7%BE%8E",
+      "title": "宝木久美",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
