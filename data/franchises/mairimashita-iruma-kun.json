@@ -1,0 +1,2386 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "mairimashita-iruma-kun",
+  "title": {
+    "original_lang": "ja",
+    "original": "魔入りました!入間くん",
+    "official": {
+      "ko": "마계학교 이루마군",
+      "en": "Welcome to Demon School! Iruma-kun"
+    },
+    "aliases": {
+      "ja": [
+        "まいりましたいるまくん",
+        "魔入りました！入間くん"
+      ],
+      "ko": [
+        "악마에 입문했습니다! 이루마 군"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%AD%94%E5%85%A5%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F!%E5%85%A5%E9%96%93%E3%81%8F%E3%82%93",
+    "ko": "https://ko.wikipedia.org/wiki/%EC%95%85%EB%A7%88%EC%97%90_%EC%9E%85%EB%AC%B8%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4!_%EC%9D%B4%EB%A3%A8%EB%A7%88_%EA%B5%B0",
+    "en": "https://en.wikipedia.org/wiki/Welcome_to_Demon_School!_Iruma-kun"
+  },
+  "characters": [
+    {
+      "id": "rei-boku-nyuu-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "鈴木入間",
+        "official": {
+          "ko": "이루마"
+        },
+        "aliases": {
+          "ja": [
+            "すずきいるま",
+            "サリバン・イルマ"
+          ]
+        },
+        "translated": {
+          "en": "Iruma Suzuki"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "asumodeusu-arisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アスモデウス・アリス",
+        "official": {
+          "ko": "아스모데우스"
+        },
+        "translated": {
+          "en": "Asmodeus Alice"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "uaraku-kurara",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウァラク・クララ",
+        "official": {
+          "ko": "클라라"
+        },
+        "translated": {
+          "en": "Valac Clara"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "azazeru-ameri",
+      "name": {
+        "original_lang": "ja",
+        "original": "アザゼル・アメリ",
+        "official": {
+          "ko": "아멜리"
+        },
+        "translated": {
+          "en": "Azazel Ameri"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "naberiusu-karuego",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナベリウス・カルエゴ",
+        "official": {
+          "ko": "카르에고"
+        },
+        "translated": {
+          "en": "Naberius Kalego"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "sariban",
+      "name": {
+        "original_lang": "ja",
+        "original": "サリバン",
+        "official": {
+          "ko": "설리번"
+        },
+        "translated": {
+          "en": "Sullivan"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "opera",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペラ",
+        "official": {
+          "ko": "오페라"
+        },
+        "translated": {
+          "en": "Opera"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "arikureddo",
+      "name": {
+        "original_lang": "ja",
+        "original": "アリクレッド",
+        "aliases": {
+          "ja": [
+            "アリさん"
+          ]
+        },
+        "translated": {
+          "ko": "알리크레드",
+          "en": "Ali-crad"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "해설",
+          "en": "Narration"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sabunokku-saburo",
+      "name": {
+        "original_lang": "ja",
+        "original": "サブノック・サブロ",
+        "official": {
+          "ko": "사브나크"
+        },
+        "translated": {
+          "en": "Sabnock Sabro"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "kurokeru-kerori",
+      "name": {
+        "original_lang": "ja",
+        "original": "クロケル・ケロリ",
+        "official": {
+          "ko": "케로리"
+        },
+        "aliases": {
+          "ja": [
+            "くろむ"
+          ]
+        },
+        "translated": {
+          "en": "Crocell Kerori"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "andoro-m-jazu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンドロ・M・ジャズ",
+        "official": {
+          "ko": "재즈"
+        },
+        "translated": {
+          "en": "Andro M. Jazz"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "shakkusu-rido",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャックス・リード",
+        "official": {
+          "ko": "리드"
+        },
+        "translated": {
+          "en": "Shax Lied"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "ikusu-erizabetta",
+      "name": {
+        "original_lang": "ja",
+        "original": "イクス・エリザベッタ",
+        "official": {
+          "ko": "엘리자베타"
+        },
+        "translated": {
+          "en": "Ix Elizabetta"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "kaimu-kamui",
+      "name": {
+        "original_lang": "ja",
+        "original": "カイム・カムイ",
+        "official": {
+          "ko": "카무이"
+        },
+        "translated": {
+          "en": "Caim Camui"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "agaresu-pikero",
+      "name": {
+        "original_lang": "ja",
+        "original": "アガレス・ピケロ",
+        "official": {
+          "ko": "피케로"
+        },
+        "translated": {
+          "en": "Agares Picero"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "gapu-goemon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガープ・ゴエモン",
+        "translated": {
+          "ko": "가프 고에몬",
+          "en": "Gaap Goemon"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "arokeru-shunaida",
+      "name": {
+        "original_lang": "ja",
+        "original": "アロケル・シュナイダー",
+        "translated": {
+          "ko": "알로켈 슈나이더",
+          "en": "Allocer Schneider"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "puruson-soi",
+      "name": {
+        "original_lang": "ja",
+        "original": "プルソン・ソイ",
+        "translated": {
+          "ko": "푸르손 소이",
+          "en": "Purson Soi"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "ronoue-romieru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロノウェ・ロミエール",
+        "official": {
+          "ko": "로미엘"
+        },
+        "translated": {
+          "en": "Ronove Romiere"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      }
+    },
+    {
+      "id": "zagan-joni-uesutan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ザガン・ジョニー・ウエスタン",
+        "official": {
+          "ko": "조니"
+        },
+        "translated": {
+          "en": "Zagan Johnny Western"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "kimarisu-kisshuraito",
+      "name": {
+        "original_lang": "ja",
+        "original": "キマリス・キッシュライト",
+        "official": {
+          "ko": "키슈"
+        },
+        "translated": {
+          "en": "Kimaris Kishulight"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "gushion-sani-gureivu",
+      "name": {
+        "original_lang": "ja",
+        "original": "グシオン・サニー・グレイヴ",
+        "official": {
+          "ko": "써니"
+        },
+        "translated": {
+          "en": "Gusion Sunny Grave"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "asutaroto-sumoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "アスタロト・スモーク",
+        "official": {
+          "ko": "스모크"
+        },
+        "translated": {
+          "en": "Astaroth Smoke"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "anpushi-nafura",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンプシー・ナフラ",
+        "translated": {
+          "ko": "암프시 나프라",
+          "en": "Amducy Nafra"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      }
+    },
+    {
+      "id": "ami-kirio",
+      "name": {
+        "original_lang": "ja",
+        "original": "アミィ・キリヲ",
+        "official": {
+          "ko": "키리요"
+        },
+        "translated": {
+          "en": "Amy Kirio"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "erigosu-shineru",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリゴス・シネル",
+        "official": {
+          "ko": "시넬"
+        },
+        "translated": {
+          "en": "Eligos Sinel"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      }
+    },
+    {
+      "id": "badin-baraki",
+      "name": {
+        "original_lang": "ja",
+        "original": "バディン・バラキ",
+        "translated": {
+          "ko": "바딘 바라키",
+          "en": "Badin Baraki"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "eiko",
+      "name": {
+        "original_lang": "ja",
+        "original": "エイコ",
+        "official": {
+          "ko": "에코"
+        },
+        "translated": {
+          "en": "Eiko"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "ga-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガー子",
+        "aliases": {
+          "ja": [
+            "がーこ"
+          ]
+        },
+        "translated": {
+          "ko": "가코",
+          "en": "Gako"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "orobasu-koko",
+      "name": {
+        "original_lang": "ja",
+        "original": "オロバス・ココ",
+        "translated": {
+          "ko": "오로바스 코코",
+          "en": "Orobas Coco"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      }
+    },
+    {
+      "id": "andoroarefusu-ichiro",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンドロアレフス・イチロ",
+        "translated": {
+          "ko": "안드로알레프스 이치로",
+          "en": "Andrealphus Ichiro"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      }
+    },
+    {
+      "id": "andoroarefusu-niro",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンドロアレフス・ニロ",
+        "translated": {
+          "ko": "안드로알레프스 니로",
+          "en": "Andrealphus Niro"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      }
+    },
+    {
+      "id": "haruno",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハルノ",
+        "translated": {
+          "ko": "하루노",
+          "en": "Haruno"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "azuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "アヅキ",
+        "translated": {
+          "ko": "아즈키",
+          "en": "Azuki"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "konatsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "コナツ",
+        "translated": {
+          "ko": "코나츠",
+          "en": "Konatsu"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "dosanko",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドサンコ",
+        "translated": {
+          "ko": "도산코",
+          "en": "Dosanko"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "kurokeru-chima",
+      "name": {
+        "original_lang": "ja",
+        "original": "クロケル・チマ",
+        "translated": {
+          "ko": "크로켈 치마",
+          "en": "Crocell Chima"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "sabunokku-shirubia",
+      "name": {
+        "original_lang": "ja",
+        "original": "サブノック・シルビア",
+        "translated": {
+          "ko": "사브노크 실비아",
+          "en": "Sabnock Silvia"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "eita",
+      "name": {
+        "original_lang": "ja",
+        "original": "エイタ",
+        "translated": {
+          "ko": "에이타",
+          "en": "Eita"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "baramu-shichirou",
+      "name": {
+        "original_lang": "ja",
+        "original": "バラム・シチロウ",
+        "official": {
+          "ko": "발람"
+        },
+        "translated": {
+          "en": "Balam Shichirou"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      }
+    },
+    {
+      "id": "dantarion-dari",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダンタリオン・ダリ",
+        "official": {
+          "ko": "달리"
+        },
+        "translated": {
+          "en": "Dantalian Dali"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "barusu-robin",
+      "name": {
+        "original_lang": "ja",
+        "original": "バルス・ロビン",
+        "official": {
+          "ko": "로빈"
+        },
+        "translated": {
+          "en": "Barbas Robin"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "raimu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ライム",
+        "official": {
+          "ko": "라임"
+        },
+        "translated": {
+          "en": "Raim"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "oriasu-ozuwaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "オリアス・オズワール",
+        "official": {
+          "ko": "오즈왈"
+        },
+        "translated": {
+          "en": "Orias Oswal"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "bueru-burushenko",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブエル・ブルシェンコ",
+        "official": {
+          "ko": "푸르센코"
+        },
+        "translated": {
+          "en": "Buer Brushenko"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "sutorasu-suji",
+      "name": {
+        "original_lang": "ja",
+        "original": "ストラス・スージー",
+        "official": {
+          "ko": "수지"
+        },
+        "translated": {
+          "en": "Stolas Suzy"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "marubasu-machi",
+      "name": {
+        "original_lang": "ja",
+        "original": "マルバス・マーチ",
+        "official": {
+          "ko": "마르바"
+        },
+        "translated": {
+          "en": "Marbas March"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "murumuru-tsumuru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ムルムル・ツムル",
+        "translated": {
+          "ko": "무르무르 츠무르",
+          "en": "Murmur Tsumuru"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      }
+    },
+    {
+      "id": "iposu-ichou",
+      "name": {
+        "original_lang": "ja",
+        "original": "イポス・イチョウ",
+        "translated": {
+          "ko": "이포스 이초",
+          "en": "Ipos Icho"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "ifurito-jin-eito",
+      "name": {
+        "original_lang": "ja",
+        "original": "イフリート・ジン・エイト",
+        "translated": {
+          "ko": "이프리트 진 에이트",
+          "en": "Ifrit Djinn Eight"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "kamukamusan",
+      "name": {
+        "original_lang": "ja",
+        "original": "カムカムさん",
+        "official": {
+          "ko": "카무카무"
+        },
+        "translated": {
+          "en": "Kamu-Kamu"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "barubatosu-bachiko",
+      "name": {
+        "original_lang": "ja",
+        "original": "バルバトス・バチコ",
+        "official": {
+          "ko": "바치"
+        },
+        "translated": {
+          "en": "Barbatos Bachiko"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      }
+    },
+    {
+      "id": "furufuru",
+      "name": {
+        "original_lang": "ja",
+        "original": "フルフル",
+        "official": {
+          "ko": "푸르푸르"
+        },
+        "translated": {
+          "en": "Furfur"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      }
+    },
+    {
+      "id": "ueparu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウェパル",
+        "official": {
+          "ko": "베파르"
+        },
+        "translated": {
+          "en": "Vepar"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      }
+    },
+    {
+      "id": "hatto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハット",
+        "official": {
+          "ko": "해트"
+        },
+        "aliases": {
+          "ja": [
+            "Mr.ハット"
+          ]
+        },
+        "translated": {
+          "en": "Hat"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      }
+    },
+    {
+      "id": "derukira",
+      "name": {
+        "original_lang": "ja",
+        "original": "デルキラ",
+        "translated": {
+          "ko": "데르키라",
+          "en": "Delkira"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      }
+    },
+    {
+      "id": "beriaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベリアール",
+        "translated": {
+          "ko": "베리알",
+          "en": "Beliar"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "redi-revi",
+      "name": {
+        "original_lang": "ja",
+        "original": "レディ・レヴィ",
+        "translated": {
+          "ko": "레이디 레비",
+          "en": "Lady Levi"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "beruzebyuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベルゼビュート",
+        "official": {
+          "ko": "벨제뷰트"
+        },
+        "translated": {
+          "en": "Beelzebuth"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "asumodeusu-amuririsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アスモデウス・アムリリス",
+        "translated": {
+          "ko": "아스모데우스 암릴리스",
+          "en": "Asmodeus Amaryllis"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "amaimon",
+      "name": {
+        "original_lang": "ja",
+        "original": "アマイモン",
+        "translated": {
+          "ko": "아마이몬",
+          "en": "Amaimon"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "azazeru-anri",
+      "name": {
+        "original_lang": "ja",
+        "original": "アザゼル・アンリ",
+        "official": {
+          "ko": "앙리"
+        },
+        "translated": {
+          "en": "Azazel Henri"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "paimon",
+      "name": {
+        "original_lang": "ja",
+        "original": "パイモン",
+        "official": {
+          "ko": "파이몬"
+        },
+        "translated": {
+          "en": "Paimon"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "baru",
+      "name": {
+        "original_lang": "ja",
+        "original": "バール",
+        "official": {
+          "ko": "바알"
+        },
+        "translated": {
+          "en": "Baal"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "amudusukiasu-poro",
+      "name": {
+        "original_lang": "ja",
+        "original": "アムドゥスキアス・ポロ",
+        "translated": {
+          "ko": "암두스키아스 포로",
+          "en": "Amduscias Polo"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "behemoruto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベヘモルト",
+        "translated": {
+          "ko": "베헤모르트",
+          "en": "Behemolt"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "beriaru-beri-razuberi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベリアール・ベリィ・ラズベリィ",
+        "translated": {
+          "ko": "베리알 베리 라즈베리",
+          "en": "Beliar Berry Raspberry"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "reviatan-reiji",
+      "name": {
+        "original_lang": "ja",
+        "original": "レヴィアタン・レイヂ",
+        "translated": {
+          "ko": "레비아탄 레이지",
+          "en": "Leviathan Reiji"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "tai-tou-ryou-barubatosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "大頭領バルバトス",
+        "aliases": {
+          "ja": [
+            "だいとうりょうバルバトス"
+          ]
+        },
+        "translated": {
+          "ko": "대두령 바르바토스",
+          "en": "Grand Chief Barbatos"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "ocho",
+      "name": {
+        "original_lang": "ja",
+        "original": "オチョ",
+        "translated": {
+          "ko": "오초",
+          "en": "Ocho"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      }
+    },
+    {
+      "id": "uetoto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウエトト",
+        "translated": {
+          "ko": "우에토토",
+          "en": "Uetoto"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      }
+    },
+    {
+      "id": "shida",
+      "name": {
+        "original_lang": "ja",
+        "original": "シーダ",
+        "translated": {
+          "ko": "시다",
+          "en": "Sheeda"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      }
+    },
+    {
+      "id": "hyudarin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒュダーリン",
+        "translated": {
+          "ko": "휴다린",
+          "en": "Hydarin"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      }
+    },
+    {
+      "id": "miki",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミキィ",
+        "translated": {
+          "ko": "미키",
+          "en": "Miki"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      }
+    },
+    {
+      "id": "atori",
+      "name": {
+        "original_lang": "ja",
+        "original": "アトリ",
+        "translated": {
+          "ko": "아토리",
+          "en": "Atori"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      }
+    },
+    {
+      "id": "maemaro",
+      "name": {
+        "original_lang": "ja",
+        "original": "マエマロ",
+        "translated": {
+          "ko": "마에마로",
+          "en": "Maemaro"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      }
+    },
+    {
+      "id": "ronoue-rozuberuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロノウェ・ローズベルト",
+        "translated": {
+          "ko": "로노웨 로즈벨트",
+          "en": "Ronove Rosebelt"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      }
+    },
+    {
+      "id": "inpu-rokki",
+      "name": {
+        "original_lang": "ja",
+        "original": "インプ・ロッキー",
+        "translated": {
+          "ko": "임프 로키",
+          "en": "Imp Rocky"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      }
+    },
+    {
+      "id": "batsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "バツ",
+        "translated": {
+          "ko": "바츠",
+          "en": "Batsu"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      }
+    },
+    {
+      "id": "marubasu-maru",
+      "name": {
+        "original_lang": "ja",
+        "original": "マルバス・マル",
+        "aliases": {
+          "ja": [
+            "マルさん"
+          ]
+        },
+        "translated": {
+          "ko": "마르바스 마루",
+          "en": "Marbas Maru"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "kyupa",
+      "name": {
+        "original_lang": "ja",
+        "original": "キュパ",
+        "translated": {
+          "ko": "큐파",
+          "en": "Kyupa"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "gontetsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴンテツ",
+        "translated": {
+          "ko": "곤테츠",
+          "en": "Gontetsu"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "gyari",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギャリー",
+        "translated": {
+          "ko": "갸리",
+          "en": "Gyari"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "merun",
+      "name": {
+        "original_lang": "ja",
+        "original": "メルン",
+        "translated": {
+          "ko": "메룬",
+          "en": "Merun"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "nenetto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネネット",
+        "translated": {
+          "ko": "네넷",
+          "en": "Nenette"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "biba",
+      "name": {
+        "original_lang": "ja",
+        "original": "ビーバ",
+        "translated": {
+          "ko": "비바",
+          "en": "Biba"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "karamu",
+      "name": {
+        "original_lang": "ja",
+        "original": "カラム",
+        "translated": {
+          "ko": "카라무",
+          "en": "Karamu"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "davide",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダヴィデ",
+        "translated": {
+          "ko": "다비데",
+          "en": "Davide"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "sabunokku-sabuzan",
+      "name": {
+        "original_lang": "ja",
+        "original": "サブノック・サブザン",
+        "translated": {
+          "ko": "사브노크 사브잔",
+          "en": "Sabnock Sabuzan"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "soi-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ソイ父",
+        "translated": {
+          "ko": "소이의 아버지",
+          "en": "Soi's father"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      },
+      "nameless": true
+    },
+    {
+      "id": "soi-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ソイ母",
+        "translated": {
+          "ko": "소이의 어머니",
+          "en": "Soi's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      },
+      "nameless": true
+    },
+    {
+      "id": "asumodeusu-biore",
+      "name": {
+        "original_lang": "ja",
+        "original": "アスモデウス・ビオレ",
+        "translated": {
+          "ko": "아스모데우스 비올레",
+          "en": "Asmodeus Viole"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      }
+    },
+    {
+      "id": "asumodeusu-riri",
+      "name": {
+        "original_lang": "ja",
+        "original": "アスモデウス・リリー",
+        "translated": {
+          "ko": "아스모데우스 릴리",
+          "en": "Asmodeus Lily"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      }
+    },
+    {
+      "id": "shakkusu-shakki",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャックス・シャッキー",
+        "translated": {
+          "ko": "샥스 샤키",
+          "en": "Shax Shakky"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      }
+    },
+    {
+      "id": "andoro-m-rokku",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンドロ・M・ロック",
+        "translated": {
+          "ko": "안드로 M 록",
+          "en": "Andro M. Rock"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      }
+    },
+    {
+      "id": "meme",
+      "name": {
+        "original_lang": "ja",
+        "original": "メーメー",
+        "translated": {
+          "ko": "메메",
+          "en": "Meme"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "toto",
+      "name": {
+        "original_lang": "ja",
+        "original": "トートー",
+        "translated": {
+          "ko": "토토",
+          "en": "Toto"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      }
+    },
+    {
+      "id": "nagi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナギ",
+        "translated": {
+          "ko": "나기",
+          "en": "Nagi"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "sei-gyuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "青牛",
+        "aliases": {
+          "ja": [
+            "マウンテン・ブル"
+          ]
+        },
+        "translated": {
+          "ko": "마운틴 불",
+          "en": "Mountain Bull"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "botchi-yamanda",
+      "name": {
+        "original_lang": "ja",
+        "original": "ボッチ・ヤマンダ",
+        "translated": {
+          "ko": "봇치 야만다",
+          "en": "Botchi Yamanda"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "supu",
+      "name": {
+        "original_lang": "ja",
+        "original": "スプ",
+        "translated": {
+          "ko": "스푸",
+          "en": "Supu"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "warubu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ワルブ",
+        "translated": {
+          "ko": "와루부",
+          "en": "Warubu"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      }
+    },
+    {
+      "id": "nikku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニック",
+        "translated": {
+          "ko": "닉",
+          "en": "Nick"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      }
+    },
+    {
+      "id": "kosumo",
+      "name": {
+        "original_lang": "ja",
+        "original": "コスモ",
+        "translated": {
+          "ko": "코스모",
+          "en": "Cosmo"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      }
+    },
+    {
+      "id": "gyattsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギャッツ",
+        "translated": {
+          "ko": "갸츠",
+          "en": "Gyattsu"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "machara",
+      "name": {
+        "original_lang": "ja",
+        "original": "マチャラ",
+        "translated": {
+          "ko": "마차라",
+          "en": "Machara"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "torindo",
+      "name": {
+        "original_lang": "ja",
+        "original": "トリンド",
+        "translated": {
+          "ko": "트린도",
+          "en": "Trindo"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "haisupido-teki-chan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハイスピード的ちゃん",
+        "translated": {
+          "ko": "하이스피드적 짱",
+          "en": "High-Speed-teki-chan"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "gyaneja",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギャネージャー",
+        "translated": {
+          "ko": "갸네저",
+          "en": "Gyanager"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "rejin",
+      "name": {
+        "original_lang": "ja",
+        "original": "レジン",
+        "translated": {
+          "ko": "레진",
+          "en": "Resin"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "sorasu-bobo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ソラス・ボボ",
+        "translated": {
+          "ko": "소라스 보보",
+          "en": "Solas Bobo"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      }
+    },
+    {
+      "id": "sei-ya-rin",
+      "name": {
+        "original_lang": "ja",
+        "original": "星野凛",
+        "translated": {
+          "ko": "호시노 린",
+          "en": "Rin Hoshino"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "sei-kuu-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "青空翔",
+        "translated": {
+          "ko": "아오조라 쇼",
+          "en": "Sho Aozora"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "moko-sen-hai",
+      "name": {
+        "original_lang": "ja",
+        "original": "モコ先輩",
+        "translated": {
+          "ko": "모코 선배",
+          "en": "Moko-senpai"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "yoroi-sen-hai",
+      "name": {
+        "original_lang": "ja",
+        "original": "よろい先輩",
+        "translated": {
+          "ko": "갑옷 선배",
+          "en": "Armor senpai"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bandana-sen-hai",
+      "name": {
+        "original_lang": "ja",
+        "original": "バンダナ先輩",
+        "translated": {
+          "ko": "반다나 선배",
+          "en": "Bandana senpai"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kurotsuno",
+      "name": {
+        "original_lang": "ja",
+        "original": "クロツノ",
+        "translated": {
+          "ko": "구로츠노",
+          "en": "Kurotsuno"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "hina",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒナ",
+        "translated": {
+          "ko": "히나",
+          "en": "Hina"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "yotchan",
+      "name": {
+        "original_lang": "ja",
+        "original": "よっちゃん",
+        "translated": {
+          "ko": "욧짱",
+          "en": "Yocchan"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      }
+    },
+    {
+      "id": "nyuu-kan-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "入間父",
+        "translated": {
+          "ko": "이루마의 아버지",
+          "en": "Iruma's father"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "farufaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファルファル",
+        "translated": {
+          "ko": "파루파루",
+          "en": "Farufaru"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      }
+    },
+    {
+      "id": "mohikan-dan-no-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "モヒカン男の子",
+        "translated": {
+          "ko": "모히칸 남자아이",
+          "en": "Mohawk boy"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ryoku-hatsu-dan-no-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "緑髪男の子",
+        "translated": {
+          "ko": "초록 머리 남자아이",
+          "en": "Green-haired boy"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "erimakitokagemodoki",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリマキトカゲモドキ",
+        "translated": {
+          "ko": "목도리도마뱀 비슷한 것",
+          "en": "Frilled-lizard-like creature"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "baukun",
+      "name": {
+        "original_lang": "ja",
+        "original": "バウくん",
+        "translated": {
+          "ko": "바우 군",
+          "en": "Bau-kun"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      }
+    },
+    {
+      "id": "dododo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドドド",
+        "translated": {
+          "ko": "도도도",
+          "en": "Dododo"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      }
+    },
+    {
+      "id": "shabushabu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャブシャブ",
+        "translated": {
+          "ko": "샤부샤부",
+          "en": "Shabushabu"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      }
+    },
+    {
+      "id": "pekepon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ペケポン",
+        "translated": {
+          "ko": "페케폰",
+          "en": "Pekepon"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      }
+    },
+    {
+      "id": "you-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "幼児",
+        "translated": {
+          "ko": "유아",
+          "en": "Toddler"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sen-ishosutaffu",
+      "name": {
+        "original_lang": "ja",
+        "original": "占いショースタッフ",
+        "translated": {
+          "ko": "점술 쇼 스태프",
+          "en": "Fortune show staff"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kuromunofantachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "くろむのファンたち",
+        "translated": {
+          "ko": "쿠로무의 팬들",
+          "en": "Kuromu's fans"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒A",
+        "translated": {
+          "ko": "학생 A",
+          "en": "Student A"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒B",
+        "translated": {
+          "ko": "학생 B",
+          "en": "Student B"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒C",
+        "translated": {
+          "ko": "학생 C",
+          "en": "Student C"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒",
+        "translated": {
+          "ko": "학생",
+          "en": "Student"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒たち",
+        "translated": {
+          "ko": "학생들",
+          "en": "Students"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-shi-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子生徒",
+        "translated": {
+          "ko": "남학생",
+          "en": "Male student"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "a-so-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "A組生徒",
+        "translated": {
+          "ko": "A반 학생",
+          "en": "Class A student"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ichi-tsu-moku-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "一つ目生徒",
+        "translated": {
+          "ko": "외눈 학생",
+          "en": "One-eyed student"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hitotsu-kaku-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "ひとつ角生徒",
+        "translated": {
+          "ko": "외뿔 학생",
+          "en": "One-horned student"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      },
+      "nameless": true
+    },
+    {
+      "id": "futatsu-kaku-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "ふたつ角生徒",
+        "translated": {
+          "ko": "쌍뿔 학생",
+          "en": "Two-horned student"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-nyuu-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "新入生",
+        "translated": {
+          "ko": "신입생",
+          "en": "New student"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sho-kei-gyoku-hou-shi-dan-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "処刑玉砲師団 生徒",
+        "translated": {
+          "ko": "처형옥포 사단 학생",
+          "en": "Execution Ball Battler student"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sho-kei-gyoku-hou-shi-dan-dan-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "処刑玉砲師団 団員",
+        "translated": {
+          "ko": "처형옥포 사단 단원",
+          "en": "Execution Ball Battler member"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ma-ou-shi-dan-dan-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔王師団 団長",
+        "translated": {
+          "ko": "마왕 사단 단장",
+          "en": "Demon King Battler leader"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chuu-ma",
+      "name": {
+        "original_lang": "ja",
+        "original": "仲魔",
+        "translated": {
+          "ko": "동료 악마",
+          "en": "Demon companion"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "教師",
+        "translated": {
+          "ko": "교사",
+          "en": "Teacher"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "店員",
+        "translated": {
+          "ko": "점원",
+          "en": "Clerk"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      },
+      "nameless": true
+    },
+    {
+      "id": "akudoru",
+      "name": {
+        "original_lang": "ja",
+        "original": "アクドル",
+        "translated": {
+          "ko": "아크돌",
+          "en": "Akudol"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tsuno-ki-zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ツノ貴族",
+        "translated": {
+          "ko": "뿔 귀족",
+          "en": "Horned noble"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      },
+      "nameless": true
+    },
+    {
+      "id": "poni",
+      "name": {
+        "original_lang": "ja",
+        "original": "ポニー",
+        "translated": {
+          "ko": "포니",
+          "en": "Pony"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s4"
+      }
+    },
+    {
+      "id": "masukotto-aku-ma",
+      "name": {
+        "original_lang": "ja",
+        "original": "マスコット悪魔",
+        "translated": {
+          "ko": "마스코트 악마",
+          "en": "Mascot demon"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s3"
+      },
+      "nameless": true
+    },
+    {
+      "id": "uorutapaku-nyuu-en-sha-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウォルターパーク入園者たち",
+        "translated": {
+          "ko": "월터 파크 입장객들",
+          "en": "Walter Park visitors"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyaku-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "客たち",
+        "translated": {
+          "ko": "손님들",
+          "en": "Customers"
+        }
+      },
+      "first_appearance": {
+        "work": "mairimashita-iruma-kun-s2"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AD%94%E5%85%A5%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F!%E5%85%A5%E9%96%93%E3%81%8F%E3%82%93",
+      "title": "魔入りました!入間くん",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/%EC%95%85%EB%A7%88%EC%97%90_%EC%9E%85%EB%AC%B8%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4!_%EC%9D%B4%EB%A3%A8%EB%A7%88_%EA%B5%B0",
+      "title": "악마에 입문했습니다! 이루마 군",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/Welcome_to_Demon_School!_Iruma-kun",
+      "title": "Welcome to Demon School! Iruma-kun",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

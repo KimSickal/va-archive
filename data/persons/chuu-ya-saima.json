@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "chuu-ya-saima",
+  "slug": "chuu-ya-saima",
+  "name": {
+    "original_lang": "ja",
+    "original": "中野さいま",
+    "aliases": {
+      "ja": [
+        "なかのさいま"
+      ]
+    },
+    "translated": {
+      "ko": "나카노 사이마",
+      "en": "Saima Nakano"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E3%81%95%E3%81%84%E3%81%BE"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E3%81%95%E3%81%84%E3%81%BE",
+      "title": "中野さいま",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

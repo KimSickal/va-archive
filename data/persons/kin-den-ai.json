@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kin-den-ai",
+  "slug": "kin-den-ai",
+  "name": {
+    "original_lang": "ja",
+    "original": "金田愛",
+    "aliases": {
+      "ja": [
+        "かねたあい"
+      ]
+    },
+    "translated": {
+      "ko": "카네타 아이",
+      "en": "Ai Kaneta"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%87%91%E7%94%B0%E6%84%9B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E7%94%B0%E6%84%9B",
+      "title": "金田愛",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

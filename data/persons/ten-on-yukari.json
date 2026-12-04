@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ten-on-yukari",
+  "slug": "ten-on-yukari",
+  "name": {
+    "original_lang": "ja",
+    "original": "天音ゆかり",
+    "aliases": {
+      "ja": [
+        "あまねゆかり"
+      ]
+    },
+    "translated": {
+      "ko": "아마네 유카리",
+      "en": "Yukari Amane"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E9%9F%B3%E3%82%86%E3%81%8B%E3%82%8A"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E9%9F%B3%E3%82%86%E3%81%8B%E3%82%8A",
+      "title": "天音ゆかり",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

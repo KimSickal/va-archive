@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "chuu-san-shou-toku",
+  "slug": "chuu-san-shou-toku",
+  "name": {
+    "original_lang": "ja",
+    "original": "中山祥徳",
+    "aliases": {
+      "ja": [
+        "なかやまよしのり"
+      ]
+    },
+    "translated": {
+      "ko": "나카야마 요시노리",
+      "en": "Yoshinori Nakayama"
+    }
+  },
+  "gender": "male",
+  "birth": "1996-07-02",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E7%A5%A5%E5%BE%B3"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E7%A5%A5%E5%BE%B3",
+      "title": "中山祥徳",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

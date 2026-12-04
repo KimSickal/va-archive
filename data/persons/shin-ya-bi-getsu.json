@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shin-ya-bi-getsu",
+  "slug": "shin-ya-bi-getsu",
+  "name": {
+    "original_lang": "ja",
+    "original": "真野美月",
+    "aliases": {
+      "ja": [
+        "まのみづき"
+      ]
+    },
+    "translated": {
+      "ko": "마노 미즈키",
+      "en": "Mizuki Mano"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E9%87%8E%E7%BE%8E%E6%9C%88"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E9%87%8E%E7%BE%8E%E6%9C%88",
+      "title": "真野美月",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "jaku-sei-yuu-ki",
+  "slug": "jaku-sei-yuu-ki",
+  "name": {
+    "original_lang": "ja",
+    "original": "若井友希",
+    "aliases": {
+      "ja": [
+        "わかいゆうき"
+      ]
+    },
+    "translated": {
+      "ko": "와카이 유키",
+      "en": "Yuki Wakai"
+    }
+  },
+  "gender": "female",
+  "birth": "1995-10-30",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E4%BA%95%E5%8F%8B%E5%B8%8C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E4%BA%95%E5%8F%8B%E5%B8%8C",
+      "title": "若井友希",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

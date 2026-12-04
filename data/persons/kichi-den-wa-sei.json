@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kichi-den-wa-sei",
+  "slug": "kichi-den-wa-sei",
+  "name": {
+    "original_lang": "ja",
+    "original": "吉田和生",
+    "aliases": {
+      "ja": [
+        "よしだかずき"
+      ]
+    },
+    "translated": {
+      "ko": "요시다 카즈키",
+      "en": "Kazuki Yoshida"
+    }
+  },
+  "gender": "male",
+  "birth": "1993-11-24",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E5%92%8C%E7%94%9F_(%E5%A3%B0%E5%84%AA)"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E5%92%8C%E7%94%9F_(%E5%A3%B0%E5%84%AA)",
+      "title": "吉田和生 (声優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

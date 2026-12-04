@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kun-tou-tetsu",
+  "slug": "kun-tou-tetsu",
+  "name": {
+    "original_lang": "ja",
+    "original": "君嶋哲",
+    "aliases": {
+      "ja": [
+        "きみしまてつ"
+      ]
+    },
+    "translated": {
+      "ko": "키미시마 테츠",
+      "en": "Tetsu Kimishima"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%90%9B%E5%B6%8B%E5%93%B2"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%9B%E5%B6%8B%E5%93%B2",
+      "title": "君嶋哲",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

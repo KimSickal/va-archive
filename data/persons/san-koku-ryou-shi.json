@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-koku-ryou-shi",
+  "slug": "san-koku-ryou-shi",
+  "name": {
+    "original_lang": "ja",
+    "original": "三谷綾子",
+    "aliases": {
+      "ja": [
+        "みたにあやこ"
+      ]
+    },
+    "translated": {
+      "ko": "미타니 아야코",
+      "en": "Ayako Mitani"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%B0%B7%E7%B6%BE%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%B0%B7%E7%B6%BE%E5%AD%90",
+      "title": "三谷綾子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

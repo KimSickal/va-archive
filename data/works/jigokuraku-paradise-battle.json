@@ -1,0 +1,116 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "jigokuraku-paradise-battle",
+  "franchise_id": "jigokuraku",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "地獄楽 パラダイスバトル",
+    "aliases": {
+      "ja": [
+        "じごくらくパラダイスバトル",
+        "パラバト"
+      ]
+    },
+    "translated": {
+      "ko": "지옥락 파라다이스 배틀",
+      "en": "Jigokuraku Paradise Battle"
+    }
+  },
+  "order": 2,
+  "status": "live_service",
+  "start_date": "2025-11-04",
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "グッドスマイルカンパニー",
+      "latin": "Good Smile Company"
+    }
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "グッドスマイルカンパニー",
+      "latin": "Good Smile Company"
+    }
+  ],
+  "platforms": [
+    "ios",
+    "android",
+    "pc"
+  ],
+  "cast_follows_anime": true,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2025-11-04",
+      "credits": [
+        {
+          "character": "ryuu-ki",
+          "person": "shuu-yuu-ka",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://paradisebattle.com/",
+      "title": "地獄楽 パラダイスバトル（パラバト）公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.4gamer.net/games/893/G089320/20251104016/",
+      "title": "「地獄楽 パラダイスバトル」の正式サービスが本日スタート",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://x.com/jigokuraku_PB/status/2062866003076473331",
+      "title": "【キャラクター紹介】龍亀【ろんぐい】(cv. #柊優花)",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9F%8A%E5%84%AA%E8%8A%B1",
+      "title": "柊優花",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

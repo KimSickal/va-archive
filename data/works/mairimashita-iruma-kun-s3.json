@@ -1,0 +1,1573 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "mairimashita-iruma-kun-s3",
+  "franchise_id": "mairimashita-iruma-kun",
+  "type": "anime_tv",
+  "title": {
+    "original_lang": "ja",
+    "original": "魔入りました!入間くん 第3シリーズ",
+    "official": {
+      "en": "Welcome to Demon School! Iruma-kun Season 3"
+    },
+    "translated": {
+      "ko": "마계학교 이루마군 3기"
+    }
+  },
+  "order": 3,
+  "status": "finished",
+  "start_date": "2022-10-08",
+  "end_date": "2023-03-04",
+  "episodes": 21,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "BNピクチャーズ",
+      "latin": "BN Pictures"
+    }
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "NHK",
+      "latin": "NHK"
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%AD%94%E5%85%A5%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F!%E5%85%A5%E9%96%93%E3%81%8F%E3%82%93",
+    "ko": "https://ko.wikipedia.org/wiki/%EC%95%85%EB%A7%88%EC%97%90_%EC%9E%85%EB%AC%B8%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4!_%EC%9D%B4%EB%A3%A8%EB%A7%88_%EA%B5%B0",
+    "en": "https://en.wikipedia.org/wiki/Welcome_to_Demon_School!_Iruma-kun"
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2022-10-08",
+      "credits": [
+        {
+          "character": "rei-boku-nyuu-kan",
+          "person": "son-rai-ho",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "character": "asumodeusu-arisu",
+          "person": "boku-son-ryou-hei",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "character": "uaraku-kurara",
+          "person": "chou-sei-sai-ka",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "character": "azazeru-ameri",
+          "person": "sou-ken-sa-shoku",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "character": "naberiusu-karuego",
+          "person": "shou-ya-tai-fu",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "character": "sariban",
+          "person": "koku-den-suu-shi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "character": "opera",
+          "person": "sai-ga-mitsuki",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s9"
+          ]
+        },
+        {
+          "character": "arikureddo",
+          "person": "san-boku-shin-ichi-rou",
+          "role": "supporting",
+          "credited_as": "アリさん",
+          "source_refs": [
+            "s10"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "derukira",
+          "person": "san-boku-shin-ichi-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s10"
+          ]
+        },
+        {
+          "character": "nareshon",
+          "person": "kyou-den-hozumi",
+          "role": "minor",
+          "source_refs": [
+            "s11"
+          ]
+        },
+        {
+          "character": "sabunokku-saburo",
+          "person": "sa-tou-taku-ya",
+          "role": "supporting",
+          "source_refs": [
+            "s12"
+          ]
+        },
+        {
+          "character": "kurokeru-kerori",
+          "person": "tou-san-na-ou",
+          "role": "supporting",
+          "source_refs": [
+            "s13"
+          ]
+        },
+        {
+          "character": "andoro-m-jazu",
+          "person": "shi-gen-tetsu-ya",
+          "role": "supporting",
+          "source_refs": [
+            "s14"
+          ]
+        },
+        {
+          "character": "shakkusu-rido",
+          "person": "san-koku-shou-sei",
+          "role": "supporting",
+          "source_refs": [
+            "s15"
+          ]
+        },
+        {
+          "character": "ikusu-erizabetta",
+          "person": "hon-to-fuu",
+          "role": "supporting",
+          "source_refs": [
+            "s16"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "kaimu-kamui",
+          "person": "bi-gen-gaku-jin",
+          "role": "supporting",
+          "source_refs": [
+            "s17"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "oriasu-ozuwaru",
+          "person": "bi-gen-gaku-jin",
+          "role": "supporting",
+          "credited_as": "オリアス",
+          "source_refs": [
+            "s17"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "agaresu-pikero",
+          "person": "kichi-ei-taku-to",
+          "role": "supporting",
+          "source_refs": [
+            "s18"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "barusu-robin",
+          "person": "kichi-ei-taku-to",
+          "role": "supporting",
+          "source_refs": [
+            "s18"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "gapu-goemon",
+          "person": "tai-ka-gen-ki",
+          "role": "supporting",
+          "source_refs": [
+            "s19"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "arokeru-shunaida",
+          "person": "do-ki-jun-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s20"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "ronoue-romieru",
+          "person": "rei-boku-tatsu-ou",
+          "role": "supporting",
+          "source_refs": [
+            "s21"
+          ]
+        },
+        {
+          "character": "zagan-joni-uesutan",
+          "person": "kou-kou-taku-ya",
+          "role": "supporting",
+          "source_refs": [
+            "s22"
+          ]
+        },
+        {
+          "character": "kimarisu-kisshuraito",
+          "person": "hachi-dai-taku",
+          "role": "supporting",
+          "source_refs": [
+            "s23"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "badin-baraki",
+          "person": "hachi-dai-taku",
+          "role": "minor",
+          "source_refs": [
+            "s23"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "gushion-sani-gureivu",
+          "person": "shaku-sei-maku",
+          "role": "supporting",
+          "credited_as": "グシオン・サニー・グレイブ",
+          "source_refs": [
+            "s24"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "dantarion-dari",
+          "person": "shaku-sei-maku",
+          "role": "supporting",
+          "credited_as": "ダリ",
+          "source_refs": [
+            "s24"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "asutaroto-sumoku",
+          "person": "san-hon-ki-bou",
+          "role": "supporting",
+          "source_refs": [
+            "s25"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "azuki",
+          "person": "san-hon-ki-bou",
+          "role": "minor",
+          "source_refs": [
+            "s25"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "raimu",
+          "person": "san-hon-ki-bou",
+          "role": "supporting",
+          "source_refs": [
+            "s25"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "shakkusu-shakki",
+          "person": "san-hon-ki-bou",
+          "role": "minor",
+          "source_refs": [
+            "s25"
+          ]
+        },
+        {
+          "character": "anpushi-nafura",
+          "person": "kin-taku-mai",
+          "role": "supporting",
+          "source_refs": [
+            "s26"
+          ]
+        },
+        {
+          "character": "ami-kirio",
+          "person": "hou-han-ryou-ta",
+          "role": "supporting",
+          "source_refs": [
+            "s27"
+          ]
+        },
+        {
+          "character": "erigosu-shineru",
+          "person": "ri-kon-ken-ta-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s28"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "eiko",
+          "person": "sen-ken-shun-da",
+          "role": "minor",
+          "source_refs": [
+            "s29"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "sabunokku-shirubia",
+          "person": "sen-ken-shun-da",
+          "role": "minor",
+          "source_refs": [
+            "s29"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "ga-shi",
+          "person": "shin-ei-sen-sai",
+          "role": "minor",
+          "source_refs": [
+            "s30"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "miki",
+          "person": "shin-ei-sen-sai",
+          "role": "supporting",
+          "source_refs": [
+            "s30"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "orobasu-koko",
+          "person": "an-gen-you-ki",
+          "role": "supporting",
+          "source_refs": [
+            "s31"
+          ]
+        },
+        {
+          "character": "andoroarefusu-ichiro",
+          "person": "yuu-koku-ken-ta-rou",
+          "role": "minor",
+          "credited_as": "イチロ",
+          "source_refs": [
+            "s32"
+          ]
+        },
+        {
+          "character": "chuu-ma",
+          "person": "yuu-koku-ken-ta-rou",
+          "role": "minor",
+          "source_refs": [
+            "s32"
+          ]
+        },
+        {
+          "character": "andoroarefusu-niro",
+          "person": "ya-jou-shou",
+          "role": "minor",
+          "credited_as": "ニロ",
+          "source_refs": [
+            "s33"
+          ]
+        },
+        {
+          "character": "ichi-tsu-moku-sei-to",
+          "person": "ya-jou-shou",
+          "role": "minor",
+          "source_refs": [
+            "s33"
+          ]
+        },
+        {
+          "character": "chuu-ma",
+          "person": "ya-jou-shou",
+          "role": "minor",
+          "source_refs": [
+            "s33"
+          ]
+        },
+        {
+          "character": "haruno",
+          "person": "san-koku-ryou-shi",
+          "role": "minor",
+          "source_refs": [
+            "s34"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "dosanko",
+          "person": "sei-taku-shi-shoku",
+          "role": "minor",
+          "source_refs": [
+            "s35"
+          ]
+        },
+        {
+          "character": "baramu-shichirou",
+          "person": "shou-sei-koku-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s36"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "andoro-m-rokku",
+          "person": "shou-sei-koku-kou",
+          "role": "minor",
+          "source_refs": [
+            "s36"
+          ]
+        },
+        {
+          "character": "sutorasu-suji",
+          "person": "shin-sei-ri-bi",
+          "role": "supporting",
+          "source_refs": [
+            "s37"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "bueru-burushenko",
+          "person": "chuu-son-tai-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s38"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "marubasu-machi",
+          "person": "chuu-son-tai-shi",
+          "role": "supporting",
+          "credited_as": "マルバス",
+          "source_refs": [
+            "s38"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "pekepon",
+          "person": "chuu-son-tai-shi",
+          "role": "minor",
+          "source_refs": [
+            "s38"
+          ]
+        },
+        {
+          "character": "murumuru-tsumuru",
+          "person": "han-tai-to",
+          "role": "supporting",
+          "credited_as": "ムルムル",
+          "source_refs": [
+            "s39"
+          ]
+        },
+        {
+          "character": "kyou-shi",
+          "person": "han-tai-to",
+          "role": "minor",
+          "source_refs": [
+            "s39"
+          ]
+        },
+        {
+          "character": "kamukamusan",
+          "person": "ka-ki-kou-shi",
+          "role": "minor",
+          "source_refs": [
+            "s40"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "barubatosu-bachiko",
+          "person": "chiku-dai-jun-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s41"
+          ]
+        },
+        {
+          "character": "furufuru",
+          "person": "koku-san-ki-shou",
+          "role": "supporting",
+          "credited_as": "フルフル軍曹",
+          "source_refs": [
+            "s42"
+          ]
+        },
+        {
+          "character": "ueparu",
+          "person": "koku-fu-den-mari-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s43"
+          ]
+        },
+        {
+          "character": "hatto",
+          "person": "gan-ki-sei-jitsu",
+          "role": "supporting",
+          "credited_as": "Mr.ハット",
+          "source_refs": [
+            "s44"
+          ]
+        },
+        {
+          "character": "asumodeusu-amuririsu",
+          "person": "kakazuyumi",
+          "role": "supporting",
+          "source_refs": [
+            "s45"
+          ]
+        },
+        {
+          "character": "paimon",
+          "person": "ou-tei-yuu-sa",
+          "role": "supporting",
+          "source_refs": [
+            "s46"
+          ]
+        },
+        {
+          "character": "baru",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s47"
+          ]
+        },
+        {
+          "character": "ocho",
+          "person": "shin-yuu-ju",
+          "role": "supporting",
+          "source_refs": [
+            "s48"
+          ]
+        },
+        {
+          "character": "uetoto",
+          "person": "gyoku-ya-shou-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s49"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "davide",
+          "person": "ren-gaku-tai",
+          "role": "minor",
+          "source_refs": [
+            "s50"
+          ]
+        },
+        {
+          "character": "toto",
+          "person": "sen-den-shin-shi",
+          "role": "minor",
+          "source_refs": [
+            "s51"
+          ]
+        },
+        {
+          "character": "warubu",
+          "person": "shaku-koku-shun-ki",
+          "role": "minor",
+          "source_refs": [
+            "s52"
+          ]
+        },
+        {
+          "character": "nikku",
+          "person": "fuku-sei-shou-ya",
+          "role": "minor",
+          "source_refs": [
+            "s53"
+          ]
+        },
+        {
+          "character": "chuu-ma",
+          "person": "fuku-sei-shou-ya",
+          "role": "minor",
+          "source_refs": [
+            "s53"
+          ]
+        },
+        {
+          "character": "kosumo",
+          "person": "ka-tou-shou",
+          "role": "minor",
+          "source_refs": [
+            "s54"
+          ]
+        },
+        {
+          "character": "chuu-ma",
+          "person": "ka-tou-shou",
+          "role": "minor",
+          "source_refs": [
+            "s54"
+          ]
+        },
+        {
+          "character": "sei-to-tachi",
+          "person": "shuu-you-yuu",
+          "role": "minor",
+          "source_refs": [
+            "s55"
+          ]
+        },
+        {
+          "character": "masukotto-aku-ma",
+          "person": "ki-san-yuu-ji",
+          "role": "minor",
+          "source_refs": [
+            "s56"
+          ]
+        },
+        {
+          "character": "sorasu-bobo",
+          "person": "en-ki-chi-kou",
+          "role": "minor",
+          "source_refs": [
+            "s57"
+          ]
+        },
+        {
+          "character": "sei-to-tachi",
+          "person": "sou-hon-shun-na",
+          "role": "minor",
+          "source_refs": [
+            "s58"
+          ]
+        },
+        {
+          "character": "sei-to-tachi",
+          "person": "kou-kyou-shou-ki",
+          "role": "minor",
+          "source_refs": [
+            "s59"
+          ]
+        },
+        {
+          "character": "sei-to-tachi",
+          "person": "shou-sei-yuu-ki",
+          "role": "minor",
+          "source_refs": [
+            "s60"
+          ]
+        },
+        {
+          "character": "sei-to",
+          "person": "sai-ki-tetsu-shi",
+          "role": "minor",
+          "source_refs": [
+            "s61"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ko-kbs-kids",
+      "language": "ko",
+      "kind": "dub",
+      "label": {
+        "original_lang": "ja",
+        "original": "韓国語吹替（KBSキッズ）",
+        "translations": {
+          "ko": "한국어 더빙 (KBS키즈)",
+          "en": "Korean dub (KBS Kids)"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "distributor": {
+        "original_lang": "ko",
+        "original": "KBS키즈"
+      },
+      "release_date": "2023-07-18",
+      "last_release_date": "2023-11-28",
+      "credits": [
+        {
+          "character": "rei-boku-nyuu-kan",
+          "person": "i-gyeong-tae",
+          "role": "main",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "sariban",
+          "person": "min-eung-sik",
+          "role": "main",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "asumodeusu-arisu",
+          "person": "gim-myeong-jun",
+          "role": "main",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "kaimu-kamui",
+          "person": "gim-myeong-jun",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "bueru-burushenko",
+          "person": "gim-myeong-jun",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "naberiusu-karuego",
+          "person": "yun-yong-sik",
+          "role": "main",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "nareshon",
+          "person": "yun-yong-sik",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "opera",
+          "person": "choe-gyeol",
+          "role": "main",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "shakkusu-rido",
+          "person": "choe-gyeol",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "kimarisu-kisshuraito",
+          "person": "choe-gyeol",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "marubasu-machi",
+          "person": "choe-gyeol",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "eiko",
+          "person": "i-sae-byeok",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "paimon",
+          "person": "i-sae-byeok",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "zagan-joni-uesutan",
+          "person": "bak-seong-yeong",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "andoro-m-jazu",
+          "person": "bak-seong-yeong",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "kamukamusan",
+          "person": "bak-seong-yeong",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "baru",
+          "person": "bak-seong-yeong",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "dantarion-dari",
+          "person": "bak-seong-yeong",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "oriasu-ozuwaru",
+          "person": "bak-seong-yeong",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "ikusu-erizabetta",
+          "person": "i-jae-hyeon",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "asutaroto-sumoku",
+          "person": "i-jae-hyeon",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "sabunokku-saburo",
+          "person": "i-in-seok",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "agaresu-pikero",
+          "person": "i-in-seok",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "erigosu-shineru",
+          "person": "i-in-seok",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "gushion-sani-gureivu",
+          "person": "i-in-seok",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "azazeru-ameri",
+          "person": "i-seul",
+          "role": "main",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "sutorasu-suji",
+          "person": "gang-si-hyeon",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "raimu",
+          "person": "gang-si-hyeon",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "ami-kirio",
+          "person": "gim-sin-u",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "barusu-robin",
+          "person": "jeong-ui-jin",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "kurokeru-kerori",
+          "person": "gim-ye-rim",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "ueparu",
+          "person": "gim-ye-rim",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "ronoue-romieru",
+          "person": "gim-hye-seong",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "furufuru",
+          "person": "gim-hye-seong",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "baramu-shichirou",
+          "person": "i-hyeon",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "hatto",
+          "person": "i-hyeon",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "barubatosu-bachiko",
+          "person": "yeo-yun-mi",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "uaraku-kurara",
+          "person": "jang-ye-na",
+          "role": "main",
+          "note": {
+            "original_lang": "ja",
+            "original": "第2・3シリーズ",
+            "translations": {
+              "ko": "2~3기",
+              "en": "Seasons 2–3"
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          },
+          "source_refs": [
+            "s2"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AD%94%E5%85%A5%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F!%E5%85%A5%E9%96%93%E3%81%8F%E3%82%93",
+      "title": "魔入りました!入間くん",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/%EC%95%85%EB%A7%88%EC%97%90_%EC%9E%85%EB%AC%B8%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4!_%EC%9D%B4%EB%A3%A8%EB%A7%88_%EA%B5%B0",
+      "title": "악마에 입문했습니다! 이루마 군",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E7%80%AC%E6%AD%A9",
+      "title": "村瀬歩",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9D%91%E8%89%AF%E5%B9%B3",
+      "title": "木村良平",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E4%BA%95%E5%BD%A9%E5%8A%A0",
+      "title": "朝井彩加",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s6",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A9%E8%A6%8B%E6%B2%99%E7%B9%94",
+      "title": "早見沙織",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s7",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E5%A4%A7%E8%BC%94",
+      "title": "小野大輔",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s8",
+      "url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E7%94%B0%E5%B4%87%E7%9F%A2",
+      "title": "黒田崇矢",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s9",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%8E%E8%B3%80%E3%81%BF%E3%81%A4%E3%81%8D",
+      "title": "斎賀みつき",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s10",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9C%A8%E7%9C%9E%E4%B8%80%E9%83%8E",
+      "title": "三木眞一郎",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s11",
+      "url": "https://ja.wikipedia.org/wiki/%E9%83%B7%E7%94%B0%E3%81%BB%E3%81%A5%E3%81%BF",
+      "title": "郷田ほづみ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s12",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E6%8B%93%E4%B9%9F_(%E5%A3%B0%E5%84%AA)",
+      "title": "佐藤拓也 (声優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s13",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B1%B1%E5%A5%88%E5%A4%AE",
+      "title": "東山奈央",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s14",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9F%BF%E5%8E%9F%E5%BE%B9%E4%B9%9F",
+      "title": "柿原徹也",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s15",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E8%B0%B7%E7%A5%A5%E7%94%9F",
+      "title": "山谷祥生",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s16",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E6%B8%A1%E6%A5%93",
+      "title": "本渡楓",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s17",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A2%B6%E5%8E%9F%E5%B2%B3%E4%BA%BA",
+      "title": "梶原岳人",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s18",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E6%B0%B8%E6%8B%93%E6%96%97",
+      "title": "吉永拓斗",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s19",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B2%B3%E5%85%83%E6%B0%97",
+      "title": "大河元気",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s20",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E5%B2%90%E9%9A%BC%E4%B8%80",
+      "title": "土岐隼一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s21",
+      "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E9%81%94%E5%A4%AE",
+      "title": "鈴木達央",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s22",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%8F%A3%E6%8B%93%E4%B9%9F",
+      "title": "江口拓也",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s23",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E4%BB%A3%E6%8B%93",
+      "title": "八代拓",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s24",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E4%BA%95%E3%83%9E%E3%83%BC%E3%82%AF",
+      "title": "石井マーク",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s25",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9C%AC%E5%B8%8C%E6%9C%9B",
+      "title": "山本希望",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s26",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%BE%A4%E3%81%BE%E3%81%84",
+      "title": "金澤まい",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s27",
+      "url": "https://ja.wikipedia.org/wiki/%E9%80%A2%E5%9D%82%E8%89%AF%E5%A4%AA",
+      "title": "逢坂良太",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s28",
+      "url": "https://ja.wikipedia.org/wiki/%E5%88%A9%E6%A0%B9%E5%81%A5%E5%A4%AA%E6%9C%97",
+      "title": "利根健太朗",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s29",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B5%85%E8%A6%8B%E6%98%A5%E9%82%A3",
+      "title": "浅見春那",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s30",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E6%B0%B8%E5%8D%83%E6%89%8D",
+      "title": "森永千才",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s31",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E5%85%83%E6%B4%8B%E8%B2%B4",
+      "title": "安元洋貴",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s32",
+      "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E8%B0%B7%E5%81%A5%E5%A4%AA%E9%83%8E",
+      "title": "熊谷健太郎",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s33",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E4%B8%8A%E7%BF%94",
+      "title": "野上翔",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s34",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%B0%B7%E7%B6%BE%E5%AD%90",
+      "title": "三谷綾子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s35",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E6%BE%A4%E8%A9%A9%E7%B9%94",
+      "title": "井澤詩織",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s36",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%A5%BF%E5%85%8B%E5%B9%B8",
+      "title": "小西克幸",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s37",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E4%BA%95%E9%87%8C%E7%BE%8E",
+      "title": "新井里美",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s38",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9D%91%E5%A4%A7%E5%BF%97_(%E5%A3%B0%E5%84%AA)",
+      "title": "中村大志 (声優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s39",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9D%82%E6%B3%B0%E6%96%97",
+      "title": "坂泰斗",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s40",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%B4%8E%E7%B4%98%E5%8F%B2",
+      "title": "下崎紘史",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s41",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E9%A0%86%E5%AD%90",
+      "title": "竹内順子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s42",
+      "url": "https://ja.wikipedia.org/wiki/%E8%B0%B7%E5%B1%B1%E7%B4%80%E7%AB%A0",
+      "title": "谷山紀章",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s43",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9C%8B%E5%BA%9C%E7%94%B0%E3%83%9E%E3%83%AA%E5%AD%90",
+      "title": "國府田マリ子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s44",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%B4%8E%E5%BE%81%E5%AE%9F",
+      "title": "岩崎征実",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s45",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%8B%E3%81%9A%E3%82%86%E3%81%BF",
+      "title": "かかずゆみ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s46",
+      "url": "https://ja.wikipedia.org/wiki/%E6%AB%BB%E5%BA%AD%E6%9C%89%E7%B4%97",
+      "title": "櫻庭有紗",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s47",
+      "url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E9%83%A8%E9%A0%86%E4%B8%80",
+      "title": "諏訪部順一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s48",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E7%A5%90%E6%A8%B9",
+      "title": "新祐樹",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s49",
+      "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E9%87%8E%E7%BF%94%E7%9F%A2",
+      "title": "玉野翔矢",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s50",
+      "url": "https://ja.wikipedia.org/wiki/%E8%93%AE%E5%B2%B3%E5%A4%A7",
+      "title": "蓮岳大",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s51",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E7%94%B0%E7%B4%B3%E5%8F%B8",
+      "title": "川田紳司",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s52",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E8%B0%B7%E6%98%A5%E8%B2%B4",
+      "title": "石谷春貴",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s53",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E8%A5%BF%E5%8B%9D%E4%B9%9F",
+      "title": "福西勝也",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s54",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E6%B8%89_(%E5%A3%B0%E5%84%AA)",
+      "title": "加藤渉 (声優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s55",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E8%91%89%E4%BD%91",
+      "title": "秋葉佑",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s56",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BA%80%E5%B1%B1%E9%9B%84%E6%85%88",
+      "title": "亀山雄慈",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s57",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E5%B4%8E%E6%99%BA%E5%BC%98",
+      "title": "塩崎智弘",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s58",
+      "url": "https://ja.wikipedia.org/wiki/%E5%80%89%E6%9C%AC%E6%98%A5%E5%A5%88",
+      "title": "倉本春奈",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s59",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%99%E6%A9%8B%E5%92%B2%E8%B2%B4",
+      "title": "髙橋咲貴",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s60",
+      "url": "https://ja.wikipedia.org/wiki/%E7%85%A7%E4%BA%95%E6%82%A0%E5%B8%8C",
+      "title": "照井悠希",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s61",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9F%B4%E5%B4%8E%E5%93%B2%E5%BF%97",
+      "title": "柴崎哲志",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04",
+      "notes": "ko-kbs-kids credits: the ko.wikipedia 한국어판 성우 list has no per-season split (only Clara: 1기 강은애 / 2~3기 장예나). Each Korean-dub credit is allocated to the season(s) in which the character appears in the Japanese original — the per-season split is an inference, not per-season sourced data."
+    },
+    "skill_version": "0.9.0"
+  }
+}

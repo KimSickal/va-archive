@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sa-boku-mi-rai",
+  "slug": "sa-boku-mi-rai",
+  "name": {
+    "original_lang": "ja",
+    "original": "佐々木未来",
+    "aliases": {
+      "ja": [
+        "ささきみこい"
+      ]
+    },
+    "translated": {
+      "ko": "사사키 미코이",
+      "en": "Mikoi Sasaki"
+    }
+  },
+  "gender": "female",
+  "birth": "1991-03-30",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BD%90%E3%80%85%E6%9C%A8%E6%9C%AA%E6%9D%A5"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E3%80%85%E6%9C%A8%E6%9C%AA%E6%9D%A5",
+      "title": "佐々木未来",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

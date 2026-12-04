@@ -1,0 +1,747 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "rasutame",
+  "title": {
+    "original_lang": "ja",
+    "original": "悲劇の元凶となる最強外道ラスボス女王は民の為に尽くします。",
+    "official": {
+      "ko": "비극의 원흉이 되는 최강악역 최종보스 여왕은 국민을 위해 헌신합니다",
+      "en": "The Most Heretical Last Boss Queen: From Villainess to Savior"
+    },
+    "aliases": {
+      "en": [
+        "The Most Heretical Last Boss Queen"
+      ],
+      "ja": [
+        "ラス為"
+      ]
+    }
+  },
+  "original_media": "light_novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%82%B2%E5%8A%87%E3%81%AE%E5%85%83%E5%87%B6%E3%81%A8%E3%81%AA%E3%82%8B%E6%9C%80%E5%BC%B7%E5%A4%96%E9%81%93%E3%83%A9%E3%82%B9%E3%83%9C%E3%82%B9%E5%A5%B3%E7%8E%8B%E3%81%AF%E6%B0%91%E3%81%AE%E7%82%BA%E3%81%AB%E5%B0%BD%E3%81%8F%E3%81%97%E3%81%BE%E3%81%99%E3%80%82",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%B9%84%EA%B7%B9%EC%9D%98_%EC%9B%90%ED%9D%89%EC%9D%B4_%EB%90%98%EB%8A%94_%EC%B5%9C%EA%B0%95%EC%95%85%EC%97%AD_%EC%B5%9C%EC%A2%85%EB%B3%B4%EC%8A%A4_%EC%97%AC%EC%99%95%EC%9D%80_%EA%B5%AD%EB%AF%BC%EC%9D%84_%EC%9C%84%ED%95%B4_%ED%97%8C%EC%8B%A0%ED%95%A9%EB%8B%88%EB%8B%A4",
+    "en": "https://en.wikipedia.org/wiki/The_Most_Heretical_Last_Boss_Queen"
+  },
+  "characters": [
+    {
+      "id": "puraido-roiyaru-aibi",
+      "name": {
+        "original_lang": "ja",
+        "original": "プライド・ロイヤル・アイビー",
+        "translated": {
+          "ko": "프라이드 로열 아이비",
+          "en": "Pride Royal Ivy"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "suteiru-roiyaru-aibi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ステイル・ロイヤル・アイビー",
+        "translated": {
+          "ko": "스테일 로열 아이비",
+          "en": "Stale Royal Ivy"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "tiara-roiyaru-aibi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ティアラ・ロイヤル・アイビー",
+        "translated": {
+          "ko": "티아라 로열 아이비",
+          "en": "Tiara Royal Ivy"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "asa-beresufodo",
+      "name": {
+        "original_lang": "ja",
+        "original": "アーサー・ベレスフォード",
+        "translated": {
+          "ko": "아서 베레스퍼드",
+          "en": "Arthur Beresford"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "jiruberu-batora",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジルベール・バトラー",
+        "translated": {
+          "ko": "질베르 버틀러",
+          "en": "Gilbert Butler"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "varu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴァル",
+        "translated": {
+          "ko": "발",
+          "en": "Val"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "sefeku",
+      "name": {
+        "original_lang": "ja",
+        "original": "セフェク",
+        "translated": {
+          "ko": "세페크",
+          "en": "Sefekh"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "kemeto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケメト",
+        "translated": {
+          "ko": "케메트",
+          "en": "Khemet"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "roza-roiyaru-aibi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ローザ・ロイヤル・アイビー",
+        "translated": {
+          "ko": "로자 로열 아이비",
+          "en": "Rosa Royal Ivy"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "arubato-roiyaru-aibi",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルバート・ロイヤル・アイビー",
+        "translated": {
+          "ko": "앨버트 로열 아이비",
+          "en": "Albert Royal Ivy"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "roderikku-beresufodo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロデリック・ベレスフォード",
+        "translated": {
+          "ko": "로더릭 베레스퍼드",
+          "en": "Roderick Beresford"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "kuraku-dauin",
+      "name": {
+        "original_lang": "ja",
+        "original": "クラーク・ダーウィン",
+        "translated": {
+          "ko": "클라크 다윈",
+          "en": "Clark Darwin"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "karamu-borudo",
+      "name": {
+        "original_lang": "ja",
+        "original": "カラム・ボルドー",
+        "translated": {
+          "ko": "캘럼 보르도",
+          "en": "Callum Bordeaux"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "aran-banazu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アラン・バーナーズ",
+        "translated": {
+          "ko": "앨런 버너스",
+          "en": "Alan Berners"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "erikku-girukurisuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリック・ギルクリスト",
+        "translated": {
+          "ko": "에릭 길크리스트",
+          "en": "Eric Gilchrist"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "jakku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャック",
+        "translated": {
+          "ko": "잭",
+          "en": "Jack"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "rotte",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロッテ",
+        "translated": {
+          "ko": "로테",
+          "en": "Lotte"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "mari",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリー",
+        "translated": {
+          "ko": "마리",
+          "en": "Marie"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "adamu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アダム",
+        "translated": {
+          "ko": "아담",
+          "en": "Adam"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "mariannu-edowazu",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリアンヌ・エドワーズ",
+        "translated": {
+          "ko": "마리안 에드워즈",
+          "en": "Marianne Edwards"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "beiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベイル",
+        "translated": {
+          "ko": "베일",
+          "en": "Bale"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "paueru",
+      "name": {
+        "original_lang": "ja",
+        "original": "パウエル",
+        "translated": {
+          "ko": "파월",
+          "en": "Powell"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "kurarissa-beresufodo",
+      "name": {
+        "original_lang": "ja",
+        "original": "クラリッサ・ベレスフォード",
+        "translated": {
+          "ko": "클라리사 베레스퍼드",
+          "en": "Clarissa Beresford"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "karu",
+      "name": {
+        "original_lang": "ja",
+        "original": "カール",
+        "translated": {
+          "ko": "카를",
+          "en": "Karl"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "hannesu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハンネス",
+        "translated": {
+          "ko": "한네스",
+          "en": "Hannes"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      }
+    },
+    {
+      "id": "reon-adonisu-koronaria",
+      "name": {
+        "original_lang": "ja",
+        "original": "レオン・アドニス・コロナリア",
+        "translated": {
+          "ko": "레온 아도니스 코로나리아",
+          "en": "Leon Adonis Coronaria"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s2"
+      }
+    },
+    {
+      "id": "homa-adonisu-koronaria",
+      "name": {
+        "original_lang": "ja",
+        "original": "ホーマー・アドニス・コロナリア",
+        "translated": {
+          "ko": "호머 아도니스 코로나리아",
+          "en": "Homer Adonis Coronaria"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s2"
+      }
+    },
+    {
+      "id": "eruvin-adonisu-koronaria",
+      "name": {
+        "original_lang": "ja",
+        "original": "エルヴィン・アドニス・コロナリア",
+        "translated": {
+          "ko": "엘빈 아도니스 코로나리아",
+          "en": "Elvin Adonis Coronaria"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s2"
+      }
+    },
+    {
+      "id": "guregorio-adonisu-koronaria",
+      "name": {
+        "original_lang": "ja",
+        "original": "グレゴリオ・アドニス・コロナリア",
+        "translated": {
+          "ko": "그레고리오 아도니스 코로나리아",
+          "en": "Gregorio Adonis Coronaria"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s2"
+      }
+    },
+    {
+      "id": "sedorikku-shiruba-roueru",
+      "name": {
+        "original_lang": "ja",
+        "original": "セドリック・シルバ・ローウェル",
+        "translated": {
+          "ko": "세드릭 실바 로웰",
+          "en": "Cedric Silva Lowell"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s2"
+      }
+    },
+    {
+      "id": "ransu-shiruba-roueru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ランス・シルバ・ローウェル",
+        "translated": {
+          "ko": "랜스 실바 로웰",
+          "en": "Lance Silva Lowell"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s2"
+      }
+    },
+    {
+      "id": "yoan-rinne-dowaito",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヨアン・リンネ・ドワイト",
+        "translated": {
+          "ko": "요안 린네 드와이트",
+          "en": "Yohan Linne Dwight"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s2"
+      }
+    },
+    {
+      "id": "harison-diruku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハリソン・ディルク",
+        "translated": {
+          "ko": "해리슨 디르크",
+          "en": "Harrison Dirk"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s2"
+      }
+    },
+    {
+      "id": "esumondo",
+      "name": {
+        "original_lang": "ja",
+        "original": "エスモンド",
+        "translated": {
+          "ko": "에스먼드",
+          "en": "Esmond"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s2"
+      }
+    },
+    {
+      "id": "fagasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファーガス",
+        "translated": {
+          "ko": "퍼거스",
+          "en": "Fergus"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s2"
+      }
+    },
+    {
+      "id": "suteiruno-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ステイルの母",
+        "translated": {
+          "ko": "스테일의 어머니",
+          "en": "Stale's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sa-no-tai-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "鎖の大男",
+        "translated": {
+          "ko": "쇠사슬을 든 거한",
+          "en": "Large man with chains"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ei-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "衛兵",
+        "translated": {
+          "ko": "위병",
+          "en": "Guard"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ki-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "騎士",
+        "translated": {
+          "ko": "기사",
+          "en": "Knight"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性",
+        "translated": {
+          "ko": "남성",
+          "en": "Man"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tsuu-shin-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "通信兵",
+        "translated": {
+          "ko": "통신병",
+          "en": "Signalman"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "san-retsu-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "参列者",
+        "translated": {
+          "ko": "참석자",
+          "en": "Attendee"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "anemone-koku-min",
+      "name": {
+        "original_lang": "ja",
+        "original": "アネモネ国民",
+        "translated": {
+          "ko": "아네모네 국민",
+          "en": "Anemone citizen"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chainenshisu-koku-min",
+      "name": {
+        "original_lang": "ja",
+        "original": "チャイネンシス国民",
+        "translated": {
+          "ko": "차이넨시스 국민",
+          "en": "Chinensis citizen"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "furijia-koku-min",
+      "name": {
+        "original_lang": "ja",
+        "original": "フリージア国民",
+        "translated": {
+          "ko": "프리지아 국민",
+          "en": "Freesia citizen"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sashisu-koku-min",
+      "name": {
+        "original_lang": "ja",
+        "original": "サーシス国民",
+        "translated": {
+          "ko": "사시스 국민",
+          "en": "Cercis citizen"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "使者",
+        "translated": {
+          "ko": "사자",
+          "en": "Messenger"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ji-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "侍女",
+        "translated": {
+          "ko": "시녀",
+          "en": "Lady-in-waiting"
+        }
+      },
+      "first_appearance": {
+        "work": "rasutame-s2"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%82%B2%E5%8A%87%E3%81%AE%E5%85%83%E5%87%B6%E3%81%A8%E3%81%AA%E3%82%8B%E6%9C%80%E5%BC%B7%E5%A4%96%E9%81%93%E3%83%A9%E3%82%B9%E3%83%9C%E3%82%B9%E5%A5%B3%E7%8E%8B%E3%81%AF%E6%B0%91%E3%81%AE%E7%82%BA%E3%81%AB%E5%B0%BD%E3%81%8F%E3%81%97%E3%81%BE%E3%81%99%E3%80%82",
+      "title": "悲劇の元凶となる最強外道ラスボス女王は民の為に尽くします。",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EA%B7%B9%EC%9D%98_%EC%9B%90%ED%9D%89%EC%9D%B4_%EB%90%98%EB%8A%94_%EC%B5%9C%EA%B0%95%EC%95%85%EC%97%AD_%EC%B5%9C%EC%A2%85%EB%B3%B4%EC%8A%A4_%EC%97%AC%EC%99%95%EC%9D%80_%EA%B5%AD%EB%AF%BC%EC%9D%84_%EC%9C%84%ED%95%B4_%ED%97%8C%EC%8B%A0%ED%95%A9%EB%8B%88%EB%8B%A4",
+      "title": "비극의 원흉이 되는 최강악역 최종보스 여왕은 국민을 위해 헌신합니다",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/The_Most_Heretical_Last_Boss_Queen",
+      "title": "The Most Heretical Last Boss Queen",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

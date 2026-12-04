@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ou-san-kei-jin",
+  "slug": "ou-san-kei-jin",
+  "name": {
+    "original_lang": "ja",
+    "original": "奥山敬人",
+    "aliases": {
+      "ja": [
+        "おくやまけいと"
+      ]
+    },
+    "translated": {
+      "ko": "오쿠야마 케이토",
+      "en": "Keito Okuyama"
+    }
+  },
+  "gender": "male",
+  "birth": "1990-02-09",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%B1%B1%E6%95%AC%E4%BA%BA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%B1%B1%E6%95%AC%E4%BA%BA",
+      "title": "奥山敬人",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

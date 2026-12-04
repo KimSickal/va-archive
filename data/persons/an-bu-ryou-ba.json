@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "an-bu-ryou-ba",
+  "slug": "an-bu-ryou-ba",
+  "name": {
+    "original_lang": "ja",
+    "original": "安部亮馬",
+    "aliases": {
+      "ja": [
+        "あべりょうま"
+      ]
+    },
+    "translated": {
+      "ko": "아베 료마",
+      "en": "Ryoma Abe"
+    }
+  },
+  "gender": "male",
+  "birth": "1992-04-18",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%AE%89%E9%83%A8%E4%BA%AE%E9%A6%AC"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E9%83%A8%E4%BA%AE%E9%A6%AC",
+      "title": "安部亮馬",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
