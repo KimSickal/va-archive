@@ -42,7 +42,8 @@ const KINDS = [
  * 하나 이상의 데이터 루트(각각 persons/ franchises/ works/ 하위 디렉토리를 가짐)를 읽어 합친다.
  * 스키마 검증 실패 파일은 issues에 기록하고 데이터셋에서 제외한다.
  */
-export function loadDataset(roots: string[], issues: Issue[]): Dataset {
+export function loadDataset(roots: string[], issues: Issue[], opts: { overlay?: boolean } = {}): Dataset {
+  const rootOf = new Map<string, number>(); // key → 그 파일을 읽은 루트 순번 (overlay 판정용)
   const ajv = createAjv();
   const ds: Dataset = {
     persons: new Map(),
@@ -52,7 +53,7 @@ export function loadDataset(roots: string[], issues: Issue[]): Dataset {
     decisions: new Map(),
     files: new Map(),
   };
-  for (const root of roots) {
+  for (const [ri, root] of roots.entries()) {
     for (const [kind, schema] of KINDS) {
       const dir = join(root, kind);
       if (!existsSync(dir)) continue;
@@ -84,12 +85,14 @@ export function loadDataset(roots: string[], issues: Issue[]): Dataset {
         }
         const map = ds[kind] as Map<string, unknown>;
         const key = `${kind}:${obj.id}`;
-        if (map.has(obj.id)) {
+        // overlay: 뒤 루트(스테이징)의 같은 id 파일이 앞 루트(data)의 파일을 대신한다. 같은 루트 안 중복은 여전히 오류
+        if (map.has(obj.id) && !(opts.overlay && rootOf.get(key) !== ri)) {
           issues.push({ level: 'error', file: rel, message: `id 중복: ${obj.id} (이미 ${ds.files.get(key)})` });
           continue;
         }
         map.set(obj.id, obj);
         ds.files.set(key, rel);
+        rootOf.set(key, ri);
       }
     }
     const redirectsPath = join(root, 'redirects.json');
