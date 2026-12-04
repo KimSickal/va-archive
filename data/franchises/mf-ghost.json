@@ -1,0 +1,1429 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "mf-ghost",
+  "title": {
+    "original_lang": "ja",
+    "original": "MFゴースト",
+    "official": {
+      "ko": "MF 고스트",
+      "en": "MF Ghost"
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/MF%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88",
+    "ko": "https://ko.wikipedia.org/wiki/MF_%EA%B3%A0%EC%8A%A4%ED%8A%B8",
+    "en": "https://en.wikipedia.org/wiki/MF_Ghost"
+  },
+  "characters": [
+    {
+      "id": "hen-dou-ka-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "片桐夏向",
+        "aliases": {
+          "ja": [
+            "かたぎりかなた"
+          ],
+          "en": [
+            "Kanata Livington"
+          ]
+        },
+        "translated": {
+          "ko": "카타기리 카나타",
+          "en": "Kanata Katagiri"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "sei-en-ji-ren",
+      "name": {
+        "original_lang": "ja",
+        "original": "西園寺恋",
+        "aliases": {
+          "ja": [
+            "さいおんじれん"
+          ]
+        },
+        "translated": {
+          "ko": "사이온지 렌",
+          "en": "Ren Saionji"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "shou-you-shun",
+      "name": {
+        "original_lang": "ja",
+        "original": "相葉瞬",
+        "aliases": {
+          "ja": [
+            "あいばしゅん"
+          ]
+        },
+        "translated": {
+          "ko": "아이바 슌",
+          "en": "Shun Aiba"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "sho-hou",
+      "name": {
+        "original_lang": "ja",
+        "original": "緒方",
+        "aliases": {
+          "ja": [
+            "おがた"
+          ]
+        },
+        "translated": {
+          "ko": "오가타",
+          "en": "Ogata"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "mihairu-bekkenbaua",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミハイル・ベッケンバウアー",
+        "translated": {
+          "ko": "미하일 베켄바워",
+          "en": "Michael Beckenbauer"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "shaku-shin-fuu-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "石神風神",
+        "aliases": {
+          "ja": [
+            "いしがみふうじん"
+          ]
+        },
+        "translated": {
+          "ko": "이시가미 후진",
+          "en": "Fujin Ishigami"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "seki-u-kai-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "赤羽海人",
+        "aliases": {
+          "ja": [
+            "あかばかいと"
+          ]
+        },
+        "translated": {
+          "ko": "아카바 카이토",
+          "en": "Kaito Akaba"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "tai-shaku-dai-go",
+      "name": {
+        "original_lang": "ja",
+        "original": "大石代吾",
+        "aliases": {
+          "ja": [
+            "おおいしだいご"
+          ]
+        },
+        "translated": {
+          "ko": "오이시 다이고",
+          "en": "Daigo Oishi"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "taku-to-kou-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "沢渡光輝",
+        "aliases": {
+          "ja": [
+            "さわたりこうき"
+          ]
+        },
+        "translated": {
+          "ko": "사와타리 코키",
+          "en": "Koki Sawatari"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "han-hon-yuu-tai",
+      "name": {
+        "original_lang": "ja",
+        "original": "坂本雄大",
+        "aliases": {
+          "ja": [
+            "さかもとゆうだい"
+          ]
+        },
+        "translated": {
+          "ko": "사카모토 유다이",
+          "en": "Yudai Sakamoto"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "ryuu-den-taku-ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "柳田拓也",
+        "aliases": {
+          "ja": [
+            "やなぎだたくや"
+          ]
+        },
+        "translated": {
+          "ko": "야나기다 타쿠야",
+          "en": "Takuya Yanagida"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "tai-koku-you-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "大谷洋介",
+        "aliases": {
+          "ja": [
+            "おおたにようすけ"
+          ]
+        },
+        "translated": {
+          "ko": "오타니 요스케",
+          "en": "Yosuke Otani"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "jakuson-teira",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャクソン・テイラー",
+        "translated": {
+          "ko": "잭슨 테일러",
+          "en": "Jackson Taylor"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "emiru-hanninen",
+      "name": {
+        "original_lang": "ja",
+        "original": "エミール・ハンニネン",
+        "translated": {
+          "ko": "에밀 한니넨",
+          "en": "Emil Hanninen"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "zen-en-wa-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "前園和宏",
+        "aliases": {
+          "ja": [
+            "まえぞのかずひろ"
+          ]
+        },
+        "translated": {
+          "ko": "마에조노 카즈히로",
+          "en": "Kazuhiro Maezono"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "hachi-chou-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "八潮翔",
+        "aliases": {
+          "ja": [
+            "やしおかける"
+          ]
+        },
+        "translated": {
+          "ko": "야시오 카케루",
+          "en": "Kakeru Yashio"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "hoku-gen-bou",
+      "name": {
+        "original_lang": "ja",
+        "original": "北原望",
+        "aliases": {
+          "ja": [
+            "きたはらのぞみ"
+          ]
+        },
+        "translated": {
+          "ko": "키타하라 노조미",
+          "en": "Nozomi Kitahara"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "sho-sei-rai-mei",
+      "name": {
+        "original_lang": "ja",
+        "original": "諸星瀬名",
+        "aliases": {
+          "ja": [
+            "もろぼしせな"
+          ]
+        },
+        "translated": {
+          "ko": "모로보시 세나",
+          "en": "Sena Moroboshi"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s2"
+      }
+    },
+    {
+      "id": "ema-gurin",
+      "name": {
+        "original_lang": "ja",
+        "original": "エマ・グリーン",
+        "translated": {
+          "ko": "에마 그린",
+          "en": "Emma Green"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s3"
+      }
+    },
+    {
+      "id": "jou-yuu-shi-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "上有史浩",
+        "aliases": {
+          "ja": [
+            "じょうゆうふみひろ"
+          ]
+        },
+        "translated": {
+          "ko": "조유 후미히로",
+          "en": "Fumihiro Joyu"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "den-chuu-you-ni",
+      "name": {
+        "original_lang": "ja",
+        "original": "田中洋二",
+        "aliases": {
+          "ja": [
+            "たなかようじ"
+          ]
+        },
+        "translated": {
+          "ko": "타나카 요지",
+          "en": "Yoji Tanaka"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "jou-gen",
+      "name": {
+        "original_lang": "ja",
+        "original": "上原",
+        "aliases": {
+          "ja": [
+            "うえはら"
+          ]
+        },
+        "translated": {
+          "ko": "우에하라",
+          "en": "Uehara"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "san-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "山下",
+        "aliases": {
+          "ja": [
+            "やました"
+          ]
+        },
+        "translated": {
+          "ko": "야마시타",
+          "en": "Yamashita"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "ritsu-gen-kyou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "栗原京子",
+        "aliases": {
+          "ja": [
+            "くりはらきょうこ"
+          ]
+        },
+        "translated": {
+          "ko": "쿠리하라 쿄코",
+          "en": "Kyoko Kurihara"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "sa-tou-shin-bi",
+      "name": {
+        "original_lang": "ja",
+        "original": "佐藤真美",
+        "aliases": {
+          "ja": [
+            "さとうまみ"
+          ]
+        },
+        "translated": {
+          "ko": "사토 마미",
+          "en": "Mami Sato"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "hin-ki-hou-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "浜崎萌絵",
+        "aliases": {
+          "ja": [
+            "はまざきもえ"
+          ]
+        },
+        "translated": {
+          "ko": "하마자키 모에",
+          "en": "Moe Hamazaki"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "taku-son-marie",
+      "name": {
+        "original_lang": "ja",
+        "original": "沢村まりえ",
+        "aliases": {
+          "ja": [
+            "さわむらまりえ"
+          ]
+        },
+        "translated": {
+          "ko": "사와무라 마리에",
+          "en": "Marie Sawamura"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s2"
+      }
+    },
+    {
+      "id": "ren-no-fu-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "恋の父親",
+        "translated": {
+          "ko": "렌의 아버지",
+          "en": "Ren's father"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-en-ji-shin-yuu-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "西園寺真由子",
+        "aliases": {
+          "ja": [
+            "さいおんじまゆこ"
+          ]
+        },
+        "translated": {
+          "ko": "사이온지 마유코",
+          "en": "Mayuko Saionji"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "ren-no-so-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "恋の祖母",
+        "translated": {
+          "ko": "렌의 할머니",
+          "en": "Ren's grandmother"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s3"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyasarin-rivinton",
+      "name": {
+        "original_lang": "ja",
+        "original": "キャサリン・リヴィントン",
+        "translated": {
+          "ko": "캐서린 리빙턴",
+          "en": "Catherine Livington"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s3"
+      }
+    },
+    {
+      "id": "hen-dou-fuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "片桐楓",
+        "aliases": {
+          "ja": [
+            "かたぎりかえで"
+          ]
+        },
+        "translated": {
+          "ko": "카타기리 카에데",
+          "en": "Kaede Katagiri"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s3"
+      }
+    },
+    {
+      "id": "jaku-sai",
+      "name": {
+        "original_lang": "ja",
+        "original": "若菜",
+        "aliases": {
+          "ja": [
+            "わかな"
+          ]
+        },
+        "translated": {
+          "ko": "와카나",
+          "en": "Wakana"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "yuuka",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユウカ",
+        "translated": {
+          "ko": "유카",
+          "en": "Yuka"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s3"
+      }
+    },
+    {
+      "id": "agunesu-bekkenbaua",
+      "name": {
+        "original_lang": "ja",
+        "original": "アグネス・ベッケンバウアー",
+        "translated": {
+          "ko": "아그네스 베켄바워",
+          "en": "Agnes Beckenbauer"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "ryuu-sa-na",
+      "name": {
+        "original_lang": "ja",
+        "original": "柳沙奈",
+        "aliases": {
+          "ja": [
+            "やなぎさな"
+          ]
+        },
+        "translated": {
+          "ko": "야나기 사나",
+          "en": "Sana Yanagi"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "san-koku",
+      "name": {
+        "original_lang": "ja",
+        "original": "山谷",
+        "aliases": {
+          "ja": [
+            "やまたに"
+          ]
+        },
+        "translated": {
+          "ko": "야마타니",
+          "en": "Yamatani"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "shuu-gen",
+      "name": {
+        "original_lang": "ja",
+        "original": "秋元",
+        "aliases": {
+          "ja": [
+            "あきもと"
+          ]
+        },
+        "translated": {
+          "ko": "아키모토",
+          "en": "Akimoto"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      }
+    },
+    {
+      "id": "setsu-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "雪平",
+        "aliases": {
+          "ja": [
+            "ゆきひら"
+          ]
+        },
+        "translated": {
+          "ko": "유키히라",
+          "en": "Yukihira"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s3"
+      }
+    },
+    {
+      "id": "hayato",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハヤト",
+        "translated": {
+          "ko": "하야토",
+          "en": "Hayato"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s3"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ten-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "店長",
+        "translated": {
+          "ko": "점장",
+          "en": "Store manager"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kafe-ten-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "カフェ店長",
+        "translated": {
+          "ko": "카페 점장",
+          "en": "Café manager"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-you-sc",
+      "name": {
+        "original_lang": "ja",
+        "original": "相葉SC",
+        "translated": {
+          "ko": "아이바 SC",
+          "en": "Aiba's second"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s3"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ryuu-den-sc",
+      "name": {
+        "original_lang": "ja",
+        "original": "柳田SC",
+        "translated": {
+          "ko": "야나기다 SC",
+          "en": "Yanagida's second"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s3"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rai-mei-sc",
+      "name": {
+        "original_lang": "ja",
+        "original": "瀬名SC",
+        "translated": {
+          "ko": "세나 SC",
+          "en": "Sena's second"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s3"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "男1",
+        "translated": {
+          "ko": "남자 1",
+          "en": "Man 1"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s3"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "男2",
+        "translated": {
+          "ko": "남자 2",
+          "en": "Man 2"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s3"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "客",
+        "translated": {
+          "ko": "손님",
+          "en": "Customer"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s3"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sekondo-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "セコンドA",
+        "translated": {
+          "ko": "세컨드 A",
+          "en": "Second A"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sekondo-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "セコンドB",
+        "translated": {
+          "ko": "세컨드 B",
+          "en": "Second B"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sekondo-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "セコンドC",
+        "translated": {
+          "ko": "세컨드 C",
+          "en": "Second C"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sekondo-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "セコンドD",
+        "translated": {
+          "ko": "세컨드 D",
+          "en": "Second D"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sekondo-e",
+      "name": {
+        "original_lang": "ja",
+        "original": "セコンドE",
+        "translated": {
+          "ko": "세컨드 E",
+          "en": "Second E"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "zen-en-sekondo",
+      "name": {
+        "original_lang": "ja",
+        "original": "前園セコンド",
+        "translated": {
+          "ko": "마에조노 세컨드",
+          "en": "Maezono's second"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shaku-shin-sekondo",
+      "name": {
+        "original_lang": "ja",
+        "original": "石神セコンド",
+        "translated": {
+          "ko": "이시가미 세컨드",
+          "en": "Ishigami's second"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "seki-u-sekondo",
+      "name": {
+        "original_lang": "ja",
+        "original": "赤羽セコンド",
+        "translated": {
+          "ko": "아카바 세컨드",
+          "en": "Akaba's second"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mihairusekondo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミハイルセコンド",
+        "translated": {
+          "ko": "미하일 세컨드",
+          "en": "Michael's second"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jakusonsekondo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャクソンセコンド",
+        "translated": {
+          "ko": "잭슨 세컨드",
+          "en": "Jackson's second"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mfg-sutaffu",
+      "name": {
+        "original_lang": "ja",
+        "original": "MFGスタッフ",
+        "translated": {
+          "ko": "MFG 스태프",
+          "en": "MFG staff"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ji-mu-in-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "事務員B",
+        "translated": {
+          "ko": "사무원 B",
+          "en": "Clerk B"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-shi-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子生徒",
+        "translated": {
+          "ko": "여학생",
+          "en": "Female student"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "obasan-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "おばさん1",
+        "translated": {
+          "ko": "아주머니 1",
+          "en": "Middle-aged woman 1"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "obasan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "おばさん2",
+        "translated": {
+          "ko": "아주머니 2",
+          "en": "Middle-aged woman 2"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei-ranna",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性ランナー",
+        "translated": {
+          "ko": "여성 러너",
+          "en": "Female runner"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "男A",
+        "translated": {
+          "ko": "남자 A",
+          "en": "Man A"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shu-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "主婦",
+        "translated": {
+          "ko": "주부",
+          "en": "Housewife"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gyuu-sei-oku-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "牛丼屋店員",
+        "translated": {
+          "ko": "규동집 점원",
+          "en": "Gyudon shop clerk"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性A",
+        "translated": {
+          "ko": "여성 A",
+          "en": "Woman A"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性B",
+        "translated": {
+          "ko": "여성 B",
+          "en": "Woman B"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性客",
+        "translated": {
+          "ko": "여성 손님",
+          "en": "Female customer"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性客",
+        "translated": {
+          "ko": "남성 손님",
+          "en": "Male customer"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客",
+        "translated": {
+          "ko": "관객",
+          "en": "Spectator"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-kyaku-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客A",
+        "translated": {
+          "ko": "관객 A",
+          "en": "Spectator A"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-kyaku-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客B",
+        "translated": {
+          "ko": "관객 B",
+          "en": "Spectator B"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-kyaku-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客C",
+        "translated": {
+          "ko": "관객 C",
+          "en": "Spectator C"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei-kei-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性係員",
+        "translated": {
+          "ko": "여성 직원",
+          "en": "Female attendant"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "係員",
+        "translated": {
+          "ko": "직원",
+          "en": "Attendant"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性店員",
+        "translated": {
+          "ko": "여성 점원",
+          "en": "Female clerk"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性A",
+        "translated": {
+          "ko": "남성 A",
+          "en": "Man A"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性B",
+        "translated": {
+          "ko": "남성 B",
+          "en": "Man B"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性",
+        "translated": {
+          "ko": "남성",
+          "en": "Man"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ryou-ri-ten-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "料理店店員",
+        "translated": {
+          "ko": "음식점 점원",
+          "en": "Restaurant clerk"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-go-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "看護師",
+        "translated": {
+          "ko": "간호사",
+          "en": "Nurse"
+        }
+      },
+      "first_appearance": {
+        "work": "mf-ghost-s3"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/MF%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88",
+      "title": "MFゴースト",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/MF_%EA%B3%A0%EC%8A%A4%ED%8A%B8",
+      "title": "MF 고스트",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/MF_Ghost",
+      "title": "MF Ghost",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

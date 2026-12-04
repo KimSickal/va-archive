@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kichi-den-shou-nan-bi",
+  "slug": "kichi-den-shou-nan-bi",
+  "name": {
+    "original_lang": "ja",
+    "original": "吉田小南美",
+    "aliases": {
+      "ja": [
+        "よしだこなみ"
+      ]
+    },
+    "translated": {
+      "ko": "요시다 코나미",
+      "en": "Konami Yoshida"
+    }
+  },
+  "gender": "female",
+  "birth": "1967-06-06",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E5%B0%8F%E5%8D%97%E7%BE%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E5%B0%8F%E5%8D%97%E7%BE%8E",
+      "title": "吉田小南美",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
