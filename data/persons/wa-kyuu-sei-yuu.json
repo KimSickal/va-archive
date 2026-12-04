@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "wa-kyuu-sei-yuu",
+  "slug": "wa-kyuu-sei-yuu",
+  "name": {
+    "original_lang": "ja",
+    "original": "和久井優",
+    "aliases": {
+      "ja": [
+        "わくいゆう"
+      ]
+    },
+    "translated": {
+      "ko": "와쿠이 유",
+      "en": "Yu Wakui"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1995",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%92%8C%E4%B9%85%E4%BA%95%E5%84%AA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E4%B9%85%E4%BA%95%E5%84%AA",
+      "title": "和久井優",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=129990",
+      "title": "Yu Wakui - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "a-shou-ka",
+  "slug": "a-shou-ka",
+  "name": {
+    "original_lang": "ja",
+    "original": "亜咲花",
+    "aliases": {
+      "ja": [
+        "あさか"
+      ]
+    },
+    "translated": {
+      "ko": "아사카",
+      "en": "Asaka"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1999",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BA%9C%E5%92%B2%E8%8A%B1"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BA%9C%E5%92%B2%E8%8A%B1",
+      "title": "亜咲花",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=150570",
+      "title": "Asaka - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

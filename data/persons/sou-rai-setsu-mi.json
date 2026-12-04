@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sou-rai-setsu-mi",
+  "slug": "sou-rai-setsu-mi",
+  "name": {
+    "original_lang": "ja",
+    "original": "早瀬雪未",
+    "aliases": {
+      "ja": [
+        "はやせゆきみ"
+      ]
+    },
+    "translated": {
+      "ko": "하야세 유키미",
+      "en": "Yukimi Hayase"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "2000",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%97%A9%E7%80%AC%E9%9B%AA%E6%9C%AA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A9%E7%80%AC%E9%9B%AA%E6%9C%AA",
+      "title": "早瀬雪未",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=191475",
+      "title": "Yukimi Hayase - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

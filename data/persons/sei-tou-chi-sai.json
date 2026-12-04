@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sei-tou-chi-sai",
+  "slug": "sei-tou-chi-sai",
+  "name": {
+    "original_lang": "ja",
+    "original": "井藤智哉",
+    "aliases": {
+      "ja": [
+        "いとうともや"
+      ]
+    },
+    "translated": {
+      "ko": "이토 토모야",
+      "en": "Tomoya Ito"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "2004",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BA%95%E8%97%A4%E6%99%BA%E5%93%89"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E8%97%A4%E6%99%BA%E5%93%89",
+      "title": "井藤智哉",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=224296",
+      "title": "Tomoya Ito - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

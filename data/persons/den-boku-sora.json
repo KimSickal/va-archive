@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "den-boku-sora",
+  "slug": "den-boku-sora",
+  "name": {
+    "original_lang": "ja",
+    "original": "田牧そら",
+    "aliases": {
+      "ja": [
+        "たまきそら"
+      ]
+    },
+    "translated": {
+      "ko": "타마키 소라",
+      "en": "Sora Tamaki"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "2006",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%94%B0%E7%89%A7%E3%81%9D%E3%82%89"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E7%89%A7%E3%81%9D%E3%82%89",
+      "title": "田牧そら",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
