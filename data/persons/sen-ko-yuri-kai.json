@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sen-ko-yuri-kai",
+  "slug": "sen-ko-yuri-kai",
+  "name": {
+    "original_lang": "ja",
+    "original": "船戸ゆり絵",
+    "aliases": {
+      "ja": [
+        "ふなとゆりえ"
+      ]
+    },
+    "translated": {
+      "ko": "후나토 유리에",
+      "en": "Yurie Funato"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1994-09-18",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%88%B9%E6%88%B8%E3%82%86%E3%82%8A%E7%B5%B5"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E6%88%B8%E3%82%86%E3%82%8A%E7%B5%B5",
+      "title": "船戸ゆり絵",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

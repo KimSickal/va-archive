@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shin-den-ryou-kai",
+  "slug": "shin-den-ryou-kai",
+  "name": {
+    "original_lang": "ja",
+    "original": "森田了介",
+    "aliases": {
+      "ja": [
+        "もりたりょうすけ"
+      ]
+    },
+    "translated": {
+      "ko": "모리타 료스케",
+      "en": "Ryosuke Morita"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1990-01-20",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E7%94%B0%E4%BA%86%E4%BB%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E7%94%B0%E4%BA%86%E4%BB%8B",
+      "title": "森田了介",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

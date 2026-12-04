@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sho-jou-shun-sai",
+  "slug": "sho-jou-shun-sai",
+  "name": {
+    "original_lang": "ja",
+    "original": "書上春菜",
+    "aliases": {
+      "ja": [
+        "かきあげはるな"
+      ]
+    },
+    "translated": {
+      "ko": "카키아게 하루나",
+      "en": "Haruna Kakiage"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9B%B8%E4%B8%8A%E6%98%A5%E8%8F%9C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9B%B8%E4%B8%8A%E6%98%A5%E8%8F%9C",
+      "title": "書上春菜",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "haku-shaku-jin",
+  "slug": "haku-shaku-jin",
+  "name": {
+    "original_lang": "ja",
+    "original": "白石稔",
+    "aliases": {
+      "ja": [
+        "しらいしみのる"
+      ]
+    },
+    "translated": {
+      "ko": "시라이시 미노루",
+      "en": "Minoru Shiraishi"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1978-10-18",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E7%A8%94"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E7%A8%94",
+      "title": "白石稔",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

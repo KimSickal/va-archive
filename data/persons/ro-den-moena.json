@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ro-den-moena",
+  "slug": "ro-den-moena",
+  "name": {
+    "original_lang": "ja",
+    "original": "芦田もえな",
+    "aliases": {
+      "ja": [
+        "あしだもえな"
+      ]
+    },
+    "translated": {
+      "ko": "아시다 모에나",
+      "en": "Moena Ashida"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%8A%A6%E7%94%B0%E3%82%82%E3%81%88%E3%81%AA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%A6%E7%94%B0%E3%82%82%E3%81%88%E3%81%AA",
+      "title": "芦田もえな",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

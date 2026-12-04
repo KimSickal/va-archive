@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "den-kou-kou-shou",
+  "slug": "den-kou-kou-shou",
+  "name": {
+    "original_lang": "ja",
+    "original": "田尻浩章",
+    "aliases": {
+      "ja": [
+        "たじりひろあき"
+      ]
+    },
+    "translated": {
+      "ko": "타지리 히로아키",
+      "en": "Hiroaki Tajiri"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1986-08-17",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%B0%BB%E6%B5%A9%E7%AB%A0"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%B0%BB%E6%B5%A9%E7%AB%A0",
+      "title": "田尻浩章",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

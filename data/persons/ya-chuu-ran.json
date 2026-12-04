@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ya-chuu-ran",
+  "slug": "ya-chuu-ran",
+  "name": {
+    "original_lang": "ja",
+    "original": "野中藍",
+    "aliases": {
+      "ja": [
+        "のなかあい"
+      ]
+    },
+    "translated": {
+      "ko": "노나카 아이",
+      "en": "Ai Nonaka"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1981-06-08",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%87%8E%E4%B8%AD%E8%97%8D"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E4%B8%AD%E8%97%8D",
+      "title": "野中藍",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "rei-boku-bi-shou",
+  "slug": "rei-boku-bi-shou",
+  "name": {
+    "original_lang": "ja",
+    "original": "鈴木美咲",
+    "aliases": {
+      "ja": [
+        "すずきみさき"
+      ]
+    },
+    "translated": {
+      "ko": "스즈키 미사키",
+      "en": "Misaki Suzuki"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1990-02-03",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E7%BE%8E%E5%92%B2"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E7%BE%8E%E5%92%B2",
+      "title": "鈴木美咲",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,948 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "hikuidori-ushu-borotobigumi",
+  "title": {
+    "original_lang": "ja",
+    "original": "羽州ぼろ鳶組",
+    "aliases": {
+      "ja": [
+        "うしゅうぼろとびぐみ"
+      ],
+      "en": [
+        "Ushūboro Tobigumi"
+      ]
+    },
+    "translated": {
+      "ko": "우슈 보로토비구미",
+      "en": "Ushu Borotobigumi"
+    }
+  },
+  "original_media": "novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E5%B7%9E%E3%81%BC%E3%82%8D%E9%B3%B6%E7%B5%84%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA",
+    "en": "https://en.wikipedia.org/wiki/Ush%C5%ABboro_Tobigumi"
+  },
+  "characters": [
+    {
+      "id": "shou-ei-gen-go",
+      "name": {
+        "original_lang": "ja",
+        "original": "松永源吾",
+        "aliases": {
+          "ja": [
+            "まつながげんご"
+          ]
+        },
+        "translated": {
+          "ko": "마츠나가 겐고",
+          "en": "Gengo Matsunaga"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "chou-etsu-shin-shi-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "鳥越新之助",
+        "aliases": {
+          "ja": [
+            "とりごえしんのすけ"
+          ]
+        },
+        "translated": {
+          "ko": "토리고에 신노스케",
+          "en": "Shinnosuke Torigoe"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "in-ji-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "寅次郎",
+        "aliases": {
+          "ja": [
+            "とらじろう"
+          ]
+        },
+        "translated": {
+          "ko": "토라지로",
+          "en": "Torajiro"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "gen-mi",
+      "name": {
+        "original_lang": "ja",
+        "original": "彦弥",
+        "aliases": {
+          "ja": [
+            "ひこや"
+          ]
+        },
+        "translated": {
+          "ko": "히코야",
+          "en": "Hikoya"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "ka-ji-sei-juu-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "加持星十郎",
+        "aliases": {
+          "ja": [
+            "かじせいじゅうろう"
+          ]
+        },
+        "translated": {
+          "ko": "카지 세이주로",
+          "en": "Seijuro Kaji"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "shin-setsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "深雪",
+        "aliases": {
+          "ja": [
+            "みゆき"
+          ]
+        },
+        "translated": {
+          "ko": "미유키",
+          "en": "Miyuki"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "setsu-ka-sa-mon",
+      "name": {
+        "original_lang": "ja",
+        "original": "折下左門",
+        "aliases": {
+          "ja": [
+            "おりしもさもん"
+          ]
+        },
+        "translated": {
+          "ko": "오리시모 사몬",
+          "en": "Samon Orishimo"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "tai-on-kan-kyuu-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "大音勘九郎",
+        "aliases": {
+          "ja": [
+            "おおとかんくろう"
+          ]
+        },
+        "translated": {
+          "ko": "오토 칸쿠로",
+          "en": "Kankuro Oto"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "shuu-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "秀助",
+        "aliases": {
+          "ja": [
+            "ひですけ"
+          ]
+        },
+        "translated": {
+          "ko": "히데스케",
+          "en": "Hidesuke"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "hoku-jou-roku-u-ei-mon",
+      "name": {
+        "original_lang": "ja",
+        "original": "北条六右衛門",
+        "aliases": {
+          "ja": [
+            "ほうじょうろくえもん"
+          ]
+        },
+        "translated": {
+          "ko": "호조 로쿠에몬",
+          "en": "Rokuemon Hojo"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "chou-etsu-shuu-dai",
+      "name": {
+        "original_lang": "ja",
+        "original": "鳥越秋代",
+        "aliases": {
+          "ja": [
+            "とりごえあきよ"
+          ]
+        },
+        "translated": {
+          "ko": "토리고에 아키요",
+          "en": "Akiyo Torigoe"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "kin-go-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "金五郎",
+        "aliases": {
+          "ja": [
+            "きんごろう"
+          ]
+        },
+        "translated": {
+          "ko": "킨고로",
+          "en": "Kingoro"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "ran-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "漣次",
+        "aliases": {
+          "ja": [
+            "れんじ"
+          ]
+        },
+        "translated": {
+          "ko": "렌지",
+          "en": "Renji"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "shin-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "甚助",
+        "aliases": {
+          "ja": [
+            "じんすけ"
+          ]
+        },
+        "translated": {
+          "ko": "진스케",
+          "en": "Jinsuke"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "chou-koku-sen-hei-zou-sen-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "長谷川平蔵宣雄",
+        "aliases": {
+          "ja": [
+            "はせがわへいぞうのぶお"
+          ]
+        },
+        "translated": {
+          "ko": "하세가와 헤이조 노부오",
+          "en": "Hasegawa Heizo Nobuo"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "tatsu-kan-shin-u-e-mon",
+      "name": {
+        "original_lang": "ja",
+        "original": "達ヶ関森右エ門",
+        "translated": {
+          "ko": "타츠가세키 모리에몬",
+          "en": "Moriemon Tatsugaseki"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "o-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "お夏",
+        "translated": {
+          "ko": "오나츠",
+          "en": "Onatsu"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "o-rei",
+      "name": {
+        "original_lang": "ja",
+        "original": "お鈴",
+        "translated": {
+          "ko": "오스즈",
+          "en": "Osuzu"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "tou-go-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "藤五郎",
+        "aliases": {
+          "ja": [
+            "とうごろう"
+          ]
+        },
+        "translated": {
+          "ko": "토고로",
+          "en": "Togoro"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "i-shin-shin-hei-ei",
+      "name": {
+        "original_lang": "ja",
+        "original": "伊神甚兵衛",
+        "aliases": {
+          "ja": [
+            "いがみじんべえ"
+          ]
+        },
+        "translated": {
+          "ko": "이가미 진베에",
+          "en": "Jinbee Igami"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "shou-ei-chou-dai",
+      "name": {
+        "original_lang": "ja",
+        "original": "松永重内",
+        "aliases": {
+          "ja": [
+            "まつながじゅうない"
+          ]
+        },
+        "translated": {
+          "ko": "마츠나가 주나이",
+          "en": "Junai Matsunaga"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "ka-ji-son-ichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "加持孫一",
+        "aliases": {
+          "ja": [
+            "かじまごいち"
+          ]
+        },
+        "translated": {
+          "ko": "카지 마고이치",
+          "en": "Magoichi Kaji"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "jo-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "女将",
+        "translated": {
+          "ko": "여주인",
+          "en": "Proprietress"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ka-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "家臣",
+        "translated": {
+          "ko": "가신",
+          "en": "Retainer"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-etsu-zou-shi-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "鳥越蔵之介",
+        "aliases": {
+          "ja": [
+            "とりごえくらのすけ"
+          ]
+        },
+        "translated": {
+          "ko": "토리고에 쿠라노스케",
+          "en": "Kuranosuke Torigoe"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "i-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "医者",
+        "translated": {
+          "ko": "의사",
+          "en": "Doctor"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "san-ro-ren-bai-ken",
+      "name": {
+        "original_lang": "ja",
+        "original": "山路連貝軒",
+        "translated": {
+          "ko": "야마지 렌바이켄",
+          "en": "Renbaiken Yamaji"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "mei-no-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "謎の男",
+        "translated": {
+          "ko": "수수께끼의 남자",
+          "en": "Mysterious man"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-kichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "清吉",
+        "translated": {
+          "ko": "세이키치",
+          "en": "Seikichi"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "san-ya-saku-hei-ei",
+      "name": {
+        "original_lang": "ja",
+        "original": "杉野作兵衛",
+        "translated": {
+          "ko": "스기노 사쿠베에",
+          "en": "Sakubee Sugino"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "o-shichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "お七",
+        "translated": {
+          "ko": "오시치",
+          "en": "Oshichi"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "女",
+        "translated": {
+          "ko": "여자",
+          "en": "Woman"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-shuu-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "紙拾い",
+        "translated": {
+          "ko": "종이 줍는 사람",
+          "en": "Paper collector"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "ko": "아이",
+          "en": "Child"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-nen",
+      "name": {
+        "original_lang": "ja",
+        "original": "少年",
+        "translated": {
+          "ko": "소년",
+          "en": "Boy"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "o-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "お糸",
+        "translated": {
+          "ko": "오이토",
+          "en": "Oito"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "shou-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "少女",
+        "translated": {
+          "ko": "소녀",
+          "en": "Girl"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sou-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "庄助",
+        "translated": {
+          "ko": "쇼스케",
+          "en": "Shosuke"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "shin-sen-chou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "深川町人",
+        "translated": {
+          "ko": "후카가와 마을 사람",
+          "en": "Fukagawa townsperson"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ko-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "狐火",
+        "translated": {
+          "ko": "키츠네비",
+          "en": "Kitsunebi"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "in-ji-rou-no-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "寅次郎の母",
+        "translated": {
+          "ko": "토라지로의 어머니",
+          "en": "Torajiro's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "getsu-gen-u-sen",
+      "name": {
+        "original_lang": "ja",
+        "original": "月元右膳",
+        "translated": {
+          "ko": "츠키모토 우젠",
+          "en": "Uzen Tsukimoto"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      }
+    },
+    {
+      "id": "shin-sou-han-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "新庄藩士",
+        "translated": {
+          "ko": "신조번 무사",
+          "en": "Shinjo domain samurai"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tai-moku-fu-hai-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "大目付配下",
+        "translated": {
+          "ko": "오메츠케의 부하",
+          "en": "Ometsuke's subordinate"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "町人",
+        "translated": {
+          "ko": "마을 사람",
+          "en": "Townsperson"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "o-shichi-no-bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "お七の母親",
+        "translated": {
+          "ko": "오시치의 어머니",
+          "en": "Oshichi's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ko-ka-kou-sei-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "狐火構成員",
+        "translated": {
+          "ko": "키츠네비 일원",
+          "en": "Kitsunebi member"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ma-so",
+      "name": {
+        "original_lang": "ja",
+        "original": "ま組",
+        "translated": {
+          "ko": "마구미",
+          "en": "Ma-gumi"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-ka-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "町火消",
+        "translated": {
+          "ko": "마치비케시",
+          "en": "Town firefighter"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ka-ga-en",
+      "name": {
+        "original_lang": "ja",
+        "original": "加賀鳶",
+        "translated": {
+          "ko": "카가토비",
+          "en": "Kaga-tobi"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "母親",
+        "translated": {
+          "ko": "어머니",
+          "en": "Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "en",
+      "name": {
+        "original_lang": "ja",
+        "original": "鳶",
+        "translated": {
+          "ko": "토비",
+          "en": "Tobi"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-no-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "町の人",
+        "translated": {
+          "ko": "마을 사람",
+          "en": "Townsperson"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "official": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "first_appearance": {
+        "work": "hikuidori-ushu-borotobigumi-tv"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E5%B7%9E%E3%81%BC%E3%82%8D%E9%B3%B6%E7%B5%84%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA",
+      "title": "羽州ぼろ鳶組シリーズ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/Ush%C5%ABboro_Tobigumi",
+      "title": "Ushūboro Tobigumi",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

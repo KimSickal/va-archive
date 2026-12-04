@@ -1,0 +1,922 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "ikoku-nikki",
+  "title": {
+    "original_lang": "ja",
+    "original": "違国日記",
+    "official": {
+      "ko": "위국일기",
+      "en": "Journal with Witch"
+    },
+    "aliases": {
+      "ja": [
+        "いこくにっき"
+      ],
+      "en": [
+        "Ikoku Nikki"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%81%95%E5%9B%BD%E6%97%A5%E8%A8%98",
+    "ko": "https://ko.wikipedia.org/wiki/%EC%9C%84%EA%B5%AD%EC%9D%BC%EA%B8%B0",
+    "en": "https://en.wikipedia.org/wiki/Journal_with_Witch"
+  },
+  "characters": [
+    {
+      "id": "kou-dai-ten-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "高代槙生",
+        "aliases": {
+          "ja": [
+            "こうだいまきお"
+          ],
+          "en": [
+            "Makio Kōdai"
+          ]
+        },
+        "translated": {
+          "ko": "코다이 마키오"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "den-kyuu-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "田汲朝",
+        "aliases": {
+          "ja": [
+            "たくみあさ"
+          ],
+          "en": [
+            "Asa Takumi"
+          ]
+        },
+        "translated": {
+          "ko": "타쿠미 아사"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "kou-dai-jitsu-ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "高代実里",
+        "aliases": {
+          "ja": [
+            "こうだいみのり"
+          ],
+          "en": [
+            "Minori Kōdai"
+          ]
+        },
+        "translated": {
+          "ko": "코다이 미노리"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "ryuu-chou-shin-go",
+      "name": {
+        "original_lang": "ja",
+        "original": "笠町信吾",
+        "aliases": {
+          "ja": [
+            "かさまちしんご"
+          ],
+          "en": [
+            "Shingo Kasamachi"
+          ]
+        },
+        "translated": {
+          "ko": "카사마치 신고"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "shuu-emiri",
+      "name": {
+        "original_lang": "ja",
+        "original": "楢えみり",
+        "aliases": {
+          "ja": [
+            "ならえみり"
+          ],
+          "en": [
+            "Emiri Nara"
+          ]
+        },
+        "translated": {
+          "ko": "나라 에미리"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "tei-ko-na",
+      "name": {
+        "original_lang": "ja",
+        "original": "醍醐奈々",
+        "aliases": {
+          "ja": [
+            "だいごなな"
+          ],
+          "en": [
+            "Nana Daigo"
+          ]
+        },
+        "translated": {
+          "ko": "다이고 나나"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "tou-ya-wa-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "塔野和成",
+        "aliases": {
+          "ja": [
+            "とうのかずなり"
+          ],
+          "en": [
+            "Kazunari Tōno"
+          ]
+        },
+        "translated": {
+          "ko": "토노 카즈나리"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "ju-dai-itsuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "樹乃イツキ",
+        "aliases": {
+          "ja": [
+            "じゅのいつき"
+          ]
+        },
+        "translated": {
+          "ko": "주노 이츠키",
+          "en": "Itsuki Juno"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "motsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "もつ",
+        "translated": {
+          "ko": "모츠",
+          "en": "Motsu"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "kou-dai-kyou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "高代京子",
+        "aliases": {
+          "ja": [
+            "こうだいきょうこ"
+          ],
+          "en": [
+            "Kyōko Kōdai"
+          ]
+        },
+        "translated": {
+          "ko": "코다이 쿄코"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "shuu-bi-chi-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "楢美知子",
+        "aliases": {
+          "ja": [
+            "ならみちこ"
+          ]
+        },
+        "translated": {
+          "ko": "나라 미치코",
+          "en": "Michiko Nara"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "san-retsu-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "参列者",
+        "translated": {
+          "ko": "조문객",
+          "en": "Mourner"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shouko",
+      "name": {
+        "original_lang": "ja",
+        "original": "しょうこ",
+        "translated": {
+          "ko": "쇼코",
+          "en": "Shoko"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "kyou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "教師",
+        "translated": {
+          "ko": "교사",
+          "en": "Teacher"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kotoko",
+      "name": {
+        "original_lang": "ja",
+        "original": "コトコ",
+        "translated": {
+          "ko": "코토코",
+          "en": "Kotoko"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "tai-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "泰子",
+        "translated": {
+          "ko": "야스코",
+          "en": "Yasuko"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "店員",
+        "translated": {
+          "ko": "점원",
+          "en": "Clerk"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-hon-sen-se",
+      "name": {
+        "original_lang": "ja",
+        "original": "森本千世",
+        "aliases": {
+          "ja": [
+            "もりもとちよ"
+          ],
+          "en": [
+            "Chise Morimoto"
+          ]
+        },
+        "translated": {
+          "ko": "모리모토 치요"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "kaunsera",
+      "name": {
+        "original_lang": "ja",
+        "original": "カウンセラー",
+        "translated": {
+          "ko": "카운슬러",
+          "en": "Counselor"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dou-kyuu-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "同級生",
+        "translated": {
+          "ko": "동급생",
+          "en": "Classmate"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sui-gen",
+      "name": {
+        "original_lang": "ja",
+        "original": "水原",
+        "translated": {
+          "ko": "미즈하라",
+          "en": "Mizuhara"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "hen-shuu-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "編集者",
+        "translated": {
+          "ko": "편집자",
+          "en": "Editor"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "koku",
+      "name": {
+        "original_lang": "ja",
+        "original": "谷",
+        "translated": {
+          "ko": "타니",
+          "en": "Tani"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "tou-kyou-yuu-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "東郷優斗",
+        "translated": {
+          "ko": "토고 유토",
+          "en": "Yuto Togo"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "shin-den-yumi",
+      "name": {
+        "original_lang": "ja",
+        "original": "神田ゆみ",
+        "translated": {
+          "ko": "칸다 유미",
+          "en": "Yumi Kanda"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "fuku-bu",
+      "name": {
+        "original_lang": "ja",
+        "original": "服部",
+        "translated": {
+          "ko": "핫토리",
+          "en": "Hattori"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "motchi",
+      "name": {
+        "original_lang": "ja",
+        "original": "もっち",
+        "translated": {
+          "ko": "못치",
+          "en": "Motchi"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "ou-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "桜井",
+        "translated": {
+          "ko": "사쿠라이",
+          "en": "Sakurai"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "sen-hai-bu-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "先輩部員",
+        "translated": {
+          "ko": "선배 부원",
+          "en": "Senior club member"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "emirino-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "えみりの父",
+        "translated": {
+          "ko": "에미리의 아버지",
+          "en": "Emiri's father"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mama-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ママ友",
+        "translated": {
+          "ko": "엄마 친구",
+          "en": "Mom friend"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "anaunsa",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナウンサー",
+        "translated": {
+          "ko": "아나운서",
+          "en": "Announcer"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sha-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "車掌",
+        "translated": {
+          "ko": "차장",
+          "en": "Conductor"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei-kyou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性教師",
+        "translated": {
+          "ko": "남자 교사",
+          "en": "Male teacher"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-toku",
+      "name": {
+        "original_lang": "ja",
+        "original": "監督",
+        "translated": {
+          "ko": "감독",
+          "en": "Coach"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kichi-son",
+      "name": {
+        "original_lang": "ja",
+        "original": "吉村",
+        "translated": {
+          "ko": "요시무라",
+          "en": "Yoshimura"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "den-kyuu-hajime",
+      "name": {
+        "original_lang": "ja",
+        "original": "田汲はじめ",
+        "aliases": {
+          "ja": [
+            "たくみはじめ"
+          ]
+        },
+        "translated": {
+          "ko": "타쿠미 하지메",
+          "en": "Hajime Takumi"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "jo-sei-kyou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性教師",
+        "translated": {
+          "ko": "여자 교사",
+          "en": "Female teacher"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chuu-bi-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "沖美咲",
+        "translated": {
+          "ko": "오키 미사키",
+          "en": "Misaki Oki"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "toku-gen",
+      "name": {
+        "original_lang": "ja",
+        "original": "篤彦",
+        "translated": {
+          "ko": "아츠히코",
+          "en": "Atsuhiko"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "bou-getsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "望月",
+        "translated": {
+          "ko": "모치즈키",
+          "en": "Mochizuki"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "zo-kon-hi-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "曽根飛鳥",
+        "translated": {
+          "ko": "소네 아스카",
+          "en": "Asuka Sone"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "森",
+        "aliases": {
+          "ja": [
+            "もり"
+          ]
+        },
+        "translated": {
+          "ko": "모리",
+          "en": "Mori"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "kou-bai-bu-noobachan",
+      "name": {
+        "original_lang": "ja",
+        "original": "購買部のおばちゃん",
+        "translated": {
+          "ko": "매점 아주머니",
+          "en": "Canteen lady"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ya-gen",
+      "name": {
+        "original_lang": "ja",
+        "original": "夜原",
+        "translated": {
+          "ko": "요하라",
+          "en": "Yohara"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "ogi",
+      "name": {
+        "original_lang": "ja",
+        "original": "おぎ",
+        "translated": {
+          "ko": "오기",
+          "en": "Ogi"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "dan-shi-gaku-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子学生",
+        "translated": {
+          "ko": "남학생",
+          "en": "Male student"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sen-hai-dan-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "先輩男子",
+        "translated": {
+          "ko": "남자 선배",
+          "en": "Senior boy"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ayaka",
+      "name": {
+        "original_lang": "ja",
+        "original": "あやか",
+        "translated": {
+          "ko": "아야카",
+          "en": "Ayaka"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "jo-shi-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子生徒",
+        "translated": {
+          "ko": "여학생",
+          "en": "Female student"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "anaunsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナウンス",
+        "translated": {
+          "ko": "안내 방송",
+          "en": "Announcement"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tai-en-sen-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "大垣先生",
+        "translated": {
+          "ko": "오가키 선생님",
+          "en": "Ogaki-sensei"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      }
+    },
+    {
+      "id": "dan-shi-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子生徒",
+        "translated": {
+          "ko": "남학생",
+          "en": "Male student"
+        }
+      },
+      "first_appearance": {
+        "work": "ikoku-nikki-tv"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%81%95%E5%9B%BD%E6%97%A5%E8%A8%98",
+      "title": "違国日記",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9C%84%EA%B5%AD%EC%9D%BC%EA%B8%B0",
+      "title": "위국일기",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/Journal_with_Witch",
+      "title": "Journal with Witch",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,2175 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "yomi-no-tsugai",
+  "title": {
+    "original_lang": "ja",
+    "original": "黄泉のツガイ",
+    "official": {
+      "ko": "황천의 츠가이",
+      "en": "Daemons of the Shadow Realm"
+    },
+    "aliases": {
+      "ja": [
+        "よみのつがい"
+      ],
+      "en": [
+        "Yomi no Tsugai"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%BB%84%E6%B3%89%E3%81%AE%E3%83%84%E3%82%AC%E3%82%A4",
+    "ko": "https://ko.wikipedia.org/wiki/%ED%99%A9%EC%B2%9C%EC%9D%98_%EC%B8%A0%EA%B0%80%EC%9D%B4",
+    "en": "https://en.wikipedia.org/wiki/Daemons_of_the_Shadow_Realm"
+  },
+  "characters": [
+    {
+      "id": "yuru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユル",
+        "translated": {
+          "ko": "유루",
+          "en": "Yuru"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "asa",
+      "name": {
+        "original_lang": "ja",
+        "original": "アサ",
+        "translated": {
+          "ko": "아사",
+          "en": "Asa"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "den-ji-ryuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "田寺リュウ",
+        "aliases": {
+          "ja": [
+            "たでらりゅう"
+          ]
+        },
+        "translated": {
+          "ko": "타데라 류",
+          "en": "Ryu Tadera"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "gabuchan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガブちゃん",
+        "translated": {
+          "ko": "가부찬",
+          "en": "Gabuchan"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "u",
+      "name": {
+        "original_lang": "ja",
+        "original": "右",
+        "translated": {
+          "ko": "미기",
+          "en": "Migi"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "sa",
+      "name": {
+        "original_lang": "ja",
+        "original": "左",
+        "translated": {
+          "ko": "히다리",
+          "en": "Hidari"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "dan-ya-hana",
+      "name": {
+        "original_lang": "ja",
+        "original": "段野ハナ",
+        "aliases": {
+          "ja": [
+            "だんのはな"
+          ]
+        },
+        "translated": {
+          "ko": "단노 하나",
+          "en": "Hana Danno"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "ei-shin-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "影森ジン",
+        "aliases": {
+          "ja": [
+            "かげもりじん"
+          ]
+        },
+        "translated": {
+          "ko": "카게모리 진",
+          "en": "Jin Kagemori"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "ei-shin-asuma",
+      "name": {
+        "original_lang": "ja",
+        "original": "影森アスマ",
+        "aliases": {
+          "ja": [
+            "かげもりあすま"
+          ]
+        },
+        "translated": {
+          "ko": "카게모리 아스마",
+          "en": "Asuma Kagemori"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "yo-sha-ya-iwan",
+      "name": {
+        "original_lang": "ja",
+        "original": "与謝野イワン",
+        "aliases": {
+          "ja": [
+            "よさのいわん"
+          ]
+        },
+        "translated": {
+          "ko": "요사노 이완",
+          "en": "Iwan Yosano"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "den-ji-rouei",
+      "name": {
+        "original_lang": "ja",
+        "original": "田寺ロウエイ",
+        "aliases": {
+          "ja": [
+            "たでらろうえい"
+          ]
+        },
+        "translated": {
+          "ko": "타데라 로에이",
+          "en": "Roei Tadera"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "kin-jou-nagisa",
+      "name": {
+        "original_lang": "ja",
+        "original": "金城ナギサ",
+        "aliases": {
+          "ja": [
+            "きんじょうなぎさ"
+          ]
+        },
+        "translated": {
+          "ko": "킨조 나기사",
+          "en": "Nagisa Kinjo"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "mine",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミネ",
+        "translated": {
+          "ko": "미네",
+          "en": "Mine"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "yama",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤマ",
+        "translated": {
+          "ko": "야마",
+          "en": "Yama"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "sha-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "社長",
+        "translated": {
+          "ko": "사장",
+          "en": "President"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "篝",
+        "translated": {
+          "ko": "카가리",
+          "en": "Kagari"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "da",
+      "name": {
+        "original_lang": "ja",
+        "original": "雫",
+        "translated": {
+          "ko": "시즈쿠",
+          "en": "Shizuku"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "yamaha",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤマハ",
+        "translated": {
+          "ko": "야마하",
+          "en": "Yamaha"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "kyouka",
+      "name": {
+        "original_lang": "ja",
+        "original": "キョウカ",
+        "translated": {
+          "ko": "쿄카",
+          "en": "Kyoka"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "kiri",
+      "name": {
+        "original_lang": "ja",
+        "original": "キリ",
+        "translated": {
+          "ko": "키리",
+          "en": "Kiri"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "danji",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダンジ",
+        "translated": {
+          "ko": "단지",
+          "en": "Danji"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "azami",
+      "name": {
+        "original_lang": "ja",
+        "original": "アザミ",
+        "translated": {
+          "ko": "아자미",
+          "en": "Azami"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "san-zoku-gan-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "山賊（眼鏡）",
+        "translated": {
+          "ko": "산적(안경)",
+          "en": "Bandit (glasses)"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mamegarasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "マメガラス",
+        "translated": {
+          "ko": "마메가라스",
+          "en": "Mamegarasu"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "ei-shin-gonzou",
+      "name": {
+        "original_lang": "ja",
+        "original": "影森ゴンゾウ",
+        "aliases": {
+          "ja": [
+            "かげもりごんぞう"
+          ]
+        },
+        "translated": {
+          "ko": "카게모리 곤조",
+          "en": "Gonzo Kagemori"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "ei-shin-hikaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "影森ヒカル",
+        "aliases": {
+          "ja": [
+            "かげもりひかる"
+          ]
+        },
+        "translated": {
+          "ko": "카게모리 히카루",
+          "en": "Hikaru Kagemori"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "koku-koku-natsuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒谷ナツキ",
+        "translated": {
+          "ko": "쿠로타니 나츠키",
+          "en": "Natsuki Kurotani"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "koku-koku-fuyuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒谷フユキ",
+        "translated": {
+          "ko": "쿠로타니 후유키",
+          "en": "Fuyuki Kurotani"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "koku-koku-haruo",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒谷ハルオ",
+        "translated": {
+          "ko": "쿠로타니 하루오",
+          "en": "Haruo Kurotani"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "usachan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウサちゃん",
+        "translated": {
+          "ko": "우사찬",
+          "en": "Usachan"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "koku-koku-akio",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒谷アキオ",
+        "translated": {
+          "ko": "쿠로타니 아키오",
+          "en": "Akio Kurotani"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "ritsu-sen-makoto",
+      "name": {
+        "original_lang": "ja",
+        "original": "立川マコト",
+        "translated": {
+          "ko": "타치카와 마코토",
+          "en": "Makoto Tachikawa"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "ou-taku",
+      "name": {
+        "original_lang": "ja",
+        "original": "桜沢",
+        "translated": {
+          "ko": "사쿠라자와",
+          "en": "Sakurazawa"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "u-son-kenichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "羽村ケンイチ",
+        "translated": {
+          "ko": "하무라 켄이치",
+          "en": "Kenichi Hamura"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "gyo-ryou",
+      "name": {
+        "original_lang": "ja",
+        "original": "御陵",
+        "aliases": {
+          "ja": [
+            "みささぎ"
+          ]
+        },
+        "translated": {
+          "ko": "미사사기",
+          "en": "Misasagi"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "tai-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "大凶",
+        "aliases": {
+          "ja": [
+            "だいきょう"
+          ]
+        },
+        "translated": {
+          "ko": "다이쿄",
+          "en": "Daikyo"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "shou-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "小凶",
+        "aliases": {
+          "ja": [
+            "しょうきょう"
+          ]
+        },
+        "translated": {
+          "ko": "쇼쿄",
+          "en": "Shokyo"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "hou-san-anna",
+      "name": {
+        "original_lang": "ja",
+        "original": "峰山アンナ",
+        "aliases": {
+          "ja": [
+            "みねやまあんな"
+          ]
+        },
+        "translated": {
+          "ko": "미네야마 안나",
+          "en": "Anna Mineyama"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "nagi-tsuji",
+      "name": {
+        "original_lang": "ja",
+        "original": "椥辻",
+        "aliases": {
+          "ja": [
+            "なぎつじ"
+          ]
+        },
+        "translated": {
+          "ko": "나기츠지",
+          "en": "Nagitsuji"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "tei-ko-hidekatsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "醍醐ヒデカツ",
+        "aliases": {
+          "ja": [
+            "だいごひでかつ"
+          ]
+        },
+        "translated": {
+          "ko": "다이고 히데카츠",
+          "en": "Hidekatsu Daigo"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "san-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "山科",
+        "aliases": {
+          "ja": [
+            "やましな"
+          ]
+        },
+        "translated": {
+          "ko": "야마시나",
+          "en": "Yamashina"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "shou-ya-minase",
+      "name": {
+        "original_lang": "ja",
+        "original": "小野ミナセ",
+        "translated": {
+          "ko": "오노 미나세",
+          "en": "Minase Ono"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "shin-kyou-hayato",
+      "name": {
+        "original_lang": "ja",
+        "original": "新郷ハヤト",
+        "aliases": {
+          "ja": [
+            "しんごうはやと"
+          ]
+        },
+        "translated": {
+          "ko": "신고 하야토",
+          "en": "Hayato Shingo"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "shin-kyou-iori",
+      "name": {
+        "original_lang": "ja",
+        "original": "新郷イオリ",
+        "aliases": {
+          "ja": [
+            "しんごういおり"
+          ]
+        },
+        "translated": {
+          "ko": "신고 이오리",
+          "en": "Iori Shingo"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "den-ji-ken",
+      "name": {
+        "original_lang": "ja",
+        "original": "田寺ケン",
+        "aliases": {
+          "ja": [
+            "たでらけん"
+          ]
+        },
+        "translated": {
+          "ko": "타데라 켄",
+          "en": "Ken Tadera"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "shu-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "手長",
+        "translated": {
+          "ko": "테나가",
+          "en": "Tenaga"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "soku-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "足長",
+        "translated": {
+          "ko": "아시나가",
+          "en": "Ashinaga"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "解",
+        "translated": {
+          "ko": "게",
+          "en": "Ge"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "oshirasama",
+      "name": {
+        "original_lang": "ja",
+        "original": "オシラサマ",
+        "translated": {
+          "ko": "오시라사마",
+          "en": "Oshirasama"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "u-chuu-jin-teki-natsugai-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "宇宙人的なツガイ〈男〉",
+        "translated": {
+          "ko": "외계인 같은 츠가이(남)",
+          "en": "Alien-like Tsugai (male)"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "u-chuu-jin-teki-natsugai-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "宇宙人的なツガイ〈女〉",
+        "translated": {
+          "ko": "외계인 같은 츠가이(여)",
+          "en": "Alien-like Tsugai (female)"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-uiriamu-furederikku-gaburieru-i-se",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョー・ウィリアム・フレデリック・ガブリエルI世",
+        "translated": {
+          "ko": "조 윌리엄 프레더릭 가브리엘 1세",
+          "en": "Joe William Frederick Gabriel I"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "kaku-dagurasu-uorudogureivu-gaburieru-ii-se",
+      "name": {
+        "original_lang": "ja",
+        "original": "カーク・ダグラス・ウオルドグレイヴ・ガブリエルII世",
+        "translated": {
+          "ko": "커크 더글러스 월드그레이브 가브리엘 2세",
+          "en": "Kirk Douglas Waldegrave Gabriel II"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "ai",
+      "name": {
+        "original_lang": "ja",
+        "original": "愛",
+        "translated": {
+          "ko": "아이",
+          "en": "Ai"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "誠",
+        "translated": {
+          "ko": "마코토",
+          "en": "Makoto"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "ko-tetsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "虎鉄",
+        "aliases": {
+          "ja": [
+            "こてつ"
+          ]
+        },
+        "translated": {
+          "ko": "코테츠",
+          "en": "Kotetsu"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "ni-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "二狼",
+        "aliases": {
+          "ja": [
+            "じろう"
+          ]
+        },
+        "translated": {
+          "ko": "지로",
+          "en": "Jiro"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "in-you",
+      "name": {
+        "original_lang": "ja",
+        "original": "陰陽",
+        "translated": {
+          "ko": "인요",
+          "en": "Inyo"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "seki-sei-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "赤井さん",
+        "translated": {
+          "ko": "아카이산",
+          "en": "Akaisan"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "midorisan",
+      "name": {
+        "original_lang": "ja",
+        "original": "みどりさん",
+        "translated": {
+          "ko": "미도리산",
+          "en": "Midorisan"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "tan-kaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "単角",
+        "translated": {
+          "ko": "탄카쿠",
+          "en": "Tankaku"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "sou-kaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "双角",
+        "translated": {
+          "ko": "소카쿠",
+          "en": "Sokaku"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "gyuu-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "牛頭",
+        "translated": {
+          "ko": "고즈",
+          "en": "Gozu"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "ba-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "馬頭",
+        "translated": {
+          "ko": "메즈",
+          "en": "Mezu"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "翁",
+        "translated": {
+          "ko": "오키나",
+          "en": "Okina"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "ou-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "媼",
+        "translated": {
+          "ko": "오나",
+          "en": "Ona"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "howaito",
+      "name": {
+        "original_lang": "ja",
+        "original": "ホワイト",
+        "translated": {
+          "ko": "호와이토",
+          "en": "Howaito"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "beta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベタ",
+        "translated": {
+          "ko": "베타",
+          "en": "Beta"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "essa",
+      "name": {
+        "original_lang": "ja",
+        "original": "えっさ",
+        "translated": {
+          "ko": "엣사",
+          "en": "Essa"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "hoisa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ほいさ",
+        "translated": {
+          "ko": "호이사",
+          "en": "Hoisa"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "uisupa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウィスパー",
+        "translated": {
+          "ko": "위스파",
+          "en": "Wisupa"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "en-ma-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "閻魔帳",
+        "translated": {
+          "ko": "엔마초",
+          "en": "Enmacho"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "chou-mu",
+      "name": {
+        "original_lang": "ja",
+        "original": "朝霧",
+        "aliases": {
+          "ja": [
+            "あさぎり"
+          ]
+        },
+        "translated": {
+          "ko": "아사기리",
+          "en": "Asagiri"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "redi",
+      "name": {
+        "original_lang": "ja",
+        "original": "レディ",
+        "translated": {
+          "ko": "레디",
+          "en": "Redi"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "jentoruman",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジェントルマン",
+        "translated": {
+          "ko": "젠토루만",
+          "en": "Jentoruman"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "fuu-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "風神",
+        "translated": {
+          "ko": "후진",
+          "en": "Fujin"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "rai-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "雷神",
+        "translated": {
+          "ko": "라이진",
+          "en": "Raijin"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "ya-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "夜桜",
+        "aliases": {
+          "ja": [
+            "よざくら"
+          ]
+        },
+        "translated": {
+          "ko": "요자쿠라",
+          "en": "Yozakura"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "ganimata",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガニマタ",
+        "translated": {
+          "ko": "가니마타",
+          "en": "Ganimata"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "uchimata",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウチマタ",
+        "translated": {
+          "ko": "우치마타",
+          "en": "Uchimata"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "san-fuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "山風",
+        "translated": {
+          "ko": "야마카제",
+          "en": "Yamakaze"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "koku-fuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "谷風",
+        "translated": {
+          "ko": "타니카제",
+          "en": "Tanikaze"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "jiji-gan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジジ丸",
+        "translated": {
+          "ko": "지지마루",
+          "en": "Jijimaru"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "baba-gan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ババ丸",
+        "translated": {
+          "ko": "바바마루",
+          "en": "Babamaru"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "enbureisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "エンブレイス",
+        "translated": {
+          "ko": "엔부레이스",
+          "en": "Enbureisu"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "shin-kyou-no-bu-ka-notsugai",
+      "name": {
+        "original_lang": "ja",
+        "original": "新郷の部下のツガイ",
+        "translated": {
+          "ko": "신고의 부하의 츠가이",
+          "en": "Shingo's subordinate's Tsugai"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gokkoitachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴッコイタチ",
+        "translated": {
+          "ko": "곳코이타치",
+          "en": "Gokkoitachi"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "oshirasamano-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "オシラサマの主",
+        "translated": {
+          "ko": "오시라사마의 주인",
+          "en": "Oshirasama's master"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "女",
+        "translated": {
+          "ko": "여자",
+          "en": "Woman"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "zashikiwarashino-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ザシキワラシの主",
+        "translated": {
+          "ko": "자시키와라시의 주인",
+          "en": "Zashiki-warashi's master"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "男A",
+        "translated": {
+          "ko": "남자 A",
+          "en": "Man A"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hen-bo-den",
+      "name": {
+        "original_lang": "ja",
+        "original": "辺墓田",
+        "translated": {
+          "ko": "헤바타",
+          "en": "Hebata"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "chuu-nen-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "中年女",
+        "translated": {
+          "ko": "중년 여자",
+          "en": "Middle-aged woman"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chuu-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "中神",
+        "translated": {
+          "ko": "나카가미",
+          "en": "Nakagami"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "dan-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "男B",
+        "translated": {
+          "ko": "남자 B",
+          "en": "Man B"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "男C",
+        "translated": {
+          "ko": "남자 C",
+          "en": "Man C"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "男D",
+        "translated": {
+          "ko": "남자 D",
+          "en": "Man D"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sutoka",
+      "name": {
+        "original_lang": "ja",
+        "original": "ストーカー",
+        "translated": {
+          "ko": "스토커",
+          "en": "Stalker"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "asano-so-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "アサの祖母",
+        "translated": {
+          "ko": "아사의 할머니",
+          "en": "Asa's grandmother"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin-g",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人G",
+        "translated": {
+          "ko": "마을 사람 G",
+          "en": "Villager G"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ei-shin-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "影森A",
+        "translated": {
+          "ko": "카게모리 A",
+          "en": "Kagemori A"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "aoi",
+      "name": {
+        "original_lang": "ja",
+        "original": "アオイ",
+        "translated": {
+          "ko": "아오이",
+          "en": "Aoi"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "tou-son-no-yaku-shoku-ji-chi-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "東村の役職持ちC",
+        "translated": {
+          "ko": "히가시무라의 직책자 C",
+          "en": "Higashimura official C"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人A",
+        "translated": {
+          "ko": "마을 사람 A",
+          "en": "Villager A"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tou-son-no-dan-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "東村の男B",
+        "translated": {
+          "ko": "히가시무라의 남자 B",
+          "en": "Higashimura man B"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyou-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供Ａ",
+        "translated": {
+          "ko": "아이 A",
+          "en": "Child A"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "oshirasamano-shu-no-son",
+      "name": {
+        "original_lang": "ja",
+        "original": "オシラサマの主の孫",
+        "translated": {
+          "ko": "오시라사마 주인의 손주",
+          "en": "Oshirasama's master's grandchild"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyaku-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "刺客〈女〉",
+        "translated": {
+          "ko": "자객(여)",
+          "en": "Assassin (female)"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人B",
+        "translated": {
+          "ko": "마을 사람 B",
+          "en": "Villager B"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-bi-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "警備員",
+        "translated": {
+          "ko": "경비원",
+          "en": "Security guard"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tou-son-no-yaku-shoku-ji-chi-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "東村の役職持ちB",
+        "translated": {
+          "ko": "히가시무라의 직책자 B",
+          "en": "Higashimura official B"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "anaunsa",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナウンサー",
+        "translated": {
+          "ko": "아나운서",
+          "en": "Announcer"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tou-son-no-yaku-shoku-ji-chi-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "東村の役職持ちA",
+        "translated": {
+          "ko": "히가시무라의 직책자 A",
+          "en": "Higashimura official A"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tou-san-kyaku-no-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "登山客の女",
+        "translated": {
+          "ko": "등산객 여자",
+          "en": "Female hiker"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin-j",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人J",
+        "translated": {
+          "ko": "마을 사람 J",
+          "en": "Villager J"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tou-san-kyaku-no-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "登山客の男",
+        "translated": {
+          "ko": "등산객 남자",
+          "en": "Male hiker"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyaku-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "刺客D",
+        "translated": {
+          "ko": "자객 D",
+          "en": "Assassin D"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sen-sei-sanosuke",
+      "name": {
+        "original_lang": "ja",
+        "original": "川井サノスケ",
+        "translated": {
+          "ko": "카와이 사노스케",
+          "en": "Sanosuke Kawai"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-kyou-no-bu-ka-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "新郷の部下C",
+        "translated": {
+          "ko": "신고의 부하 C",
+          "en": "Shingo's subordinate C"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin-f",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人F",
+        "translated": {
+          "ko": "마을 사람 F",
+          "en": "Villager F"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kin-sho-no-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "近所の人",
+        "translated": {
+          "ko": "이웃 사람",
+          "en": "Neighbor"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rejino-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "レジの女",
+        "translated": {
+          "ko": "계산대 여자",
+          "en": "Cashier"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-kyou-no-bu-ka-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "新郷の部下D",
+        "translated": {
+          "ko": "신고의 부하 D",
+          "en": "Shingo's subordinate D"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "azamino-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "アザミの母",
+        "translated": {
+          "ko": "아자미의 어머니",
+          "en": "Azami's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ei-shin-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "影森B",
+        "translated": {
+          "ko": "카게모리 B",
+          "en": "Kagemori B"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyaku-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "刺客A",
+        "translated": {
+          "ko": "자객 A",
+          "en": "Assassin A"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-kyou-no-bu-ka-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "新郷の部下B",
+        "translated": {
+          "ko": "신고의 부하 B",
+          "en": "Shingo's subordinate B"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin-e",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人E",
+        "translated": {
+          "ko": "마을 사람 E",
+          "en": "Villager E"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人D",
+        "translated": {
+          "ko": "마을 사람 D",
+          "en": "Villager D"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人C",
+        "translated": {
+          "ko": "마을 사람 C",
+          "en": "Villager C"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-kyou-no-bu-ka-e",
+      "name": {
+        "original_lang": "ja",
+        "original": "新郷の部下E",
+        "translated": {
+          "ko": "신고의 부하 E",
+          "en": "Shingo's subordinate E"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-kyou-no-bu-ka-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "新郷の部下A",
+        "translated": {
+          "ko": "신고의 부하 A",
+          "en": "Shingo's subordinate A"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-kyou-no-shu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "新郷の手下",
+        "translated": {
+          "ko": "신고의 수하",
+          "en": "Shingo's henchman"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人I",
+        "translated": {
+          "ko": "마을 사람 I",
+          "en": "Villager I"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-you-jin-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "使用人B",
+        "translated": {
+          "ko": "하인 B",
+          "en": "Servant B"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-no-shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "村の子供",
+        "translated": {
+          "ko": "마을 아이",
+          "en": "Village child"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "昭島",
+        "translated": {
+          "ko": "아키시마",
+          "en": "Akishima"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      }
+    },
+    {
+      "id": "ol",
+      "name": {
+        "original_lang": "ja",
+        "original": "OL",
+        "translated": {
+          "ko": "회사원 여성",
+          "en": "Office lady"
+        }
+      },
+      "first_appearance": {
+        "work": "yomi-no-tsugai-s1"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%BB%84%E6%B3%89%E3%81%AE%E3%83%84%E3%82%AC%E3%82%A4",
+      "title": "黄泉のツガイ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/%ED%99%A9%EC%B2%9C%EC%9D%98_%EC%B8%A0%EA%B0%80%EC%9D%B4",
+      "title": "황천의 츠가이",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/Daemons_of_the_Shadow_Realm",
+      "title": "Daemons of the Shadow Realm",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

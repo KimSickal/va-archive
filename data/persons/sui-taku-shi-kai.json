@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sui-taku-shi-kai",
+  "slug": "sui-taku-shi-kai",
+  "name": {
+    "original_lang": "ja",
+    "original": "水沢史絵",
+    "aliases": {
+      "ja": [
+        "みずさわふみえ"
+      ]
+    },
+    "translated": {
+      "ko": "미즈사와 후미에",
+      "en": "Fumie Mizusawa"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1980-01-09",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%B2%A2%E5%8F%B2%E7%B5%B5"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%B2%A2%E5%8F%B2%E7%B5%B5",
+      "title": "水沢史絵",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

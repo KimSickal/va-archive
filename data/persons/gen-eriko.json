@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "gen-eriko",
+  "slug": "gen-eriko",
+  "name": {
+    "original_lang": "ja",
+    "original": "原えりこ",
+    "aliases": {
+      "ja": [
+        "はらえりこ"
+      ]
+    },
+    "translated": {
+      "ko": "하라 에리코",
+      "en": "Eriko Hara"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1959-11-01",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E3%81%88%E3%82%8A%E3%81%93"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E3%81%88%E3%82%8A%E3%81%93",
+      "title": "原えりこ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hin-kou-kei-yuu",
+  "slug": "hin-kou-kei-yuu",
+  "name": {
+    "original_lang": "ja",
+    "original": "濱岡敬祐",
+    "aliases": {
+      "ja": [
+        "はまおかけいすけ"
+      ]
+    },
+    "translated": {
+      "ko": "하마오카 케이스케",
+      "en": "Keisuke Hamaoka"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1990-02-02",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%BF%B1%E5%B2%A1%E6%95%AC%E7%A5%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%BF%B1%E5%B2%A1%E6%95%AC%E7%A5%90",
+      "title": "濱岡敬祐",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

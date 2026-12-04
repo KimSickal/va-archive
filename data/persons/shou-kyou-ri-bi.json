@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-kyou-ri-bi",
+  "slug": "shou-kyou-ri-bi",
+  "name": {
+    "original_lang": "ja",
+    "original": "小橋里美",
+    "aliases": {
+      "ja": [
+        "こばしさとみ"
+      ]
+    },
+    "translated": {
+      "ko": "코바시 사토미",
+      "en": "Satomi Kobashi"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1990-12-21",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A9%8B%E9%87%8C%E7%BE%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A9%8B%E9%87%8C%E7%BE%8E",
+      "title": "小橋里美",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

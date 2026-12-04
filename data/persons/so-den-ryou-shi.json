@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "so-den-ryou-shi",
+  "slug": "so-den-ryou-shi",
+  "name": {
+    "original_lang": "ja",
+    "original": "疋田涼子",
+    "aliases": {
+      "ja": [
+        "ひきだりょうこ"
+      ]
+    },
+    "translated": {
+      "ko": "히키다 료코",
+      "en": "Ryoko Hikida"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%96%8B%E7%94%B0%E6%B6%BC%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%96%8B%E7%94%B0%E6%B6%BC%E5%AD%90",
+      "title": "疋田涼子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

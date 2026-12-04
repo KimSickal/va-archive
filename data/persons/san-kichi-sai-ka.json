@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-kichi-sai-ka",
+  "slug": "san-kichi-sai-ka",
+  "name": {
+    "original_lang": "ja",
+    "original": "三吉彩花",
+    "aliases": {
+      "ja": [
+        "みよしあやか"
+      ]
+    },
+    "translated": {
+      "ko": "미요시 아야카",
+      "en": "Ayaka Miyoshi"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1996-06-18",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%90%89%E5%BD%A9%E8%8A%B1"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%90%89%E5%BD%A9%E8%8A%B1",
+      "title": "三吉彩花",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
