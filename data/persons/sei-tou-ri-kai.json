@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sei-tou-ri-kai",
+  "slug": "rie-saito",
+  "name": {
+    "original_lang": "ja",
+    "original": "斉藤梨絵",
+    "latin": "Rie Saito",
+    "aliases": {
+      "ja": [
+        "さいとうりえ"
+      ],
+      "en": [
+        "Rie Saito"
+      ]
+    },
+    "translated": {
+      "ko": "사이토 리에"
+    }
+  },
+  "gender": "female",
+  "birth": "1978-07-26",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%96%89%E8%97%A4%E6%A2%A8%E7%B5%B5"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%89%E8%97%A4%E6%A2%A8%E7%B5%B5",
+      "title": "斉藤梨絵 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=26113",
+      "title": "Rie SAITŌ (voice actress) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

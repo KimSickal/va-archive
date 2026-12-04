@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "jou-sen-ryuu-ya",
+  "slug": "takaya-kamikawa",
+  "name": {
+    "original_lang": "ja",
+    "original": "上川隆也",
+    "latin": "Takaya Kamikawa",
+    "aliases": {
+      "ja": [
+        "かみかわたかや"
+      ],
+      "en": [
+        "Takaya Kamikawa"
+      ]
+    },
+    "translated": {
+      "ko": "가미카와 다카야"
+    }
+  },
+  "birth": "1965-05-07",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%B7%9D%E9%9A%86%E4%B9%9F"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%B7%9D%E9%9A%86%E4%B9%9F",
+      "title": "上川隆也 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=67710",
+      "title": "Takaya KAMIKAWA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

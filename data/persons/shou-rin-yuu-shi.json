@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-rin-yuu-shi",
+  "slug": "yuko-kobayashi",
+  "name": {
+    "original_lang": "ja",
+    "original": "小林優子",
+    "latin": "Yuko Kobayashi",
+    "aliases": {
+      "ja": [
+        "こばやしゆうこ"
+      ],
+      "en": [
+        "Yuko Kobayashi"
+      ]
+    },
+    "translated": {
+      "ko": "고바야시 유코"
+    }
+  },
+  "gender": "female",
+  "birth": "1961-02-06",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E5%84%AA%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E5%84%AA%E5%AD%90",
+      "title": "小林優子 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=795",
+      "title": "Yūko KOBAYASHI (seiyuu) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

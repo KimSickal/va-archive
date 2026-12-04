@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kou-den-ri-sui",
+  "slug": "riho-takada",
+  "name": {
+    "original_lang": "ja",
+    "original": "高田里穂",
+    "latin": "Riho Takada",
+    "aliases": {
+      "ja": [
+        "たかだりほ"
+      ],
+      "en": [
+        "Riho Takada"
+      ]
+    },
+    "translated": {
+      "ko": "다카다 리호"
+    }
+  },
+  "birth": "1994-08-16",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%94%B0%E9%87%8C%E7%A9%82"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%94%B0%E9%87%8C%E7%A9%82",
+      "title": "高田里穂 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=107202",
+      "title": "Riho TAKADA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
