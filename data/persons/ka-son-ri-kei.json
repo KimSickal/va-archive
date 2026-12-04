@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ka-son-ri-kei",
+  "slug": "ka-son-ri-kei",
+  "name": {
+    "original_lang": "ja",
+    "original": "河村梨恵",
+    "aliases": {
+      "ja": [
+        "かわむらりえ"
+      ]
+    },
+    "translated": {
+      "ko": "카와무라 리에",
+      "en": "Rie Kawamura"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E6%9D%91%E6%A2%A8%E6%81%B5"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E6%9D%91%E6%A2%A8%E6%81%B5",
+      "title": "河村梨恵",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=140266",
+      "title": "Rie Kawamura - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

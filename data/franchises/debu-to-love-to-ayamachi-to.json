@@ -1,0 +1,790 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "debu-to-love-to-ayamachi-to",
+  "title": {
+    "original_lang": "ja",
+    "original": "デブとラブと過ちと!",
+    "official": {
+      "ko": "내가 너무 귀여운 걸 어쩌겠어!",
+      "en": "Plus-Sized Misadventures in Love!"
+    },
+    "aliases": {
+      "ja": [
+        "でぶとらぶとあやまちと",
+        "デブとラブと過ちと！",
+        "デブラブ"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%96%E3%81%A8%E3%83%A9%E3%83%96%E3%81%A8%E9%81%8E%E3%81%A1%E3%81%A8%21",
+    "en": "https://en.wikipedia.org/wiki/Plus-Sized_Misadventures_in_Love!"
+  },
+  "characters": [
+    {
+      "id": "kou-den-mu-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "幸田夢子",
+        "aliases": {
+          "ja": [
+            "こうだゆめこ"
+          ]
+        },
+        "translated": {
+          "ko": "코다 유메코",
+          "en": "Yumeko Koda"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-voice-comic"
+      }
+    },
+    {
+      "id": "ketsu-jou-kei-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "結城圭介",
+        "aliases": {
+          "ja": [
+            "ゆうきけいすけ"
+          ]
+        },
+        "translated": {
+          "ko": "유키 케이스케",
+          "en": "Keisuke Yuki"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-voice-comic"
+      }
+    },
+    {
+      "id": "gyoku-sei-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "玉井咲",
+        "aliases": {
+          "ja": [
+            "たまいさき"
+          ]
+        },
+        "translated": {
+          "ko": "타마이 사키",
+          "en": "Saki Tamai"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-voice-comic"
+      }
+    },
+    {
+      "id": "zen-en-kou-ju",
+      "name": {
+        "original_lang": "ja",
+        "original": "前園弘樹",
+        "translated": {
+          "ko": "마에조노 히로키",
+          "en": "Hiroki Maezono"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-voice-comic"
+      }
+    },
+    {
+      "id": "mo-shin-hou",
+      "name": {
+        "original_lang": "ja",
+        "original": "茂森豊",
+        "translated": {
+          "ko": "시게모리 유타카",
+          "en": "Yutaka Shigemori"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-voice-comic"
+      }
+    },
+    {
+      "id": "sei-sei-ga-gen",
+      "name": {
+        "original_lang": "ja",
+        "original": "細井雅彦",
+        "translated": {
+          "ko": "호소이 마사히코",
+          "en": "Masahiko Hosoi"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-voice-comic"
+      }
+    },
+    {
+      "id": "nan-ki-ju",
+      "name": {
+        "original_lang": "ja",
+        "original": "南基樹",
+        "translated": {
+          "ko": "미나미 모토키",
+          "en": "Motoki Minami"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "koku-sen-shun-san-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "谷川俊三郎",
+        "translated": {
+          "ko": "타니가와 슌자부로",
+          "en": "Shunzaburo Tanigawa"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-voice-comic"
+      }
+    },
+    {
+      "id": "zen-en-ri-kou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "前園梨香子",
+        "translated": {
+          "ko": "마에조노 리카코",
+          "en": "Rikako Maezono"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "shutsu-sen-rei",
+      "name": {
+        "original_lang": "ja",
+        "original": "出川令",
+        "translated": {
+          "ko": "데가와 레이",
+          "en": "Rei Degawa"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "sai-gen-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "才原進",
+        "translated": {
+          "ko": "사이하라 스스무",
+          "en": "Susumu Saihara"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "zen-en-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "前園優",
+        "translated": {
+          "ko": "마에조노 유",
+          "en": "Yu Maezono"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "shichi-rai-hou-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "七瀬萌香",
+        "translated": {
+          "ko": "나나세 모에카",
+          "en": "Moeka Nanase"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "shou-in-ji-son",
+      "name": {
+        "original_lang": "ja",
+        "original": "松陰寺尊",
+        "translated": {
+          "ko": "쇼인지 타케루",
+          "en": "Takeru Shoinji"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "nan-sou-bi",
+      "name": {
+        "original_lang": "ja",
+        "original": "南聡美",
+        "translated": {
+          "ko": "미나미 사토미",
+          "en": "Satomi Minami"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "san-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "山下",
+        "translated": {
+          "ko": "야마시타",
+          "en": "Yamashita"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "kyou-hon",
+      "name": {
+        "original_lang": "ja",
+        "original": "橋本",
+        "translated": {
+          "ko": "하시모토",
+          "en": "Hashimoto"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "ou-boku",
+      "name": {
+        "original_lang": "ja",
+        "original": "桜木",
+        "translated": {
+          "ko": "사쿠라기",
+          "en": "Sakuragi"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "shou-ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "松野",
+        "translated": {
+          "ko": "마츠노",
+          "en": "Matsuno"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "makun",
+      "name": {
+        "original_lang": "ja",
+        "original": "まーくん",
+        "translated": {
+          "ko": "마군",
+          "en": "Ma-kun"
+        }
+      },
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "mu-shi-no-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "夢子の母",
+        "translated": {
+          "ko": "유메코의 어머니",
+          "en": "Yumeko's mother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-voice-comic"
+      }
+    },
+    {
+      "id": "mu-shi-no-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "夢子の父",
+        "translated": {
+          "ko": "유메코의 아버지",
+          "en": "Yumeko's father"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-voice-comic"
+      }
+    },
+    {
+      "id": "jo-sei-sha-in-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性社員A",
+        "translated": {
+          "ko": "여성 사원 A",
+          "en": "Female employee A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "dan-sei-sha-in-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性社員A",
+        "translated": {
+          "ko": "남성 사원 A",
+          "en": "Male employee A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "dan-sei-sha-in-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性社員B",
+        "translated": {
+          "ko": "남성 사원 B",
+          "en": "Male employee B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "kyuu-kyuu-tai-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "救急隊員",
+        "translated": {
+          "ko": "구급대원",
+          "en": "Paramedic"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "i-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "医師",
+        "translated": {
+          "ko": "의사",
+          "en": "Doctor"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "gai-chuu-no-dan-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "街中の男性",
+        "translated": {
+          "ko": "거리의 남성",
+          "en": "Man in the city"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "jo-shi-sei-to-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子生徒C",
+        "translated": {
+          "ko": "여학생 C",
+          "en": "Schoolgirl C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "jo-sei-sha-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性社員",
+        "translated": {
+          "ko": "여성 사원",
+          "en": "Female employee"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "ju-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "受付",
+        "translated": {
+          "ko": "접수원",
+          "en": "Receptionist"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "taku-hai-gyou-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "宅配業者",
+        "translated": {
+          "ko": "택배 기사",
+          "en": "Delivery worker"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "nou-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "農家",
+        "translated": {
+          "ko": "농부",
+          "en": "Farmer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "shichi-rai-no-dou-ryou",
+      "name": {
+        "original_lang": "ja",
+        "original": "七瀬の同僚",
+        "translated": {
+          "ko": "나나세의 동료",
+          "en": "Nanase's colleague"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "dan-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性",
+        "translated": {
+          "ko": "남성",
+          "en": "Man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "rin-noobaachan",
+      "name": {
+        "original_lang": "ja",
+        "original": "隣のおばあちゃん",
+        "translated": {
+          "ko": "옆집 할머니",
+          "en": "The grandma next door"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "jo-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性",
+        "translated": {
+          "ko": "여성",
+          "en": "Woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "dan-sei-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性A",
+        "translated": {
+          "ko": "남성 A",
+          "en": "Male A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "dan-sei-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性B",
+        "translated": {
+          "ko": "남성 B",
+          "en": "Male B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "shutsu-sen-no-jou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "出川の上司",
+        "translated": {
+          "ko": "데가와의 상사",
+          "en": "Degawa's boss"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "shi-kai-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "司会者",
+        "translated": {
+          "ko": "사회자",
+          "en": "Moderator"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "dan-sei-sha-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性社員",
+        "translated": {
+          "ko": "남성 사원",
+          "en": "Male employee"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "店員",
+        "translated": {
+          "ko": "점원",
+          "en": "Clerk"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "kei-ji-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "刑事A",
+        "translated": {
+          "ko": "형사 A",
+          "en": "Detective A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "kei-ji-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "刑事B",
+        "translated": {
+          "ko": "형사 B",
+          "en": "Detective B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "cm-nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "CMナレーション",
+        "translated": {
+          "ko": "CM 내레이션",
+          "en": "Commercial narration"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "female-employee-b",
+      "name": {
+        "original_lang": "en",
+        "original": "Female Employee B",
+        "translated": {
+          "ja": "女性社員B",
+          "ko": "여성 사원 B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "woman",
+      "name": {
+        "original_lang": "en",
+        "original": "Woman",
+        "translated": {
+          "ja": "女性",
+          "ko": "여성"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    },
+    {
+      "id": "streamer",
+      "name": {
+        "original_lang": "en",
+        "original": "Streamer",
+        "translated": {
+          "ja": "配信者",
+          "ko": "스트리머"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "debu-to-love-to-ayamachi-to-tv"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%96%E3%81%A8%E3%83%A9%E3%83%96%E3%81%A8%E9%81%8E%E3%81%A1%E3%81%A8%21",
+      "title": "デブとラブと過ちと!",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s45",
+      "url": "https://en.wikipedia.org/wiki/Plus-Sized_Misadventures_in_Love!",
+      "title": "Plus-Sized Misadventures in Love!",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s46",
+      "url": "https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000000149740",
+      "title": "[로맨스홀릭] 내가 너무 귀여운 걸 어쩌겠어! - 교보eBook",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

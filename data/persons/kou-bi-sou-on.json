@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kou-bi-sou-on",
+  "slug": "kou-bi-sou-on",
+  "name": {
+    "original_lang": "ja",
+    "original": "高尾奏音",
+    "aliases": {
+      "ja": [
+        "たかおかのん"
+      ]
+    },
+    "translated": {
+      "ko": "타카오 카논",
+      "en": "Kanon Takao"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "2002",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B0%BE%E5%A5%8F%E9%9F%B3"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B0%BE%E5%A5%8F%E9%9F%B3",
+      "title": "高尾奏音",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=142397",
+      "title": "Kanon Takao - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

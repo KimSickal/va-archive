@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sou-sen-taku-mi",
+  "slug": "sou-sen-taku-mi",
+  "name": {
+    "original_lang": "ja",
+    "original": "草川拓弥",
+    "aliases": {
+      "ja": [
+        "くさかわたくや"
+      ]
+    },
+    "translated": {
+      "ko": "쿠사카와 타쿠야",
+      "en": "Takuya Kusakawa"
+    }
+  },
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1994",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%8D%89%E5%B7%9D%E6%8B%93%E5%BC%A5"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E5%B7%9D%E6%8B%93%E5%BC%A5",
+      "title": "草川拓弥",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

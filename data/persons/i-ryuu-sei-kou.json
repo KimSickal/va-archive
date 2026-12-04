@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "i-ryuu-sei-kou",
+  "slug": "i-ryuu-sei-kou",
+  "name": {
+    "original_lang": "ja",
+    "original": "衣笠晴香",
+    "aliases": {
+      "ja": [
+        "きぬがさはるか"
+      ]
+    },
+    "translated": {
+      "ko": "키누가사 하루카",
+      "en": "Haruka Kinugasa"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%A1%A3%E7%AC%A0%E6%99%B4%E9%A6%99"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A1%A3%E7%AC%A0%E6%99%B4%E9%A6%99",
+      "title": "衣笠晴香",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=276278",
+      "title": "Haruka Kinugasa - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
