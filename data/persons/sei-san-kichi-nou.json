@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sei-san-kichi-nou",
+  "slug": "yoshino-aoyama",
+  "name": {
+    "original_lang": "ja",
+    "original": "青山吉能",
+    "latin": "Yoshino Aoyama",
+    "aliases": {
+      "ja": [
+        "あおやまよしの"
+      ]
+    },
+    "translated": {
+      "ko": "아오야마 요시노",
+      "en": "Yoshino Aoyama"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1996-05-15",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%9D%92%E5%B1%B1%E5%90%89%E8%83%BD"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E5%B1%B1%E5%90%89%E8%83%BD",
+      "title": "青山吉能",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=123095",
+      "title": "Yoshino Aoyama - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

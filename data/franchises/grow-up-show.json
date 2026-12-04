@@ -1,0 +1,884 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "grow-up-show",
+  "title": {
+    "original_lang": "ja",
+    "original": "グロウアップショウ ～ひまわりのサーカス団～",
+    "official": {
+      "en": "GROW UP SHOW -Sunflower Circus-"
+    },
+    "aliases": {
+      "ja": [
+        "グロウアップショウひまわりのサーカスだん"
+      ],
+      "ko": [
+        "그로우 업 쇼 ~해바라기 서커스단~"
+      ],
+      "en": [
+        "Grow Up Show: Sunflower Circus",
+        "Grow Up Show: Himawari no Circus-dan"
+      ]
+    }
+  },
+  "original_media": "anime_original",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AD%E3%82%A6%E3%82%A2%E3%83%83%E3%83%97%E3%82%B7%E3%83%A7%E3%82%A6_%E3%80%9C%E3%81%B2%E3%81%BE%E3%82%8F%E3%82%8A%E3%81%AE%E3%82%B5%E3%83%BC%E3%82%AB%E3%82%B9%E5%9B%A3%E3%80%9C",
+    "en": "https://en.wikipedia.org/wiki/Grow_Up_Show",
+    "ko": "https://ko.wikipedia.org/wiki/%EA%B7%B8%EB%A1%9C%EC%9A%B0_%EC%97%85_%EC%87%BC_~%ED%95%B4%EB%B0%94%EB%9D%BC%EA%B8%B0_%EC%84%9C%EC%BB%A4%EC%8A%A4%EB%8B%A8~"
+  },
+  "characters": [
+    {
+      "id": "kaku-kan-zui-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "鶴巻瑞佳",
+        "aliases": {
+          "ja": [
+            "つるまきみずか"
+          ],
+          "en": [
+            "Mizuka Tsurumaki"
+          ]
+        },
+        "translated": {
+          "ko": "츠루마키 미즈카"
+        }
+      },
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "sen-chou-ou-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "川澄桜翔",
+        "aliases": {
+          "ja": [
+            "かわすみおうか"
+          ],
+          "en": [
+            "Oka Kawasumi"
+          ]
+        },
+        "translated": {
+          "ko": "카와스미 오카"
+        }
+      },
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "go-ya-i-man-ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "吾野伊万里",
+        "aliases": {
+          "ja": [
+            "あがのいまり"
+          ],
+          "en": [
+            "Imari Agano"
+          ]
+        },
+        "translated": {
+          "ko": "아가노 이마리"
+        }
+      },
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "go-juu-do-go-juu-rei",
+      "name": {
+        "original_lang": "ja",
+        "original": "五十土五十鈴",
+        "aliases": {
+          "ja": [
+            "いかづちいすず"
+          ],
+          "en": [
+            "Isuzu Ikazuchi"
+          ]
+        },
+        "translated": {
+          "ko": "이카즈치 이스즈"
+        }
+      },
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "yuu-ryou-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "由良葵",
+        "aliases": {
+          "ja": [
+            "ゆらあおい"
+          ],
+          "en": [
+            "Aoi Yura"
+          ]
+        },
+        "translated": {
+          "ko": "유라 아오이"
+        }
+      },
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "yuu-ryou-sen",
+      "name": {
+        "original_lang": "ja",
+        "original": "由良茜",
+        "aliases": {
+          "ja": [
+            "ゆらあかね"
+          ],
+          "en": [
+            "Akane Yura"
+          ]
+        },
+        "translated": {
+          "ko": "유라 아카네"
+        }
+      },
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "shu-niou-da",
+      "name": {
+        "original_lang": "ja",
+        "original": "酒匂雫",
+        "aliases": {
+          "ja": [
+            "さかわしずく"
+          ],
+          "en": [
+            "Shizuku Sakawa"
+          ]
+        },
+        "translated": {
+          "ko": "사카와 시즈쿠"
+        }
+      },
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "suvetorana-rozen-san-den",
+      "name": {
+        "original_lang": "ja",
+        "original": "スヴェトラーナ・ローゼン・山田",
+        "aliases": {
+          "ja": [
+            "すゔぇとらーなろーぜんやまだ"
+          ]
+        },
+        "translated": {
+          "ko": "스베틀라나 로젠 야마다",
+          "en": "Svetlana Rosen Yamada"
+        }
+      },
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "kou-ma-ri-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "皇麻利亜",
+        "aliases": {
+          "ja": [
+            "すめらぎまりあ"
+          ]
+        },
+        "translated": {
+          "ko": "스메라기 마리아",
+          "en": "Maria Sumeragi"
+        }
+      },
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "kan-kyuu-rin",
+      "name": {
+        "original_lang": "ja",
+        "original": "間宮凛",
+        "aliases": {
+          "ja": [
+            "まみやりん"
+          ],
+          "en": [
+            "Rin Mamiya"
+          ]
+        },
+        "translated": {
+          "ko": "마미야 린"
+        }
+      },
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "furansowa",
+      "name": {
+        "original_lang": "ja",
+        "original": "フランソワ",
+        "translated": {
+          "ko": "프랑수아",
+          "en": "François"
+        }
+      },
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "burakkurotasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブラックロータス",
+        "aliases": {
+          "en": [
+            "Black Lotus"
+          ]
+        },
+        "translated": {
+          "ko": "블랙 로터스"
+        }
+      },
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "eiden-jetto-mitcha",
+      "name": {
+        "original_lang": "ja",
+        "original": "エイデン・ジェット・ミッチャー",
+        "aliases": {
+          "en": [
+            "Aiden Jett Mitcher"
+          ]
+        },
+        "translated": {
+          "ko": "에이든 제트 미처"
+        }
+      },
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "kou-shichi-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "皇七海",
+        "aliases": {
+          "ja": [
+            "すめらぎななみ"
+          ]
+        },
+        "translated": {
+          "ko": "스메라기 나나미",
+          "en": "Nanami Sumeragi"
+        }
+      },
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "kin-gou-ji-boku-bi",
+      "name": {
+        "original_lang": "ja",
+        "original": "金剛寺睦美",
+        "aliases": {
+          "ja": [
+            "こんごうじむつみ"
+          ],
+          "en": [
+            "Mutsumi Kongoji"
+          ]
+        },
+        "translated": {
+          "ko": "콘고지 무츠미"
+        }
+      },
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "shin-dai",
+      "name": {
+        "original_lang": "ja",
+        "original": "信乃",
+        "aliases": {
+          "en": [
+            "Shino"
+          ]
+        },
+        "translated": {
+          "ko": "시노"
+        }
+      },
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "doroshi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドロシー",
+        "aliases": {
+          "en": [
+            "Dorothy"
+          ]
+        },
+        "translated": {
+          "ko": "도로시"
+        }
+      },
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "kasumi-shirahama",
+      "name": {
+        "original_lang": "en",
+        "original": "Kasumi Shirahama",
+        "translated": {
+          "ja": "シラハマ カスミ",
+          "ko": "시라하마 카스미"
+        }
+      },
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "rafureshia-dan-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラフレシア団長",
+        "translated": {
+          "ko": "라플레시아 단장",
+          "en": "Rafflesia troupe leader"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "rida",
+      "name": {
+        "original_lang": "ja",
+        "original": "リーダー",
+        "translated": {
+          "ko": "리더",
+          "en": "Leader"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "bo-tan-kyoku-gei-dan-dan-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "牡丹曲芸団 団長",
+        "translated": {
+          "ko": "모란 곡예단 단장",
+          "en": "Peony Acrobatic Troupe leader"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "bo-tan-kyoku-gei-dan-dan-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "牡丹曲芸団 団員",
+        "translated": {
+          "ko": "모란 곡예단 단원",
+          "en": "Peony Acrobatic Troupe member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "jo-sei-shin-sa-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性審査員",
+        "translated": {
+          "ko": "여성 심사위원",
+          "en": "Female judge"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "dan-sei-shin-sa-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性審査員",
+        "translated": {
+          "ko": "남성 심사위원",
+          "en": "Male judge"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "shin-sa-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "審査員",
+        "translated": {
+          "ko": "심사위원",
+          "en": "Judge"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "shi-setsu-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "施設長",
+        "translated": {
+          "ko": "시설장",
+          "en": "Facility director"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "店主",
+        "translated": {
+          "ko": "가게 주인",
+          "en": "Shop owner"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "dan-no-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "男の子",
+        "translated": {
+          "ko": "남자아이",
+          "en": "Boy"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "bururozu-shi-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブルーローズ司会",
+        "translated": {
+          "ko": "블루 로즈 사회자",
+          "en": "Blue Rose MC"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "jo-sei-shi-kai-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性司会者",
+        "translated": {
+          "ko": "여성 사회자",
+          "en": "Female presenter"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "bururozu-ji-mu-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブルーローズ事務員",
+        "translated": {
+          "ko": "블루 로즈 사무원",
+          "en": "Blue Rose office staff"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "dan-sei-dan-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性団員",
+        "translated": {
+          "ko": "남성 단원",
+          "en": "Male member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "kou-dan-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "皇団員",
+        "translated": {
+          "ko": "스메라기 단원",
+          "en": "Sumeragi member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "kakashi",
+      "name": {
+        "original_lang": "ja",
+        "original": "かかし",
+        "translated": {
+          "ko": "허수아비",
+          "en": "Scarecrow"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "kou-yaku-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "皇役員",
+        "translated": {
+          "ko": "스메라기 임원",
+          "en": "Sumeragi board member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "yaku-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "役員",
+        "translated": {
+          "ko": "임원",
+          "en": "Board member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "naifu-tou-ge",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナイフ投げ",
+        "translated": {
+          "ko": "칼 던지기 곡예사",
+          "en": "Knife thrower"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "raion",
+      "name": {
+        "original_lang": "ja",
+        "original": "ライオン",
+        "translated": {
+          "ko": "사자",
+          "en": "Lion"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "tai-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "大工",
+        "translated": {
+          "ko": "목수",
+          "en": "Carpenter"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "kai-sui-yoku-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "海水浴客",
+        "translated": {
+          "ko": "해수욕객",
+          "en": "Sea bather"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "fuku-dan-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "副団長",
+        "translated": {
+          "ko": "부단장",
+          "en": "Deputy leader"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "kan-shi-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "監視員",
+        "translated": {
+          "ko": "안전요원",
+          "en": "Lifeguard"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "dan-gei-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "男芸人",
+        "translated": {
+          "ko": "남자 개그맨",
+          "en": "Male comedian"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "jo-gei-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "女芸人",
+        "translated": {
+          "ko": "여자 개그맨",
+          "en": "Female comedian"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "dan-sei-anaunsa",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性アナウンサー",
+        "translated": {
+          "ko": "남성 아나운서",
+          "en": "Male announcer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "shi-kai-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "司会者",
+        "translated": {
+          "ko": "사회자",
+          "en": "Host"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "inasena-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "いなせな男",
+        "translated": {
+          "ko": "멋쟁이 남자",
+          "en": "A stylish man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "children-of-the-kalmia-family",
+      "name": {
+        "original_lang": "en",
+        "original": "Children of the Kalmia Family",
+        "translated": {
+          "ja": "カルミア家の子どもたち",
+          "ko": "칼미아 가문의 아이들"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    },
+    {
+      "id": "carpenter",
+      "name": {
+        "original_lang": "en",
+        "original": "Carpenter",
+        "translated": {
+          "ja": "大工",
+          "ko": "목수"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "grow-up-show-tv"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AD%E3%82%A6%E3%82%A2%E3%83%83%E3%83%97%E3%82%B7%E3%83%A7%E3%82%A6_%E3%80%9C%E3%81%B2%E3%81%BE%E3%82%8F%E3%82%8A%E3%81%AE%E3%82%B5%E3%83%BC%E3%82%AB%E3%82%B9%E5%9B%A3%E3%80%9C",
+      "title": "グロウアップショウ 〜ひまわりのサーカス団〜",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=37027",
+      "title": "Grow Up Show: Sunflower Circus (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://growupshow.com/",
+      "title": "アニメ「グロウアップショウ」｜公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/Grow_Up_Show",
+      "title": "Grow Up Show",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

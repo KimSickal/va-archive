@@ -1,0 +1,616 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru",
+  "title": {
+    "original_lang": "ja",
+    "original": "悪役令嬢は隣国の王太子に溺愛される",
+    "official": {
+      "ko": "악역 영애는 이웃나라 왕태자의 사랑을 듬뿍 받는다",
+      "en": "The Villainess Is Adored by the Prince of the Neighbor Kingdom"
+    },
+    "aliases": {
+      "ja": [
+        "あくやくれいじょうはりんごくのおうたいしにできあいされる"
+      ],
+      "en": [
+        "The Villainess Is Adored by the Crown Prince of the Neighboring Kingdom",
+        "Akuyaku Reijō wa Ringoku no Ōtaishi ni Dekiai Sareru"
+      ]
+    }
+  },
+  "original_media": "light_novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%82%AA%E5%BD%B9%E4%BB%A4%E5%AC%A2%E3%81%AF%E9%9A%A3%E5%9B%BD%E3%81%AE%E7%8E%8B%E5%A4%AA%E5%AD%90%E3%81%AB%E6%BA%BA%E6%84%9B%E3%81%95%E3%82%8C%E3%82%8B",
+    "en": "https://en.wikipedia.org/wiki/The_Villainess_Is_Adored_by_the_Prince_of_the_Neighbor_Kingdom",
+    "ko": "https://ko.wikipedia.org/wiki/%EC%95%85%EC%97%AD_%EC%98%81%EC%95%A0%EB%8A%94_%EC%9D%B4%EC%9B%83%EB%82%98%EB%9D%BC_%EC%99%95%ED%83%9C%EC%9E%90%EC%9D%98_%EC%82%AC%EB%9E%91%EC%9D%84_%EB%93%AC%EB%BF%8D_%EB%B0%9B%EB%8A%94%EB%8B%A4"
+  },
+  "characters": [
+    {
+      "id": "tiararozu-rapisu-kuramentiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ティアラローズ・ラピス・クラメンティール",
+        "translated": {
+          "ko": "티아라로즈 라피스 클라멘틸",
+          "en": "Tiararose Lapis Clementine"
+        }
+      },
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-game"
+      }
+    },
+    {
+      "id": "akuasutido-marinforesuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "アクアスティード・マリンフォレスト",
+        "translated": {
+          "ko": "아쿠아스티드 마린포레스트",
+          "en": "Aquasteed Marinforest"
+        }
+      },
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-game"
+      }
+    },
+    {
+      "id": "harutonaitsu-rapisurazuri-rakutomuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハルトナイツ・ラピスラズリ・ラクトムート",
+        "translated": {
+          "ko": "하르트나이츠 라피스라즐리 락토무트",
+          "en": "Hartknights Lapislazuli Lactomut"
+        }
+      },
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-game"
+      }
+    },
+    {
+      "id": "akari",
+      "name": {
+        "original_lang": "ja",
+        "original": "アカリ",
+        "aliases": {
+          "en": [
+            "Akari"
+          ]
+        },
+        "translated": {
+          "ko": "아카리"
+        }
+      },
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-game"
+      }
+    },
+    {
+      "id": "aishira",
+      "name": {
+        "original_lang": "ja",
+        "original": "アイシラ",
+        "aliases": {
+          "en": [
+            "Icillia"
+          ]
+        },
+        "translated": {
+          "ko": "아이시라"
+        }
+      },
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-game"
+      }
+    },
+    {
+      "id": "kisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "キース",
+        "aliases": {
+          "en": [
+            "Keith"
+          ]
+        },
+        "translated": {
+          "ko": "키스"
+        }
+      },
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-game"
+      }
+    },
+    {
+      "id": "kureiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "クレイル",
+        "aliases": {
+          "en": [
+            "Crail"
+          ]
+        },
+        "translated": {
+          "ko": "크레일"
+        }
+      },
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-game"
+      }
+    },
+    {
+      "id": "paru",
+      "name": {
+        "original_lang": "ja",
+        "original": "パール",
+        "aliases": {
+          "en": [
+            "Pearl"
+          ]
+        },
+        "translated": {
+          "ko": "펄"
+        }
+      },
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-game"
+      }
+    },
+    {
+      "id": "firine",
+      "name": {
+        "original_lang": "ja",
+        "original": "フィリーネ",
+        "aliases": {
+          "en": [
+            "Philine"
+          ]
+        },
+        "translated": {
+          "ko": "필리네"
+        }
+      },
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-game"
+      }
+    },
+    {
+      "id": "eriotto",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリオット",
+        "aliases": {
+          "en": [
+            "Elliot"
+          ]
+        },
+        "translated": {
+          "ko": "엘리엇"
+        }
+      },
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-game"
+      }
+    },
+    {
+      "id": "koku-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "国王",
+        "translated": {
+          "ko": "국왕",
+          "en": "King"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "kuramentiru-kou-shaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "クラメンティール侯爵",
+        "translated": {
+          "ko": "클라멘틸 후작",
+          "en": "Marquis Clementine"
+        }
+      },
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "madame-clementine",
+      "name": {
+        "original_lang": "en",
+        "original": "Madame Clementine",
+        "translated": {
+          "ja": "クラメンティール夫人",
+          "ko": "클라멘틸 부인"
+        }
+      },
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "marietta",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリエッタ",
+        "aliases": {
+          "en": [
+            "Marietta"
+          ]
+        },
+        "translated": {
+          "ko": "마리에타"
+        }
+      },
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "fururuane",
+      "name": {
+        "original_lang": "ja",
+        "original": "フルルアーネ",
+        "aliases": {
+          "en": [
+            "Fluruane"
+          ]
+        },
+        "translated": {
+          "ko": "플루르아네"
+        }
+      },
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "dan-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性",
+        "translated": {
+          "ko": "남성",
+          "en": "Man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "ki-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "騎士",
+        "translated": {
+          "ko": "기사",
+          "en": "Knight"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "rei-jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "令嬢",
+        "translated": {
+          "ko": "영애",
+          "en": "Daughter"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "sen-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "先生",
+        "translated": {
+          "ko": "선생님",
+          "en": "Teacher"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "kai-no-you-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "海の妖精",
+        "translated": {
+          "ko": "바다의 요정",
+          "en": "Sea fairy"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "shin-no-you-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "森の妖精",
+        "translated": {
+          "ko": "숲의 요정",
+          "en": "Forest fairy"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "jo-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "女官",
+        "translated": {
+          "ko": "시녀",
+          "en": "Lady-in-waiting"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "marinforesuto-koku-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリンフォレスト国王",
+        "translated": {
+          "ko": "마린포레스트 국왕",
+          "en": "King of Marinforest"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "marinforesuto-ou-hi",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリンフォレスト王妃",
+        "translated": {
+          "ko": "마린포레스트 왕비",
+          "en": "Queen of Marinforest"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "tarumo",
+      "name": {
+        "original_lang": "ja",
+        "original": "タルモ",
+        "translated": {
+          "ko": "타르모",
+          "en": "Tarmo"
+        }
+      },
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "san-retsu-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "参列者",
+        "translated": {
+          "ko": "참석자",
+          "en": "Attendee"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "meido",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイド",
+        "translated": {
+          "ko": "메이드",
+          "en": "Maid"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "o-shin-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "お針子",
+        "translated": {
+          "ko": "재봉사",
+          "en": "Seamstress"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "店員",
+        "translated": {
+          "ko": "점원",
+          "en": "Clerk"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "ki-zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "貴族",
+        "translated": {
+          "ko": "귀족",
+          "en": "Noble"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "daughter",
+      "name": {
+        "original_lang": "en",
+        "original": "Daughter",
+        "translated": {
+          "ja": "令嬢",
+          "ko": "영애"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "nobility",
+      "name": {
+        "original_lang": "en",
+        "original": "Nobility",
+        "translated": {
+          "ja": "貴族",
+          "ko": "귀족"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "knight",
+      "name": {
+        "original_lang": "en",
+        "original": "Knight",
+        "translated": {
+          "ja": "騎士",
+          "ko": "기사"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "soldier",
+      "name": {
+        "original_lang": "en",
+        "original": "Soldier",
+        "translated": {
+          "ja": "兵士",
+          "ko": "병사"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "sea-fairy",
+      "name": {
+        "original_lang": "en",
+        "original": "Sea Fairy",
+        "translated": {
+          "ja": "海の妖精",
+          "ko": "바다의 요정"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    },
+    {
+      "id": "forest-fairy",
+      "name": {
+        "original_lang": "en",
+        "original": "Forest Fairy",
+        "translated": {
+          "ja": "森の妖精",
+          "ko": "숲의 요정"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "akuyaku-reijo-wa-ringoku-no-otaishi-ni-dekiai-sareru-tv"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%82%AA%E5%BD%B9%E4%BB%A4%E5%AC%A2%E3%81%AF%E9%9A%A3%E5%9B%BD%E3%81%AE%E7%8E%8B%E5%A4%AA%E5%AD%90%E3%81%AB%E6%BA%BA%E6%84%9B%E3%81%95%E3%82%8C%E3%82%8B",
+      "title": "悪役令嬢は隣国の王太子に溺愛される",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ridibooks.com/books/2007001390",
+      "title": "악역 영애는 이웃나라 왕태자의 사랑을 듬뿍 받는다",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

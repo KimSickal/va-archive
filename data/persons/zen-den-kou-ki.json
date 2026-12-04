@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "zen-den-kou-ki",
+  "slug": "hiroki-maeda",
+  "name": {
+    "original_lang": "ja",
+    "original": "前田弘喜",
+    "latin": "Hiroki Maeda",
+    "aliases": {
+      "ja": [
+        "まえだひろき"
+      ]
+    },
+    "translated": {
+      "ko": "마에다 히로키",
+      "en": "Hiroki Maeda"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1983-08-04",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%89%8D%E7%94%B0%E5%BC%98%E5%96%9C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E7%94%B0%E5%BC%98%E5%96%9C",
+      "title": "前田弘喜",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

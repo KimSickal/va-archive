@@ -1,0 +1,376 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "pan-dorobo",
+  "title": {
+    "original_lang": "ja",
+    "original": "パンどろぼう",
+    "official": {
+      "ko": "빵도둑"
+    },
+    "aliases": {
+      "en": [
+        "Pan Dorobō"
+      ]
+    },
+    "translated": {
+      "en": "The Bread Thief"
+    }
+  },
+  "original_media": "other",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%81%A9%E3%82%8D%E3%81%BC%E3%81%86"
+  },
+  "characters": [
+    {
+      "id": "pandorobou",
+      "name": {
+        "original_lang": "ja",
+        "original": "パンどろぼう",
+        "aliases": {
+          "en": [
+            "Pan Dorobō"
+          ]
+        },
+        "translated": {
+          "ko": "빵도둑"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "panyanoojisan",
+      "name": {
+        "original_lang": "ja",
+        "original": "パンやのおじさん",
+        "aliases": {
+          "en": [
+            "Baker"
+          ]
+        },
+        "translated": {
+          "ko": "빵집 아저씨"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "nisepandorobou",
+      "name": {
+        "original_lang": "ja",
+        "original": "にせパンどろぼう",
+        "aliases": {
+          "en": [
+            "Fake Pan Dorobō"
+          ]
+        },
+        "translated": {
+          "ko": "가짜 빵도둑"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "nazonofuransupan",
+      "name": {
+        "original_lang": "ja",
+        "original": "なぞのフランスパン",
+        "aliases": {
+          "en": [
+            "Mysterious French Bread"
+          ]
+        },
+        "translated": {
+          "ko": "수수께끼의 바게트"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "kaba",
+      "name": {
+        "original_lang": "ja",
+        "original": "かば",
+        "translated": {
+          "ko": "하마",
+          "en": "Hippo"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "shironeko",
+      "name": {
+        "original_lang": "ja",
+        "original": "しろねこ",
+        "translated": {
+          "ko": "흰 고양이",
+          "en": "White cat"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "arupaka",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルパカ",
+        "translated": {
+          "ko": "알파카",
+          "en": "Alpaca"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "kirin",
+      "name": {
+        "original_lang": "ja",
+        "original": "キリン",
+        "translated": {
+          "ko": "기린",
+          "en": "Giraffe"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "koguma",
+      "name": {
+        "original_lang": "ja",
+        "original": "こぐま",
+        "translated": {
+          "ko": "아기곰",
+          "en": "Bear cub"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "kogumanootousan",
+      "name": {
+        "original_lang": "ja",
+        "original": "こぐまのおとうさん",
+        "translated": {
+          "ko": "아기곰의 아빠",
+          "en": "Bear cub's father"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "kogumanookaasan",
+      "name": {
+        "original_lang": "ja",
+        "original": "こぐまのおかあさん",
+        "translated": {
+          "ko": "아기곰의 엄마",
+          "en": "Bear cub's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "kousagi",
+      "name": {
+        "original_lang": "ja",
+        "original": "こうさぎ",
+        "translated": {
+          "ko": "아기토끼",
+          "en": "Bunny"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "kousaginookaasan",
+      "name": {
+        "original_lang": "ja",
+        "original": "こうさぎのおかあさん",
+        "translated": {
+          "ko": "아기토끼의 엄마",
+          "en": "Bunny's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "mukudori",
+      "name": {
+        "original_lang": "ja",
+        "original": "ムクドリ",
+        "translated": {
+          "ko": "찌르레기",
+          "en": "Starling"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "ribonchan",
+      "name": {
+        "original_lang": "ja",
+        "original": "リボンちゃん",
+        "translated": {
+          "ko": "리본짱",
+          "en": "Ribbon-chan"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "ribonchannootousan",
+      "name": {
+        "original_lang": "ja",
+        "original": "リボンちゃんのおとうさん",
+        "translated": {
+          "ko": "리본짱의 아빠",
+          "en": "Ribbon-chan's father"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "choujorisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ちょうじょりす",
+        "translated": {
+          "ko": "첫째 딸 다람쥐",
+          "en": "Eldest daughter squirrel"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "jinanrisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "じなんりす",
+        "translated": {
+          "ko": "둘째 아들 다람쥐",
+          "en": "Second son squirrel"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "sannanrisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "さんなんりす",
+        "translated": {
+          "ko": "셋째 아들 다람쥐",
+          "en": "Third son squirrel"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "yonnanrisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "よんなんりす",
+        "translated": {
+          "ko": "넷째 아들 다람쥐",
+          "en": "Fourth son squirrel"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    },
+    {
+      "id": "suekkorisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "すえっこりす",
+        "translated": {
+          "ko": "막내 다람쥐",
+          "en": "Youngest squirrel"
+        }
+      },
+      "first_appearance": {
+        "work": "pan-dorobo-tv"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%81%A9%E3%82%8D%E3%81%BC%E3%81%86",
+      "title": "パンどろぼう",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ndlsearch.ndl.go.jp/en/books/R100000001-I14223656353",
+      "title": "빵도둑 - NDL Search",
+      "publisher": "other",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
