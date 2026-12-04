@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shin-bi-shin-ichi-rou",
+  "slug": "shin-bi-shin-ichi-rou",
+  "name": {
+    "original_lang": "ja",
+    "original": "神尾晋一郎",
+    "aliases": {
+      "ja": [
+        "かみおしんいちろう"
+      ]
+    },
+    "translated": {
+      "ko": "카미오 신이치로",
+      "en": "Shinichiro Kamio"
+    }
+  },
+  "gender": "male",
+  "birth": "1982-01-13",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%B0%BE%E6%99%8B%E4%B8%80%E9%83%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%B0%BE%E6%99%8B%E4%B8%80%E9%83%8E",
+      "title": "神尾晋一郎",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

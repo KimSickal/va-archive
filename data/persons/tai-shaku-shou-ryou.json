@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "tai-shaku-shou-ryou",
+  "slug": "tai-shaku-shou-ryou",
+  "name": {
+    "original_lang": "ja",
+    "original": "大石昌良",
+    "aliases": {
+      "ja": [
+        "おおいしまさよし"
+      ]
+    },
+    "translated": {
+      "ko": "오이시 마사요시",
+      "en": "Masayoshi Oishi"
+    }
+  },
+  "gender": "male",
+  "birth": "1980-01-05",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%9F%B3%E6%98%8C%E8%89%AF"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%9F%B3%E6%98%8C%E8%89%AF",
+      "title": "大石昌良",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

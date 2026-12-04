@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "en-tou-kou",
+  "slug": "en-tou-kou",
+  "name": {
+    "original_lang": "ja",
+    "original": "遠藤航",
+    "aliases": {
+      "ja": [
+        "えんどうわたる"
+      ]
+    },
+    "translated": {
+      "ko": "엔도 와타루",
+      "en": "Wataru Endo"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%81%A0%E8%97%A4%E8%88%AA_(%E5%A3%B0%E5%84%AA)"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E8%97%A4%E8%88%AA_(%E5%A3%B0%E5%84%AA)",
+      "title": "遠藤航 (声優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

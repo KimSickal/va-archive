@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shi-bi-kou-shi",
+  "slug": "shi-bi-kou-shi",
+  "name": {
+    "original_lang": "ja",
+    "original": "矢尾幸子",
+    "aliases": {
+      "ja": [
+        "やおゆきこ"
+      ]
+    },
+    "translated": {
+      "ko": "야오 유키코",
+      "en": "Yukiko Yao"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E5%B0%BE%E5%B9%B8%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E5%B0%BE%E5%B9%B8%E5%AD%90",
+      "title": "矢尾幸子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

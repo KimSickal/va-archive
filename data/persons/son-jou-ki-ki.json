@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "son-jou-ki-ki",
+  "slug": "son-jou-ki-ki",
+  "name": {
+    "original_lang": "ja",
+    "original": "村上喜紀",
+    "aliases": {
+      "ja": [
+        "むらかみよしき"
+      ]
+    },
+    "translated": {
+      "ko": "무라카미 요시키",
+      "en": "Yoshiki Murakami"
+    }
+  },
+  "gender": "male",
+  "birth": "1993-10-29",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9D%91%E4%B8%8A%E5%96%9C%E7%B4%80"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E4%B8%8A%E5%96%9C%E7%B4%80",
+      "title": "村上喜紀",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

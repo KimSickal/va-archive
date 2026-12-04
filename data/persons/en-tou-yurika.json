@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "en-tou-yurika",
+  "slug": "en-tou-yurika",
+  "name": {
+    "original_lang": "ja",
+    "original": "遠藤ゆりか",
+    "aliases": {
+      "ja": [
+        "えんどうゆりか"
+      ]
+    },
+    "translated": {
+      "ko": "엔도 유리카",
+      "en": "Yurika Endo"
+    }
+  },
+  "gender": "female",
+  "birth": "1994-06-24",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%81%A0%E8%97%A4%E3%82%86%E3%82%8A%E3%81%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E8%97%A4%E3%82%86%E3%82%8A%E3%81%8B",
+      "title": "遠藤ゆりか",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

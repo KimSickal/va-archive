@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "fu-taku-ryuu-ya",
+  "slug": "fu-taku-ryuu-ya",
+  "name": {
+    "original_lang": "ja",
+    "original": "冨沢竜也",
+    "aliases": {
+      "ja": [
+        "とみざわたつや"
+      ]
+    },
+    "translated": {
+      "ko": "토미자와 타츠야",
+      "en": "Tatsuya Tomizawa"
+    }
+  },
+  "gender": "male",
+  "birth": "1988-02-23",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%86%A8%E6%B2%A2%E7%AB%9C%E4%B9%9F"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%86%A8%E6%B2%A2%E7%AB%9C%E4%B9%9F",
+      "title": "冨沢竜也",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

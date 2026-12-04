@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kin-tou-yui",
+  "slug": "yui-kondo",
+  "name": {
+    "original_lang": "ja",
+    "original": "近藤唯",
+    "latin": "Yui Kondo",
+    "aliases": {
+      "ja": [
+        "こんどうゆい"
+      ]
+    },
+    "translated": {
+      "ko": "콘도 유이",
+      "en": "Yui Kondo"
+    }
+  },
+  "gender": "female",
+  "birth": "1988-06-28",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%BF%91%E8%97%A4%E5%94%AF"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E8%97%A4%E5%94%AF",
+      "title": "近藤唯",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=99742",
+      "title": "Yui Kondō - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

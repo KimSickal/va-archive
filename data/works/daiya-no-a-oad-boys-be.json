@@ -1,0 +1,179 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "daiya-no-a-oad-boys-be",
+  "franchise_id": "daiya-no-a",
+  "type": "anime_ova",
+  "title": {
+    "original_lang": "ja",
+    "original": "Boys be…",
+    "translated": {
+      "ko": "다이아몬드 에이스 Boys be…",
+      "en": "Ace of Diamond: Boys be…"
+    }
+  },
+  "order": 4,
+  "status": "finished",
+  "start_date": "2015-03-17",
+  "end_date": "2015-03-17",
+  "episodes": 1,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "MADHOUSE",
+      "latin": "Madhouse"
+    },
+    {
+      "original_lang": "ja",
+      "original": "Production I.G",
+      "latin": "Production I.G"
+    }
+  ],
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2015-03-17",
+      "credits": [
+        {
+          "character": "sen-jou-ken-shi",
+          "person": "ka-ya-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "gyo-kou-ichi-ya",
+          "person": "ou-sei-kou-kou",
+          "role": "main",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "tan-ha-kou-ichi-rou",
+          "person": "shin-den-sei-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "ka-sen-yui",
+          "person": "kou-kyou-ka-rin",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "tou-gen-ki-shi",
+          "person": "san-kou-ritsu-ka-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "bai-hon-kou-shi",
+          "person": "ka-shu-yumiri",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "temporary-dormitory-mother-koishikawa",
+          "person": "shi-den-yuu-sai",
+          "role": "minor",
+          "verification": "unverified",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "dorm-mother",
+          "person": "hin-den-bi-sui",
+          "role": "minor",
+          "verification": "unverified",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "kyuu-dai-kei-kai",
+          "person": "son-den-ta-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "shou-ya-kou",
+          "person": "rei-boku-yuu-to",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "haku-shuu-ken-ni-rou",
+          "person": "ka-sai-yuu-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%A4%E3%81%AEA",
+      "title": "ダイヤのA",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16605",
+      "title": "Ace of Diamond (OAV)",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E6%AB%BB%E4%BA%95%E5%AD%9D%E5%AE%8F",
+      "title": "櫻井孝宏",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
