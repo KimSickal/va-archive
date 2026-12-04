@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-son-kyou",
+  "slug": "hibiku-yamamura",
+  "name": {
+    "original_lang": "ja",
+    "original": "山村響",
+    "latin": "Hibiku Yamamura",
+    "aliases": {
+      "ja": [
+        "やまむらひびく"
+      ]
+    },
+    "translated": {
+      "ko": "야마무라 히비쿠",
+      "en": "Hibiku Yamamura"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1988",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9D%91%E9%9F%BF"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9D%91%E9%9F%BF",
+      "title": "山村響",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-16"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-16",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.9.0"
+  }
+}

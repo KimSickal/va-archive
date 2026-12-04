@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "tai-tou-you-kai",
+  "slug": "yosuke-omomo",
+  "name": {
+    "original_lang": "ja",
+    "original": "大桃陽介",
+    "latin": "Yosuke Omomo",
+    "aliases": {
+      "ja": [
+        "おおももようすけ"
+      ]
+    },
+    "translated": {
+      "ko": "오모모 요스케",
+      "en": "Yosuke Omomo"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "2002",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A1%83%E9%99%BD%E4%BB%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A1%83%E9%99%BD%E4%BB%8B",
+      "title": "大桃陽介",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-16"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-16",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.9.0"
+  }
+}

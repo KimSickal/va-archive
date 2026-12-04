@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "son-den-ta-shi",
+  "slug": "taishi-murata",
+  "name": {
+    "original_lang": "ja",
+    "original": "村田太志",
+    "latin": "Taishi Murata",
+    "aliases": {
+      "ja": [
+        "むらたたいし"
+      ]
+    },
+    "translated": {
+      "ko": "무라타 다이시",
+      "en": "Taishi Murata"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1982",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9D%91%E7%94%B0%E5%A4%AA%E5%BF%97"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E7%94%B0%E5%A4%AA%E5%BF%97",
+      "title": "村田太志",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-16"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-16",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.9.0"
+  }
+}

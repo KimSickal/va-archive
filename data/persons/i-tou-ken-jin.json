@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "i-tou-ken-jin",
+  "slug": "kento-ito",
+  "name": {
+    "original_lang": "ja",
+    "original": "伊東健人",
+    "latin": "Kento Ito",
+    "aliases": {
+      "ja": [
+        "いとうけんと"
+      ]
+    },
+    "translated": {
+      "ko": "이토 겐토",
+      "en": "Kento Ito"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1988",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%9D%B1%E5%81%A5%E4%BA%BA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%9D%B1%E5%81%A5%E4%BA%BA",
+      "title": "伊東健人",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-16"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-16",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.9.0"
+  }
+}

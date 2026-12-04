@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sen-den-yuu",
+  "slug": "yu-kawada",
+  "name": {
+    "original_lang": "ja",
+    "original": "川田祐",
+    "latin": "Yu Kawada",
+    "aliases": {
+      "ja": [
+        "かわだゆう"
+      ]
+    },
+    "translated": {
+      "ko": "가와다 유",
+      "en": "Yu Kawada"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1983",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E7%94%B0%E7%A5%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E7%94%B0%E7%A5%90",
+      "title": "川田祐",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-16"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-16",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.9.0"
+  }
+}

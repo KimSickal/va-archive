@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "chuu-son-shuu-go",
+  "slug": "shugo-nakamura",
+  "name": {
+    "original_lang": "ja",
+    "original": "仲村宗悟",
+    "latin": "Shugo Nakamura",
+    "aliases": {
+      "ja": [
+        "なかむらしゅうご"
+      ]
+    },
+    "translated": {
+      "ko": "나카무라 슈고",
+      "en": "Shugo Nakamura"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1988",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BB%B2%E6%9D%91%E5%AE%97%E6%82%9F"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BB%B2%E6%9D%91%E5%AE%97%E6%82%9F",
+      "title": "仲村宗悟",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-16"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-16",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.9.0"
+  }
+}

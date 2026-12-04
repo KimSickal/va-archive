@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "haku-shaku-tou-mi",
+  "slug": "toya-shiraishi",
+  "name": {
+    "original_lang": "ja",
+    "original": "白石冬弥",
+    "latin": "Toya Shiraishi",
+    "aliases": {
+      "ja": [
+        "しらいしとうや"
+      ]
+    },
+    "translated": {
+      "ko": "시라이시 도야",
+      "en": "Toya Shiraishi"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "2000",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E5%86%AC%E5%BC%A5"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E5%86%AC%E5%BC%A5",
+      "title": "白石冬弥",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-16"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-16",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.9.0"
+  }
+}

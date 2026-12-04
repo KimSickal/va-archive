@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sa-haku-i-shoku",
+  "slug": "iori-saeki",
+  "name": {
+    "original_lang": "ja",
+    "original": "佐伯伊織",
+    "latin": "Iori Saeki",
+    "aliases": {
+      "ja": [
+        "さえきいおり"
+      ]
+    },
+    "translated": {
+      "ko": "사에키 이오리",
+      "en": "Iori Saeki"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1994",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%BC%AF%E4%BC%8A%E7%B9%94"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%BC%AF%E4%BC%8A%E7%B9%94",
+      "title": "佐伯伊織",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-16"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-16",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.9.0"
+  }
+}

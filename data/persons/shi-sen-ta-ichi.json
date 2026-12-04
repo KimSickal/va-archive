@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shi-sen-ta-ichi",
+  "slug": "taichi-ichikawa",
+  "name": {
+    "original_lang": "ja",
+    "original": "市川太一",
+    "latin": "Taichi Ichikawa",
+    "aliases": {
+      "ja": [
+        "いちかわたいち"
+      ]
+    },
+    "translated": {
+      "ko": "이치카와 다이치",
+      "en": "Taichi Ichikawa"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1993",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B8%82%E5%B7%9D%E5%A4%AA%E4%B8%80"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B8%82%E5%B7%9D%E5%A4%AA%E4%B8%80",
+      "title": "市川太一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-16"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-16",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.9.0"
+  }
+}

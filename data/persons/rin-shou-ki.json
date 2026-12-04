@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "rin-shou-ki",
+  "slug": "saki-hayashi",
+  "name": {
+    "original_lang": "ja",
+    "original": "林咲紀",
+    "latin": "Saki Hayashi",
+    "aliases": {
+      "ja": [
+        "はやしさき"
+      ]
+    },
+    "translated": {
+      "ko": "하야시 사키",
+      "en": "Saki Hayashi"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9E%97%E5%92%B2%E7%B4%80"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9E%97%E5%92%B2%E7%B4%80",
+      "title": "林咲紀",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-16"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-16",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.9.0"
+  }
+}

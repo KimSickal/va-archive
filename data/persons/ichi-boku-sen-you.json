@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ichi-boku-sen-you",
+  "slug": "chihiro-ikki",
+  "name": {
+    "original_lang": "ja",
+    "original": "一木千洋",
+    "latin": "Chihiro Ikki",
+    "aliases": {
+      "ja": [
+        "いっきちひろ"
+      ]
+    },
+    "translated": {
+      "ko": "잇키 지히로",
+      "en": "Chihiro Ikki"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1989",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%80%E6%9C%A8%E5%8D%83%E6%B4%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E6%9C%A8%E5%8D%83%E6%B4%8B",
+      "title": "一木千洋",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-16"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-16",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.9.0"
+  }
+}
