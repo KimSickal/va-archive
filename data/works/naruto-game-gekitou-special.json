@@ -1,0 +1,85 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "naruto-game-gekitou-special",
+  "franchise_id": "naruto",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "NARUTO -ナルト- 疾風伝 激闘忍者大戦!SPECIAL",
+    "translated": {
+      "en": "Naruto Shippuden: Gekito Ninja Taisen! Special",
+      "ko": "나루토 질풍전 격투닌자대전! SPECIAL"
+    }
+  },
+  "order": 238,
+  "status": "released",
+  "start_date": "2010-12-02",
+  "platforms": [
+    "other"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "タカラトミー",
+      "latin": "Takara Tomy",
+      "official": {
+        "en": "Takara Tomy"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%E7%96%BE%E9%A2%A8%E4%BC%9D_%E6%BF%80%E9%97%98%E5%BF%8D%E8%80%85%E5%A4%A7%E6%88%A6%21EX"
+  },
+  "cast_follows_anime": true,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2010-12-02",
+      "credits": [],
+      "source_refs": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%28%E3%82%B2%E3%83%BC%E3%83%A0%29",
+      "title": "NARUTO -ナルト- (ゲーム)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%E7%96%BE%E9%A2%A8%E4%BC%9D_%E6%BF%80%E9%97%98%E5%BF%8D%E8%80%85%E5%A4%A7%E6%88%A6%21EX",
+      "title": "NARUTO -ナルト- 疾風伝 激闘忍者大戦!EX",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
