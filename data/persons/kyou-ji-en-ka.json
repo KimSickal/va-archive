@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kyou-ji-en-ka",
+  "slug": "madoka-anji",
+  "name": {
+    "original_lang": "ja",
+    "original": "杏寺円花",
+    "latin": "Madoka Anji",
+    "aliases": {
+      "ja": [
+        "あんじまどか"
+      ]
+    },
+    "translated": {
+      "ko": "안지 마도카",
+      "en": "Madoka Anji"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9D%8F%E5%AF%BA%E5%86%86%E8%8A%B1"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%8F%E5%AF%BA%E5%86%86%E8%8A%B1",
+      "title": "杏寺円花",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.9.0"
+  }
+}
