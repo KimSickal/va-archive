@@ -1,0 +1,2593 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "rurouni-kenshin-2023",
+  "title": {
+    "original_lang": "ja",
+    "original": "るろうに剣心 -明治剣客浪漫譚-",
+    "latin": "Rurouni Kenshin -Meiji Kenkaku Romantan-",
+    "official": {
+      "en": "Rurouni Kenshin",
+      "ko": "바람의 검심 -메이지 검객 낭만기-"
+    },
+    "aliases": {
+      "ja": [
+        "るろうにけんしんめいじけんかくろまんたん",
+        "るろうに剣心 -明治剣客浪漫譚- (2023年版)"
+      ],
+      "ko": [
+        "바람의 검심 (2023)"
+      ],
+      "en": [
+        "Rurouni Kenshin (2023)"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%82%8B%E3%82%8D%E3%81%86%E3%81%AB%E5%89%A3%E5%BF%83%20-%E6%98%8E%E6%B2%BB%E5%89%A3%E5%AE%A2%E6%B5%AA%E6%BC%AB%E8%AD%9A-%20%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
+    "en": "https://en.wikipedia.org/wiki/Rurouni_Kenshin_(2023_TV_series)"
+  },
+  "characters": [
+    {
+      "id": "hi-son-ken-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "緋村剣心",
+        "latin": "Kenshin Himura",
+        "aliases": {
+          "ja": [
+            "ひむらけんしん"
+          ]
+        },
+        "translated": {
+          "ko": "히무라 켄신",
+          "en": "Kenshin Himura"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "shin-koku-kun",
+      "name": {
+        "original_lang": "ja",
+        "original": "神谷薫",
+        "latin": "Kaoru Kamiya",
+        "aliases": {
+          "ja": [
+            "かみやかおる"
+          ]
+        },
+        "translated": {
+          "ko": "카미야 카오루",
+          "en": "Kaoru Kamiya"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "mei-shin-mi-gen",
+      "name": {
+        "original_lang": "ja",
+        "original": "明神弥彦",
+        "latin": "Yahiko Myojin",
+        "aliases": {
+          "ja": [
+            "みょうじんやひこ"
+          ]
+        },
+        "translated": {
+          "ko": "묘진 야히코",
+          "en": "Yahiko Myojin"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "shou-gaku-sa-shi-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "相楽左之助",
+        "latin": "Sanosuke Sagara",
+        "aliases": {
+          "ja": [
+            "さがらさのすけ"
+          ]
+        },
+        "translated": {
+          "ko": "사가라 사노스케",
+          "en": "Sanosuke Sagara"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "kou-ka-kei",
+      "name": {
+        "original_lang": "ja",
+        "original": "高荷恵",
+        "latin": "Megumi Takani",
+        "aliases": {
+          "ja": [
+            "たかにめぐみ"
+          ]
+        },
+        "translated": {
+          "ko": "타카니 메구미",
+          "en": "Megumi Takani"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "sai-tou-ichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "斎藤一",
+        "latin": "Hajime Saito",
+        "aliases": {
+          "ja": [
+            "さいとうはじめ"
+          ]
+        },
+        "translated": {
+          "ko": "사이토 하지메",
+          "en": "Hajime Saito"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "shi-dai-shin-sou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "四乃森蒼紫",
+        "latin": "Aoshi Shinomori",
+        "aliases": {
+          "ja": [
+            "しのもりあおし"
+          ]
+        },
+        "translated": {
+          "ko": "시노모리 아오시",
+          "en": "Aoshi Shinomori"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "kan-chou-sou",
+      "name": {
+        "original_lang": "ja",
+        "original": "巻町操",
+        "latin": "Misao Makimachi",
+        "aliases": {
+          "ja": [
+            "まきまちみさお"
+          ]
+        },
+        "translated": {
+          "ko": "마키마치 미사오",
+          "en": "Misao Makimachi"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "hi-ko-sei-juu-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "比古清十郎",
+        "latin": "Seijuro Hiko",
+        "aliases": {
+          "ja": [
+            "ひこせいじゅうろう"
+          ]
+        },
+        "translated": {
+          "ko": "히코 세이주로",
+          "en": "Seijuro Hiko"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "san-jou-en",
+      "name": {
+        "original_lang": "ja",
+        "original": "三条燕",
+        "latin": "Tsubame Sanjo",
+        "aliases": {
+          "ja": [
+            "さんじょうつばめ"
+          ]
+        },
+        "translated": {
+          "ko": "산조 츠바메",
+          "en": "Tsubame Sanjo"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "kan-gen-myou",
+      "name": {
+        "original_lang": "ja",
+        "original": "関原妙",
+        "latin": "Tae Sekihara",
+        "aliases": {
+          "ja": [
+            "せきはらたえ"
+          ]
+        },
+        "translated": {
+          "ko": "세키하라 타에",
+          "en": "Tae Sekihara"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "kan-gen-go",
+      "name": {
+        "original_lang": "ja",
+        "original": "関原冴",
+        "latin": "Sae Sekihara",
+        "aliases": {
+          "ja": [
+            "せきはらさえ"
+          ]
+        },
+        "translated": {
+          "ko": "세키하라 사에",
+          "en": "Sae Sekihara"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "haku-ki-nen-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "柏崎念至",
+        "latin": "Nenji Kashiwazaki",
+        "aliases": {
+          "ja": [
+            "かしわざきねんじ"
+          ]
+        },
+        "translated": {
+          "ko": "카시와자키 넨지",
+          "en": "Nenji Kashiwazaki"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "han-jaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "般若",
+        "latin": "Hannya",
+        "aliases": {
+          "ja": [
+            "はんにゃ"
+          ]
+        },
+        "translated": {
+          "ko": "한냐",
+          "en": "Hannya"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "shiki-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "式尉",
+        "latin": "Shikijo",
+        "aliases": {
+          "ja": [
+            "しきじょう"
+          ]
+        },
+        "translated": {
+          "ko": "시키조",
+          "en": "Shikijo"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "ka-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "火男",
+        "latin": "Hyottoko",
+        "aliases": {
+          "ja": [
+            "ひょっとこ"
+          ]
+        },
+        "translated": {
+          "ko": "횻토코",
+          "en": "Hyottoko"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "kaku-ken",
+      "name": {
+        "original_lang": "ja",
+        "original": "癋見",
+        "latin": "Beshimi",
+        "aliases": {
+          "ja": [
+            "べしみ"
+          ]
+        },
+        "translated": {
+          "ko": "베시미",
+          "en": "Beshimi"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "koku-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒尉",
+        "latin": "Kurojo",
+        "aliases": {
+          "ja": [
+            "くろじょう"
+          ]
+        },
+        "translated": {
+          "ko": "쿠로조",
+          "en": "Kurojo"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "haku-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "白尉",
+        "latin": "Shirojo",
+        "aliases": {
+          "ja": [
+            "しろじょう"
+          ]
+        },
+        "translated": {
+          "ko": "시로조",
+          "en": "Shirojo"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "zou-hatsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "増髪",
+        "latin": "Masukami",
+        "aliases": {
+          "ja": [
+            "ますかみ"
+          ]
+        },
+        "translated": {
+          "ko": "마스카미",
+          "en": "Masukami"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "kin-kou-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "近江女",
+        "latin": "Omime",
+        "aliases": {
+          "ja": [
+            "おうみめ"
+          ]
+        },
+        "translated": {
+          "ko": "오미메",
+          "en": "Omime"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "ho-son",
+      "name": {
+        "original_lang": "ja",
+        "original": "浦村",
+        "latin": "Uramura",
+        "aliases": {
+          "ja": [
+            "うらむら"
+          ]
+        },
+        "translated": {
+          "ko": "우라무라",
+          "en": "Uramura"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "shou-koku-gen-sai",
+      "name": {
+        "original_lang": "ja",
+        "original": "小国玄斎",
+        "latin": "Gensai Oguni",
+        "aliases": {
+          "ja": [
+            "おぐにげんさい"
+          ]
+        },
+        "translated": {
+          "ko": "오구니 겐사이",
+          "en": "Gensai Oguni"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "zen-sen-kyuu-dai",
+      "name": {
+        "original_lang": "ja",
+        "original": "前川宮内",
+        "latin": "Miyauchi Maekawa",
+        "aliases": {
+          "ja": [
+            "まえかわみやうち"
+          ]
+        },
+        "translated": {
+          "ko": "마에카와 미야우치",
+          "en": "Miyauchi Maekawa"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "chou-san-yuu-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "塚山由太郎",
+        "latin": "Yutaro Tsukayama",
+        "aliases": {
+          "ja": [
+            "つかやまゆたろう"
+          ]
+        },
+        "translated": {
+          "ko": "츠카야마 유타로",
+          "en": "Yutaro Tsukayama"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "chou-san-yuu-sa-ei-mon",
+      "name": {
+        "original_lang": "ja",
+        "original": "塚山由左衛門",
+        "latin": "Yuzaemon Tsukayama",
+        "aliases": {
+          "ja": [
+            "つかやまゆざえもん"
+          ]
+        },
+        "translated": {
+          "ko": "츠카야마 유자에몬",
+          "en": "Yuzaemon Tsukayama"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "tei-dou-jin-ei",
+      "name": {
+        "original_lang": "ja",
+        "original": "鵜堂刃衛",
+        "latin": "Jin-e Udo",
+        "aliases": {
+          "ja": [
+            "うどうじんえ"
+          ]
+        },
+        "translated": {
+          "ko": "우도 진에",
+          "en": "Jin-e Udo"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "bu-den-kan-ryuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "武田観柳",
+        "latin": "Kanryu Takeda",
+        "aliases": {
+          "ja": [
+            "たけだかんりゅう"
+          ]
+        },
+        "translated": {
+          "ko": "타케다 칸류",
+          "en": "Kanryu Takeda"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "shaku-dou-rai-juu-ta",
+      "name": {
+        "original_lang": "ja",
+        "original": "石動雷十太",
+        "latin": "Raijuta Isurugi",
+        "aliases": {
+          "ja": [
+            "いするぎらいじゅうた"
+          ]
+        },
+        "translated": {
+          "ko": "이스루기 라이주타",
+          "en": "Raijuta Isurugi"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "hi-ryuu-kan-ki-hei-ei",
+      "name": {
+        "original_lang": "ja",
+        "original": "比留間喜兵衛",
+        "latin": "Kihei Hiruma",
+        "aliases": {
+          "ja": [
+            "ひるまきへえ"
+          ]
+        },
+        "translated": {
+          "ko": "히루마 키헤에",
+          "en": "Kihei Hiruma"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "hi-ryuu-kan-go-hei-ei",
+      "name": {
+        "original_lang": "ja",
+        "original": "比留間伍兵衛",
+        "latin": "Gohei Hiruma",
+        "aliases": {
+          "ja": [
+            "ひるまごへえ"
+          ]
+        },
+        "translated": {
+          "ko": "히루마 고헤에",
+          "en": "Gohei Hiruma"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "sei-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "西脇",
+        "latin": "Nishiwaki",
+        "aliases": {
+          "ja": [
+            "にしわき"
+          ]
+        },
+        "translated": {
+          "ko": "니시와키",
+          "en": "Nishiwaki"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "san-ken-yuu-hou",
+      "name": {
+        "original_lang": "ja",
+        "original": "山県有朋",
+        "latin": "Aritomo Yamagata",
+        "aliases": {
+          "ja": [
+            "やまがたありとも"
+          ]
+        },
+        "translated": {
+          "ko": "야마가타 아리토모",
+          "en": "Aritomo Yamagata"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "shou-gaku-sou-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "相楽総三",
+        "latin": "Sozo Sagara",
+        "aliases": {
+          "ja": [
+            "さがらそうぞう"
+          ]
+        },
+        "translated": {
+          "ko": "사가라 소조",
+          "en": "Sozo Sagara"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "tai-kyuu-ho-ri-tsuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "大久保利通",
+        "latin": "Toshimichi Okubo",
+        "aliases": {
+          "ja": [
+            "おおくぼとしみち"
+          ]
+        },
+        "translated": {
+          "ko": "오쿠보 토시미치",
+          "en": "Toshimichi Okubo"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "sen-ro-ri-ryou",
+      "name": {
+        "original_lang": "ja",
+        "original": "川路利良",
+        "latin": "Toshiyoshi Kawaji",
+        "aliases": {
+          "ja": [
+            "かわじとしよし"
+          ]
+        },
+        "translated": {
+          "ko": "카와지 토시요시",
+          "en": "Toshiyoshi Kawaji"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "san-kichi-sei-ten",
+      "name": {
+        "original_lang": "ja",
+        "original": "山吉盛典",
+        "latin": "Morisuke Yamayoshi",
+        "aliases": {
+          "ja": [
+            "やまよしもりすけ"
+          ]
+        },
+        "translated": {
+          "ko": "야마요시 모리스케",
+          "en": "Morisuke Yamayoshi"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "tou-den-ichi-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "島田一郎",
+        "latin": "Ichiro Shimada",
+        "aliases": {
+          "ja": [
+            "しまだいちろう"
+          ]
+        },
+        "translated": {
+          "ko": "시마다 이치로",
+          "en": "Ichiro Shimada"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "chou-ren-gou",
+      "name": {
+        "original_lang": "ja",
+        "original": "長連豪",
+        "translated": {
+          "ko": "초 츠라히데",
+          "en": "Tsurahide Cho"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "chuu-den-sou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "沖田総司",
+        "latin": "Soshi Okita",
+        "aliases": {
+          "ja": [
+            "おきたそうし"
+          ]
+        },
+        "translated": {
+          "ko": "오키타 소시",
+          "en": "Soshi Okita"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "kei-shou-go-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "桂小五郎",
+        "latin": "Kogoro Katsura",
+        "aliases": {
+          "ja": [
+            "かつらこごろう"
+          ]
+        },
+        "translated": {
+          "ko": "카츠라 코고로",
+          "en": "Kogoro Katsura"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "u-ji-boku",
+      "name": {
+        "original_lang": "ja",
+        "original": "宇治木",
+        "latin": "Ujiki",
+        "aliases": {
+          "ja": [
+            "うじき"
+          ]
+        },
+        "translated": {
+          "ko": "우지키",
+          "en": "Ujiki"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "ga-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "我介",
+        "latin": "Gasuke",
+        "aliases": {
+          "ja": [
+            "がすけ"
+          ]
+        },
+        "translated": {
+          "ko": "가스케",
+          "en": "Gasuke"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "ta-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "多西",
+        "latin": "Tanishi",
+        "aliases": {
+          "ja": [
+            "たにし"
+          ]
+        },
+        "translated": {
+          "ko": "타니시",
+          "en": "Tanishi"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "sa-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "佐藤",
+        "latin": "Sato",
+        "aliases": {
+          "ja": [
+            "さとう"
+          ]
+        },
+        "translated": {
+          "ko": "사토",
+          "en": "Sato"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "平",
+        "latin": "Hira",
+        "aliases": {
+          "ja": [
+            "ひら"
+          ]
+        },
+        "translated": {
+          "ko": "히라",
+          "en": "Hira"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "hou-shu-ga",
+      "name": {
+        "original_lang": "ja",
+        "original": "蜂須賀",
+        "latin": "Hachisuka",
+        "aliases": {
+          "ja": [
+            "はちすか"
+          ]
+        },
+        "translated": {
+          "ko": "하치스카",
+          "en": "Hachisuka"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "koku-juu-san-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "谷十三郎",
+        "latin": "Jusanro Tani",
+        "aliases": {
+          "ja": [
+            "たにじゅうさんろう"
+          ]
+        },
+        "translated": {
+          "ko": "타니 주산로",
+          "en": "Jusanro Tani"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "chou-kou-kan-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "長岡幹雄",
+        "latin": "Mikio Nagaoka",
+        "aliases": {
+          "ja": [
+            "ながおかみきお"
+          ]
+        },
+        "translated": {
+          "ko": "나가오카 미키오",
+          "en": "Mikio Nagaoka"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "getsu-kou-shin-nan",
+      "name": {
+        "original_lang": "ja",
+        "original": "月岡津南",
+        "latin": "Tsunan Tsukioka",
+        "aliases": {
+          "ja": [
+            "つきおかつなん"
+          ]
+        },
+        "translated": {
+          "ko": "츠키오카 츠난",
+          "en": "Tsunan Tsukioka"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "gin-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "銀次",
+        "latin": "Ginji",
+        "aliases": {
+          "ja": [
+            "ぎんじ"
+          ]
+        },
+        "translated": {
+          "ko": "긴지",
+          "en": "Ginji"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "chi",
+      "name": {
+        "original_lang": "ja",
+        "original": "知",
+        "latin": "Tomo",
+        "aliases": {
+          "ja": [
+            "とも"
+          ]
+        },
+        "translated": {
+          "ko": "토모",
+          "en": "Tomo"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "shuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "修",
+        "latin": "Shu",
+        "aliases": {
+          "ja": [
+            "しゅう"
+          ]
+        },
+        "translated": {
+          "ko": "슈",
+          "en": "Shu"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "juu-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "渋海",
+        "latin": "Shibumi",
+        "aliases": {
+          "ja": [
+            "しぶみ"
+          ]
+        },
+        "translated": {
+          "ko": "시부미",
+          "en": "Shibumi"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "seki-matsu-yuu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "赤末有人",
+        "latin": "Arundo Akamatsu",
+        "aliases": {
+          "ja": [
+            "あかまつあるんど"
+          ]
+        },
+        "translated": {
+          "ko": "아카마츠 아룬도",
+          "en": "Arundo Akamatsu"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "chou-nichi-san-dan-kichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "朝日山男吉",
+        "latin": "Dankichi Asahiyama",
+        "aliases": {
+          "ja": [
+            "あさひやまだんきち"
+          ]
+        },
+        "translated": {
+          "ko": "아사히야마 단키치",
+          "en": "Dankichi Asahiyama"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "eruda-piberi",
+      "name": {
+        "original_lang": "ja",
+        "original": "エルダー＝ピーベリー",
+        "translated": {
+          "ko": "엘더 피베리",
+          "en": "Elder Peaberry"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "shaku-shin-dei-an",
+      "name": {
+        "original_lang": "ja",
+        "original": "石津泥庵",
+        "latin": "Deian Ishizu",
+        "aliases": {
+          "ja": [
+            "いしづでいあん"
+          ]
+        },
+        "translated": {
+          "ko": "이시즈 데이안",
+          "en": "Deian Ishizu"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "esupiraru-rotashion",
+      "name": {
+        "original_lang": "ja",
+        "original": "エスピラール＝ロタシオン",
+        "translated": {
+          "ko": "에스피랄 로타시온",
+          "en": "Espiral Rotacion"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "shi-yuu-shin-jitsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "志々雄真実",
+        "latin": "Makoto Shishio",
+        "aliases": {
+          "ja": [
+            "ししおまこと"
+          ]
+        },
+        "translated": {
+          "ko": "시시오 마코토",
+          "en": "Makoto Shishio"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "rai-den-shuu-ji-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "瀬田宗次郎",
+        "latin": "Sojiro Seta",
+        "aliases": {
+          "ja": [
+            "せたそうじろう"
+          ]
+        },
+        "translated": {
+          "ko": "세타 소지로",
+          "en": "Sojiro Seta"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "ku-kei-yuu-bi",
+      "name": {
+        "original_lang": "ja",
+        "original": "駒形由美",
+        "latin": "Yumi Komagata",
+        "aliases": {
+          "ja": [
+            "こまがたゆみ"
+          ]
+        },
+        "translated": {
+          "ko": "코마가타 유미",
+          "en": "Yumi Komagata"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "sa-to-tou-hou-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "佐渡島方治",
+        "latin": "Hoji Sadojima",
+        "aliases": {
+          "ja": [
+            "さどじまほうじ"
+          ]
+        },
+        "translated": {
+          "ko": "사도지마 호지",
+          "en": "Hoji Sadojima"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "gyo-shou-u-sui",
+      "name": {
+        "original_lang": "ja",
+        "original": "魚沼宇水",
+        "latin": "Usui Uonuma",
+        "aliases": {
+          "ja": [
+            "うおぬまうすい"
+          ]
+        },
+        "translated": {
+          "ko": "우오누마 우스이",
+          "en": "Usui Uonuma"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "yuu-kyuu-san-an-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "悠久山安慈",
+        "latin": "Anji Yukyuzan",
+        "aliases": {
+          "ja": [
+            "ゆうきゅうざんあんじ"
+          ]
+        },
+        "translated": {
+          "ko": "유큐잔 안지",
+          "en": "Anji Yukyuzan"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "taku-ka-jou-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "沢下条張",
+        "latin": "Cho Sawagejo",
+        "aliases": {
+          "ja": [
+            "さわげじょうちょう"
+          ]
+        },
+        "translated": {
+          "ko": "사와게조 쵸",
+          "en": "Cho Sawagejo"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "hon-jou-ren-soku",
+      "name": {
+        "original_lang": "ja",
+        "original": "本条鎌足",
+        "latin": "Kamatari Honjo",
+        "aliases": {
+          "ja": [
+            "ほんじょうかまたり"
+          ]
+        },
+        "translated": {
+          "ko": "혼조 카마타리",
+          "en": "Kamatari Honjo"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "gai-u-hen-ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "刈羽蝙也",
+        "latin": "Henya Kariwa",
+        "aliases": {
+          "ja": [
+            "かりわへんや"
+          ]
+        },
+        "translated": {
+          "ko": "카리와 헨야",
+          "en": "Henya Kariwa"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "i-wan-bou",
+      "name": {
+        "original_lang": "ja",
+        "original": "夷腕坊",
+        "latin": "Iwanbo",
+        "aliases": {
+          "ja": [
+            "いわんぼう"
+          ]
+        },
+        "translated": {
+          "ko": "이완보",
+          "en": "Iwanbo"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "sai-tsui",
+      "name": {
+        "original_lang": "ja",
+        "original": "才槌",
+        "latin": "Saizuchi",
+        "aliases": {
+          "ja": [
+            "さいづち"
+          ]
+        },
+        "translated": {
+          "ko": "사이즈치",
+          "en": "Saizuchi"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "fu-ni",
+      "name": {
+        "original_lang": "ja",
+        "original": "不二",
+        "latin": "Fuji",
+        "aliases": {
+          "ja": [
+            "ふじ"
+          ]
+        },
+        "translated": {
+          "ko": "후지",
+          "en": "Fuji"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "sen-kaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "尖角",
+        "latin": "Senkaku",
+        "aliases": {
+          "ja": [
+            "せんかく"
+          ]
+        },
+        "translated": {
+          "ko": "센카쿠",
+          "en": "Senkaku"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "a-bu-wai-shi-nyuu-dou",
+      "name": {
+        "original_lang": "ja",
+        "original": "阿武隈四入道",
+        "latin": "Abukuma Yonnyudo",
+        "aliases": {
+          "ja": [
+            "あぶくまよんにゅうどう"
+          ]
+        },
+        "translated": {
+          "ko": "아부쿠마 욘뉴도",
+          "en": "Abukuma Yonnyudo"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "san-tou-ei-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "三島栄次",
+        "latin": "Eiji Mishima",
+        "aliases": {
+          "ja": [
+            "みしまえいじ"
+          ]
+        },
+        "translated": {
+          "ko": "미시마 에이지",
+          "en": "Eiji Mishima"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "san-tou-ei-ichi-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "三島栄一郎",
+        "latin": "Eiichiro Mishima",
+        "aliases": {
+          "ja": [
+            "みしまえいいちろう"
+          ]
+        },
+        "translated": {
+          "ko": "미시마 에이이치로",
+          "en": "Eiichiro Mishima"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "shin-sei-seki-kuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "新井赤空",
+        "latin": "Shakku Arai",
+        "aliases": {
+          "ja": [
+            "あらいしゃっくう"
+          ]
+        },
+        "translated": {
+          "ko": "아라이 샤쿠",
+          "en": "Shakku Arai"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "shin-sei-sei-kuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "新井青空",
+        "latin": "Seiku Arai",
+        "aliases": {
+          "ja": [
+            "あらいせいくう"
+          ]
+        },
+        "translated": {
+          "ko": "아라이 세이쿠",
+          "en": "Seiku Arai"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "shin-sei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "新井梓",
+        "latin": "Azusa Arai",
+        "aliases": {
+          "ja": [
+            "あらいあずさ"
+          ]
+        },
+        "translated": {
+          "ko": "아라이 아즈사",
+          "en": "Azusa Arai"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "shin-sei-i-shoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "新井伊織",
+        "latin": "Iori Arai",
+        "aliases": {
+          "ja": [
+            "あらいいおり"
+          ]
+        },
+        "translated": {
+          "ko": "아라이 이오리",
+          "en": "Iori Arai"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "chauchaugaruzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ちゃうちゃうがぁるず",
+        "translated": {
+          "ko": "차우차우 걸즈",
+          "en": "Chow Chow Girls"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "shu-ka-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "須加司",
+        "translated": {
+          "ko": "스가 츠카사",
+          "en": "Tsukasa Suga"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "mike",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミケ",
+        "translated": {
+          "ko": "미케",
+          "en": "Mike"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "gi-ichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "義壱",
+        "translated": {
+          "ko": "기이치",
+          "en": "Giichi"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "kou-ko-ryuu-saku",
+      "name": {
+        "original_lang": "ja",
+        "original": "荒戸流作",
+        "translated": {
+          "ko": "아라토 류사쿠",
+          "en": "Ryusaku Arato"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "kin-kou-gen-sa-ei-mon",
+      "name": {
+        "original_lang": "ja",
+        "original": "近江彦左衛門",
+        "translated": {
+          "ko": "오미 히코자에몬",
+          "en": "Hikozaemon Omi"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "shuu-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "周三",
+        "translated": {
+          "ko": "슈조",
+          "en": "Shuzo"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "kou-getsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "皐月",
+        "translated": {
+          "ko": "사츠키",
+          "en": "Satsuki"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "tama",
+      "name": {
+        "original_lang": "ja",
+        "original": "タマ",
+        "translated": {
+          "ko": "타마",
+          "en": "Tama"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "go-ichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "吾一",
+        "translated": {
+          "ko": "고이치",
+          "en": "Goichi"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "sei-shutsu-dou",
+      "name": {
+        "original_lang": "ja",
+        "original": "生出桐",
+        "translated": {
+          "ko": "오이데 키리",
+          "en": "Kiri Oide"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "tou-shi-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "藤四郎",
+        "translated": {
+          "ko": "토시로",
+          "en": "Toshiro"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "toku-ni",
+      "name": {
+        "original_lang": "ja",
+        "original": "徳二",
+        "translated": {
+          "ko": "토쿠지",
+          "en": "Tokuji"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "hoku-taku-juu-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "北沢十郎",
+        "translated": {
+          "ko": "키타자와 주로",
+          "en": "Juro Kitazawa"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "kin-chaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "巾着",
+        "translated": {
+          "ko": "킨차쿠",
+          "en": "Kinchaku"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "o-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "お重",
+        "translated": {
+          "ko": "오주",
+          "en": "Oju"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "kosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "コス",
+        "translated": {
+          "ko": "코스",
+          "en": "Kosu"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "roke",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロケ",
+        "translated": {
+          "ko": "로케",
+          "en": "Roke"
+        }
+      },
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "kei-kan-tai-tai-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官隊隊員",
+        "translated": {
+          "ko": "경찰대 대원",
+          "en": "Police squad member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "kei-kan-tai-tai-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官隊隊長",
+        "translated": {
+          "ko": "경찰대 대장",
+          "en": "Police squad captain"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "ken-kyaku-kei-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣客警官",
+        "translated": {
+          "ko": "검객 경관",
+          "en": "Swordsman policeman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "kei-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官",
+        "translated": {
+          "ko": "경관",
+          "en": "Policeman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "seki-hou-tai-tai-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "赤報隊隊員",
+        "translated": {
+          "ko": "적보대 대원",
+          "en": "Sekihotai member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "shi-bun",
+      "name": {
+        "original_lang": "ja",
+        "original": "子分",
+        "translated": {
+          "ko": "부하",
+          "en": "Henchman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "shin-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "紳士",
+        "translated": {
+          "ko": "신사",
+          "en": "Gentleman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "go-ei",
+      "name": {
+        "original_lang": "ja",
+        "original": "護衛",
+        "translated": {
+          "ko": "호위",
+          "en": "Bodyguard"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "to-jou-no-jaku-shuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "賭場の若衆",
+        "translated": {
+          "ko": "도박장 젊은이",
+          "en": "Gambling den youth"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "juu-shi-tai-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "銃士隊長",
+        "translated": {
+          "ko": "총사대장",
+          "en": "Gunner captain"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "so-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "組員",
+        "translated": {
+          "ko": "조직원",
+          "en": "Gang member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "shou-sei-tai-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "小姓隊長",
+        "translated": {
+          "ko": "시동 대장",
+          "en": "Page captain"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "mon-ka-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "門下生",
+        "translated": {
+          "ko": "문하생",
+          "en": "Disciple"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "chou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "町人",
+        "translated": {
+          "ko": "마을 사람",
+          "en": "Townsperson"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "min-ken-sou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "民権壮士",
+        "translated": {
+          "ko": "민권 장사",
+          "en": "Civil rights activist"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "tai-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "隊士",
+        "translated": {
+          "ko": "대원",
+          "en": "Squad member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "bei-koku-gun-kan-kan-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "米国軍艦艦長",
+        "translated": {
+          "ko": "미국 군함 함장",
+          "en": "US warship captain"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "shi-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "私兵",
+        "translated": {
+          "ko": "사병",
+          "en": "Private soldier"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "bu-den-kan-ryuu-no-shi-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "武田観柳の私兵",
+        "translated": {
+          "ko": "타케다 칸류의 사병",
+          "en": "Takeda Kanryu's private soldier"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "shu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "手下",
+        "translated": {
+          "ko": "부하",
+          "en": "Underling"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "ya-ji-ba",
+      "name": {
+        "original_lang": "ja",
+        "original": "野次馬",
+        "translated": {
+          "ko": "구경꾼",
+          "en": "Onlooker"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "chou-san-ka-shitsu-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "塚山家執事",
+        "translated": {
+          "ko": "츠카야마가 집사",
+          "en": "Tsukayama family butler"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "soba-oku-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "そば屋店員",
+        "translated": {
+          "ko": "소바 가게 점원",
+          "en": "Soba shop clerk"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "rou-ba",
+      "name": {
+        "original_lang": "ja",
+        "original": "老婆",
+        "translated": {
+          "ko": "노파",
+          "en": "Old woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "kai-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "海兵",
+        "translated": {
+          "ko": "해병",
+          "en": "Marine"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "tai-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "隊員",
+        "translated": {
+          "ko": "대원",
+          "en": "Squad member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "kan-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "患者",
+        "translated": {
+          "ko": "환자",
+          "en": "Patient"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "kan-sha-no-shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "患者の子供",
+        "translated": {
+          "ko": "환자의 아이",
+          "en": "Patient's child"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "ko": "아이",
+          "en": "Child"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-tv"
+      }
+    },
+    {
+      "id": "ryo-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "旅人",
+        "translated": {
+          "ko": "나그네",
+          "en": "Traveler"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "shi-yuu-no-bu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "志々雄の部下",
+        "translated": {
+          "ko": "시시오의 부하",
+          "en": "Shishio's subordinate"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "kyou-sou-shuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "梟爪衆",
+        "translated": {
+          "ko": "효조중",
+          "en": "Kyososhu member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "shin-getsu-son-son-min",
+      "name": {
+        "original_lang": "ja",
+        "original": "新月村村民",
+        "translated": {
+          "ko": "신게츠 마을 주민",
+          "en": "Shingetsu villager"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "sou-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "槍持",
+        "translated": {
+          "ko": "창잡이",
+          "en": "Spear bearer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "sen-kaku-hai-ka-bu-tai-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "尖角配下部隊員",
+        "translated": {
+          "ko": "센카쿠 휘하 부대원",
+          "en": "Senkaku's unit member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "san-taku-ryuu-no-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "三度笠の男",
+        "translated": {
+          "ko": "삼도삿갓을 쓴 남자",
+          "en": "Man in a sando-gasa hat"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "侍",
+        "translated": {
+          "ko": "사무라이",
+          "en": "Samurai"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "tou-zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "盗賊",
+        "translated": {
+          "ko": "도적",
+          "en": "Thief"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "ryo-rou-chuu-kyo",
+      "name": {
+        "original_lang": "ja",
+        "original": "旅籠仲居",
+        "translated": {
+          "ko": "여관 종업원",
+          "en": "Inn maid"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "teki",
+      "name": {
+        "original_lang": "ja",
+        "original": "敵",
+        "translated": {
+          "ko": "적",
+          "en": "Enemy"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "haku-bekono-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "白べこの客",
+        "translated": {
+          "ko": "시로베코 손님",
+          "en": "Shirobeko customer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "shi-byou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子猫",
+        "translated": {
+          "ko": "새끼 고양이",
+          "en": "Kitten"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "ya-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "野盗",
+        "translated": {
+          "ko": "야도",
+          "en": "Bandit"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "kan-go-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "看護師",
+        "translated": {
+          "ko": "간호사",
+          "en": "Nurse"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "母",
+        "translated": {
+          "ko": "어머니",
+          "en": "Mother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    },
+    {
+      "id": "jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "娘",
+        "translated": {
+          "ko": "딸",
+          "en": "Daughter"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "rurouni-kenshin-2023-kyoto-doran"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%8B%E3%82%8D%E3%81%86%E3%81%AB%E5%89%A3%E5%BF%83%20-%E6%98%8E%E6%B2%BB%E5%89%A3%E5%AE%A2%E6%B5%AA%E6%BC%AB%E8%AD%9A-%20%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
+      "title": "るろうに剣心 -明治剣客浪漫譚- (アニメ)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%8B%E3%82%8D%E3%81%86%E3%81%AB%E5%89%A3%E5%BF%83%20-%E6%98%8E%E6%B2%BB%E5%89%A3%E5%AE%A2%E6%B5%AA%E6%BC%AB%E8%AD%9A-%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9%E4%B8%80%E8%A6%A7",
+      "title": "るろうに剣心 -明治剣客浪漫譚-の登場人物一覧",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BF%97%E3%80%85%E9%9B%84%E4%B8%80%E6%B4%BE",
+      "title": "志々雄一派",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.netflix.com/kr/title/81705252",
+      "title": "바람의 검심 -메이지 검객 낭만기- | 넷플릭스",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.9.0"
+  }
+}

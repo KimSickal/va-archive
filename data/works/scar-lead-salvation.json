@@ -1,0 +1,159 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "scar-lead-salvation",
+  "franchise_id": "scar-lead-salvation",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "スカーレッドサルベーション",
+    "official": {
+      "ko": "Scar-Lead Salvation",
+      "en": "Scar-Lead Salvation"
+    }
+  },
+  "order": 1,
+  "status": "released",
+  "start_date": "2025-05-29",
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "コンパイルハート",
+      "latin": "Compile Heart",
+      "official": {
+        "en": "Compile Heart"
+      },
+      "translated": {
+        "ko": "컴파일 하트"
+      }
+    },
+    {
+      "original_lang": "ja",
+      "original": "Neilo",
+      "latin": "Neilo",
+      "official": {
+        "en": "Neilo"
+      },
+      "translated": {
+        "ko": "네일로"
+      }
+    }
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "コンパイルハート",
+      "latin": "Compile Heart",
+      "official": {
+        "en": "Compile Heart"
+      },
+      "translated": {
+        "ko": "컴파일 하트"
+      }
+    },
+    {
+      "original_lang": "en",
+      "original": "Idea Factory International",
+      "latin": "Idea Factory International",
+      "translated": {
+        "ko": "아이디어 팩토리 인터내셔널",
+        "ja": "アイディアファクトリーインターナショナル"
+      }
+    }
+  ],
+  "platforms": [
+    "ps5",
+    "ps4",
+    "pc"
+  ],
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2025-05-29",
+      "credits": [
+        {
+          "character": "uiro-matin",
+          "person": "fairuzuai",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "ai",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.compileheart.com/sls/",
+      "title": "スカーレッドサルベーション",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.compileheart.com/sls/story/",
+      "title": "STORY | スカーレッドサルベーション",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E9%83%A8%E9%A0%86%E4%B8%80",
+      "title": "諏訪部順一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s4",
+      "url": "https://store.steampowered.com/app/3226460/",
+      "title": "Scar-Lead Salvation on Steam",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s5",
+      "url": "https://automaton-media.com/articles/newsjp/tps-scarlead-salvation-20250130-326855/",
+      "title": "コンパイルハート発・高難度弾幕TPS『スカーレッドサルベーション』正式発表、5月29日発売へ。“剥き出し”アーマー破損と死のループを繰り広げる",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,779 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "tribe-nine",
+  "title": {
+    "original_lang": "ja",
+    "original": "トライブナイン",
+    "latin": "Tribe Nine",
+    "official": {
+      "en": "TRIBE NINE"
+    },
+    "translated": {
+      "ko": "트라이브 나인"
+    }
+  },
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A9%E3%82%A4%E3%83%96%E3%83%8A%E3%82%A4%E3%83%B3"
+  },
+  "characters": [
+    {
+      "id": "shin-koku-shun",
+      "name": {
+        "original_lang": "ja",
+        "original": "神谷瞬",
+        "latin": "Shun Kamiya",
+        "aliases": {
+          "ja": [
+            "かみやしゅん"
+          ]
+        },
+        "translated": {
+          "ko": "카미야 슌",
+          "en": "Shun Kamiya"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "haku-kin-haru",
+      "name": {
+        "original_lang": "ja",
+        "original": "白金ハル",
+        "latin": "Haru Shirokane",
+        "aliases": {
+          "ja": [
+            "しろかねはる"
+          ]
+        },
+        "translated": {
+          "ko": "시로카네 하루",
+          "en": "Haru Shirokane"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "taiga",
+      "name": {
+        "original_lang": "ja",
+        "original": "タイガ",
+        "latin": "Taiga",
+        "translated": {
+          "ko": "타이가",
+          "en": "Taiga"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "yuu-sei-sen-saori",
+      "name": {
+        "original_lang": "ja",
+        "original": "有栖川さおり",
+        "latin": "Saori Arisugawa",
+        "aliases": {
+          "ja": [
+            "ありすがわさおり"
+          ]
+        },
+        "translated": {
+          "ko": "아리스가와 사오리",
+          "en": "Saori Arisugawa"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "san-den-san-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "三田三太郎",
+        "latin": "Santaro Mita",
+        "aliases": {
+          "ja": [
+            "みたさんたろう"
+          ]
+        },
+        "translated": {
+          "ko": "미타 산타로",
+          "en": "Santaro Mita"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "tai-mon-ai-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "大門愛海",
+        "latin": "Manami Daimon",
+        "aliases": {
+          "ja": [
+            "だいもんまなみ"
+          ]
+        },
+        "translated": {
+          "ko": "다이몬 마나미",
+          "en": "Manami Daimon"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "sei-san-kazuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "青山カズキ",
+        "latin": "Kazuki Aoyama",
+        "aliases": {
+          "ja": [
+            "あおやまかずき"
+          ]
+        },
+        "translated": {
+          "ko": "아오야마 카즈키",
+          "en": "Kazuki Aoyama"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "sen-juu-hyaku-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "千住百太郎",
+        "latin": "Hyakutaro Senju",
+        "aliases": {
+          "ja": [
+            "せんじゅひゃくたろう"
+          ]
+        },
+        "translated": {
+          "ko": "센주 햐쿠타로",
+          "en": "Hyakutaro Senju"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "bai-den-ran-kichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "梅田蘭吉",
+        "latin": "Rankichi Umeda",
+        "aliases": {
+          "ja": [
+            "うめだらんきち"
+          ]
+        },
+        "translated": {
+          "ko": "우메다 란키치",
+          "en": "Rankichi Umeda"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "shin-shou-ryuu-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "辰沼龍斗",
+        "latin": "Tatsuto Tatsunuma",
+        "aliases": {
+          "ja": [
+            "たつぬまたつと"
+          ]
+        },
+        "translated": {
+          "ko": "타츠누마 타츠토",
+          "en": "Tatsuto Tatsunuma"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "en-den-fu-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "園田不兆",
+        "latin": "Fucho Sonoda",
+        "aliases": {
+          "ja": [
+            "そのだふちょう"
+          ]
+        },
+        "translated": {
+          "ko": "소노다 후쵸",
+          "en": "Fucho Sonoda"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "setsu-koku-enoki",
+      "name": {
+        "original_lang": "ja",
+        "original": "雪谷えのき",
+        "latin": "Enoki Yukigaya",
+        "aliases": {
+          "ja": [
+            "ゆきがやえのき"
+          ]
+        },
+        "translated": {
+          "ko": "유키가야 에노키",
+          "en": "Enoki Yukigaya"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "u-den-sei-shi-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "羽田清死郎",
+        "latin": "Kiyoshiro Haneda",
+        "aliases": {
+          "ja": [
+            "はねだきよしろう"
+          ]
+        },
+        "translated": {
+          "ko": "하네다 키요시로",
+          "en": "Kiyoshiro Haneda"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "sei-kyou-roku",
+      "name": {
+        "original_lang": "ja",
+        "original": "西郷ロク",
+        "latin": "Roku Saigo",
+        "aliases": {
+          "ja": [
+            "さいごうろく"
+          ]
+        },
+        "translated": {
+          "ko": "사이고 로쿠",
+          "en": "Roku Saigo"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "kyoku-sen-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "旭川カイ",
+        "latin": "Kai Asahikawa",
+        "aliases": {
+          "ja": [
+            "あさひかわかい"
+          ]
+        },
+        "translated": {
+          "ko": "아사히카와 카이",
+          "en": "Kai Asahikawa"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "jou-ya-mi-ji-rou-hei-ei",
+      "name": {
+        "original_lang": "ja",
+        "original": "上野弥次郎兵衛",
+        "latin": "Yajirobe Ueno",
+        "aliases": {
+          "ja": [
+            "うえのやじろべえ"
+          ]
+        },
+        "translated": {
+          "ko": "우에노 야지로베",
+          "en": "Yajirobe Ueno"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "ou-ka-satsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "桜花札",
+        "latin": "Hanafuda Sakura",
+        "aliases": {
+          "ja": [
+            "さくらはなふだ"
+          ]
+        },
+        "translated": {
+          "ko": "사쿠라 하나후다",
+          "en": "Hanafuda Sakura"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "go-han-den-hou",
+      "name": {
+        "original_lang": "ja",
+        "original": "五反田豊",
+        "latin": "Yutaka Gotanda",
+        "aliases": {
+          "ja": [
+            "ごたんだゆたか"
+          ]
+        },
+        "translated": {
+          "ko": "고탄다 유타카",
+          "en": "Yutaka Gotanda"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "tai-sei-nan",
+      "name": {
+        "original_lang": "ja",
+        "original": "大井南",
+        "latin": "Minami Oi",
+        "aliases": {
+          "ja": [
+            "おおいみなみ"
+          ]
+        },
+        "translated": {
+          "ko": "오이 미나미",
+          "en": "Minami Oi"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "gou-ei-ni",
+      "name": {
+        "original_lang": "ja",
+        "original": "轟英二",
+        "latin": "Eiji Todoroki",
+        "aliases": {
+          "ja": [
+            "とどろきえいじ"
+          ]
+        },
+        "translated": {
+          "ko": "토도로키 에이지",
+          "en": "Eiji Todoroki"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "hou-ten-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "鳳天心",
+        "latin": "Tenshin Otori",
+        "aliases": {
+          "ja": [
+            "おおとりてんしん"
+          ]
+        },
+        "translated": {
+          "ko": "오토리 텐신",
+          "en": "Tenshin Otori"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "hou-ou-ji-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "鳳王次郎",
+        "latin": "Ojiro Otori",
+        "aliases": {
+          "ja": [
+            "おおとりおうじろう"
+          ]
+        },
+        "translated": {
+          "ko": "오토리 오지로",
+          "en": "Ojiro Otori"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "shin-boku-ketsu-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "神木結衣",
+        "latin": "Yui Kamiki",
+        "aliases": {
+          "ja": [
+            "かみきゆい"
+          ]
+        },
+        "translated": {
+          "ko": "카미키 유이",
+          "en": "Yui Kamiki"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "nekomaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ねこまる",
+        "latin": "Nekomaru",
+        "translated": {
+          "ko": "네코마루",
+          "en": "Nekomaru"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "jajjirobo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャッジロボ",
+        "translated": {
+          "ko": "저지 로보",
+          "en": "Judge Robo"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-tv"
+      }
+    },
+    {
+      "id": "koku-chuu-you",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒中曜",
+        "latin": "Yo Kuronaka",
+        "aliases": {
+          "ja": [
+            "くろなかよう"
+          ]
+        },
+        "translated": {
+          "ko": "쿠로나카 요",
+          "en": "Yo Kuronaka"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-game"
+      }
+    },
+    {
+      "id": "sai-you-tsuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "彩葉ツキ",
+        "latin": "Tsuki Iroha",
+        "aliases": {
+          "ja": [
+            "いろはつき"
+          ]
+        },
+        "translated": {
+          "ko": "이로하 츠키",
+          "en": "Tsuki Iroha"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-game"
+      }
+    },
+    {
+      "id": "hachi-un-sui",
+      "name": {
+        "original_lang": "ja",
+        "original": "八雲彗",
+        "translated": {
+          "ko": "야쿠모 스이",
+          "en": "Sui Yakumo"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-game"
+      }
+    },
+    {
+      "id": "q",
+      "name": {
+        "original_lang": "ja",
+        "original": "Q",
+        "translated": {
+          "ko": "Q",
+          "en": "Q"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-game"
+      }
+    },
+    {
+      "id": "sen-juu-hyaku-ichi-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "千住百一太郎",
+        "latin": "Hyakuichitaro Senju",
+        "aliases": {
+          "ja": [
+            "せんじゅひゃくいちたろう"
+          ]
+        },
+        "translated": {
+          "ko": "센주 햐쿠이치타로",
+          "en": "Hyakuichitaro Senju"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-game"
+      }
+    },
+    {
+      "id": "sou-ya-sen-jiou",
+      "name": {
+        "original_lang": "ja",
+        "original": "滝野川ジオウ",
+        "latin": "Jio Takinogawa",
+        "aliases": {
+          "ja": [
+            "たきのがわじおう"
+          ]
+        },
+        "translated": {
+          "ko": "타키노가와 지오",
+          "en": "Jio Takinogawa"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-game"
+      }
+    },
+    {
+      "id": "juu-jou-miu",
+      "name": {
+        "original_lang": "ja",
+        "original": "十条ミウ",
+        "latin": "Miu Jujo",
+        "aliases": {
+          "ja": [
+            "じゅうじょうみう"
+          ]
+        },
+        "translated": {
+          "ko": "주조 미우",
+          "en": "Miu Jujo"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-game"
+      }
+    },
+    {
+      "id": "sen-u-tsuru-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "千羽つる子",
+        "latin": "Tsuruko Semba",
+        "aliases": {
+          "ja": [
+            "せんばつるこ"
+          ]
+        },
+        "translated": {
+          "ko": "센바 츠루코",
+          "en": "Tsuruko Semba"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-game"
+      }
+    },
+    {
+      "id": "shou-nichi-kou-shou-shaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "小日向小石",
+        "latin": "Koishi Kohinata",
+        "aliases": {
+          "ja": [
+            "こひなたこいし"
+          ]
+        },
+        "translated": {
+          "ko": "코히나타 코이시",
+          "en": "Koishi Kohinata"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-game"
+      }
+    },
+    {
+      "id": "zero",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゼロ",
+        "latin": "Zero",
+        "translated": {
+          "ko": "제로",
+          "en": "Zero"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-game"
+      }
+    },
+    {
+      "id": "ichi-no-rai-ichi-ba",
+      "name": {
+        "original_lang": "ja",
+        "original": "一ノ瀬一馬",
+        "translated": {
+          "ko": "이치노세 카즈마",
+          "en": "Kazuma Ichinose"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-game"
+      }
+    },
+    {
+      "id": "shuu-you-shi-shi-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "秋葉市之助",
+        "latin": "Ichinosuke Akiba",
+        "aliases": {
+          "ja": [
+            "あきばいちのすけ"
+          ]
+        },
+        "translated": {
+          "ko": "아키바 이치노스케",
+          "en": "Ichinosuke Akiba"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-game"
+      }
+    },
+    {
+      "id": "shuu-you-hinagiku",
+      "name": {
+        "original_lang": "ja",
+        "original": "秋葉ひなぎく",
+        "latin": "Hinagiku Akiba",
+        "aliases": {
+          "ja": [
+            "あきばひなぎく"
+          ]
+        },
+        "translated": {
+          "ko": "아키바 히나기쿠",
+          "en": "Hinagiku Akiba"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-game"
+      }
+    },
+    {
+      "id": "shuu-you-sai-zou",
+      "name": {
+        "original_lang": "ja",
+        "original": "秋葉才蔵",
+        "latin": "Saizo Akiba",
+        "aliases": {
+          "ja": [
+            "あきばさいぞう"
+          ]
+        },
+        "translated": {
+          "ko": "아키바 사이조",
+          "en": "Saizo Akiba"
+        }
+      },
+      "first_appearance": {
+        "work": "tribe-nine-game"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A9%E3%82%A4%E3%83%96%E3%83%8A%E3%82%A4%E3%83%B3",
+      "title": "トライブナイン",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shin-ya-kyou-fu",
+  "slug": "kyosuke-mano",
+  "name": {
+    "original_lang": "ja",
+    "original": "真野恭輔",
+    "latin": "Kyosuke Mano",
+    "aliases": {
+      "ja": [
+        "まのきょうすけ"
+      ]
+    },
+    "translated": {
+      "ko": "마노 쿄스케",
+      "en": "Kyosuke Mano"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E9%87%8E%E6%81%AD%E8%BC%94"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E9%87%8E%E6%81%AD%E8%BC%94",
+      "title": "真野恭輔",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.9.0"
+  }
+}

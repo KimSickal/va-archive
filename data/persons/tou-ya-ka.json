@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "tou-ya-ka",
+  "slug": "hana-shimano",
+  "name": {
+    "original_lang": "ja",
+    "original": "嶋野花",
+    "latin": "Hana Shimano",
+    "aliases": {
+      "ja": [
+        "しまのはな"
+      ]
+    },
+    "translated": {
+      "ko": "시마노 하나",
+      "en": "Hana Shimano"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B6%8B%E9%87%8E%E8%8A%B1"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B6%8B%E9%87%8E%E8%8A%B1",
+      "title": "嶋野花",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.9.0"
+  }
+}
