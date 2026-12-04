@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hei-den-kou-bi",
+  "slug": "hiromi-hirata",
+  "name": {
+    "original_lang": "ja",
+    "original": "平田宏美",
+    "latin": "Hiromi Hirata",
+    "aliases": {
+      "ja": [
+        "ひらたひろみ"
+      ]
+    },
+    "translated": {
+      "en": "Hiromi Hirata",
+      "ko": "히라타 히로미"
+    }
+  },
+  "gender": "female",
+  "birth": "1978-02-19",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E7%94%B0%E5%AE%8F%E7%BE%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E7%94%B0%E5%AE%8F%E7%BE%8E",
+      "title": "平田宏美 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

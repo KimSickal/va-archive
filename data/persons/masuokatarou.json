@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "masuokatarou",
+  "slug": "taro-masuoka",
+  "name": {
+    "original_lang": "ja",
+    "original": "ますおかたろう",
+    "latin": "Taro Masuoka",
+    "aliases": {
+      "ja": [
+        "増岡太郎"
+      ]
+    },
+    "translated": {
+      "en": "Taro Masuoka",
+      "ko": "마스오카 타로"
+    }
+  },
+  "gender": "male",
+  "birth": "1971-10-22",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%81%BE%E3%81%99%E3%81%8A%E3%81%8B%E3%81%9F%E3%82%8D%E3%81%86"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%BE%E3%81%99%E3%81%8A%E3%81%8B%E3%81%9F%E3%82%8D%E3%81%86",
+      "title": "ますおかたろう - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
