@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kin-hon-ryou-fu",
+  "slug": "kin-hon-ryou-fu",
+  "name": {
+    "original_lang": "ja",
+    "original": "金本涼輔",
+    "aliases": {
+      "ja": [
+        "かねもとりょうすけ"
+      ]
+    },
+    "translated": {
+      "ko": "카네모토 료스케",
+      "en": "Ryosuke Kanemoto"
+    }
+  },
+  "gender": "male",
+  "birth": "1988-09-02",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%9C%AC%E6%B6%BC%E8%BC%94"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%9C%AC%E6%B6%BC%E8%BC%94",
+      "title": "金本涼輔",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

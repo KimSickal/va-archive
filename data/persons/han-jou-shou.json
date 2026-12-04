@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "han-jou-shou",
+  "slug": "han-jou-shou",
+  "name": {
+    "original_lang": "ja",
+    "original": "坂上晶",
+    "aliases": {
+      "ja": [
+        "さかがみしょう"
+      ]
+    },
+    "translated": {
+      "ko": "사카가미 쇼",
+      "en": "Sho Sakagami"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%9D%82%E4%B8%8A%E6%99%B6"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9D%82%E4%B8%8A%E6%99%B6",
+      "title": "坂上晶",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

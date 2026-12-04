@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "bi-den-tai-shi",
+  "slug": "bi-den-tai-shi",
+  "name": {
+    "original_lang": "ja",
+    "original": "梶田大嗣",
+    "aliases": {
+      "ja": [
+        "かじただいし"
+      ]
+    },
+    "translated": {
+      "ko": "카지타 다이시",
+      "en": "Daishi Kajita"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A2%B6%E7%94%B0%E5%A4%A7%E5%97%A3"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A2%B6%E7%94%B0%E5%A4%A7%E5%97%A3",
+      "title": "梶田大嗣",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sen-shou-shin-ta-rou",
+  "slug": "sen-shou-shin-ta-rou",
+  "name": {
+    "original_lang": "ja",
+    "original": "浅沼晋太郎",
+    "aliases": {
+      "ja": [
+        "あさぬましんたろう"
+      ]
+    },
+    "translated": {
+      "ko": "아사누마 신타로",
+      "en": "Shintaro Asanuma"
+    }
+  },
+  "gender": "male",
+  "birth": "1976-01-05",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B5%85%E6%B2%BC%E6%99%8B%E5%A4%AA%E9%83%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B5%85%E6%B2%BC%E6%99%8B%E5%A4%AA%E9%83%8E",
+      "title": "浅沼晋太郎",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

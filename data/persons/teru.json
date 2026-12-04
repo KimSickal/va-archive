@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "teru",
+  "slug": "teru",
+  "name": {
+    "original_lang": "ja",
+    "original": "TERU",
+    "latin": "TERU",
+    "translated": {
+      "ko": "테루",
+      "en": "TERU"
+    }
+  },
+  "gender": "male",
+  "birth": "1971-06-08",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/TERU"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/TERU",
+      "title": "TERU",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

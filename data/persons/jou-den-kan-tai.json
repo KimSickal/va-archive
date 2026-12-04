@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "jou-den-kan-tai",
+  "slug": "jou-den-kan-tai",
+  "name": {
+    "original_lang": "ja",
+    "original": "上田堪大",
+    "aliases": {
+      "ja": [
+        "うえだかんだい"
+      ]
+    },
+    "translated": {
+      "ko": "우에다 칸다이",
+      "en": "Kandai Ueda"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1988-10-21",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%B0%E5%A0%AA%E5%A4%A7"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%B0%E5%A0%AA%E5%A4%A7",
+      "title": "上田堪大",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

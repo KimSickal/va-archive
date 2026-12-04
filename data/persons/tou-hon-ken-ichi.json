@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "tou-hon-ken-ichi",
+  "slug": "kenichi-yumoto",
+  "name": {
+    "original_lang": "ja",
+    "original": "湯本健一",
+    "latin": "Kenichi Yumoto",
+    "translated": {
+      "ko": "유모토 켄이치",
+      "en": "Kenichi Yumoto"
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=220275",
+      "title": "Kenichi YUMOTO - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%A4%E3%81%AEA",
+      "title": "ダイヤのA",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sou-sei-shou-ta",
+  "slug": "sou-sei-shou-ta",
+  "name": {
+    "original_lang": "ja",
+    "original": "蒼井翔太",
+    "aliases": {
+      "ja": [
+        "あおいしょうた"
+      ]
+    },
+    "translated": {
+      "ko": "아오이 쇼타",
+      "en": "Shota Aoi"
+    }
+  },
+  "gender": "male",
+  "birth": "1987-08-11",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%92%BC%E4%BA%95%E7%BF%94%E5%A4%AA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%92%BC%E4%BA%95%E7%BF%94%E5%A4%AA",
+      "title": "蒼井翔太",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

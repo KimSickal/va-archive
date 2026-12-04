@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "chuu-yuu-ichi-rou",
+  "slug": "chuu-yuu-ichi-rou",
+  "name": {
+    "original_lang": "ja",
+    "original": "中優一郎",
+    "aliases": {
+      "ja": [
+        "なかゆういちろう"
+      ]
+    },
+    "translated": {
+      "ko": "나카 유이치로",
+      "en": "Yuichiro Naka"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%84%AA%E4%B8%80%E9%83%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%84%AA%E4%B8%80%E9%83%8E",
+      "title": "中優一郎",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
