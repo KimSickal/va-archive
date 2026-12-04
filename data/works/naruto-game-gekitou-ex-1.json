@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "naruto-game-gekitou-ex-1",
+  "franchise_id": "naruto",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "NARUTO -ナルト- 疾風伝 激闘忍者大戦!EX",
+    "aliases": {
+      "en": [
+        "Naruto Shippūden: Gekitō Ninja Taisen! EX"
+      ]
+    },
+    "translated": {
+      "en": "Naruto Shippuden: Clash of Ninja EX",
+      "ko": "나루토 질풍전 격투닌자대전! EX"
+    }
+  },
+  "order": 222,
+  "status": "released",
+  "start_date": "2007-02-22",
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "エイティング",
+      "latin": "Eighting",
+      "official": {
+        "en": "Eighting"
+      }
+    }
+  ],
+  "platforms": [
+    "other"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "タカラトミー",
+      "latin": "Takara Tomy",
+      "official": {
+        "en": "Takara Tomy"
+      }
+    }
+  ],
+  "cast_follows_anime": true,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2007-02-22",
+      "credits": [],
+      "source_refs": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%28%E3%82%B2%E3%83%BC%E3%83%A0%29",
+      "title": "NARUTO -ナルト- (ゲーム)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://naruto.fandom.com/wiki/Naruto_Shipp%C5%ABden%3A_Gekit%C5%8D_Ninja_Taisen%21_EX",
+      "title": "Naruto Shippūden: Gekitō Ninja Taisen! EX | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "naruto-game-konoha-spirits",
+  "franchise_id": "naruto",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "NARUTO -ナルト- 木ノ葉スピリッツ!!",
+    "official": {
+      "en": "Naruto: Uzumaki Chronicles 2"
+    },
+    "translated": {
+      "ko": "나루토 나뭇잎 스피리츠!!"
+    }
+  },
+  "order": 220,
+  "status": "released",
+  "start_date": "2006-11-16",
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "ラクジン",
+      "latin": "Racjin",
+      "official": {
+        "en": "Racjin"
+      }
+    }
+  ],
+  "platforms": [
+    "other"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "バンダイナムコゲームス",
+      "latin": "Namco Bandai Games",
+      "official": {
+        "en": "Namco Bandai Games"
+      },
+      "aliases": {
+        "en": [
+          "Bandai Namco Games"
+        ]
+      }
+    }
+  ],
+  "cast_follows_anime": true,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2006-11-16",
+      "credits": [
+        {
+          "character": "ibushi",
+          "person": "tatekabe-wa-ya",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "character": "kyuu-goku-no-kai-rai",
+          "person": "oku-ryou-yuu-saku",
+          "role": "supporting",
+          "source_refs": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "character": "gandou",
+          "person": "shaku-sei-kou-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s7",
+            "s8"
+          ]
+        },
+        {
+          "character": "menou",
+          "person": "tou-kou-chi-kei-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s9",
+            "s10"
+          ]
+        },
+        {
+          "character": "yaku-mei-nashi-1-9",
+          "person": "shou-ya-tai-fu",
+          "role": "minor",
+          "source_refs": [
+            "s11"
+          ]
+        },
+        {
+          "character": "yaku-mei-nashi-2-9",
+          "person": "kou-hon-kan-shi",
+          "role": "minor",
+          "source_refs": [
+            "s12"
+          ]
+        },
+        {
+          "character": "yaku-mei-nashi-3-7",
+          "person": "kyuu-ka-ei-ji",
+          "role": "minor",
+          "source_refs": [
+            "s13"
+          ]
+        },
+        {
+          "character": "yaku-mei-nashi-4-7",
+          "person": "shaku-jou-yuu-ichi",
+          "role": "minor",
+          "source_refs": [
+            "s14"
+          ]
+        },
+        {
+          "character": "yaku-mei-nashi-5-6",
+          "person": "sei-koku-ka-sei",
+          "role": "minor",
+          "source_refs": [
+            "s15"
+          ]
+        },
+        {
+          "character": "yaku-mei-nashi-6-5",
+          "person": "toku-hon-kyou-bin",
+          "role": "minor",
+          "source_refs": [
+            "s16"
+          ]
+        },
+        {
+          "character": "yaku-mei-nashi-7-3",
+          "person": "hou-kou-shoku",
+          "role": "minor",
+          "source_refs": [
+            "s17"
+          ]
+        },
+        {
+          "character": "yaku-mei-nashi-8-3",
+          "person": "kichi-sou-man-ri",
+          "role": "minor",
+          "source_refs": [
+            "s18"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%28%E3%82%B2%E3%83%BC%E3%83%A0%29",
+      "title": "NARUTO -ナルト- (ゲーム)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://naruto.fandom.com/wiki/Naruto%3A_Uzumaki_Chronicles_2",
+      "title": "Naruto: Uzumaki Chronicles 2 | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%9F%E3%81%A6%E3%81%8B%E3%81%B9%E5%92%8C%E4%B9%9F",
+      "title": "たてかべ和也",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s4",
+      "url": "https://naruto.fandom.com/wiki/Ibushi",
+      "title": "Ibushi | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E8%89%AF%E6%9C%89%E4%BD%9C",
+      "title": "屋良有作",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s6",
+      "url": "https://naruto.fandom.com/wiki/Master_Puppet",
+      "title": "Master Puppet | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s7",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E4%BA%95%E5%BA%B7%E5%97%A3",
+      "title": "石井康嗣",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s8",
+      "url": "https://naruto.fandom.com/wiki/Gand%C5%8D",
+      "title": "Gandō | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s9",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A8%8B%E5%8F%A3%E6%99%BA%E6%81%B5%E5%AD%90",
+      "title": "樋口智恵子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s10",
+      "url": "https://naruto.fandom.com/wiki/Men%C5%8D_%28ninja%29",
+      "title": "Menō (ninja) | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s11",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E5%A4%A7%E8%BC%94",
+      "title": "小野大輔",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s12",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E6%9C%AC%E5%AF%9B%E5%BF%97",
+      "title": "岡本寛志",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s13",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E4%B8%8B%E6%A0%84%E6%B2%BB",
+      "title": "宮下栄治",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s14",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E4%B8%8A%E8%A3%95%E4%B8%80",
+      "title": "石上裕一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s15",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B4%B0%E8%B0%B7%E4%BD%B3%E6%AD%A3",
+      "title": "細谷佳正",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s16",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E6%9C%AC%E6%81%AD%E6%95%8F",
+      "title": "徳本恭敏",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s17",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B3%AF%E9%A6%99%E7%B9%94",
+      "title": "峯香織",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s18",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%80%89%E4%B8%87%E9%87%8C",
+      "title": "吉倉万里",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "naruto-game-uzumaki-ninden",
+  "franchise_id": "naruto",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "NARUTO -ナルト- うずまき忍伝",
+    "official": {
+      "en": "Naruto: Uzumaki Chronicles"
+    },
+    "translated": {
+      "ko": "나루토 우즈마키 인전"
+    }
+  },
+  "order": 214,
+  "status": "released",
+  "start_date": "2005-08-18",
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "ラクジン",
+      "latin": "Racjin",
+      "official": {
+        "en": "Racjin"
+      }
+    }
+  ],
+  "platforms": [
+    "other"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "バンダイ",
+      "latin": "Bandai",
+      "official": {
+        "en": "Bandai"
+      }
+    }
+  ],
+  "cast_follows_anime": true,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2005-08-18",
+      "credits": [
+        {
+          "character": "shin-gaku-karin",
+          "person": "sei-ya-ga-se",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "yaku-mei-nashi-1-8",
+          "person": "zen-den-yukie",
+          "role": "minor",
+          "source_refs": [
+            "s4"
+          ]
+        },
+        {
+          "character": "yaku-mei-nashi-2-8",
+          "person": "kou-kai-shun-shi",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%28%E3%82%B2%E3%83%BC%E3%83%A0%29",
+      "title": "NARUTO -ナルト- (ゲーム)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://naruto.fandom.com/wiki/Naruto%3A_Uzumaki_Chronicles",
+      "title": "Naruto: Uzumaki Chronicles | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B4%B0%E9%87%8E%E9%9B%85%E4%B8%96",
+      "title": "細野雅世",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E7%94%B0%E3%82%86%E3%81%8D%E3%81%88",
+      "title": "前田ゆきえ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%99%E9%9A%8E%E4%BF%8A%E5%97%A3",
+      "title": "髙階俊嗣",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
