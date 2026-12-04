@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "taku-den-taku-rou",
+  "slug": "takuro-sawada",
+  "name": {
+    "original_lang": "ja",
+    "original": "澤田拓郎",
+    "latin": "Takuro Sawada",
+    "aliases": {
+      "ja": [
+        "さわだたくろう"
+      ]
+    },
+    "translated": {
+      "ko": "사와다 타쿠로",
+      "en": "Takuro Sawada"
+    }
+  },
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1993-01-23",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%BE%A4%E7%94%B0%E6%8B%93%E9%83%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%BE%A4%E7%94%B0%E6%8B%93%E9%83%8E",
+      "title": "澤田拓郎",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.9.0"
+  }
+}

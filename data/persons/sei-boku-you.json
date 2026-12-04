@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sei-boku-you",
+  "slug": "haruka-aoki",
+  "name": {
+    "original_lang": "ja",
+    "original": "青木遥",
+    "latin": "Haruka Aoki",
+    "aliases": {
+      "ja": [
+        "あおきはるか"
+      ]
+    },
+    "translated": {
+      "ko": "아오키 하루카",
+      "en": "Haruka Aoki"
+    }
+  },
+  "nationality": [
+    "JP"
+  ],
+  "birth": "2011-12-03",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%9C%A8%E9%81%A5"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%9C%A8%E9%81%A5",
+      "title": "青木遥",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.9.0"
+  }
+}
