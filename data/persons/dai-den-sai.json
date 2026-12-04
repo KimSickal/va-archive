@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "dai-den-sai",
+  "slug": "dai-den-sai",
+  "name": {
+    "original_lang": "ja",
+    "original": "内田彩",
+    "aliases": {
+      "ja": [
+        "うちだあや"
+      ]
+    },
+    "translated": {
+      "ko": "우치다 아야",
+      "en": "Aya Uchida"
+    }
+  },
+  "gender": "female",
+  "birth": "1986-07-23",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%86%85%E7%94%B0%E5%BD%A9"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E7%94%B0%E5%BD%A9",
+      "title": "内田彩",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

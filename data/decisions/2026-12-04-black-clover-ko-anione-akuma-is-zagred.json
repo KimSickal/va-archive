@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-black-clover-ko-anione-akuma-is-zagred",
+  "date": "2026-12-04",
+  "kind": "field_value",
+  "subjects": [
+    {
+      "kind": "character",
+      "id": "black-clover/zaguredo"
+    },
+    {
+      "kind": "person",
+      "id": "jeong-ui-taek"
+    },
+    {
+      "kind": "work",
+      "id": "black-clover-s1"
+    }
+  ],
+  "decision": "애니원 한국어 더빙 크레딧 '정의택: 악마'를 기존 캐릭터 zaguredo(ザグレド)에 연결. credited_as '악마', role supporting, verification unverified",
+  "rationale": "일본어판에서 ザグレド는 '悪魔'로 크레딧됨(zaguredo 크레딧 credited_as 悪魔, 별칭 悪魔). 1기(~170화) 애니에 나오는 악마는 ザグレド와 リーベ뿐이고, リーベ는 ko.wikipedia에 '리베(아스타의 악마)'로 따로 적혀 있음(이승행). 따라서 같은 작품의 '악마' 크레딧은 ザグレド. 별도 nameless '악마'를 만들면 같은 캐릭터가 둘이 됨",
+  "evidence": [
+    {
+      "url": "https://ko.wikipedia.org/wiki/%EB%B8%94%EB%9E%99_%ED%81%B4%EB%A1%9C%EB%B2%84",
+      "tier": 2
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%90%E3%83%BC",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "yu-gang-jin",
+  "slug": "yu-gang-jin",
+  "name": {
+    "original_lang": "ko",
+    "original": "유강진",
+    "translated": {
+      "ja": "ユ・ガンジン",
+      "en": "Yu Gang-jin"
+    }
+  },
+  "birth": "1942-11-23",
+  "nationality": [
+    "KR"
+  ],
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EC%9C%A0%EA%B0%95%EC%A7%84"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9C%A0%EA%B0%95%EC%A7%84",
+      "title": "유강진",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
