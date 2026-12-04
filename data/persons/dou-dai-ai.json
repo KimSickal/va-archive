@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "dou-dai-ai",
+  "slug": "ai-horanai",
+  "name": {
+    "original_lang": "ja",
+    "original": "洞内愛",
+    "latin": "Ai Horanai",
+    "aliases": {
+      "ja": [
+        "ほらないあい"
+      ],
+      "en": [
+        "Ai Horanai"
+      ]
+    },
+    "translated": {
+      "ko": "호라나이 아이"
+    }
+  },
+  "gender": "female",
+  "birth": "1982-04-24",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B4%9E%E5%86%85%E6%84%9B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B4%9E%E5%86%85%E6%84%9B",
+      "title": "洞内愛 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=55997",
+      "title": "Ai HORANAI - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
