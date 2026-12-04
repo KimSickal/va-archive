@@ -1,0 +1,130 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "fullmetal-alchemist-daughter-of-the-dusk",
+  "franchise_id": "fullmetal-alchemist",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "鋼の錬金術師 FULLMETAL ALCHEMIST 黄昏の少女",
+    "aliases": {
+      "en": [
+        "Fullmetal Alchemist: Daughter of the Dusk"
+      ]
+    },
+    "translated": {
+      "ko": "강철의 연금술사 FULLMETAL ALCHEMIST 황혼의 소녀"
+    }
+  },
+  "order": 12,
+  "status": "released",
+  "start_date": "2009-12-10",
+  "platforms": [
+    "other"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "スクウェア・エニックス",
+      "latin": "Square Enix",
+      "official": {
+        "en": "Square Enix",
+        "ko": "스퀘어 에닉스"
+      }
+    }
+  ],
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2009-12-10",
+      "credits": [
+        {
+          "character": "kuraudio-riko-aerugo",
+          "person": "tou-chi-kou-ju",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "erena-fiori",
+          "person": "sai-tou-sen-wa",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "character": "petoru-hirudeburanto",
+          "person": "den-chuu-sei-gen",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s4"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%8B%BC%E3%81%AE%E9%8C%AC%E9%87%91%E8%A1%93%E5%B8%AB_FULLMETAL_ALCHEMIST",
+      "title": "鋼の錬金術師 FULLMETAL ALCHEMIST - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%9C%B0%E5%AE%8F%E6%A8%B9",
+      "title": "東地宏樹 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%8E%E8%97%A4%E5%8D%83%E5%92%8C",
+      "title": "斎藤千和 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E6%AD%A3%E5%BD%A6",
+      "title": "田中正彦 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  },
+  "cast_follows_anime": true
+}

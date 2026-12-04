@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "den-chuu-mina-jitsu",
+  "slug": "minami-tanaka",
+  "name": {
+    "original_lang": "ja",
+    "original": "田中みな実",
+    "latin": "Minami Tanaka",
+    "aliases": {
+      "ja": [
+        "たなかみなみ"
+      ],
+      "en": [
+        "Tanaka Minami"
+      ],
+      "ko": [
+        "타나카 미나미"
+      ]
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1986-11-23",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E3%81%BF%E3%81%AA%E5%AE%9F"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E3%81%BF%E3%81%AA%E5%AE%9F",
+      "title": "田中みな実 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

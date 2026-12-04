@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "fullmetal-alchemist-sacred-star-of-milos-oshiete-roy-kyokan",
+  "franchise_id": "fullmetal-alchemist",
+  "type": "anime_ona",
+  "title": {
+    "original_lang": "ja",
+    "original": "教えて!ロイ教官!!",
+    "latin": "Oshiete! Roy Kyokan!!",
+    "translated": {
+      "ko": "가르쳐 줘! 로이 교관!!",
+      "en": "Teach Us! Instructor Roy!!"
+    }
+  },
+  "order": 7,
+  "status": "finished",
+  "start_date": "2011",
+  "episodes": 3,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2011",
+      "credits": [
+        {
+          "character": "roi-masutangu",
+          "person": "san-boku-shin-ichi-rou",
+          "role": "main",
+          "assumption": "continued_cast",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "uinri-rokkuberu",
+          "person": "kou-hon-megumi",
+          "role": "main",
+          "assumption": "continued_cast",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "riza-hokuai",
+          "person": "setsu-ryuu-fu-bi-shi",
+          "role": "main",
+          "assumption": "continued_cast",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%8B%BC%E3%81%AE%E9%8C%AC%E9%87%91%E8%A1%93%E5%B8%AB_%E5%98%86%E3%81%8D%E3%81%AE%E4%B8%98%E3%81%AE%E8%81%96%E3%81%AA%E3%82%8B%E6%98%9F",
+      "title": "鋼の錬金術師 嘆きの丘の聖なる星 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.hagaren-movie.net/staffcast/",
+      "title": "スタッフ&キャスト | 鋼の錬金術師 嘆きの丘（ミロス）の聖なる星",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

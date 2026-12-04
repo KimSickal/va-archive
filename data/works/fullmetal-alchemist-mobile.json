@@ -1,0 +1,214 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "fullmetal-alchemist-mobile",
+  "franchise_id": "fullmetal-alchemist",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "鋼の錬金術師 MOBILE",
+    "aliases": {
+      "en": [
+        "Fullmetal Alchemist Mobile"
+      ]
+    },
+    "translated": {
+      "ko": "강철의 연금술사 MOBILE"
+    }
+  },
+  "order": 14,
+  "status": "ended_service",
+  "start_date": "2022-08-04",
+  "end_date": "2024-03-29",
+  "platforms": [
+    "ios",
+    "android"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "スクウェア・エニックス",
+      "latin": "Square Enix",
+      "official": {
+        "en": "Square Enix",
+        "ko": "스퀘어 에닉스"
+      }
+    }
+  ],
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2022-08-04",
+      "credits": [
+        {
+          "character": "masu-hyuzu",
+          "person": "shin-den-ken-ji-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "character": "arekkusu-rui-amusutorongu",
+          "person": "sei-tou-ji-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "character": "van-hoenhaimu",
+          "person": "kutsu-dai-ken-yuu",
+          "role": "supporting",
+          "source_refs": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "character": "o-fu-you",
+          "person": "tai-chou-mei-fu",
+          "role": "supporting",
+          "source_refs": [
+            "s5",
+            "s8"
+          ]
+        },
+        {
+          "character": "fu",
+          "person": "tou-you-jitsu",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "nokkusu",
+          "person": "shu-chou-shuu-shou",
+          "role": "supporting",
+          "source_refs": [
+            "s6"
+          ]
+        },
+        {
+          "character": "horingu",
+          "person": "chuu-den-jou-ji",
+          "role": "minor",
+          "source_refs": [
+            "s6"
+          ]
+        },
+        {
+          "character": "barudo",
+          "person": "shaku-sei-kou-shi",
+          "role": "minor",
+          "source_refs": [
+            "s6",
+            "s9"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%8B%BC%E3%81%AE%E9%8C%AC%E9%87%91%E8%A1%93%E5%B8%AB_FULLMETAL_ALCHEMIST",
+      "title": "鋼の錬金術師 FULLMETAL ALCHEMIST - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "http://www.jp.square-enix.com/hagane-mobile/",
+      "title": "鋼の錬金術師 MOBILE",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.famitsu.com/news/202202/17251675.html",
+      "title": "『鋼の錬金術師 モバイル』アームストロング、ロス、ヒューズ、ブラッドレイの情報が公開。アームストロング役を斉藤次郎、ヒューズ役を津田健次郎が担当",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.famitsu.com/news/202203/30256502.html",
+      "title": "『鋼の錬金術師 モバイル』傷の男（スカ―）、キンブリーなど4名のキャラ情報が公開。ヴァン・ホーエンハイム役は堀内賢雄が担当",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E9%8B%BC%E3%81%AE%E9%8C%AC%E9%87%91%E8%A1%93%E5%B8%AB%E3%81%AE%E4%B8%BB%E8%A6%81%E3%81%AA%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9",
+      "title": "鋼の錬金術師の主要な登場人物 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s6",
+      "url": "https://ja.wikipedia.org/wiki/%E9%8B%BC%E3%81%AE%E9%8C%AC%E9%87%91%E8%A1%93%E5%B8%AB%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9%E4%B8%80%E8%A6%A7",
+      "title": "鋼の錬金術師の登場人物一覧 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s7",
+      "url": "https://gematsu.com/2023/12/fullmetal-alchemist-mobile-to-end-service-on-march-29-2024",
+      "title": "Fullmetal Alchemist Mobile to end service on March 29, 2024",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s8",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A1%9A%E6%98%8E%E5%A4%AB",
+      "title": "大塚明夫 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s9",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E4%BA%95%E5%BA%B7%E5%97%A3",
+      "title": "石井康嗣 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  },
+  "cast_follows_anime": true
+}
