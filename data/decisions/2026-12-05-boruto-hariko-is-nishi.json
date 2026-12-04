@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-05-boruto-hariko-is-nishi",
+  "date": "2026-12-05",
+  "kind": "naming",
+  "subjects": [
+    {
+      "kind": "character",
+      "id": "nishi"
+    },
+    {
+      "kind": "character",
+      "id": "hariko"
+    },
+    {
+      "kind": "work",
+      "id": "boruto-tv-arc18"
+    }
+  ],
+  "decision": "205화 크레딧 'ハリコ'(岡井カツノリ)는 감지 닌자 ニシ와 같은 캐릭터. hariko를 nishi로 병합(스테이징에서만 생긴 ID라 redirect 불필요), nishi.aliases에 ハリコ/Hariko 추가, first_appearance를 boruto-tv-arc18로, arc18 Credit의 character를 nishi로 바꾸고 note에 크레딧 표기 원문 'Nishi (sensor) [Hariko]'",
+  "rationale": "Narutopedia 205화 크레딧은 'Nishi (sensor) [Hariko]', Nishi (sensor) 문서 Trivia는 애니 첫 등장 때 에피소드 크레딧에 다른 이름이 붙었고 만화에서 나중에 이름이 붙었다고 명시. 290·291화 크레딧 'Nishi (sensor) [Nishi]'와 같은 문서로 연결됨. 반대 근거 없음. 성우가 다른 것은 단역 회차 배정 차이.",
+  "evidence": [
+    {
+      "url": "https://naruto.fandom.com/wiki/Proof_(episode)",
+      "tier": 3
+    },
+    {
+      "url": "https://naruto.fandom.com/wiki/Nishi_(sensor)",
+      "tier": 3
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E4%BA%95%E3%82%AB%E3%83%84%E3%83%8E%E3%83%AA",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

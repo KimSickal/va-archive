@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "an-sai-ryuu-ta",
+  "slug": "ryuta-anzai",
+  "name": {
+    "original_lang": "ja",
+    "original": "安齋龍太",
+    "latin": "Ryuta Anzai",
+    "aliases": {
+      "ja": [
+        "あんざいりゅうた",
+        "安斎龍太"
+      ]
+    },
+    "translated": {
+      "ko": "안자이 류타",
+      "en": "Ryuta Anzai"
+    }
+  },
+  "gender": "male",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%AE%89%E9%BD%8B%E9%BE%8D%E5%A4%AA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E9%BD%8B%E9%BE%8D%E5%A4%AA",
+      "title": "安齋龍太 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.9.0"
+  }
+}
