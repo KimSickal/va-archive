@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-den-bi-sa-ki",
+  "slug": "san-den-bi-sa-ki",
+  "name": {
+    "original_lang": "ja",
+    "original": "山田美沙希",
+    "aliases": {
+      "ja": [
+        "やまだみさき"
+      ]
+    },
+    "translated": {
+      "ko": "야마다 미사키",
+      "en": "Misaki Yamada"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "2003",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E7%94%B0%E7%BE%8E%E6%B2%99%E5%B8%8C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E7%94%B0%E7%BE%8E%E6%B2%99%E5%B8%8C",
+      "title": "山田美沙希",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=252073",
+      "title": "Misaki Yamada - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

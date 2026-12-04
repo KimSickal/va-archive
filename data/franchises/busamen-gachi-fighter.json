@@ -1,0 +1,623 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "busamen-gachi-fighter",
+  "title": {
+    "original_lang": "ja",
+    "original": "ブサメンガチファイター",
+    "official": {
+      "ko": "추남 진성 파이터",
+      "en": "Uglymug, Epicfighter"
+    },
+    "aliases": {
+      "ja": [
+        "ブサガチ"
+      ]
+    }
+  },
+  "original_media": "web_novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%82%B5%E3%83%A1%E3%83%B3%E3%82%AC%E3%83%81%E3%83%95%E3%82%A1%E3%82%A4%E3%82%BF%E3%83%BC",
+    "en": "https://en.wikipedia.org/wiki/Uglymug,_Epicfighter"
+  },
+  "characters": [
+    {
+      "id": "kichi-kou-shigeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "吉岡しげる",
+        "translated": {
+          "ko": "요시오카 시게루",
+          "en": "Shigeru Yoshioka"
+        }
+      },
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "sei-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "聖華",
+        "translated": {
+          "ko": "세이카",
+          "en": "Seika"
+        }
+      },
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "sei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "誠司",
+        "translated": {
+          "ko": "세이지",
+          "en": "Seiji"
+        }
+      },
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "rizu",
+      "name": {
+        "original_lang": "ja",
+        "original": "リーズ",
+        "translated": {
+          "ko": "리즈",
+          "en": "Leeds"
+        }
+      },
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "karina",
+      "name": {
+        "original_lang": "ja",
+        "original": "カリナ",
+        "translated": {
+          "ko": "카리나",
+          "en": "Karina"
+        },
+        "aliases": {
+          "ja": [
+            "白鳥礼子"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "haku-chou-kyou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "白鳥京子",
+        "translated": {
+          "ko": "시라토리 쿄코",
+          "en": "Kyoko Shiratori"
+        }
+      },
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "ka-tou-shuu-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "加藤修史",
+        "translated": {
+          "ko": "카토 슈지",
+          "en": "Shuji Kato"
+        }
+      },
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "kou-hi-yoshio",
+      "name": {
+        "original_lang": "ja",
+        "original": "甲斐よしお",
+        "translated": {
+          "ko": "카이 요시오",
+          "en": "Yoshio Kai"
+        }
+      },
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "kiku-mei-ria",
+      "name": {
+        "original_lang": "ja",
+        "original": "菊名リア",
+        "translated": {
+          "ko": "키쿠나 리아",
+          "en": "Ria Kikuna"
+        }
+      },
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "bi-den",
+      "name": {
+        "original_lang": "ja",
+        "original": "梶田",
+        "translated": {
+          "ko": "카지타",
+          "en": "Kajita"
+        }
+      },
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "kai-dou-gen-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "海堂元治",
+        "translated": {
+          "ko": "카이도 모토하루",
+          "en": "Motoharu Kaido"
+        }
+      },
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "ou-sei-hei-zou",
+      "name": {
+        "original_lang": "ja",
+        "original": "桜井平蔵",
+        "translated": {
+          "ko": "사쿠라이 헤이조",
+          "en": "Heizo Sakurai"
+        }
+      },
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "shou-han",
+      "name": {
+        "original_lang": "ja",
+        "original": "松坂",
+        "translated": {
+          "ko": "마츠자카",
+          "en": "Matsuzaka"
+        }
+      },
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "rei-boku",
+      "name": {
+        "original_lang": "ja",
+        "original": "鈴木",
+        "translated": {
+          "ko": "스즈키",
+          "en": "Suzuki"
+        }
+      },
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "kyou-shi-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "恭志郎",
+        "translated": {
+          "ko": "쿄시로",
+          "en": "Kyoshiro"
+        }
+      },
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "rei-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "伶亜",
+        "translated": {
+          "ko": "레이아",
+          "en": "Reia"
+        }
+      },
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "sei-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "井頭",
+        "translated": {
+          "ko": "이가시라",
+          "en": "Igashira"
+        }
+      },
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "kyou-shi-rou-no-shu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "恭志郎の手下",
+        "translated": {
+          "ko": "쿄시로의 부하",
+          "en": "Kyoshiro's minion"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "bou-ken-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "冒険者",
+        "translated": {
+          "ko": "모험가",
+          "en": "Adventurer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "monsuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "モンスター",
+        "translated": {
+          "ko": "몬스터",
+          "en": "Monster"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "客",
+        "translated": {
+          "ko": "손님",
+          "en": "Customer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "sutaffu",
+      "name": {
+        "original_lang": "ja",
+        "original": "スタッフ",
+        "translated": {
+          "ko": "스태프",
+          "en": "Staff"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "kai-dou-no-shu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "海堂の手下",
+        "translated": {
+          "ko": "카이도의 부하",
+          "en": "Kaido's subordinate"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "goburin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴブリン",
+        "translated": {
+          "ko": "고블린",
+          "en": "Goblin"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "sai-han-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "裁判官",
+        "translated": {
+          "ko": "재판관",
+          "en": "Judge"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "jo-sei-shoku-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性職員",
+        "translated": {
+          "ko": "여성 직원",
+          "en": "Female staff"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "gai-no-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人",
+        "translated": {
+          "ko": "마을 사람",
+          "en": "Townsperson"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "rei-a-no-hi-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "伶亜の彼氏",
+        "translated": {
+          "ko": "레이아의 남자친구",
+          "en": "Reia's boyfriend"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "jo-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性",
+        "translated": {
+          "ko": "여성",
+          "en": "Woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "kei-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "係員",
+        "translated": {
+          "ko": "담당자",
+          "en": "Attendant"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "banigaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "バニーガール",
+        "translated": {
+          "ko": "바니걸",
+          "en": "Bunny girl"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "dira",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディーラー",
+        "translated": {
+          "ko": "딜러",
+          "en": "Dealer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "bi-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "美女",
+        "translated": {
+          "ko": "미녀",
+          "en": "Beautiful woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "anaunsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナウンス",
+        "translated": {
+          "ko": "안내 방송",
+          "en": "Announcement"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "shoku-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "職員",
+        "translated": {
+          "ko": "직원",
+          "en": "Staff member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "shou-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "少女",
+        "translated": {
+          "ko": "소녀",
+          "en": "Girl"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "shou-jo-no-tei",
+      "name": {
+        "original_lang": "ja",
+        "original": "少女の弟",
+        "translated": {
+          "ko": "소녀의 남동생",
+          "en": "Girl's younger brother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "店員",
+        "translated": {
+          "ko": "점원",
+          "en": "Clerk"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    },
+    {
+      "id": "shou-nen",
+      "name": {
+        "original_lang": "ja",
+        "original": "少年",
+        "translated": {
+          "ko": "소년",
+          "en": "Boy"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "busamen-gachi-fighter-tv"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%82%B5%E3%83%A1%E3%83%B3%E3%82%AC%E3%83%81%E3%83%95%E3%82%A1%E3%82%A4%E3%82%BF%E3%83%BC",
+      "title": "ブサメンガチファイター",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s36",
+      "url": "https://en.wikipedia.org/wiki/Uglymug,_Epicfighter",
+      "title": "Uglymug, Epicfighter",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

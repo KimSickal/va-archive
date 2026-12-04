@@ -1,0 +1,687 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "koujo-denka-no-kateikyoushi",
+  "title": {
+    "original_lang": "ja",
+    "original": "公女殿下の家庭教師",
+    "official": {
+      "ko": "공녀 전하의 가정교사",
+      "en": "Private Tutor to the Duke's Daughter"
+    },
+    "aliases": {
+      "ja": [
+        "こうじょでんかのかていきょうし"
+      ]
+    }
+  },
+  "original_media": "web_novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%85%AC%E5%A5%B3%E6%AE%BF%E4%B8%8B%E3%81%AE%E5%AE%B6%E5%BA%AD%E6%95%99%E5%B8%AB",
+    "en": "https://en.wikipedia.org/wiki/Private_Tutor_to_the_Duke%27s_Daughter"
+  },
+  "characters": [
+    {
+      "id": "aren",
+      "name": {
+        "original_lang": "ja",
+        "original": "アレン",
+        "translated": {
+          "ko": "앨런",
+          "en": "Allen"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-voice-comic"
+      }
+    },
+    {
+      "id": "tina-hawado",
+      "name": {
+        "original_lang": "ja",
+        "original": "ティナ・ハワード",
+        "translated": {
+          "ko": "티나 하워드",
+          "en": "Tina Howard"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-voice-comic"
+      }
+    },
+    {
+      "id": "eri-uoka",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリー・ウォーカー",
+        "translated": {
+          "ko": "엘리 워커",
+          "en": "Ellie Walker"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-voice-comic"
+      }
+    },
+    {
+      "id": "ridiya-rinsuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "リディヤ・リンスター",
+        "translated": {
+          "ko": "리디야 린스터",
+          "en": "Lydia Leinster"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "sutera-hawado",
+      "name": {
+        "original_lang": "ja",
+        "original": "ステラ・ハワード",
+        "translated": {
+          "ko": "스텔라 하워드",
+          "en": "Stella Howard"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "karen",
+      "name": {
+        "original_lang": "ja",
+        "original": "カレン",
+        "translated": {
+          "ko": "카렌",
+          "en": "Caren"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "rine-rinsuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "リィネ・リンスター",
+        "translated": {
+          "ko": "리네 린스터",
+          "en": "Lynne Leinster"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "waruta-hawado",
+      "name": {
+        "original_lang": "ja",
+        "original": "ワルター・ハワード",
+        "translated": {
+          "ko": "발터 하워드",
+          "en": "Walter Howard"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-voice-comic"
+      }
+    },
+    {
+      "id": "gurahamu-uoka",
+      "name": {
+        "original_lang": "ja",
+        "original": "グラハム・ウォーカー",
+        "translated": {
+          "ko": "그레이엄 워커",
+          "en": "Graham Walker"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-voice-comic"
+      }
+    },
+    {
+      "id": "ankosan",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンコさん",
+        "translated": {
+          "ko": "앙코 씨",
+          "en": "Anko-san"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "sheri-uoka",
+      "name": {
+        "original_lang": "ja",
+        "original": "シェリー・ウォーカー",
+        "translated": {
+          "ko": "셸리 워커",
+          "en": "Shelley Walker"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "risa-rinsuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "リサ・リンスター",
+        "translated": {
+          "ko": "리사 린스터",
+          "en": "Lisa Leinster"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "richado-rinsuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "リチャード・リンスター",
+        "translated": {
+          "ko": "리처드 린스터",
+          "en": "Richard Leinster"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "anna",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンナ",
+        "translated": {
+          "ko": "안나",
+          "en": "Anna"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "jerarudo-ueinraito",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジェラルド・ウェインライト",
+        "translated": {
+          "ko": "제럴드 웨인라이트",
+          "en": "Gerard Wainwright"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "giru-oruguren",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギル・オルグレン",
+        "translated": {
+          "ko": "길 올그렌",
+          "en": "Gil Algren"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "ferishia-fosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "フェリシア・フォス",
+        "translated": {
+          "ko": "펠리시아 포스",
+          "en": "Felicia Fosse"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "roddo-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロッド卿",
+        "translated": {
+          "ko": "로드 경",
+          "en": "Sir Rod"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "roza-hawado",
+      "name": {
+        "original_lang": "ja",
+        "original": "ローザ・ハワード",
+        "translated": {
+          "ko": "로자 하워드",
+          "en": "Rosa Howard"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "erunsuto-fosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "エルンスト・フォス",
+        "translated": {
+          "ko": "에른스트 포스",
+          "en": "Ernest Fosse"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "jasupa-ueinraito",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャスパー・ウェインライト",
+        "translated": {
+          "ko": "재스퍼 웨인라이트",
+          "en": "Jasper Wainwright"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "fureddo-hakurei",
+      "name": {
+        "original_lang": "ja",
+        "original": "フレッド・ハークレイ",
+        "translated": {
+          "ko": "프레드 하클리",
+          "en": "Fred Harkley"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "patorishia-rokkuhato",
+      "name": {
+        "original_lang": "ja",
+        "original": "パトリシア・ロックハート",
+        "translated": {
+          "ko": "퍼트리샤 록하트",
+          "en": "Patricia Lockhart"
+        }
+      },
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "hyou-kaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "氷鶴",
+        "translated": {
+          "ko": "빙학",
+          "en": "Ice Crane"
+        }
+      },
+      "spoiler": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "kyou-ju",
+      "name": {
+        "original_lang": "ja",
+        "original": "教授",
+        "translated": {
+          "ko": "교수",
+          "en": "Professor"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-voice-comic"
+      }
+    },
+    {
+      "id": "shitsu-ji-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "執事A",
+        "translated": {
+          "ko": "집사 A",
+          "en": "Butler A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "shitsu-ji-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "執事B",
+        "translated": {
+          "ko": "집사 B",
+          "en": "Butler B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "shitsu-ji-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "執事C",
+        "translated": {
+          "ko": "집사 C",
+          "en": "Butler C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "meido-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイドA",
+        "translated": {
+          "ko": "메이드 A",
+          "en": "Maid A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "meido-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイドB",
+        "translated": {
+          "ko": "메이드 B",
+          "en": "Maid B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "meido-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイドC",
+        "translated": {
+          "ko": "메이드 C",
+          "en": "Maid C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "kan-kyaku-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客A",
+        "translated": {
+          "ko": "관객 A",
+          "en": "Audience member A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "kan-kyaku-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客B",
+        "translated": {
+          "ko": "관객 B",
+          "en": "Audience member B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "kin-ei-ki-shi-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "近衛騎士A",
+        "translated": {
+          "ko": "근위기사 A",
+          "en": "Royal guard knight A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "kin-ei-ki-shi-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "近衛騎士B",
+        "translated": {
+          "ko": "근위기사 B",
+          "en": "Royal guard knight B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "kin-ei-ki-shi-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "近衛騎士C",
+        "translated": {
+          "ko": "근위기사 C",
+          "en": "Royal guard knight C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "kin-ei-ki-shi-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "近衛騎士D",
+        "translated": {
+          "ko": "근위기사 D",
+          "en": "Royal guard knight D"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "sei-to-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒A",
+        "translated": {
+          "ko": "학생 A",
+          "en": "Student A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "sei-to-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒B",
+        "translated": {
+          "ko": "학생 B",
+          "en": "Student B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "sei-to-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒C",
+        "translated": {
+          "ko": "학생 C",
+          "en": "Student C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "shi-hai-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "支配人",
+        "translated": {
+          "ko": "지배인",
+          "en": "Manager"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "dan-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "男客",
+        "translated": {
+          "ko": "남자 손님",
+          "en": "Male customer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "kou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "講師",
+        "translated": {
+          "ko": "강사",
+          "en": "Lecturer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    },
+    {
+      "id": "dan-shi-sei-to-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子生徒A",
+        "translated": {
+          "ko": "남학생 A",
+          "en": "Male student A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "koujo-denka-no-kateikyoushi-tv"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%AC%E5%A5%B3%E6%AE%BF%E4%B8%8B%E3%81%AE%E5%AE%B6%E5%BA%AD%E6%95%99%E5%B8%AB",
+      "title": "公女殿下の家庭教師",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s39",
+      "url": "https://en.wikipedia.org/wiki/Private_Tutor_to_the_Duke%27s_Daughter",
+      "title": "Private Tutor to the Duke's Daughter",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

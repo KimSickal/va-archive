@@ -1,0 +1,952 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "zenshu",
+  "title": {
+    "original_lang": "ja",
+    "original": "全修。",
+    "latin": "Zenshu",
+    "official": {
+      "ko": "전수.",
+      "en": "ZENSHU"
+    },
+    "aliases": {
+      "ja": [
+        "ぜんしゅう"
+      ]
+    }
+  },
+  "original_media": "anime_original",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%85%A8%E4%BF%AE%E3%80%82"
+  },
+  "characters": [
+    {
+      "id": "kou-rai-natsu-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "広瀬ナツ子",
+        "aliases": {
+          "ja": [
+            "ひろせなつこ"
+          ]
+        },
+        "translated": {
+          "ko": "히로세 나츠코",
+          "en": "Natsuko Hirose"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "ruku-bureibuhato",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルーク・ブレイブハート",
+        "translated": {
+          "ko": "루크 브레이브하트",
+          "en": "Luke Braveheart"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "yunio",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユニオ",
+        "translated": {
+          "ko": "유니오",
+          "en": "Unio"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "memerun",
+      "name": {
+        "original_lang": "ja",
+        "original": "メメルン",
+        "translated": {
+          "ko": "메메룬",
+          "en": "Memerun"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "qj",
+      "name": {
+        "original_lang": "ja",
+        "original": "QJ",
+        "translated": {
+          "ko": "QJ",
+          "en": "QJ"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "jasutisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャスティス",
+        "translated": {
+          "ko": "저스티스",
+          "en": "Justice"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "desuteni-hatouomingu",
+      "name": {
+        "original_lang": "ja",
+        "original": "デステニー・ハートウォーミング",
+        "translated": {
+          "ko": "데스티니 하트워밍",
+          "en": "Destiny Heartwarming"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "kaku-san-ki-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "鶴山亀太郎",
+        "aliases": {
+          "ja": [
+            "つるやまかめたろう"
+          ]
+        },
+        "translated": {
+          "ko": "츠루야마 카메타로",
+          "en": "Kametaro Tsuruyama"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "baobabu-you",
+      "name": {
+        "original_lang": "ja",
+        "original": "バオバブ様",
+        "translated": {
+          "ko": "바오바브 님",
+          "en": "Baobab"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "megu",
+      "name": {
+        "original_lang": "ja",
+        "original": "メグ",
+        "translated": {
+          "ko": "메그",
+          "en": "Meg"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "sari",
+      "name": {
+        "original_lang": "ja",
+        "original": "サリー",
+        "translated": {
+          "ko": "샐리",
+          "en": "Sally"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "meri",
+      "name": {
+        "original_lang": "ja",
+        "original": "メリー",
+        "translated": {
+          "ko": "메리",
+          "en": "Merry"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "shun-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "春子",
+        "translated": {
+          "ko": "하루코",
+          "en": "Haruko"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "shi-kyou-midori",
+      "name": {
+        "original_lang": "ja",
+        "original": "市橋ミドリ",
+        "translated": {
+          "ko": "이치하시 미도리",
+          "en": "Midori Ichihashi"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "ni-no-kyuu-shuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "二ノ宮シュウ",
+        "translated": {
+          "ko": "니노미야 슈",
+          "en": "Shu Ninomiya"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "sou-sei-san-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "蒼井三郎",
+        "translated": {
+          "ko": "아오이 사부로",
+          "en": "Saburo Aoi"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "ryuu-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "竜崎",
+        "translated": {
+          "ko": "류자키",
+          "en": "Ryuzaki"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "kapitan",
+      "name": {
+        "original_lang": "ja",
+        "original": "カピタン",
+        "translated": {
+          "ko": "카피탄",
+          "en": "Capitan"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "adomiraru",
+      "name": {
+        "original_lang": "ja",
+        "original": "アドミラル",
+        "translated": {
+          "ko": "애드미럴",
+          "en": "Admiral"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "chingosuman",
+      "name": {
+        "original_lang": "ja",
+        "original": "チンゴスマン",
+        "translated": {
+          "ko": "친고스맨",
+          "en": "Chingosman"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "chou-jitsu-zai-igujisuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "超実在イグジスト",
+        "translated": {
+          "ko": "초실재 이그지스트",
+          "en": "Ultimate Exister"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "sabarukyattomasuku",
+      "name": {
+        "original_lang": "ja",
+        "original": "サーバルキャットマスク",
+        "translated": {
+          "ko": "서벌캣 마스크",
+          "en": "Serval Cat Mask"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "ganga",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガンガー",
+        "translated": {
+          "ko": "건거",
+          "en": "Ganger"
+        }
+      },
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "ri-ji-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "理事長",
+        "translated": {
+          "ko": "이사장",
+          "en": "Chairman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "chou-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "町長",
+        "translated": {
+          "ko": "읍장",
+          "en": "Mayor"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "sha-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "社長",
+        "translated": {
+          "ko": "사장",
+          "en": "President"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "naomi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナオミ",
+        "translated": {
+          "ko": "나오미",
+          "en": "Naomi"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "sukeban-ma-hou-shou-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "スケバン魔法少女",
+        "translated": {
+          "ko": "불량소녀 마법소녀",
+          "en": "Delinquent Magical Girl"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "sho-ren-fasutorabuno-shu-jin-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "初恋ファーストラブの主人公",
+        "translated": {
+          "ko": "『첫사랑 퍼스트 러브』의 주인공",
+          "en": "Protagonist of First Love"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "beteran-en-shutsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベテラン演出",
+        "translated": {
+          "ko": "베테랑 연출",
+          "en": "Veteran episode director"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "dan-sei-sei-saku-shin-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性制作進行",
+        "translated": {
+          "ko": "남성 제작 진행",
+          "en": "Male production assistant"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "jo-sei-sei-saku-shin-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性制作進行",
+        "translated": {
+          "ko": "여성 제작 진행",
+          "en": "Female production assistant"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "dan-sei-animeta",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性アニメーター",
+        "translated": {
+          "ko": "남성 애니메이터",
+          "en": "Male animator"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "hei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "兵士",
+        "translated": {
+          "ko": "병사",
+          "en": "Soldier"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "jo-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子",
+        "translated": {
+          "ko": "여자",
+          "en": "Girl"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "chou-min-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "町民たち",
+        "translated": {
+          "ko": "마을 사람들",
+          "en": "Townspeople"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "shi-sai",
+      "name": {
+        "original_lang": "ja",
+        "original": "司祭",
+        "translated": {
+          "ko": "사제",
+          "en": "Priest"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "jo-shi-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子A",
+        "translated": {
+          "ko": "여자 A",
+          "en": "Girl A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "jo-shi-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子B",
+        "translated": {
+          "ko": "여자 B",
+          "en": "Girl B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "jo-shi-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子C",
+        "translated": {
+          "ko": "여자 C",
+          "en": "Girl C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "jo-shi-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子D",
+        "translated": {
+          "ko": "여자 D",
+          "en": "Girl D"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "chou-chou-no-bu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "町長の部下",
+        "translated": {
+          "ko": "읍장의 부하",
+          "en": "Mayor's subordinate"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "chou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "町人",
+        "translated": {
+          "ko": "마을 사람",
+          "en": "Townsperson"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "shin-sha-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "信者A",
+        "translated": {
+          "ko": "신자 A",
+          "en": "Believer A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "shin-sha-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "信者B",
+        "translated": {
+          "ko": "신자 B",
+          "en": "Believer B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "gai-jin-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "街人A",
+        "translated": {
+          "ko": "마을 사람 A",
+          "en": "Townsfolk A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "gai-jin-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "街人B",
+        "translated": {
+          "ko": "마을 사람 B",
+          "en": "Townsfolk B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "gai-jin-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "街人C",
+        "translated": {
+          "ko": "마을 사람 C",
+          "en": "Townsfolk C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "shi-kyou-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供たち",
+        "translated": {
+          "ko": "아이들",
+          "en": "Children"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "juu-min",
+      "name": {
+        "original_lang": "ja",
+        "original": "住民",
+        "translated": {
+          "ko": "주민",
+          "en": "Resident"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "megane",
+      "name": {
+        "original_lang": "ja",
+        "original": "メガネ",
+        "translated": {
+          "ko": "안경",
+          "en": "Glasses"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "bandana",
+      "name": {
+        "original_lang": "ja",
+        "original": "バンダナ",
+        "translated": {
+          "ko": "반다나",
+          "en": "Bandana"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "zen-hatsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "前髪",
+        "translated": {
+          "ko": "앞머리",
+          "en": "Bangs"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "dan-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子",
+        "translated": {
+          "ko": "남자",
+          "en": "Boy"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "yanki",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤンキー",
+        "translated": {
+          "ko": "양키",
+          "en": "Yankee"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "sen-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "先生",
+        "translated": {
+          "ko": "선생님",
+          "en": "Teacher"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "shu-jou-no-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "酒場の客",
+        "translated": {
+          "ko": "술집 손님",
+          "en": "Bar patron"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "kyo-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "巨人",
+        "translated": {
+          "ko": "거인",
+          "en": "Giant"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "shin-sha-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "信者たち",
+        "translated": {
+          "ko": "신자들",
+          "en": "Believers"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "batsu-tai-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "伐隊たち",
+        "translated": {
+          "ko": "벌채대원들",
+          "en": "Logging crew"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    },
+    {
+      "id": "shin-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "信者",
+        "translated": {
+          "ko": "신자",
+          "en": "Believer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "zenshu-tv"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%A8%E4%BF%AE%E3%80%82",
+      "title": "全修。",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://zenshu-anime.com/",
+      "title": "オリジナルTVアニメ『全修。』公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

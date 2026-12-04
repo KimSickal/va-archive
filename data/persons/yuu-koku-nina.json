@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "yuu-koku-nina",
+  "slug": "yuu-koku-nina",
+  "name": {
+    "original_lang": "ja",
+    "original": "熊谷ニーナ",
+    "aliases": {
+      "ja": [
+        "くまがやにーな"
+      ]
+    },
+    "translated": {
+      "ko": "쿠마가야 니나",
+      "en": "Nina Kumagaya"
+    }
+  },
+  "gender": "female",
+  "birth": "1963-07-18",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%86%8A%E8%B0%B7%E3%83%8B%E3%83%BC%E3%83%8A"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E8%B0%B7%E3%83%8B%E3%83%BC%E3%83%8A",
+      "title": "熊谷ニーナ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

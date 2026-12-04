@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-shou-aimi",
+  "slug": "san-shou-aimi",
+  "name": {
+    "original_lang": "ja",
+    "original": "山咲あいみ",
+    "aliases": {
+      "ja": [
+        "やまざきあいみ"
+      ]
+    },
+    "translated": {
+      "ko": "야마자키 아이미",
+      "en": "Aimi Yamasaki"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%92%B2%E3%81%82%E3%81%84%E3%81%BF"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%92%B2%E3%81%82%E3%81%84%E3%81%BF",
+      "title": "山咲あいみ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=213832",
+      "title": "Aimi Yamasaki - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
