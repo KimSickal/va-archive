@@ -1,0 +1,1683 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "mattaku-saikin-no-tantei-to-kitara",
+  "title": {
+    "original_lang": "ja",
+    "original": "まったく最近の探偵ときたら",
+    "official": {
+      "ko": "하여튼 요즘 탐정은",
+      "en": "Detectives These Days Are Crazy!"
+    },
+    "aliases": {
+      "ja": [
+        "まったくさいきんのたんていときたら"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%81%BE%E3%81%A3%E3%81%9F%E3%81%8F%E6%9C%80%E8%BF%91%E3%81%AE%E6%8E%A2%E5%81%B5%E3%81%A8%E3%81%8D%E3%81%9F%E3%82%89",
+    "en": "https://en.wikipedia.org/wiki/Detectives_These_Days_Are_Crazy!"
+  },
+  "characters": [
+    {
+      "id": "mei-un-kei-ichi-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "名雲桂一郎",
+        "aliases": {
+          "ja": [
+            "なぐもけいいちろう"
+          ],
+          "en": [
+            "Keiichiro Nagumo"
+          ]
+        },
+        "translated": {
+          "ko": "나구모 케이이치로"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-voice-comic"
+      }
+    },
+    {
+      "id": "chuu-sei-shin-haku",
+      "name": {
+        "original_lang": "ja",
+        "original": "中西真白",
+        "aliases": {
+          "ja": [
+            "なかにしましろ"
+          ],
+          "en": [
+            "Mashiro Nakanishi"
+          ]
+        },
+        "translated": {
+          "ko": "나카니시 마시로"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-voice-comic"
+      }
+    },
+    {
+      "id": "yoku-kai-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "翌檜ユウ",
+        "aliases": {
+          "ja": [
+            "あすなろゆう"
+          ],
+          "en": [
+            "Yu Asunaro"
+          ]
+        },
+        "translated": {
+          "ko": "아스나로 유"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "fuu-kan-hana",
+      "name": {
+        "original_lang": "ja",
+        "original": "風巻ハナ",
+        "aliases": {
+          "ja": [
+            "かざまきはな"
+          ],
+          "en": [
+            "Hana Kazamaki"
+          ]
+        },
+        "translated": {
+          "ko": "카자마키 하나"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "kon-shin-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "根津太郎",
+        "aliases": {
+          "ja": [
+            "ねづたろう"
+          ],
+          "en": [
+            "Taro Nezu"
+          ]
+        },
+        "translated": {
+          "ko": "네즈 타로"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-voice-comic"
+      }
+    },
+    {
+      "id": "sei-ya-azuha",
+      "name": {
+        "original_lang": "ja",
+        "original": "星野アズハ",
+        "aliases": {
+          "ja": [
+            "ほしのあずは"
+          ],
+          "en": [
+            "Azuha Hoshino"
+          ]
+        },
+        "translated": {
+          "ko": "호시노 아즈하"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "bi-ba-han-fuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "美馬坂風",
+        "aliases": {
+          "ja": [
+            "みまさかふう"
+          ],
+          "en": [
+            "Fu Mimasaka"
+          ]
+        },
+        "translated": {
+          "ko": "미마사카 후"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "keruberosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケルベロス",
+        "aliases": {
+          "en": [
+            "Cerberus"
+          ]
+        },
+        "translated": {
+          "ko": "케르베로스"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-voice-comic"
+      }
+    },
+    {
+      "id": "bi-ba-han-sou-ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "美馬坂総也",
+        "aliases": {
+          "ja": [
+            "みまさかそうや"
+          ],
+          "en": [
+            "Soya Mimasaka"
+          ]
+        },
+        "translated": {
+          "ko": "미마사카 소야"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "nyuu-shu-shi-shoku-ojisan",
+      "name": {
+        "original_lang": "ja",
+        "original": "乳首試食おじさん",
+        "aliases": {
+          "en": [
+            "Nipple-Tasting Man"
+          ]
+        },
+        "translated": {
+          "ko": "젖꼭지 시식 아저씨"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "juu-ji-kyou-mou-ojisan",
+      "name": {
+        "original_lang": "ja",
+        "original": "十字胸毛おじさん",
+        "aliases": {
+          "en": [
+            "Cross Chest Hair Man"
+          ]
+        },
+        "translated": {
+          "ko": "십자 가슴털 아저씨"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "ropu-tai-kou-kiojisan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロープ大好きおじさん",
+        "aliases": {
+          "en": [
+            "Man Who Likes Ropes"
+          ]
+        },
+        "translated": {
+          "ko": "로프 애호 아저씨"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "kochi",
+      "name": {
+        "original_lang": "ja",
+        "original": "コーチ",
+        "aliases": {
+          "en": [
+            "Coach"
+          ]
+        },
+        "translated": {
+          "ko": "코치"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "masuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "マスター",
+        "aliases": {
+          "en": [
+            "Master"
+          ]
+        },
+        "translated": {
+          "ko": "마스터"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "buronto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブロント",
+        "aliases": {
+          "en": [
+            "Bronto"
+          ]
+        },
+        "translated": {
+          "ko": "브론토"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "beronika",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベロニカ",
+        "aliases": {
+          "en": [
+            "Veronica"
+          ]
+        },
+        "translated": {
+          "ko": "베로니카"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "sukupuojisan",
+      "name": {
+        "original_lang": "ja",
+        "original": "スクープおじさん",
+        "translated": {
+          "ko": "특종 아저씨",
+          "en": "Uncle Scoop"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "jiji",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジジィ",
+        "translated": {
+          "ko": "영감",
+          "en": "Old man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "soku-ritsu-sou",
+      "name": {
+        "original_lang": "ja",
+        "original": "足立聡",
+        "aliases": {
+          "en": [
+            "Satoshi Adachi"
+          ]
+        },
+        "translated": {
+          "ko": "아다치 사토시"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "yoku-kai-nofan",
+      "name": {
+        "original_lang": "ja",
+        "original": "翌檜のファン",
+        "translated": {
+          "ko": "아스나로의 팬",
+          "en": "Asunaro fan"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "kyuu-ya-shigeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "宮野シゲル",
+        "aliases": {
+          "en": [
+            "Shigeru Miyano"
+          ]
+        },
+        "translated": {
+          "ko": "미야노 시게루"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "jo-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性",
+        "translated": {
+          "ko": "여성",
+          "en": "Woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "nanari",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナナリィ",
+        "aliases": {
+          "en": [
+            "Nunnally"
+          ]
+        },
+        "translated": {
+          "ko": "나나리"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "haku-shaku-kei",
+      "name": {
+        "original_lang": "ja",
+        "original": "白石恵",
+        "aliases": {
+          "en": [
+            "Megumi Shiraishi"
+          ]
+        },
+        "translated": {
+          "ko": "시라이시 메구미"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "misuta-x",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミスターX",
+        "aliases": {
+          "en": [
+            "Mister X"
+          ]
+        },
+        "translated": {
+          "ko": "미스터 X"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "soku-ritsu-ri-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "足立鯉太郎",
+        "aliases": {
+          "en": [
+            "Koitaro Adachi"
+          ]
+        },
+        "translated": {
+          "ko": "아다치 코이타로"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "sarutobi-no-jitsu-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "SARUTOBIの実況",
+        "translated": {
+          "ko": "SARUTOBI 실황",
+          "en": "SARUTOBI commentator"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "den-gen-gou",
+      "name": {
+        "original_lang": "ja",
+        "original": "田原剛",
+        "aliases": {
+          "en": [
+            "Tsuyoshi Tahara"
+          ]
+        },
+        "translated": {
+          "ko": "타하라 츠요시"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "ai-ran",
+      "name": {
+        "original_lang": "ja",
+        "original": "愛乱",
+        "aliases": {
+          "en": [
+            "Airan"
+          ]
+        },
+        "translated": {
+          "ko": "아이란"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "yuu-rai",
+      "name": {
+        "original_lang": "ja",
+        "original": "有瀬",
+        "aliases": {
+          "en": [
+            "Arise"
+          ]
+        },
+        "translated": {
+          "ko": "아리세"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "ka-chaku-doro",
+      "name": {
+        "original_lang": "ja",
+        "original": "下着ドロ",
+        "translated": {
+          "ko": "속옷 도둑",
+          "en": "Underwear thief"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "ya-ai-hikari",
+      "name": {
+        "original_lang": "ja",
+        "original": "夜靄ヒカリ",
+        "aliases": {
+          "en": [
+            "Hikari Yomoya"
+          ]
+        },
+        "translated": {
+          "ko": "요모야 히카리"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "to-bu-ichi-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "渡部一之",
+        "aliases": {
+          "en": [
+            "Kazuyuki Watabe"
+          ]
+        },
+        "translated": {
+          "ko": "와타베 카즈유키"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "suu-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "崇子",
+        "aliases": {
+          "en": [
+            "Takako"
+          ]
+        },
+        "translated": {
+          "ko": "타카코"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-voice-comic"
+      }
+    },
+    {
+      "id": "tv-no-jo-shi-kou-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "TVの女子高生",
+        "translated": {
+          "ko": "TV 속 여고생",
+          "en": "High school girl on TV"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "tv-anaunsa",
+      "name": {
+        "original_lang": "ja",
+        "original": "TVアナウンサー",
+        "translated": {
+          "ko": "TV 아나운서",
+          "en": "TV announcer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "hou-dou-anaunsa",
+      "name": {
+        "original_lang": "ja",
+        "original": "報道アナウンサー",
+        "translated": {
+          "ko": "보도 아나운서",
+          "en": "News announcer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "kyo-nyuu-no-kei-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "巨乳の警官",
+        "translated": {
+          "ko": "거유 경관",
+          "en": "Busty police officer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "tsuu-kou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "通行人",
+        "translated": {
+          "ko": "행인",
+          "en": "Passerby"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "kai-tou-ribafeiku",
+      "name": {
+        "original_lang": "ja",
+        "original": "怪盗リバーフェイク",
+        "aliases": {
+          "en": [
+            "Phantom Thief River Fake"
+          ]
+        },
+        "translated": {
+          "ko": "괴도 리버페이크"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "rai-chaku-ka-yuuji",
+      "name": {
+        "original_lang": "ja",
+        "original": "来着火ゆうじ",
+        "aliases": {
+          "en": [
+            "Yuji Raichakka"
+          ]
+        },
+        "translated": {
+          "ko": "라이찻카 유지"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "interi",
+      "name": {
+        "original_lang": "ja",
+        "original": "インテリ",
+        "translated": {
+          "ko": "인텔리",
+          "en": "Intellectual"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "ichi-jou-masami",
+      "name": {
+        "original_lang": "ja",
+        "original": "一条マサミ",
+        "aliases": {
+          "en": [
+            "Masami Ichijo"
+          ]
+        },
+        "translated": {
+          "ko": "이치조 마사미"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "kei-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官",
+        "translated": {
+          "ko": "경관",
+          "en": "Police officer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "makkinon",
+      "name": {
+        "original_lang": "ja",
+        "original": "マッキノン",
+        "aliases": {
+          "en": [
+            "McKinnon"
+          ]
+        },
+        "translated": {
+          "ko": "매키넌"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "tou-koku-tai-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "東谷大貴",
+        "aliases": {
+          "en": [
+            "Daiki Azumaya"
+          ]
+        },
+        "translated": {
+          "ko": "아즈마야 다이키"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "bosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ボス",
+        "translated": {
+          "ko": "보스",
+          "en": "Boss"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "ya-gen-shinnosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "野原しんのす",
+        "aliases": {
+          "en": [
+            "Shinnosu Nohara"
+          ]
+        },
+        "translated": {
+          "ko": "노하라 신노스"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "rai-chaku-ka-rin",
+      "name": {
+        "original_lang": "ja",
+        "original": "来着火リン",
+        "aliases": {
+          "en": [
+            "Rin Raichakka"
+          ]
+        },
+        "translated": {
+          "ko": "라이찻카 린"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "kyuu-den-yuu-dai",
+      "name": {
+        "original_lang": "ja",
+        "original": "宮田悠乃",
+        "aliases": {
+          "en": [
+            "Yuno Miyata"
+          ]
+        },
+        "translated": {
+          "ko": "미야타 유노"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "nittoman",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニットマン",
+        "aliases": {
+          "en": [
+            "Knitman"
+          ]
+        },
+        "translated": {
+          "ko": "니트맨"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "sunekugaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "スネークガール",
+        "aliases": {
+          "en": [
+            "Snake Girl"
+          ]
+        },
+        "translated": {
+          "ko": "스네이크 걸"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "kei-satsu-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "警察官",
+        "translated": {
+          "ko": "경찰관",
+          "en": "Police officer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "kamereonredi",
+      "name": {
+        "original_lang": "ja",
+        "original": "カメレオンレディー",
+        "aliases": {
+          "en": [
+            "Chameleon Lady"
+          ]
+        },
+        "translated": {
+          "ko": "카멜레온 레이디"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "san-den",
+      "name": {
+        "original_lang": "ja",
+        "original": "山田",
+        "aliases": {
+          "en": [
+            "Yamada"
+          ]
+        },
+        "translated": {
+          "ko": "야마다"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "rida",
+      "name": {
+        "original_lang": "ja",
+        "original": "リーダー",
+        "translated": {
+          "ko": "리더",
+          "en": "Leader"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "yuu-sho-gyo-dou-you-gi",
+      "name": {
+        "original_lang": "ja",
+        "original": "熊埜御堂鷹義",
+        "aliases": {
+          "en": [
+            "Takayoshi Kumanomido"
+          ]
+        },
+        "translated": {
+          "ko": "쿠마노미도 타카요시"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "fu-dou-san-oku-no-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "不動産屋の店員",
+        "translated": {
+          "ko": "부동산 직원",
+          "en": "Real estate agent"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "hou-oku-shin-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "蜂屋真子",
+        "aliases": {
+          "en": [
+            "Mako Hachiya"
+          ]
+        },
+        "translated": {
+          "ko": "하치야 마코"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-voice-comic"
+      }
+    },
+    {
+      "id": "negabanda",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネガバンダ",
+        "aliases": {
+          "en": [
+            "Nega Banda"
+          ]
+        },
+        "translated": {
+          "ko": "네가반다"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "niku-oku-no-soku-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "肉屋の息子",
+        "translated": {
+          "ko": "정육점 아들",
+          "en": "Butcher's son"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "kafeno-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "カフェの店員",
+        "translated": {
+          "ko": "카페 점원",
+          "en": "Cafe staff"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "obaasan",
+      "name": {
+        "original_lang": "ja",
+        "original": "おばあさん",
+        "translated": {
+          "ko": "할머니",
+          "en": "Old woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "niku-oku-nookan",
+      "name": {
+        "original_lang": "ja",
+        "original": "肉屋のおかん",
+        "translated": {
+          "ko": "정육점 아주머니",
+          "en": "Butcher's mom"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "o-ki-ri-ba",
+      "name": {
+        "original_lang": "ja",
+        "original": "お祈り婆",
+        "translated": {
+          "ko": "기도 할멈",
+          "en": "Prayer granny"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "ka-tou-yoshirou",
+      "name": {
+        "original_lang": "ja",
+        "original": "加藤ヨシロウ",
+        "aliases": {
+          "en": [
+            "Yoshiro Kato"
+          ]
+        },
+        "translated": {
+          "ko": "카토 요시로"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "sei-ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "西野",
+        "aliases": {
+          "en": [
+            "Nishino"
+          ]
+        },
+        "translated": {
+          "ko": "니시노"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "oppai-nou-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "おっぱい農家",
+        "translated": {
+          "ko": "가슴 농가",
+          "en": "Boob farmer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "suu-shi-no-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "崇子の夫",
+        "translated": {
+          "ko": "타카코의 남편",
+          "en": "Takako's husband"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "ken-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "健さん",
+        "aliases": {
+          "en": [
+            "Ken"
+          ]
+        },
+        "translated": {
+          "ko": "켄 씨"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "hiro-sei-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒロ斉藤",
+        "aliases": {
+          "en": [
+            "Hiro Saito"
+          ]
+        },
+        "translated": {
+          "ko": "히로 사이토"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "pizano-hai-tatsu-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "ピザの配達員",
+        "translated": {
+          "ko": "피자 배달원",
+          "en": "Pizza delivery man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "chuu-gaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "沖学",
+        "aliases": {
+          "en": [
+            "Manabu Oki"
+          ]
+        },
+        "translated": {
+          "ko": "오키 마나부"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "kei-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "兄貴",
+        "translated": {
+          "ko": "형님",
+          "en": "Big brother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "you-kai-babaa",
+      "name": {
+        "original_lang": "ja",
+        "original": "妖怪ババア",
+        "translated": {
+          "ko": "요괴 할멈",
+          "en": "Old monster hag"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "kou-ki-tei-iku",
+      "name": {
+        "original_lang": "ja",
+        "original": "岡崎体育",
+        "aliases": {
+          "en": [
+            "Taiiku Okazaki"
+          ]
+        },
+        "translated": {
+          "ko": "오카자키 타이이쿠"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "baba-you",
+      "name": {
+        "original_lang": "ja",
+        "original": "ババ様",
+        "aliases": {
+          "en": [
+            "Baba"
+          ]
+        },
+        "translated": {
+          "ko": "바바 님"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "si",
+      "name": {
+        "original_lang": "ja",
+        "original": "スィ",
+        "aliases": {
+          "en": [
+            "Swi"
+          ]
+        },
+        "translated": {
+          "ko": "스이"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "risa",
+      "name": {
+        "original_lang": "ja",
+        "original": "リサ",
+        "aliases": {
+          "en": [
+            "Lisa"
+          ]
+        },
+        "translated": {
+          "ko": "리사"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "rin-den",
+      "name": {
+        "original_lang": "ja",
+        "original": "林田",
+        "aliases": {
+          "en": [
+            "Hayashida"
+          ]
+        },
+        "translated": {
+          "ko": "하야시다"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "sukin",
+      "name": {
+        "original_lang": "ja",
+        "original": "スキン",
+        "aliases": {
+          "en": [
+            "Skin"
+          ]
+        },
+        "translated": {
+          "ko": "스킨"
+        }
+      },
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "high-school-girl-me",
+      "name": {
+        "original_lang": "en",
+        "original": "High School Girl Me",
+        "translated": {
+          "ja": "女子高生の私",
+          "ko": "여고생인 나"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "live-sumo-tournament-coverage",
+      "name": {
+        "original_lang": "en",
+        "original": "Live Sumo Tournament Coverage",
+        "translated": {
+          "ja": "相撲大会の生中継",
+          "ko": "스모 대회 생중계"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "high-school-girl-her",
+      "name": {
+        "original_lang": "en",
+        "original": "High School Girl Her",
+        "translated": {
+          "ja": "女子高生の彼女",
+          "ko": "여고생인 그녀"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "commentor-of-bakushoku-king-championship",
+      "name": {
+        "original_lang": "en",
+        "original": "Commentor of Bakushoku King Championship",
+        "translated": {
+          "ja": "爆食王選手権の解説者",
+          "ko": "폭식왕 선수권 해설자"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "i-like-akemi",
+      "name": {
+        "original_lang": "en",
+        "original": "I like Akemi",
+        "translated": {
+          "ja": "アケミ好き",
+          "ko": "아케미를 좋아하는 사람"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "pool-lifeguard",
+      "name": {
+        "original_lang": "en",
+        "original": "Pool Lifeguard",
+        "translated": {
+          "ja": "プールの監視員",
+          "ko": "수영장 안전요원"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "producer",
+      "name": {
+        "original_lang": "en",
+        "original": "Producer",
+        "translated": {
+          "ja": "プロデューサー",
+          "ko": "프로듀서"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "thief-boss",
+      "name": {
+        "original_lang": "en",
+        "original": "Thief Boss",
+        "translated": {
+          "ja": "盗賊のボス",
+          "ko": "도둑 두목"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "village-chief",
+      "name": {
+        "original_lang": "en",
+        "original": "Village Chief",
+        "translated": {
+          "ja": "村長",
+          "ko": "촌장"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "voyeur",
+      "name": {
+        "original_lang": "en",
+        "original": "Voyeur",
+        "translated": {
+          "ja": "のぞき魔",
+          "ko": "훔쳐보는 사람"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "astra",
+      "name": {
+        "original_lang": "en",
+        "original": "Astra",
+        "translated": {
+          "ja": "アストラ",
+          "ko": "아스트라"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "guide",
+      "name": {
+        "original_lang": "en",
+        "original": "Guide",
+        "translated": {
+          "ja": "ガイド",
+          "ko": "가이드"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "real-estate-agent",
+      "name": {
+        "original_lang": "en",
+        "original": "Real Estate Agent",
+        "translated": {
+          "ja": "不動産業者",
+          "ko": "부동산 중개인"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "sauna-customer",
+      "name": {
+        "original_lang": "en",
+        "original": "Sauna Customer",
+        "translated": {
+          "ja": "サウナの客",
+          "ko": "사우나 손님"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "wedding-host",
+      "name": {
+        "original_lang": "en",
+        "original": "Wedding Host",
+        "translated": {
+          "ja": "結婚式の司会者",
+          "ko": "결혼식 사회자"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-tv"
+      }
+    },
+    {
+      "id": "so-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "組員",
+        "translated": {
+          "ko": "조직원",
+          "en": "Gang member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mattaku-saikin-no-tantei-to-kitara-voice-comic"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%BE%E3%81%A3%E3%81%9F%E3%81%8F%E6%9C%80%E8%BF%91%E3%81%AE%E6%8E%A2%E5%81%B5%E3%81%A8%E3%81%8D%E3%81%9F%E3%82%89",
+      "title": "まったく最近の探偵ときたら",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

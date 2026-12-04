@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-mattan-takako-alias",
+  "date": "2026-12-04",
+  "kind": "naming",
+  "subjects": [
+    {
+      "kind": "character",
+      "id": "mattaku-saikin-no-tantei-to-kitara/suu-shi"
+    },
+    {
+      "kind": "credit",
+      "id": "mattaku-saikin-no-tantei-to-kitara-voice-comic#ja#2"
+    }
+  ],
+  "decision": "suu-shi(崇子)의 ja 별칭 '田村崇子' 삭제. 보이스 코믹 遠野ひかる 크레딧은 suu-shi에 임시로 두되 credited_as '田村崇子', verification 'disputed', 추정임을 note로 기록. 같은 인물인지는 unresolved로 사용자 확인.",
+  "rationale": "KADOKAWA 공지(1차)는 배역을 '田村崇子ほか'로만 표기하고 TV 1화 의뢰인 崇子(堀籠沙耶 ja.wikipedia 출연 목록)와의 관계를 밝히지 않음. ja.wikipedia 작품 문서에 崇子·田村 언급 없음, 웹 검색에서도 崇子의 성이 田村라는 출처를 찾지 못함. 출처 없는 성을 별칭으로 두면 추정을 사실로 표시하게 되므로 삭제하고 크레딧 원문은 credited_as로 보존.",
+  "evidence": [
+    {
+      "url": "https://www.kadokawa.co.jp/topics/5715/",
+      "quote": "田村崇子ほか — 遠野ひかる",
+      "tier": 1
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E7%B1%A0%E6%B2%99%E8%80%B6",
+      "quote": "まったく最近の探偵ときたら（崇子{{ep|1}}、…）",
+      "tier": 2
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%BE%E3%81%A3%E3%81%9F%E3%81%8F%E6%9C%80%E8%BF%91%E3%81%AE%E6%8E%A2%E5%81%B5%E3%81%A8%E3%81%8D%E3%81%9F%E3%82%89",
+      "quote": "no mention of 崇子 or 田村",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

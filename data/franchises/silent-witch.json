@@ -1,0 +1,1093 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "silent-witch",
+  "title": {
+    "original_lang": "ja",
+    "original": "サイレント・ウィッチ",
+    "official": {
+      "ko": "사일런트 위치 침묵의 마녀의 비밀",
+      "en": "Secrets of the Silent Witch"
+    },
+    "aliases": {
+      "ja": [
+        "サイレント・ウィッチ 沈黙の魔女の隠しごと"
+      ]
+    }
+  },
+  "original_media": "web_novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%A4%E3%83%AC%E3%83%B3%E3%83%88%E3%83%BB%E3%82%A6%E3%82%A3%E3%83%83%E3%83%81",
+    "en": "https://en.wikipedia.org/wiki/Secrets_of_the_Silent_Witch"
+  },
+  "characters": [
+    {
+      "id": "monika-evaretto",
+      "name": {
+        "original_lang": "ja",
+        "original": "モニカ・エヴァレット",
+        "aliases": {
+          "en": [
+            "Monica Everett"
+          ]
+        },
+        "translated": {
+          "ko": "모니카 에버렛"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "nero",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネロ",
+        "aliases": {
+          "en": [
+            "Nero"
+          ]
+        },
+        "translated": {
+          "ko": "네로"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "ruisu-mira",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルイス・ミラー",
+        "aliases": {
+          "en": [
+            "Louis Miller"
+          ]
+        },
+        "translated": {
+          "ko": "루이스 밀러"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "rinzuberufido",
+      "name": {
+        "original_lang": "ja",
+        "original": "リィンズベルフィード",
+        "aliases": {
+          "en": [
+            "Rynzbelfeid"
+          ]
+        },
+        "translated": {
+          "ko": "린즈벨피드"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "rozari-mira",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロザリー・ミラー",
+        "aliases": {
+          "en": [
+            "Rosalie Miller"
+          ]
+        },
+        "translated": {
+          "ko": "로잘리 밀러"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "ferikusu-aku-ridiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "フェリクス・アーク・リディル",
+        "aliases": {
+          "en": [
+            "Felix Arc Ridill"
+          ]
+        },
+        "translated": {
+          "ko": "펠릭스 아크 리딜"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "uirudianu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウィルディアヌ",
+        "aliases": {
+          "en": [
+            "Wildianu"
+          ]
+        },
+        "translated": {
+          "ko": "윌디아누"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "shiriru-ashuri",
+      "name": {
+        "original_lang": "ja",
+        "original": "シリル・アシュリー",
+        "aliases": {
+          "en": [
+            "Cyril Ashley"
+          ]
+        },
+        "translated": {
+          "ko": "시릴 애슐리"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "eriotto-hawado",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリオット・ハワード",
+        "aliases": {
+          "en": [
+            "Elliott Howard"
+          ]
+        },
+        "translated": {
+          "ko": "엘리엇 하워드"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "burijitto-gureiamu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブリジット・グレイアム",
+        "aliases": {
+          "en": [
+            "Bridget Greyham"
+          ]
+        },
+        "translated": {
+          "ko": "브리짓 그레이엄"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "niru-kurei-meiuddo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニール・クレイ・メイウッド",
+        "aliases": {
+          "en": [
+            "Neil Clay Maywood"
+          ]
+        },
+        "translated": {
+          "ko": "닐 클레이 메이우드"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "aron-oburaien",
+      "name": {
+        "original_lang": "ja",
+        "original": "アーロン・オブライエン",
+        "aliases": {
+          "en": [
+            "Aaron O'Brien"
+          ]
+        },
+        "translated": {
+          "ko": "애런 오브라이언"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "vikuta-sonri",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴィクター・ソーンリー",
+        "aliases": {
+          "en": [
+            "Victor Thornley"
+          ]
+        },
+        "translated": {
+          "ko": "빅터 손리"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "izaberu-noton",
+      "name": {
+        "original_lang": "ja",
+        "original": "イザベル・ノートン",
+        "aliases": {
+          "en": [
+            "Isabel Norton"
+          ]
+        },
+        "translated": {
+          "ko": "이자벨 노턴"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "rana-koretto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラナ・コレット",
+        "aliases": {
+          "en": [
+            "Lana Colette"
+          ]
+        },
+        "translated": {
+          "ko": "라나 콜레트"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "kurodia-ashuri",
+      "name": {
+        "original_lang": "ja",
+        "original": "クローディア・アシュリー",
+        "aliases": {
+          "en": [
+            "Claudia Ashley"
+          ]
+        },
+        "translated": {
+          "ko": "클로디아 애슐리"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "guren-dadori",
+      "name": {
+        "original_lang": "ja",
+        "original": "グレン・ダドリー",
+        "aliases": {
+          "en": [
+            "Glenn Dudley"
+          ]
+        },
+        "translated": {
+          "ko": "글렌 더들리"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "keishi-gurovu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケイシー・グローヴ",
+        "aliases": {
+          "en": [
+            "Casey Grove"
+          ]
+        },
+        "translated": {
+          "ko": "케이시 그로브"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "benjamin-morudingu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベンジャミン・モールディング",
+        "aliases": {
+          "en": [
+            "Benjamin Moulding"
+          ]
+        },
+        "translated": {
+          "ko": "벤저민 몰딩"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "seruma-kashu",
+      "name": {
+        "original_lang": "ja",
+        "original": "セルマ・カーシュ",
+        "aliases": {
+          "en": [
+            "Selma Karsh"
+          ]
+        },
+        "translated": {
+          "ko": "셀마 커시"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "karorain-shimonzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "カロライン・シモンズ",
+        "aliases": {
+          "en": [
+            "Caroline Simmons"
+          ]
+        },
+        "translated": {
+          "ko": "캐롤라인 시먼즈"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "roberuto-vinkeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロベルト・ヴィンケル",
+        "aliases": {
+          "en": [
+            "Robert Winkel"
+          ]
+        },
+        "translated": {
+          "ko": "로베르트 빙켈"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "uiriamu-makuregan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウィリアム・マクレガン",
+        "aliases": {
+          "en": [
+            "William McLagan"
+          ]
+        },
+        "translated": {
+          "ko": "윌리엄 맥레건"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "karu-boido",
+      "name": {
+        "original_lang": "ja",
+        "original": "カール・ボイド",
+        "aliases": {
+          "en": [
+            "Carl Boyd"
+          ]
+        },
+        "translated": {
+          "ko": "칼 보이드"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "rinji-peiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "リンジー・ペイル",
+        "aliases": {
+          "en": [
+            "Lindsay Peil"
+          ]
+        },
+        "translated": {
+          "ko": "린지 페일"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "bani-jonzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "バーニー・ジョーンズ",
+        "aliases": {
+          "en": [
+            "Bernie Jones"
+          ]
+        },
+        "translated": {
+          "ko": "버니 존스"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "gidion-razafodo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギディオン・ラザフォード",
+        "aliases": {
+          "en": [
+            "Gideon Rutherford"
+          ]
+        },
+        "translated": {
+          "ko": "기디언 러더퍼드"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "yujin-pittoman",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユージン・ピットマン",
+        "aliases": {
+          "en": [
+            "Eugene Pittman"
+          ]
+        },
+        "translated": {
+          "ko": "유진 피트먼"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "meari-havei",
+      "name": {
+        "original_lang": "ja",
+        "original": "メアリー・ハーヴェイ",
+        "aliases": {
+          "en": [
+            "Mary Harvey"
+          ]
+        },
+        "translated": {
+          "ko": "메리 하비"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "barutoromeusu-baru",
+      "name": {
+        "original_lang": "ja",
+        "original": "バルトロメウス・バール",
+        "aliases": {
+          "en": [
+            "Bartholomeus Bahr"
+          ]
+        },
+        "translated": {
+          "ko": "바르톨로메우스 바르"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "venedikuto-rein",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴェネディクト・レイン",
+        "aliases": {
+          "en": [
+            "Venedict Rain"
+          ]
+        },
+        "translated": {
+          "ko": "베네딕트 레인"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "pota",
+      "name": {
+        "original_lang": "ja",
+        "original": "ポーター",
+        "aliases": {
+          "en": [
+            "Porter"
+          ]
+        },
+        "translated": {
+          "ko": "포터"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "madamu-kasandora",
+      "name": {
+        "original_lang": "ja",
+        "original": "マダム・カサンドラ",
+        "aliases": {
+          "en": [
+            "Madame Cassandra"
+          ]
+        },
+        "translated": {
+          "ko": "마담 카산드라"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "dorisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドリス",
+        "aliases": {
+          "en": [
+            "Doris"
+          ]
+        },
+        "translated": {
+          "ko": "도리스"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "ani",
+      "name": {
+        "original_lang": "ja",
+        "original": "アニー",
+        "aliases": {
+          "en": [
+            "Annie"
+          ]
+        },
+        "translated": {
+          "ko": "애니"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "agasa",
+      "name": {
+        "original_lang": "ja",
+        "original": "アガサ",
+        "aliases": {
+          "en": [
+            "Agatha"
+          ]
+        },
+        "translated": {
+          "ko": "애거사"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "aran",
+      "name": {
+        "original_lang": "ja",
+        "original": "アラン",
+        "aliases": {
+          "en": [
+            "Alan"
+          ]
+        },
+        "translated": {
+          "ko": "앨런"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "sei-bou-ginomira",
+      "name": {
+        "original_lang": "ja",
+        "original": "星紡ぎのミラ",
+        "aliases": {
+          "en": [
+            "Mira the Star Spinner"
+          ]
+        },
+        "translated": {
+          "ko": "별을 잣는 미라"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "meiberu-heinzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイベル・ヘインズ",
+        "aliases": {
+          "en": [
+            "Mabel Haynes"
+          ]
+        },
+        "translated": {
+          "ko": "메이벨 헤인즈"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "redingu-kyou-yu",
+      "name": {
+        "original_lang": "ja",
+        "original": "レディング教諭",
+        "aliases": {
+          "en": [
+            "Teacher Reading"
+          ]
+        },
+        "translated": {
+          "ko": "레딩 교사"
+        }
+      },
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "ferikusu-aku-ridiru-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "フェリクス・アーク・リディル",
+        "aliases": {
+          "en": [
+            "Felix Arc Ridill"
+          ]
+        },
+        "translated": {
+          "ko": "펠릭스 아크 리딜"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "本物の第二王子（幼少期）",
+        "translations": {
+          "ko": "진짜 제2왕자 (어린 시절)",
+          "en": "The real second prince (childhood)"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "spoiler": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "monikano-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "モニカの父",
+        "translated": {
+          "ko": "모니카의 아버지",
+          "en": "Monica's father"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "shuku-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "叔父",
+        "translated": {
+          "ko": "숙부",
+          "en": "Uncle"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "ma-jutsu-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔術師",
+        "translated": {
+          "ko": "마술사",
+          "en": "Mage"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "ryuu-ki-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "竜騎士",
+        "translated": {
+          "ko": "용기사",
+          "en": "Dragon knight"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "ro-ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "露店主",
+        "translated": {
+          "ko": "노점 주인",
+          "en": "Stall keeper"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "男",
+        "translated": {
+          "ko": "남자",
+          "en": "Man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "gai-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "街人",
+        "translated": {
+          "ko": "마을 사람",
+          "en": "Townsperson"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "hei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "兵士",
+        "translated": {
+          "ko": "병사",
+          "en": "Soldier"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "jo-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "女生徒",
+        "translated": {
+          "ko": "여학생",
+          "en": "Female student"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒",
+        "translated": {
+          "ko": "학생",
+          "en": "Student"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "jo-shi-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子生徒",
+        "translated": {
+          "ko": "여학생",
+          "en": "Schoolgirl"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "dan-shi-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子生徒",
+        "translated": {
+          "ko": "남학생",
+          "en": "Male student"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "mineruva-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミネルヴァ生徒",
+        "translated": {
+          "ko": "미네르바 학생",
+          "en": "Minerva student"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "kyou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "教師",
+        "translated": {
+          "ko": "교사",
+          "en": "Teacher"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "eriottono-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリオットの父",
+        "translated": {
+          "ko": "엘리엇의 아버지",
+          "en": "Elliott's father"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "shiriruno-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "シリルの母",
+        "translated": {
+          "ko": "시릴의 어머니",
+          "en": "Cyril's mother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "gaku-en-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "学園長",
+        "translated": {
+          "ko": "학원장",
+          "en": "Headmaster"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "serendia-gaku-en-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "セレンディア学園長",
+        "translated": {
+          "ko": "세렌디아 학원장",
+          "en": "Serendia Academy headmaster"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    },
+    {
+      "id": "schoolgirl",
+      "name": {
+        "original_lang": "en",
+        "original": "Schoolgirl",
+        "translated": {
+          "ja": "女子生徒",
+          "ko": "여학생"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "silent-witch-tv"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%A4%E3%83%AC%E3%83%B3%E3%83%88%E3%83%BB%E3%82%A6%E3%82%A3%E3%83%83%E3%83%81",
+      "title": "サイレント・ウィッチ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

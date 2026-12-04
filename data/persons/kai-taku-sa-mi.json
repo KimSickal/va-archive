@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kai-taku-sa-mi",
+  "slug": "kai-taku-sa-mi",
+  "name": {
+    "original_lang": "ja",
+    "original": "会沢紗弥",
+    "aliases": {
+      "ja": [
+        "あいざわさや"
+      ]
+    },
+    "translated": {
+      "ko": "아이자와 사야",
+      "en": "Saya Aizawa"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1999",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E6%B2%A2%E7%B4%97%E5%BC%A5"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E6%B2%A2%E7%B4%97%E5%BC%A5",
+      "title": "会沢紗弥",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=154564",
+      "title": "Saya Aizawa - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

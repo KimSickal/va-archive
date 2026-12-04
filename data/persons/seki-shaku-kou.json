@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "seki-shaku-kou",
+  "slug": "seki-shaku-kou",
+  "name": {
+    "original_lang": "ja",
+    "original": "赤石考",
+    "aliases": {
+      "ja": [
+        "あかいしたかし"
+      ]
+    },
+    "translated": {
+      "ko": "아카이시 타카시",
+      "en": "Takashi Akaishi"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%9F%B3%E8%80%83"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%9F%B3%E8%80%83",
+      "title": "赤石考",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=208014",
+      "title": "Takashi Akaishi - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

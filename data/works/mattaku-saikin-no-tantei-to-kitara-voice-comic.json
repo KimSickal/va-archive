@@ -1,0 +1,169 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "mattaku-saikin-no-tantei-to-kitara-voice-comic",
+  "franchise_id": "mattaku-saikin-no-tantei-to-kitara",
+  "type": "anime_ona",
+  "title": {
+    "original_lang": "ja",
+    "original": "まったく最近の探偵ときたら ボイスコミック",
+    "translated": {
+      "ko": "하여튼 요즘 탐정은 보이스 코믹",
+      "en": "Detectives These Days Are Crazy! Voice Comic"
+    }
+  },
+  "order": 0,
+  "status": "finished",
+  "start_date": "2021-04-23",
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2021-04-23",
+      "source_refs": [
+        "s1",
+        "s2"
+      ],
+      "credits": [
+        {
+          "character": "mei-un-kei-ichi-rou",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "chuu-sei-shin-haku",
+          "person": "ka-taku-kou-sai",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "suu-shi",
+          "person": "en-ya-hikaru",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s3"
+          ],
+          "credited_as": "田村崇子",
+          "verification": "disputed",
+          "note": {
+            "original_lang": "ja",
+            "original": "クレジット表記は「田村崇子ほか」。TV第1話の依頼人・崇子と同一人物とする出典はない（ボイスコミックが第1巻第1話・第3話を原作とすることからの推定）。",
+            "translations": {
+              "ko": "크레딧 표기는 '田村崇子ほか'. TV 1화 의뢰인 崇子와 같은 인물이라는 출처는 없음(보이스 코믹이 1권 1·3화를 원작으로 한다는 점에서 추정).",
+              "en": "Credited as '田村崇子ほか'. No source states this is the TV episode 1 client 崇子; inferred from the voice comic adapting volume 1, chapters 1 and 3."
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          }
+        },
+        {
+          "character": "keruberosu",
+          "person": "kutsu-sei-cha-to",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "hou-oku-shin-shi",
+          "person": "shin-tou-amane",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "character": "so-in",
+          "person": "tai-haku-ki-ki",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "character": "kon-shin-ta-rou",
+          "person": "ka-sei-ken-go",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.kadokawa.co.jp/topics/5715/",
+      "title": "【アニメ化期待高まる】花澤香菜×諏訪部順一で遂にボイスコミック化！累計47万部超『まったく最近の探偵ときたら』",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%BE%E3%81%A3%E3%81%9F%E3%81%8F%E6%9C%80%E8%BF%91%E3%81%AE%E6%8E%A2%E5%81%B5%E3%81%A8%E3%81%8D%E3%81%9F%E3%82%89",
+      "title": "まったく最近の探偵ときたら",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E9%87%8E%E3%81%B2%E3%81%8B%E3%82%8B",
+      "title": "遠野ひかる",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B3%8A%E8%B2%B4%E6%8F%AE",
+      "title": "大泊貴揮",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E9%80%B2%E8%97%A4%E3%81%82%E3%81%BE%E3%81%AD",
+      "title": "進藤あまね",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "disputed"
+    },
+    "skill_version": "0.9.0"
+  }
+}

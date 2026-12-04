@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "i-ku-yurie",
+  "slug": "i-ku-yurie",
+  "name": {
+    "original_lang": "ja",
+    "original": "伊駒ゆりえ",
+    "aliases": {
+      "ja": [
+        "いごまゆりえ"
+      ]
+    },
+    "translated": {
+      "ko": "이고마 유리에",
+      "en": "Yurie Igoma"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%A7%92%E3%82%86%E3%82%8A%E3%81%88"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%A7%92%E3%82%86%E3%82%8A%E3%81%88",
+      "title": "伊駒ゆりえ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=224869",
+      "title": "Yurie Igoma - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
