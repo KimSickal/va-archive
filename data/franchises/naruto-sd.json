@@ -1,0 +1,620 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "naruto-sd",
+  "title": {
+    "original_lang": "ja",
+    "original": "ロック・リーの青春フルパワー忍伝",
+    "official": {
+      "ko": "나루토 SD - 록 리의 청춘 닌자전",
+      "en": "Rock Lee & His Ninja Pals"
+    },
+    "aliases": {
+      "ja": [
+        "ロック・リーのせいしゅんフルパワーにんでん"
+      ],
+      "ko": [
+        "록리의 청춘 풀파워 닌자전"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%83%E3%82%AF%E3%83%BB%E3%83%AA%E3%83%BC%E3%81%AE%E9%9D%92%E6%98%A5%E3%83%95%E3%83%AB%E3%83%91%E3%83%AF%E3%83%BC%E5%BF%8D%E4%BC%9D",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%A1%9D%EB%A6%AC%EC%9D%98_%EC%B2%AD%EC%B6%98_%ED%92%80%ED%8C%8C%EC%9B%8C_%EB%8B%8C%EC%9E%90%EC%A0%84",
+    "en": "https://en.wikipedia.org/wiki/Rock_Lee_%26_His_Ninja_Pals"
+  },
+  "characters": [
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "画面にも姿を見せる本作のナレーター",
+        "translations": {
+          "ko": "화면에도 모습을 보이는 이 작품의 내레이터",
+          "en": "The series' narrator, who also appears on screen"
+        },
+        "translated": [
+          "en",
+          "ko"
+        ]
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      }
+    },
+    {
+      "id": "kirin",
+      "name": {
+        "original_lang": "ja",
+        "original": "キリン",
+        "translated": {
+          "ko": "기린",
+          "en": "Kirin"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "最終話でサスケが雷遁・麒麟の代わりに出してしまうキリン",
+        "translations": {
+          "ko": "최종화에서 사스케가 뇌둔・기린 대신 불러내 버린 기린",
+          "en": "A giraffe Sasuke summons by mistake instead of his Kirin jutsu in the finale"
+        },
+        "translated": [
+          "en",
+          "ko"
+        ]
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      }
+    },
+    {
+      "id": "sokku-ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "ソック・リー",
+        "translated": {
+          "ko": "속 리",
+          "en": "Sock Lee"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      }
+    },
+    {
+      "id": "zenzen",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゼンゼン",
+        "translated": {
+          "ko": "젠젠",
+          "en": "Zenzen"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      }
+    },
+    {
+      "id": "mi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミー",
+        "translated": {
+          "ko": "미",
+          "en": "Mii"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      }
+    },
+    {
+      "id": "gaichu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガイチュー",
+        "translated": {
+          "ko": "가이츄",
+          "en": "Gaichu"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      }
+    },
+    {
+      "id": "san-zoku-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "山賊A",
+        "translated": {
+          "ko": "산적 A",
+          "en": "Bandit A"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-san-zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "女山賊",
+        "translated": {
+          "ko": "여자 산적",
+          "en": "Female bandit"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "aku-ma",
+      "name": {
+        "original_lang": "ja",
+        "original": "悪魔",
+        "translated": {
+          "ko": "악마",
+          "en": "Demon"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ikemen-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "イケメン店員",
+        "translated": {
+          "ko": "꽃미남 점원",
+          "en": "Handsome clerk"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yuu-shiki-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "有識者",
+        "translated": {
+          "ko": "전문가",
+          "en": "Expert"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒",
+        "translated": {
+          "ko": "학생",
+          "en": "Student"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "reji",
+      "name": {
+        "original_lang": "ja",
+        "original": "レジ",
+        "translated": {
+          "ko": "계산대 직원",
+          "en": "Cashier"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "nin",
+      "name": {
+        "original_lang": "ja",
+        "original": "忍",
+        "translated": {
+          "ko": "닌자",
+          "en": "Ninja"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "手下",
+        "translated": {
+          "ko": "부하",
+          "en": "Henchman"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "batsu-nin",
+      "name": {
+        "original_lang": "ja",
+        "original": "抜忍",
+        "translated": {
+          "ko": "탈주 닌자",
+          "en": "Rogue ninja"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sou-in-reno-nin-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "草隠れの忍B",
+        "translated": {
+          "ko": "풀숲 마을의 닌자 B",
+          "en": "Kusagakure ninja B"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sou-nin",
+      "name": {
+        "original_lang": "ja",
+        "original": "草忍",
+        "translated": {
+          "ko": "풀숲 닌자",
+          "en": "Grass ninja"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "nin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "忍",
+        "translated": {
+          "ko": "닌자",
+          "en": "Ninja"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ボス",
+        "translated": {
+          "ko": "보스",
+          "en": "Boss"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "haku-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "博徒",
+        "translated": {
+          "ko": "도박꾼",
+          "en": "Gambler"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "batsu-ke-nin-rida",
+      "name": {
+        "original_lang": "ja",
+        "original": "抜け忍リーダー",
+        "translated": {
+          "ko": "탈주 닌자 리더",
+          "en": "Rogue ninja leader"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "teki-nin",
+      "name": {
+        "original_lang": "ja",
+        "original": "敵忍",
+        "translated": {
+          "ko": "적 닌자",
+          "en": "Enemy ninja"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "nin-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "忍",
+        "translated": {
+          "ko": "닌자",
+          "en": "Ninja"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "batsu-nin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "抜忍",
+        "translated": {
+          "ko": "탈주 닌자",
+          "en": "Rogue ninja"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sou-in-reno-nin-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "草隠れの忍A",
+        "translated": {
+          "ko": "풀숲 마을의 닌자 A",
+          "en": "Kusagakure ninja A"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "fu-ryou-nin-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "不良忍者",
+        "translated": {
+          "ko": "불량 닌자",
+          "en": "Delinquent ninja"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tsuu-kou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "通行人",
+        "translated": {
+          "ko": "행인",
+          "en": "Passerby"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ya-ji-ba",
+      "name": {
+        "original_lang": "ja",
+        "original": "野次馬",
+        "translated": {
+          "ko": "구경꾼",
+          "en": "Onlooker"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "o-ba-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "お婆さん",
+        "translated": {
+          "ko": "할머니",
+          "en": "Old woman"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "retsu-noobasan",
+      "name": {
+        "original_lang": "ja",
+        "original": "列のおばさん",
+        "translated": {
+          "ko": "줄 선 아주머니",
+          "en": "Woman in line"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "ko": "아이",
+          "en": "Child"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ten-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "店長",
+        "translated": {
+          "ko": "점장",
+          "en": "Store manager"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kappuru-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "カップル女",
+        "translated": {
+          "ko": "커플 여자",
+          "en": "Woman of a couple"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ak-dang-2",
+      "name": {
+        "original_lang": "ko",
+        "original": "악당2",
+        "translated": {
+          "ja": "悪党2",
+          "en": "Villain 2"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "an-nae",
+      "name": {
+        "original_lang": "ko",
+        "original": "안내",
+        "translated": {
+          "ja": "案内",
+          "en": "Guide"
+        }
+      },
+      "first_appearance": {
+        "work": "naruto-sd-tv"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%83%E3%82%AF%E3%83%BB%E3%83%AA%E3%83%BC%E3%81%AE%E9%9D%92%E6%98%A5%E3%83%95%E3%83%AB%E3%83%91%E3%83%AF%E3%83%BC%E5%BF%8D%E4%BC%9D",
+      "title": "ロック・リーの青春フルパワー忍伝",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/%EB%A1%9D%EB%A6%AC%EC%9D%98_%EC%B2%AD%EC%B6%98_%ED%92%80%ED%8C%8C%EC%9B%8C_%EB%8B%8C%EC%9E%90%EC%A0%84",
+      "title": "록리의 청춘 풀파워 닌자전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/Rock_Lee_%26_His_Ninja_Pals",
+      "title": "Rock Lee & His Ninja Pals",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
