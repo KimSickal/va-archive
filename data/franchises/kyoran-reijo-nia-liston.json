@@ -1,0 +1,1242 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "kyoran-reijo-nia-liston",
+  "title": {
+    "original_lang": "ja",
+    "original": "凶乱令嬢ニア・リストン",
+    "official": {
+      "en": "Nia Liston: The Merciless Maiden",
+      "ko": "흉란영애 니아 리스톤"
+    },
+    "aliases": {
+      "ja": [
+        "きょうらんれいじょうにありすとん"
+      ]
+    }
+  },
+  "original_media": "light_novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%87%B6%E4%B9%B1%E4%BB%A4%E5%AC%A2%E3%83%8B%E3%82%A2%E3%83%BB%E3%83%AA%E3%82%B9%E3%83%88%E3%83%B3",
+    "en": "https://en.wikipedia.org/wiki/Nia_Liston:_The_Merciless_Maiden",
+    "ko": "https://ko.wikipedia.org/wiki/%ED%9D%89%EB%9E%80%EC%98%81%EC%95%A0_%EB%8B%88%EC%95%84_%EB%A6%AC%EC%8A%A4%ED%86%A4_%EB%B3%91%EC%95%BD%ED%95%9C_%EC%98%81%EC%95%A0%EB%A1%9C_%EC%A0%84%EC%83%9D%ED%95%9C_%EC%82%B4%EC%8B%A0_%EB%AC%B4%EC%9D%B8%EC%9D%98_%ED%99%94%EB%A0%A4%ED%95%9C_%EB%AC%B4%EC%8C%8D%EB%8B%B4"
+  },
+  "characters": [
+    {
+      "id": "nia-risuton",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニア・リストン",
+        "aliases": {
+          "en": [
+            "Nia Liston"
+          ]
+        },
+        "translated": {
+          "ko": "니아 리스턴"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "rinokisu-fanku",
+      "name": {
+        "original_lang": "ja",
+        "original": "リノキス・ファンク",
+        "aliases": {
+          "en": [
+            "Rinokis Funk"
+          ]
+        },
+        "translated": {
+          "ko": "리노키스 펑크"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "niru-risuton",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニール・リストン",
+        "aliases": {
+          "en": [
+            "Neil Liston"
+          ]
+        },
+        "translated": {
+          "ko": "닐 리스턴"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "rinetto-buran",
+      "name": {
+        "original_lang": "ja",
+        "original": "リネット・ブラン",
+        "aliases": {
+          "en": [
+            "Lynette Blanc"
+          ]
+        },
+        "translated": {
+          "ko": "리넷 블랑"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "anzeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンゼル",
+        "aliases": {
+          "en": [
+            "Anzel"
+          ]
+        },
+        "translated": {
+          "ko": "안젤"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "furessa",
+      "name": {
+        "original_lang": "ja",
+        "original": "フレッサ",
+        "aliases": {
+          "en": [
+            "Fressa"
+          ]
+        },
+        "translated": {
+          "ko": "프레사"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "gandorufu-rogen",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガンドルフ・ローゲン",
+        "aliases": {
+          "en": [
+            "Gandolf Rogen"
+          ]
+        },
+        "translated": {
+          "ko": "간돌프 로겐"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "hirudetora-arutowaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒルデトーラ・アルトワール",
+        "aliases": {
+          "en": [
+            "Hildetaura Altoire"
+          ]
+        },
+        "translated": {
+          "ko": "힐데토라 알트와르"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "hyurentsu-arutowaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒュレンツ・アルトワール",
+        "aliases": {
+          "en": [
+            "Hyurence Altoire"
+          ]
+        },
+        "translated": {
+          "ko": "휴렌츠 알트와르"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "reriareddo-shiruva",
+      "name": {
+        "original_lang": "ja",
+        "original": "レリアレッド・シルヴァー",
+        "aliases": {
+          "en": [
+            "Reliared Silver"
+          ]
+        },
+        "translated": {
+          "ko": "렐리아레드 실버"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "rikurubita-shiruva",
+      "name": {
+        "original_lang": "ja",
+        "original": "リクルビタァ・シルヴァー",
+        "aliases": {
+          "en": [
+            "Riculvitar Silver"
+          ]
+        },
+        "translated": {
+          "ko": "리쿠르비타 실버"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "ririmi-shiruva",
+      "name": {
+        "original_lang": "ja",
+        "original": "リリミ・シルヴァー",
+        "aliases": {
+          "en": [
+            "Lilimi Silver"
+          ]
+        },
+        "translated": {
+          "ko": "릴리미 실버"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "rafine-shiruva",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラフィネ・シルヴァー",
+        "aliases": {
+          "en": [
+            "Raffine Silver"
+          ]
+        },
+        "translated": {
+          "ko": "라피네 실버"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "esuera-buranketto",
+      "name": {
+        "original_lang": "ja",
+        "original": "エスエラ・ブランケット",
+        "aliases": {
+          "en": [
+            "Essera Blanket"
+          ]
+        },
+        "translated": {
+          "ko": "에스엘라 블랭킷"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "sharo-howaito",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャロ・ホワイト",
+        "aliases": {
+          "en": [
+            "Sharro White"
+          ]
+        },
+        "translated": {
+          "ko": "샤로 화이트"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "asuma-hinoki",
+      "name": {
+        "original_lang": "ja",
+        "original": "アスマ・ヒノキ",
+        "translated": {
+          "ko": "아스마 히노키",
+          "en": "Asuma Hinoki"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "benderio",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベンデリオ",
+        "aliases": {
+          "en": [
+            "Bendelio"
+          ]
+        },
+        "translated": {
+          "ko": "벤델리오"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "aryu-risuton",
+      "name": {
+        "original_lang": "ja",
+        "original": "アリュー・リストン",
+        "aliases": {
+          "en": [
+            "Alure Liston"
+          ]
+        },
+        "translated": {
+          "ko": "알류 리스턴"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "orunitto-risuton",
+      "name": {
+        "original_lang": "ja",
+        "original": "オルニット・リストン",
+        "aliases": {
+          "en": [
+            "Ornitt Liston"
+          ]
+        },
+        "translated": {
+          "ko": "오르니트 리스턴"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "vikuson-shiruva",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴィクソン・シルヴァー",
+        "aliases": {
+          "en": [
+            "Vickson Silver"
+          ]
+        },
+        "translated": {
+          "ko": "빅슨 실버"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "rushida-rodohato",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルシーダ・ロードハート",
+        "aliases": {
+          "en": [
+            "Lucida Roadheart"
+          ]
+        },
+        "translated": {
+          "ko": "루시다 로드하트"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "yurian-rodohato",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユリアン・ロードハート",
+        "aliases": {
+          "en": [
+            "Julian Roadheart"
+          ]
+        },
+        "translated": {
+          "ko": "율리안 로드하트"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "karume",
+      "name": {
+        "original_lang": "ja",
+        "original": "カルメ",
+        "aliases": {
+          "en": [
+            "Carme"
+          ]
+        },
+        "translated": {
+          "ko": "카르메"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "karutorihi",
+      "name": {
+        "original_lang": "ja",
+        "original": "カルトリヒ",
+        "aliases": {
+          "en": [
+            "Kurtlich"
+          ]
+        },
+        "translated": {
+          "ko": "카르트리히"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "nehiruga",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネヒルガ",
+        "aliases": {
+          "en": [
+            "Nehiruga"
+          ]
+        },
+        "translated": {
+          "ko": "네히르가"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "nasutin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナスティン",
+        "aliases": {
+          "en": [
+            "Nastin"
+          ]
+        },
+        "translated": {
+          "ko": "나스틴"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "wagunasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ワグナス",
+        "aliases": {
+          "en": [
+            "Wagnas"
+          ]
+        },
+        "translated": {
+          "ko": "와그너스"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "doraijan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドライジャン",
+        "aliases": {
+          "en": [
+            "Draijan"
+          ]
+        },
+        "translated": {
+          "ko": "드라이잔"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "dau",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダウ",
+        "aliases": {
+          "en": [
+            "Dow"
+          ]
+        },
+        "translated": {
+          "ko": "다우"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "sanouiru-badoru",
+      "name": {
+        "original_lang": "ja",
+        "original": "サノウィル・バドル",
+        "aliases": {
+          "en": [
+            "Sanowil Badr"
+          ]
+        },
+        "translated": {
+          "ko": "사노윌 바드르"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "jeizu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジェイズ",
+        "aliases": {
+          "en": [
+            "Jayes"
+          ]
+        },
+        "translated": {
+          "ko": "제이즈"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "rujin",
+      "name": {
+        "original_lang": "en",
+        "original": "Rujin",
+        "translated": {
+          "ja": "ルジン",
+          "ko": "루진"
+        }
+      },
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "shin-hou",
+      "name": {
+        "original_lang": "ja",
+        "original": "親方",
+        "translated": {
+          "ko": "우두머리 장인",
+          "en": "Master craftsman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "bandana-shoku-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "バンダナ職人",
+        "translated": {
+          "ko": "반다나 장인",
+          "en": "Craftsman wearing a bandana"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "robuno-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ローブの男",
+        "translated": {
+          "ko": "로브를 입은 남자",
+          "en": "Robed man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "meiku",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイク",
+        "translated": {
+          "ko": "메이크업 담당",
+          "en": "Makeup artist"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "geki-dan-in-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "劇団員A",
+        "translated": {
+          "ko": "극단원 A",
+          "en": "Theater troupe member A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "geki-dan-in-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "劇団員B",
+        "translated": {
+          "ko": "극단원 B",
+          "en": "Theater troupe member B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "chinpira-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "チンピラA",
+        "translated": {
+          "ko": "양아치 A",
+          "en": "Thug A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "chinpira-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "チンピラB",
+        "translated": {
+          "ko": "양아치 B",
+          "en": "Thug B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "kameraman",
+      "name": {
+        "original_lang": "ja",
+        "original": "カメラマン",
+        "translated": {
+          "ko": "카메라맨",
+          "en": "Cameraman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "shu-ri-kan-ki-jo-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "取り巻き女A",
+        "translated": {
+          "ko": "추종자 여자 A",
+          "en": "Mistress follower A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "shu-ri-kan-ki-jo-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "取り巻き女B",
+        "translated": {
+          "ko": "추종자 여자 B",
+          "en": "Mistress follower B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "bu-ka-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "部下A",
+        "translated": {
+          "ko": "부하 A",
+          "en": "Subordinate A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "bu-ka-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "部下B",
+        "translated": {
+          "ko": "부하 B",
+          "en": "Subordinate B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "jiguzagu-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジグザグA",
+        "translated": {
+          "ko": "지그재그 A",
+          "en": "Zig-zag A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "jiguzagu-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジグザグB",
+        "translated": {
+          "ko": "지그재그 B",
+          "en": "Zig-zag B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "jo-shi-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子生徒",
+        "translated": {
+          "ko": "여학생",
+          "en": "Female student"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "jo-shi-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子A",
+        "translated": {
+          "ko": "여자아이 A",
+          "en": "Girl A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "jo-shi-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子B",
+        "translated": {
+          "ko": "여자아이 B",
+          "en": "Girl B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "direkuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディレクター",
+        "translated": {
+          "ko": "디렉터",
+          "en": "Director"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "dan-shi-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子A",
+        "translated": {
+          "ko": "남자아이 A",
+          "en": "Boy A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "dan-shi-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子B",
+        "translated": {
+          "ko": "남자아이 B",
+          "en": "Boy B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "kyou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "教師",
+        "translated": {
+          "ko": "교사",
+          "en": "Teacher"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "ya-ji-ba-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "野次馬A",
+        "translated": {
+          "ko": "구경꾼 A",
+          "en": "Onlooker A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "shin-han",
+      "name": {
+        "original_lang": "ja",
+        "original": "審判",
+        "translated": {
+          "ko": "심판",
+          "en": "Referee"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "on-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "音声",
+        "translated": {
+          "ko": "음성 담당",
+          "en": "Sound engineer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "dan-sei-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性客",
+        "translated": {
+          "ko": "남성 손님",
+          "en": "Male customer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "ashisutantodirekuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "アシスタントディレクター",
+        "translated": {
+          "ko": "조연출",
+          "en": "Assistant director"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "jitsu-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "実況",
+        "translated": {
+          "ko": "실황 중계",
+          "en": "Commentator"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "ju-fu-kei",
+      "name": {
+        "original_lang": "ja",
+        "original": "受付係",
+        "translated": {
+          "ko": "접수 담당",
+          "en": "Receptionist"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "shutsu-jou-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "出場者",
+        "translated": {
+          "ko": "출전자",
+          "en": "Participant"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "dan-shi-sei-to-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子生徒A",
+        "translated": {
+          "ko": "남학생 A",
+          "en": "Male student A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "dan-shi-sei-to-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子生徒B",
+        "translated": {
+          "ko": "남학생 B",
+          "en": "Male student B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "jo-sei-kyou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性教師",
+        "translated": {
+          "ko": "여교사",
+          "en": "Female teacher"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "ban-sen-nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "番宣ナレーション",
+        "translated": {
+          "ko": "프로그램 홍보 내레이션",
+          "en": "Advertisement narrator"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "banigaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "バニーガール",
+        "translated": {
+          "ko": "바니걸",
+          "en": "Bunny girl"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "i-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "医師",
+        "translated": {
+          "ko": "의사",
+          "en": "Doctor"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "koku-fuku-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒服A",
+        "translated": {
+          "ko": "검은 양복 A",
+          "en": "Black suit A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "kou-kure-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "荒くれ者",
+        "translated": {
+          "ko": "난폭한 자",
+          "en": "Ruffian"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "jo-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "助手",
+        "translated": {
+          "ko": "조수",
+          "en": "Assistant"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "onlooker-b",
+      "name": {
+        "original_lang": "en",
+        "original": "Onlooker B",
+        "translated": {
+          "ja": "野次馬B",
+          "ko": "구경꾼 B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    },
+    {
+      "id": "black-suit-b",
+      "name": {
+        "original_lang": "en",
+        "original": "Black Suit B",
+        "translated": {
+          "ja": "黒服B",
+          "ko": "검은 양복 B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kyoran-reijo-nia-liston-tv"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%87%B6%E4%B9%B1%E4%BB%A4%E5%AC%A2%E3%83%8B%E3%82%A2%E3%83%BB%E3%83%AA%E3%82%B9%E3%83%88%E3%83%B3",
+      "title": "凶乱令嬢ニア・リストン",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/manga.php?id=30700",
+      "title": "Nia Liston: The Merciless Maiden (light novel) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://store.kyobobook.co.kr/person/detail/2020486801",
+      "title": "[eBook] 흉란영애 니아 리스톤 - 교보문고",
+      "publisher": "other",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

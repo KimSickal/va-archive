@@ -1,0 +1,457 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "pan-dorobo-tv",
+  "franchise_id": "pan-dorobo",
+  "type": "anime_tv",
+  "title": {
+    "original_lang": "ja",
+    "original": "パンどろぼう",
+    "aliases": {
+      "en": [
+        "Pan Dorobō"
+      ]
+    },
+    "translated": {
+      "ko": "빵도둑",
+      "en": "The Bread Thief"
+    }
+  },
+  "order": 1,
+  "status": "airing",
+  "start_date": "2026-10-02",
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "シンエイ動画",
+      "latin": "Shin-Ei Animation"
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%81%A9%E3%82%8D%E3%81%BC%E3%81%86_%28%E3%82%A2%E3%83%8B%E3%83%A1%29"
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2026-10-02",
+      "credits": [
+        {
+          "character": "pandorobou",
+          "person": "chou-sei-sai-ka",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "character": "panyanoojisan",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "character": "nisepandorobou",
+          "person": "hou-ki-ai-sei",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s6"
+          ]
+        },
+        {
+          "character": "nazonofuransupan",
+          "person": "shu-ki-ton-bi",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "nareshon",
+          "person": "ka-taku-kou-sai",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s8"
+          ]
+        },
+        {
+          "character": "kaba",
+          "person": "sen-you-shin-ho",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s9"
+          ]
+        },
+        {
+          "character": "shironeko",
+          "person": "ko-ga-ki",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s10"
+          ]
+        },
+        {
+          "character": "arupaka",
+          "person": "fuku-en-bi-ri",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s11"
+          ]
+        },
+        {
+          "character": "kirin",
+          "person": "chiku-dai-ryou-ta",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s12"
+          ]
+        },
+        {
+          "character": "koguma",
+          "person": "kyuu-ho-yurika",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s13"
+          ]
+        },
+        {
+          "character": "kogumanootousan",
+          "person": "zen-den-kou-ki",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s14"
+          ]
+        },
+        {
+          "character": "kogumanookaasan",
+          "person": "tai-sei-ma-ri-i",
+          "role": "minor",
+          "source_refs": [
+            "s15"
+          ]
+        },
+        {
+          "character": "kousagi",
+          "person": "haku-shaku-sei-kou",
+          "role": "minor",
+          "source_refs": [
+            "s16"
+          ]
+        },
+        {
+          "character": "kousaginookaasan",
+          "person": "nou-tou-ma-bi-shi",
+          "role": "minor",
+          "source_refs": [
+            "s17"
+          ]
+        },
+        {
+          "character": "mukudori",
+          "person": "u-ta-ya-shou",
+          "role": "minor",
+          "source_refs": [
+            "s18"
+          ]
+        },
+        {
+          "character": "ribonchan",
+          "person": "a-bu-sai-teki-shi",
+          "role": "minor",
+          "source_refs": [
+            "s19"
+          ]
+        },
+        {
+          "character": "ribonchannootousan",
+          "person": "kou-kyou-shin-ya",
+          "role": "minor",
+          "source_refs": [
+            "s20"
+          ]
+        },
+        {
+          "character": "choujorisu",
+          "person": "ryou-sen-ka-sai",
+          "role": "minor",
+          "source_refs": [
+            "s21"
+          ]
+        },
+        {
+          "character": "jinanrisu",
+          "person": "toku-sei-sei-kuu",
+          "role": "minor",
+          "source_refs": [
+            "s22"
+          ]
+        },
+        {
+          "character": "sannanrisu",
+          "person": "ko-ga-ki",
+          "role": "minor",
+          "source_refs": [
+            "s10"
+          ]
+        },
+        {
+          "character": "yonnanrisu",
+          "person": "kan-kon-mei-ryou",
+          "role": "minor",
+          "source_refs": [
+            "s23"
+          ]
+        },
+        {
+          "character": "suekkorisu",
+          "person": "ji-taku-hyaku-ka",
+          "role": "minor",
+          "source_refs": [
+            "s24"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%81%A9%E3%82%8D%E3%81%BC%E3%81%86_%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
+      "title": "パンどろぼう (アニメ)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://pandorobo-anime.com/",
+      "title": "アニメ『パンどろぼう』公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=36449",
+      "title": "Pan Dorobō (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E4%BA%95%E5%BD%A9%E5%8A%A0",
+      "title": "朝井彩加",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E9%83%A8%E9%A0%86%E4%B8%80",
+      "title": "諏訪部順一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s6",
+      "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B4%8E%E6%84%9B%E7%94%9F",
+      "title": "豊崎愛生",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s7",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A8%AE%EF%A8%91%E6%95%A6%E7%BE%8E",
+      "title": "種﨑敦美",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s8",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E6%BE%A4%E9%A6%99%E8%8F%9C",
+      "title": "花澤香菜",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s9",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E9%80%B2%E6%AD%A9",
+      "title": "千葉進歩",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s10",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E8%B3%80%E8%91%B5",
+      "title": "古賀葵",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s11",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%9C%93%E7%BE%8E%E9%87%8C",
+      "title": "福圓美里",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s12",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E8%89%AF%E5%A4%AA",
+      "title": "竹内良太",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s13",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E4%BF%9D%E3%83%A6%E3%83%AA%E3%82%AB",
+      "title": "久保ユリカ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s14",
+      "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E7%94%B0%E5%BC%98%E5%96%9C",
+      "title": "前田弘喜",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s15",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BA%95%E9%BA%BB%E5%88%A9%E8%A1%A3",
+      "title": "大井麻利衣",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s16",
+      "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E6%99%B4%E9%A6%99",
+      "title": "白石晴香",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s17",
+      "url": "https://ja.wikipedia.org/wiki/%E8%83%BD%E7%99%BB%E9%BA%BB%E7%BE%8E%E5%AD%90",
+      "title": "能登麻美子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s18",
+      "url": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E5%A4%9A%E9%87%8E%E6%B8%89",
+      "title": "羽多野渉",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s19",
+      "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E9%83%A8%E8%8F%9C%E6%91%98%E5%AD%90",
+      "title": "阿部菜摘子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s20",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A9%8B%E4%BC%B8%E4%B9%9F_(%E5%A3%B0%E5%84%AA)",
+      "title": "高橋伸也 (声優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s21",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8F%B1%E5%B7%9D%E8%8A%B1%E8%8F%9C",
+      "title": "菱川花菜",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s22",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E4%BA%95%E9%9D%92%E7%A9%BA",
+      "title": "徳井青空",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s23",
+      "url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E6%A0%B9%E6%98%8E%E8%89%AF",
+      "title": "関根明良",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s24",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AF%BA%E6%BE%A4%E7%99%BE%E8%8A%B1",
+      "title": "寺澤百花",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

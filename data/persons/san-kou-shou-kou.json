@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-kou-shou-kou",
+  "slug": "yoshiyuki-yamaguchi",
+  "name": {
+    "original_lang": "ja",
+    "original": "山口祥行",
+    "latin": "Yoshiyuki Yamaguchi",
+    "aliases": {
+      "ja": [
+        "やまぐちよしゆき"
+      ]
+    },
+    "translated": {
+      "ko": "야마구치 요시유키",
+      "en": "Yoshiyuki Yamaguchi"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1971-08-06",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E7%A5%A5%E8%A1%8C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E7%A5%A5%E8%A1%8C",
+      "title": "山口祥行",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=39382",
+      "title": "Yoshiyuki Yamaguchi - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
