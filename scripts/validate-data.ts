@@ -3,6 +3,7 @@
  *
  *   npm run validate                         # data/ 검증
  *   npm run validate -- --root data --root .work/x/data   # 여러 루트를 합쳐서 검증 (스테이징 확인용)
+ *   npm run validate -- --root data --root .work/x/data --overlay   # 뒤 루트의 같은 id 파일이 앞 루트 파일을 대신함 (기존 파일을 고친 스테이징)
  *   npm run validate -- --quiet-warnings     # 경고는 개수만 출력
  */
 import { join } from 'node:path';
@@ -16,7 +17,7 @@ if (roots.length === 0) roots.push(join(REPO, 'data'));
 const quietWarnings = args.includes('--quiet-warnings');
 
 const issues: Issue[] = [];
-const ds = loadDataset(roots, issues);
+const ds = loadDataset(roots, issues, { overlay: args.includes('--overlay') });
 checkIntegrity(ds, issues);
 
 const errors = issues.filter((i) => i.level === 'error');
