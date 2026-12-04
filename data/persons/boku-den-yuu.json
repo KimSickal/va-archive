@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "boku-den-yuu",
+  "slug": "tasuku-kida",
+  "name": {
+    "original_lang": "ja",
+    "original": "木田祐",
+    "latin": "Tasuku Kida",
+    "aliases": {
+      "ja": [
+        "きだたすく"
+      ]
+    },
+    "translated": {
+      "ko": "기다 다스쿠",
+      "en": "Tasuku Kida"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1990",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E7%94%B0%E7%A5%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E7%94%B0%E7%A5%90",
+      "title": "木田祐",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-16"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-16",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.9.0"
+  }
+}

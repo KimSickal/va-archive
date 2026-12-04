@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sei-jou-hou",
+  "slug": "takara-inoue",
+  "name": {
+    "original_lang": "ja",
+    "original": "井上宝",
+    "latin": "Takara Inoue",
+    "aliases": {
+      "ja": [
+        "いのうえたから"
+      ]
+    },
+    "translated": {
+      "ko": "이노우에 다카라",
+      "en": "Takara Inoue"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1994",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BA%95%E4%B8%8A%E5%AE%9D"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E4%B8%8A%E5%AE%9D",
+      "title": "井上宝",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-16"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-16",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.9.0"
+  }
+}

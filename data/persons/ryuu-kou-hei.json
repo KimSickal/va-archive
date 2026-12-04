@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ryuu-kou-hei",
+  "slug": "kohei-yanagi",
+  "name": {
+    "original_lang": "ja",
+    "original": "柳晃平",
+    "latin": "Kohei Yanagi",
+    "aliases": {
+      "ja": [
+        "やなぎこうへい"
+      ]
+    },
+    "translated": {
+      "ko": "야나기 고헤이",
+      "en": "Kohei Yanagi"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1996",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9F%B3%E6%99%83%E5%B9%B3"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9F%B3%E6%99%83%E5%B9%B3",
+      "title": "柳晃平",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-16"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-16",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.9.0"
+  }
+}

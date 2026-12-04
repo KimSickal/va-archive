@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "chuu-son-ta-ryou",
+  "slug": "daisuke-nakamura",
+  "name": {
+    "original_lang": "ja",
+    "original": "中村太亮",
+    "latin": "Daisuke Nakamura",
+    "aliases": {
+      "ja": [
+        "なかむらだいすけ"
+      ]
+    },
+    "translated": {
+      "ko": "나카무라 다이스케",
+      "en": "Daisuke Nakamura"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1985",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9D%91%E5%A4%AA%E4%BA%AE"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9D%91%E5%A4%AA%E4%BA%AE",
+      "title": "中村太亮",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-16"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-16",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.9.0"
+  }
+}

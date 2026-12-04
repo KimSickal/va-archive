@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kitsu-jun-ni",
+  "slug": "junji-tachibana",
+  "name": {
+    "original_lang": "ja",
+    "original": "橘潤二",
+    "latin": "Junji Tachibana",
+    "aliases": {
+      "ja": [
+        "たちばなじゅんじ"
+      ]
+    },
+    "translated": {
+      "ko": "다치바나 준지",
+      "en": "Junji Tachibana"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A9%98%E6%BD%A4%E4%BA%8C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A9%98%E6%BD%A4%E4%BA%8C",
+      "title": "橘潤二",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-16"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-16",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.9.0"
+  }
+}

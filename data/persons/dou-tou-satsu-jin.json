@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "dou-tou-satsu-jin",
+  "slug": "hayato-dojima",
+  "name": {
+    "original_lang": "ja",
+    "original": "堂島颯人",
+    "latin": "Hayato Dojima",
+    "aliases": {
+      "ja": [
+        "どうじまはやと"
+      ]
+    },
+    "translated": {
+      "ko": "도지마 하야토",
+      "en": "Hayato Dojima"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1995",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%A0%82%E5%B3%B6%E9%A2%AF%E4%BA%BA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A0%82%E5%B3%B6%E9%A2%AF%E4%BA%BA",
+      "title": "堂島颯人",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-16"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-16",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.9.0"
+  }
+}
