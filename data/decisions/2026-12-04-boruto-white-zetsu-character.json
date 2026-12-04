@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-boruto-white-zetsu-character",
+  "date": "2026-12-04",
+  "kind": "naming",
+  "subjects": [
+    {
+      "kind": "character",
+      "id": "naruto/zetsu"
+    },
+    {
+      "kind": "character",
+      "id": "naruto/haku-zetsu"
+    },
+    {
+      "kind": "work",
+      "id": "boruto-tv-arc06"
+    }
+  ],
+  "decision": "BORUTO 52화의 白ゼツ는 새 naruto 캐릭터 haku-zetsu(白ゼツ, character-id.ts → new)로 등록. ja 阿部敦(a-bu-ton, unverified, Narutopedia만), ko-tooniverse 김기흥(gim-gi-heung, note '제츠(백)') 배역 추가. naruto/zetsu에 note로 붙이지 않음",
+  "rationale": "52화의 상대는 白ゼツの10万(白ゼツ軍団)의 생물병기형 개체로, 暁 멤버 ゼツ(흑·백 반쪽, 長克巳)와 다른 존재다(Narutopedia 52화 크레딧 'White Zetsu Army [White Zetsu (Biological Weapon)]', 줄거리 '전에 본 적 없는 형태의 白ゼツ'). 성우도 다르다(阿部敦). ROAD TO NINJA 선례(김기흥 '제츠백'→zetsu+note)는 한국어 크레딧만 있던 경우라 이 경우의 근거가 되지 않는다. first_appearance는 白ゼツ軍団 애니 첫 등장 疾風伝 254화(2012-03, ch12).",
+  "evidence": [
+    {
+      "url": "https://naruto.fandom.com/wiki/Sasuke%27s_Shadow",
+      "tier": 3
+    },
+    {
+      "url": "https://naruto.fandom.com/wiki/White_Zetsu_Army",
+      "tier": 3
+    },
+    {
+      "url": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EB%A3%A8%ED%86%A0",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

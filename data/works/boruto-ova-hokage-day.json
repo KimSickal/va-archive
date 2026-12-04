@@ -1,0 +1,167 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "boruto-ova-hokage-day",
+  "franchise_id": "boruto",
+  "type": "anime_ova",
+  "title": {
+    "original_lang": "ja",
+    "original": "ナルトが火影になった日",
+    "aliases": {
+      "en": [
+        "The Day Naruto Became Hokage"
+      ]
+    },
+    "translated": {
+      "ko": "나루토가 호카게가 된 날"
+    }
+  },
+  "order": 2,
+  "status": "finished",
+  "start_date": "2016-07-06",
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "studioぴえろ",
+      "latin": "studio Pierrot"
+    }
+  ],
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2016-07-06",
+      "source_refs": [
+        "s1"
+      ],
+      "credits": [
+        {
+          "character": "naruto/uzumakiboruto",
+          "person": "san-hei-yuu-fu-shi",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "naruto/uzumakihimawari",
+          "person": "sou-ken-sa-shoku",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "naruto/uzumakinaruto",
+          "person": "chiku-dai-jun-shi",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "naruto/nichi-kou-hinata",
+          "person": "sui-ju-na",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "naruto/hatakekakashi",
+          "person": "sei-jou-wa-gen",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "naruto/uminoiruka",
+          "person": "kan-shun-gen",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "naruto/en-hi-boku-no-you-gan",
+          "person": "kou-kyou-ei-soku",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "naruto/na-ryou-shikamaru",
+          "person": "shin-kyuu-ho-shou-ta-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "uchihasarada",
+          "person": "kiku-chi-kokoro",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "naruto/shun-ya-sakura",
+          "person": "chuu-son-sen-kai",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "shuu-dou-chouchou",
+          "person": "haku-shaku-ryou-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/BORUTO_-NARUTO_THE_MOVIE-",
+      "title": "BORUTO -NARUTO THE MOVIE- - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://naruto.fandom.com/wiki/The_Day_Naruto_Became_Hokage_(OVA)",
+      "title": "The Day Naruto Became Hokage (OVA) | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

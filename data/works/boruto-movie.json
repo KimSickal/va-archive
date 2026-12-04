@@ -1,0 +1,941 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "boruto-movie",
+  "franchise_id": "boruto",
+  "type": "anime_movie",
+  "title": {
+    "original_lang": "ja",
+    "original": "BORUTO -NARUTO THE MOVIE-",
+    "latin": "BORUTO -NARUTO THE MOVIE-",
+    "official": {
+      "ko": "보루토: 나루토 더 무비",
+      "en": "Boruto: Naruto the Movie"
+    },
+    "aliases": {
+      "ko": [
+        "보루토 - 나루토 더 무비"
+      ]
+    }
+  },
+  "order": 1,
+  "status": "finished",
+  "start_date": "2015-08-07",
+  "runtime_min": 96,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "studioぴえろ",
+      "latin": "studio Pierrot"
+    }
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "東宝",
+      "latin": "Toho"
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/BORUTO_-NARUTO_THE_MOVIE-",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EB%A3%A8%ED%86%A0%3A_%EB%82%98%EB%A3%A8%ED%86%A0_%EB%8D%94_%EB%AC%B4%EB%B9%84",
+    "en": "https://en.wikipedia.org/wiki/Boruto%3A_Naruto_the_Movie"
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2015-08-07",
+      "source_refs": [
+        "s1"
+      ],
+      "credits": [
+        {
+          "character": "naruto/uzumakiboruto",
+          "person": "san-hei-yuu-fu-shi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "naruto/uzumakinaruto",
+          "person": "chiku-dai-jun-shi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "naruto/uchihasasuke",
+          "person": "san-san-ki-shou",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "tai-tou-boku-momoshiki",
+          "person": "rou-sen-tai-fu",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "tai-tou-boku-kinshiki",
+          "person": "an-gen-you-ki",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "uchihasarada",
+          "person": "kiku-chi-kokoro",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "mitsuki",
+          "person": "boku-tou-ryuu-ichi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "san-chuu-inojin",
+          "person": "a-bu-ton",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "na-ryou-shikadai",
+          "person": "shou-ya-ken-shou",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "shuu-dou-chouchou",
+          "person": "haku-shaku-ryou-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ],
+          "note": {
+            "original_lang": "ja",
+            "original": "ja.wikipediaでは特典アニメ『ナルトが火影になった日』の配役として記載",
+            "translations": {
+              "ko": "ja.wikipedia에는 특전 애니메이션 『나루토가 호카게가 된 날』의 배역으로 기재",
+              "en": "ja.wikipedia lists her only for the bonus anime 'The Day Naruto Became Hokage'"
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          }
+        },
+        {
+          "character": "naruto/uzumakihimawari",
+          "person": "sou-ken-sa-shoku",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "naruto/darui",
+          "person": "chiku-dai-ryou-ta",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "naruto/ga-ai-ra",
+          "person": "shaku-den-shou",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "naruto/chou-juu-rou",
+          "person": "kyuu-den-kou-ki",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "naruto/koku-tsuchi",
+          "person": "bu-den-ka",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "naruto/nichi-kou-hinata",
+          "person": "sui-ju-na",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "naruto/shun-ya-sakura",
+          "person": "chuu-son-sen-kai",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "naruto/na-ryou-shikamaru",
+          "person": "shin-kyuu-ho-shou-ta-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "naruto/en-hi-boku-no-you-gan",
+          "person": "kou-kyou-ei-soku",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "naruto/tenten",
+          "person": "den-son-yukari",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "naruto/yu-jo-shino",
+          "person": "sen-den-shin-shi",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "naruto/sai",
+          "person": "nichi-ya-sou",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "naruto/san-chuu-ino",
+          "person": "yuu-boku-ryou-kou",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "naruto/rokku-ri",
+          "person": "zou-sen-you-ichi",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "naruto/kirabi",
+          "person": "kou-sen-ou-sei",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "yurui",
+          "person": "ka-sei-ken-go",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "en-ya-katasuke",
+          "person": "kiku-hon-hei",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "naruto/kyuu-ratsu-ma",
+          "person": "gen-den-tetsu-shou",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "kousuke",
+          "person": "ka-gou-minoru",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "boku-no-you-no-ri-no-min",
+          "person": "inaseaoi",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "nyusukyasuta",
+          "person": "chiku-dai-ken-shi",
+          "role": "minor",
+          "source_refs": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ko",
+      "language": "ko",
+      "kind": "dub",
+      "label": {
+        "original_lang": "ko",
+        "original": "한국어 더빙 (극장 개봉판)",
+        "translations": {
+          "ja": "韓国語吹替（劇場公開版）",
+          "en": "Korean dub (theatrical release)"
+        },
+        "translated": [
+          "ja",
+          "en"
+        ]
+      },
+      "release_date": "2015-12-10",
+      "source_refs": [
+        "s5",
+        "s6"
+      ],
+      "credits": [
+        {
+          "character": "naruto/uzumakinaruto",
+          "person": "i-ho-san",
+          "role": "main",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/uzumakiboruto",
+          "person": "gim-yul",
+          "role": "main",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/uchihasasuke",
+          "person": "gim-yeong-seon",
+          "role": "main",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/shun-ya-sakura",
+          "person": "yeo-min-jeong",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/nichi-kou-hinata",
+          "person": "jeong-yu-mi",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "uchihasarada",
+          "person": "jeong-hye-won",
+          "role": "main",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "mitsuki",
+          "person": "gang-ho-cheol",
+          "role": "main",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "tai-tou-boku-momoshiki",
+          "person": "song-jun-seok",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "tai-tou-boku-kinshiki",
+          "person": "bak-seong-tae",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/sai",
+          "person": "bak-seong-tae",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "en-ya-katasuke",
+          "person": "gim-yeong-chan",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/uzumakihimawari",
+          "person": "yeo-yun-mi",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "yurui",
+          "person": "yeo-yun-mi",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/koku-tsuchi",
+          "person": "yeo-yun-mi",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/na-ryou-shikamaru",
+          "person": "jeong-myeong-jun",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/ga-ai-ra",
+          "person": "choe-seung-hun",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "na-ryou-shikadai",
+          "person": "choe-seung-hun",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/kyuu-ratsu-ma",
+          "person": "min-eung-sik",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/rokku-ri",
+          "person": "hong-beom-gi",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/tenten",
+          "person": "han-sin-jeong",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "san-chuu-inojin",
+          "person": "gim-myeong-jun",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/chou-juu-rou",
+          "person": "gim-myeong-jun",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "examiner",
+          "person": "gim-myeong-jun",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/en-hi-boku-no-you-gan",
+          "person": "i-jang-won",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/kirabi",
+          "person": "i-jang-won",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "bu-ha",
+          "person": "i-jang-won",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/darui",
+          "person": "gim-jeong-hun",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "gwang-go",
+          "person": "gim-jeong-hun",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "shinki",
+          "person": "gim-chae-ha",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "keo-peul-yeo",
+          "person": "gim-chae-ha",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ko-tooniverse",
+      "language": "ko",
+      "kind": "dub",
+      "label": {
+        "original_lang": "ko",
+        "original": "한국어 더빙 (투니버스 재더빙)",
+        "translations": {
+          "ja": "韓国語吹替（トゥーニバース再吹替）",
+          "en": "Korean dub (Tooniverse redub)"
+        },
+        "translated": [
+          "ja",
+          "en"
+        ]
+      },
+      "distributor": {
+        "original_lang": "ko",
+        "original": "투니버스",
+        "latin": "Tooniverse"
+      },
+      "source_refs": [
+        "s5"
+      ],
+      "credits": [
+        {
+          "character": "naruto/uzumakiboruto",
+          "person": "gim-yul",
+          "role": "main",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "uchihasarada",
+          "person": "i-ji-hyeon",
+          "role": "main",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "mitsuki",
+          "person": "gim-sin-u",
+          "role": "main",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/uzumakinaruto",
+          "person": "eom-sang-hyeon",
+          "role": "main",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/uchihasasuke",
+          "person": "gim-yeong-seon",
+          "role": "main",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "tai-tou-boku-momoshiki",
+          "person": "jeong-hun-seok",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "tai-tou-boku-kinshiki",
+          "person": "han-bok-hyeon",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/na-ryou-shikamaru",
+          "person": "jeong-myeong-jun",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ],
+          "credited_as": "정우석"
+        },
+        {
+          "character": "naruto/nichi-kou-hinata",
+          "person": "jeong-yu-mi",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/shun-ya-sakura",
+          "person": "yeo-min-jeong",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/sai",
+          "person": "bak-seong-tae",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/rokku-ri",
+          "person": "hong-beom-gi",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/tenten",
+          "person": "han-sin-jeong",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/kirabi",
+          "person": "i-jang-won",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/kyuu-ratsu-ma",
+          "person": "min-eung-sik",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/en-hi-boku-no-you-gan",
+          "person": "gwon-seong-hyeok",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/uzumakihimawari",
+          "person": "yu-yeong",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/ga-ai-ra",
+          "person": "gim-rae-hwan",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/darui",
+          "person": "gim-jeong-hun",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/chou-juu-rou",
+          "person": "gim-myeong-jun",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "naruto/koku-tsuchi",
+          "person": "yeo-yun-mi",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "na-ryou-shikadai",
+          "person": "gang-ho-cheol",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "san-chuu-inojin",
+          "person": "sim-gyu-hyeok",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "shinki",
+          "person": "choe-seung-hun",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "yurui",
+          "person": "gang-seong-u",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "san-ka-san-kei-tei",
+          "person": "gim-da-ol",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "en-ya-katasuke",
+          "person": "gim-yeong-chan",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "bun-seok-nin-ja",
+          "person": "bak-si-yun",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "bu-ha",
+          "person": "hong-seung-hyo",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "ha-geup-nin-ja-1",
+          "person": "i-sang-ho",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/BORUTO_-NARUTO_THE_MOVIE-",
+      "title": "BORUTO -NARUTO THE MOVIE- - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/Boruto%3A_Naruto_the_Movie",
+      "title": "Boruto: Naruto the Movie - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%84%E3%81%AA%E3%81%9B%E3%81%82%E3%81%8A%E3%81%84",
+      "title": "いなせあおい - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E7%B5%A2%E5%AD%90",
+      "title": "竹内絢子 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s5",
+      "url": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EB%A3%A8%ED%86%A0%3A_%EB%82%98%EB%A3%A8%ED%86%A0_%EB%8D%94_%EB%AC%B4%EB%B9%84",
+      "title": "보루토: 나루토 더 무비 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s6",
+      "url": "https://www.boxofficemojo.com/release/rl2933097985",
+      "title": "Boruto: Naruto the Movie - Box Office Mojo",
+      "publisher": "other",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

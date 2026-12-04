@@ -1,0 +1,161 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "boruto-ova-jf2016",
+  "franchise_id": "boruto",
+  "type": "anime_special",
+  "title": {
+    "original_lang": "ja",
+    "original": "BORUTO-ボルト- ジャンプスペシャルアニメフェスタ2016 オリジナルアニメ",
+    "aliases": {
+      "en": [
+        "Boruto: Jump Festa 2016 Special",
+        "Boruto OVA"
+      ]
+    },
+    "translated": {
+      "ko": "보루토 점프 스페셜 애니 페스타 2016 오리지널 애니메이션",
+      "en": "Boruto: Jump Special Anime Festa 2016 Original Anime"
+    }
+  },
+  "order": 3,
+  "status": "finished",
+  "start_date": "2016-11",
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "studioぴえろ",
+      "latin": "studio Pierrot"
+    }
+  ],
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2016-11",
+      "source_refs": [
+        "s1"
+      ],
+      "credits": [
+        {
+          "character": "naruto/uzumakiboruto",
+          "person": "san-hei-yuu-fu-shi",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "uchihasarada",
+          "person": "kiku-chi-kokoro",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "mitsuki",
+          "person": "boku-tou-ryuu-ichi",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "na-ryou-shikadai",
+          "person": "shou-ya-ken-shou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "san-chuu-inojin",
+          "person": "a-bu-ton",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "shuu-dou-chouchou",
+          "person": "haku-shaku-ryou-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "naruto/en-hi-boku-no-you-gan",
+          "person": "kou-kyou-ei-soku",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "naruto/shuu-dou-chouji",
+          "person": "i-tou-ken-ta-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "shuu-dou-choubee",
+          "person": "go-tou-kou-yuu",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "naruto/uzumakinaruto",
+          "person": "chiku-dai-jun-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/BORUTO-%E3%83%9C%E3%83%AB%E3%83%88-_-NARUTO_NEXT_GENERATIONS-",
+      "title": "BORUTO-ボルト- -NARUTO NEXT GENERATIONS- - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://naruto.fandom.com/wiki/Boruto_OVA",
+      "title": "Boruto OVA | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
