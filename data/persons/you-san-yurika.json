@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "you-san-yurika",
+  "slug": "yurika-hayama",
+  "name": {
+    "original_lang": "ja",
+    "original": "葉山ゆりか",
+    "latin": "Yurika Hayama",
+    "aliases": {
+      "ja": [
+        "はやまゆりか"
+      ]
+    },
+    "translated": {
+      "en": "Yurika Hayama",
+      "ko": "하야마 유리카"
+    }
+  },
+  "gender": "female",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%91%89%E5%B1%B1%E3%82%86%E3%82%8A%E3%81%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%91%89%E5%B1%B1%E3%82%86%E3%82%8A%E3%81%8B",
+      "title": "葉山ゆりか - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=168501",
+      "title": "Yurika HAYAMA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

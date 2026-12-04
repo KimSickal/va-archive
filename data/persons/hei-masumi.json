@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hei-masumi",
+  "slug": "masumi-taira",
+  "name": {
+    "original_lang": "ja",
+    "original": "平ますみ",
+    "latin": "Masumi Taira",
+    "aliases": {
+      "ja": [
+        "たいらますみ"
+      ]
+    },
+    "translated": {
+      "en": "Masumi Taira",
+      "ko": "다이라 마스미"
+    }
+  },
+  "gender": "female",
+  "birth": "1953-03-11",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E3%81%BE%E3%81%99%E3%81%BF"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E3%81%BE%E3%81%99%E3%81%BF",
+      "title": "平ますみ - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=128456",
+      "title": "Masumi TAIRA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

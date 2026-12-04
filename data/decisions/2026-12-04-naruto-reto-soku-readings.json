@@ -1,0 +1,18 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-naruto-reto-soku-readings",
+  "date": "2026-12-04",
+  "kind": "naming",
+  "subjects": [
+    { "kind": "character", "id": "naruto/retsu-to" },
+    { "kind": "character", "id": "naruto/zoku" }
+  ],
+  "decision": "초대 카제카게 표기는 烈斗(読み レト)로 유지(松本忍 문서의 「列斗」는 채택하지 않음). 鏃의 読み ソク, 본명 ヒノコ 유지. 데이터 변경 없음, 근거만 tier 2로 보강(verify-2 i14 종결)",
+  "rationale": "ja.wikipedia 「NARUTO -ナルト-の登場人物」이 「烈斗（レト）」「鏃（ソク） / ヒノコ … 本名はヒノコ」로 적어 Narutopedia(tier 3)의 표기·읽기와 일치한다. 성우 문서의 「列斗」는 출연 목록 한 줄뿐이라 캐릭터 문서 쪽을 따른다",
+  "evidence": [
+    { "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9", "quote": "烈斗（レト） 声 - 松本忍 … 初代風影", "tier": 2 },
+    { "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9", "quote": "鏃（ソク） / ヒノコ 声 - 齋藤綾 … 本名はヒノコ", "tier": 2 },
+    { "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E5%BF%8D", "quote": "初代風影・列斗", "tier": 2 }
+  ],
+  "decided_by": "mediator"
+}

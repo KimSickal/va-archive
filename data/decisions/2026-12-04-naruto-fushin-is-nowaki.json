@@ -1,0 +1,20 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-naruto-fushin-is-nowaki",
+  "date": "2026-12-04",
+  "kind": "other",
+  "subjects": [
+    { "kind": "character", "id": "naruto/nowaki" },
+    { "kind": "character", "id": "naruto/fuu-shin-2" },
+    { "kind": "work", "id": "naruto-shippuden-ch27" }
+  ],
+  "decision": "風心(fuu-shin-2)와 ノワキ(nowaki)는 같은 캐릭터. fuu-shin-2 를 삭제하고 nowaki 로 합침(aliases ja 風心/ふうしん, ko 후신, en Fūshin). ja판 遠藤大智 크레딧과 투니버스판 한신(후신) 크레딧은 character nowaki, part other, note 風心/후신 으로 옮김(スケア 처리와 같은 방식). 後藤光祐 크레딧은 그대로. fuu-shin-2 는 스테이징에만 있었으므로 redirect 불필요",
+  "rationale": "サスケ真伝 来光篇에서 ノワキ는 과거 「風心」이라는 이름으로 활동한 같은 인물이며(소설·애니 줄거리, Narutopedia 'Fūshin' → 'Nowaki' 리다이렉트), 영어 더빙은 한 성우(Ray Chase)를 「Fūshin / Nowaki」로 크레딧한다. ja판은 이름(모습)별로 성우를 따로 크레딧했으므로 한 캐릭터의 복수 성우로 기록한다. 遠藤大智가 맡은 정확한 장면(변장한 모습·과거 등)은 확인하지 못해 note는 크레딧 표기 그대로 둠",
+  "evidence": [
+    { "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=7293", "quote": "Daichi Endō as Fuushin … Kōsuke Gotō as Nowaki … Ray Chase as Fūshin / Nowaki", "tier": 2 },
+    { "url": "https://naruto.fandom.com/wiki/Nowaki", "quote": "Nowaki was once the leader of the Lightning Group. At the time, he went by the name Fūshin.", "tier": 3 },
+    { "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%E7%96%BE%E9%A2%A8%E4%BC%9D", "quote": "486 風心（フウシン）", "tier": 2 },
+    { "url": "https://ko.wikipedia.org/wiki/나루토_질풍전", "quote": "한신 | … 후신 (484~488화)", "tier": 2 }
+  ],
+  "decided_by": "mediator"
+}
