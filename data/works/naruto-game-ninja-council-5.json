@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "naruto-game-ninja-council-5",
+  "franchise_id": "naruto",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "NARUTO -ナルト- 疾風伝 最強忍者大結集5 決戦!“暁”",
+    "official": {
+      "en": "Naruto Shippuden: Ninja Council 4"
+    },
+    "translated": {
+      "ko": "나루토 질풍전 최강닌자 대결집 5 결전! \"아카츠키\""
+    }
+  },
+  "order": 224,
+  "status": "released",
+  "start_date": "2007-07-19",
+  "platforms": [
+    "other"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "タカラトミー",
+      "latin": "Takara Tomy",
+      "official": {
+        "en": "Takara Tomy"
+      }
+    }
+  ],
+  "cast_follows_anime": true,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2007-07-19",
+      "credits": [],
+      "source_refs": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%28%E3%82%B2%E3%83%BC%E3%83%A0%29",
+      "title": "NARUTO -ナルト- (ゲーム)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://naruto.fandom.com/wiki/Naruto_Shipp%C5%ABden%3A_Ninja_Council_4",
+      "title": "Naruto Shippūden: Ninja Council 4 | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

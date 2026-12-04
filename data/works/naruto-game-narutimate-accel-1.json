@@ -1,0 +1,179 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "naruto-game-narutimate-accel-1",
+  "franchise_id": "naruto",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "NARUTO -ナルト- 疾風伝 ナルティメットアクセル",
+    "official": {
+      "en": "Naruto Shippuden: Ultimate Ninja 4"
+    },
+    "translated": {
+      "ko": "나루토 질풍전 나루티밋 액셀"
+    }
+  },
+  "order": 223,
+  "status": "released",
+  "start_date": "2007-04-05",
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "サイバーコネクトツー",
+      "latin": "CyberConnect2",
+      "official": {
+        "en": "CyberConnect2"
+      }
+    }
+  ],
+  "platforms": [
+    "other"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "バンダイナムコゲームス",
+      "latin": "Namco Bandai Games",
+      "official": {
+        "en": "Namco Bandai Games"
+      },
+      "aliases": {
+        "en": [
+          "Bandai Namco Games"
+        ]
+      }
+    }
+  ],
+  "cast_follows_anime": true,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2007-04-05",
+      "credits": [
+        {
+          "character": "aoi",
+          "person": "sen-ya-shin-chou",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "character": "chin-2",
+          "person": "tai-han-shi-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "character": "ei-hou-shi",
+          "person": "i-gan-kou-toku",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s6"
+          ]
+        },
+        {
+          "character": "ei-hou-shi",
+          "person": "hi-den-ten-dan",
+          "role": "supporting",
+          "part": "other",
+          "note": {
+            "original_lang": "ja",
+            "original": "分身",
+            "translations": {
+              "ko": "분신",
+              "en": "Clone"
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          },
+          "source_refs": [
+            "s3"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%28%E3%82%B2%E3%83%BC%E3%83%A0%29",
+      "title": "NARUTO -ナルト- (ゲーム)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://naruto.fandom.com/wiki/Naruto_Shipp%C5%ABden%3A_Ultimate_Ninja_4",
+      "title": "Naruto Shippūden: Ultimate Ninja 4 | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%E3%83%8A%E3%83%AB%E3%83%86%E3%82%A3%E3%83%A1%E3%83%83%E3%83%88%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC",
+      "title": "NARUTO -ナルト- ナルティメットヒーロー",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s4",
+      "url": "https://naruto.fandom.com/wiki/Aoi_%28game%29",
+      "title": "Aoi (game) | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s5",
+      "url": "https://naruto.fandom.com/wiki/Tsubaki_%28game%29",
+      "title": "Tsubaki (game) | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s6",
+      "url": "https://naruto.fandom.com/wiki/Black_Shadow",
+      "title": "Black Shadow | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

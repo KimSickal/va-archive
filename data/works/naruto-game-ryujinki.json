@@ -1,0 +1,144 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "naruto-game-ryujinki",
+  "franchise_id": "naruto",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "NARUTO -ナルト- 疾風伝 龍刃記",
+    "official": {
+      "en": "Naruto Shippuden: Dragon Blade Chronicles"
+    },
+    "translated": {
+      "ko": "나루토 질풍전 용인기"
+    }
+  },
+  "order": 233,
+  "status": "released",
+  "start_date": "2009-11-26",
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "エイティング",
+      "latin": "Eighting",
+      "official": {
+        "en": "Eighting"
+      }
+    }
+  ],
+  "platforms": [
+    "other"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "タカラトミー",
+      "latin": "Takara Tomy",
+      "official": {
+        "en": "Takara Tomy"
+      }
+    }
+  ],
+  "cast_follows_anime": true,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2009-11-26",
+      "credits": [
+        {
+          "character": "ryuu-dai-akari",
+          "person": "shou-rin-sa-byou",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "character": "ryuu-dai-kuroma",
+          "person": "koku-den-suu-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s5",
+            "s6"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%28%E3%82%B2%E3%83%BC%E3%83%A0%29",
+      "title": "NARUTO -ナルト- (ゲーム)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://naruto.fandom.com/wiki/Naruto_Shipp%C5%ABden%3A_Dragon_Blade_Chronicles",
+      "title": "Naruto Shippūden: Dragon Blade Chronicles | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E6%B2%99%E8%8B%97",
+      "title": "小林沙苗",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s4",
+      "url": "https://naruto.fandom.com/wiki/Akari_Tatsushiro",
+      "title": "Akari Tatsushiro | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E7%94%B0%E5%B4%87%E7%9F%A2",
+      "title": "黒田崇矢",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s6",
+      "url": "https://naruto.fandom.com/wiki/Kuroma_Tatsushiro",
+      "title": "Kuroma Tatsushiro | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

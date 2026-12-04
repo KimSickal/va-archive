@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kichi-sou-man-ri",
+  "slug": "mari-yoshikura",
+  "name": {
+    "original_lang": "ja",
+    "original": "吉倉万里",
+    "latin": "Mari Yoshikura",
+    "aliases": {
+      "ja": [
+        "よしくらまり"
+      ]
+    },
+    "translated": {
+      "ko": "요시쿠라 마리",
+      "en": "Mari Yoshikura"
+    }
+  },
+  "gender": "female",
+  "birth": "1982-12-30",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%80%89%E4%B8%87%E9%87%8C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%80%89%E4%B8%87%E9%87%8C",
+      "title": "吉倉万里",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
