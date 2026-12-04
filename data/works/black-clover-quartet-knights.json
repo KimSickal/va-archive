@@ -1,0 +1,143 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "black-clover-quartet-knights",
+  "franchise_id": "black-clover",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "ブラッククローバー カルテットナイツ",
+    "official": {
+      "en": "Black Clover: Quartet Knights"
+    },
+    "translated": {
+      "ko": "블랙 클로버 콰르텟 나이츠"
+    }
+  },
+  "order": 4,
+  "status": "released",
+  "start_date": "2018-09-13",
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "バンダイナムコエンターテインメント",
+      "latin": "Bandai Namco Entertainment"
+    }
+  ],
+  "platforms": [
+    "ps4",
+    "pc"
+  ],
+  "cast_follows_anime": true,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2018-09-13",
+      "credits": [
+        {
+          "character": "karuna",
+          "person": "i-tou-sei",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "fureze-kyou",
+          "person": "seki-jou-shin",
+          "role": "supporting",
+          "source_refs": [
+            "s4"
+          ]
+        },
+        {
+          "character": "minesu",
+          "person": "kyuu-hon-shun",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "shu-ka-a",
+          "person": "shin-sou-ken-ta",
+          "role": "minor",
+          "source_refs": [
+            "s6"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%90%E3%83%BC",
+      "title": "ブラッククローバー",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://bclover.jp/season1/game/",
+      "title": "Game | TVアニメ『ブラッククローバー』公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%97%A4%E9%9D%99",
+      "title": "伊藤静",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E5%9F%8E%E9%80%B2",
+      "title": "赤城進",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E6%9C%AC%E6%B7%B3",
+      "title": "宮本淳",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s6",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%80%89%E5%81%A5%E5%A4%AA",
+      "title": "新倉健太",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

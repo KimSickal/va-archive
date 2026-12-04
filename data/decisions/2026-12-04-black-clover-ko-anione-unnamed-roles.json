@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-black-clover-ko-anione-unnamed-roles",
+  "date": "2026-12-04",
+  "kind": "naming",
+  "subjects": [
+    {
+      "kind": "work",
+      "id": "black-clover-s1"
+    },
+    {
+      "kind": "character",
+      "id": "black-clover/pin-ral-a-ppa"
+    },
+    {
+      "kind": "character",
+      "id": "black-clover/pin-ral-gye-mo"
+    },
+    {
+      "kind": "character",
+      "id": "black-clover/pa-to-ri-eom-ma"
+    },
+    {
+      "kind": "character",
+      "id": "black-clover/yak-sa-ma-nyeo"
+    }
+  ],
+  "decision": "애니원 한국어 더빙의 관계·일반 배역 4개(김신우 핀랄 아빠, 김보나 핀랄 계모, 김연우 파토리 엄마, 원에스더 약사 마녀)를 ko.wikipedia 표기 그대로 original_lang ko의 nameless 캐릭터(pin-ral-a-ppa, pin-ral-gye-mo, pa-to-ri-eom-ma, yak-sa-ma-nyeo; ja/en은 translated)로 만들고 ko-anione 크레딧(minor, s2, verification unverified)으로 기록. 이름 있는 6개 배역(디키트·가레스, 루즈, 파룸, 가모델로, 엘렌)은 일본어 캐릭터를 특정할 수 없어 remaining에 그대로 둠",
+  "rationale": "research-work §4 step 5: 크레딧된 모든 배역을 기록하고, 일본어 출처가 없으면 실제 출처의 표기를 그 언어 원어로 넣고 unverified. 기존 데이터에도 ko 원어 nameless 캐릭터 선례가 있음(naruto 영주·비서 등). 일본 쪽 캐릭터 목록에 같은 대상(フィンラルの父 등)이 없어 중복 위험이 없음. 이름 있는 캐릭터는 역번역 금지(§4-1)이고 대체 규칙이 없으므로 ko 원어로 만들면 나중에 일본 캐릭터와 중복될 수 있어 보류",
+  "evidence": [
+    {
+      "url": "https://ko.wikipedia.org/wiki/%EB%B8%94%EB%9E%99_%ED%81%B4%EB%A1%9C%EB%B2%84",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

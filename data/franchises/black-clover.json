@@ -1,0 +1,4016 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "black-clover",
+  "title": {
+    "original_lang": "ja",
+    "original": "ブラッククローバー",
+    "official": {
+      "ko": "블랙 클로버",
+      "en": "Black Clover"
+    },
+    "aliases": {
+      "ja": [
+        "ブラクロ"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%90%E3%83%BC",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%B8%94%EB%9E%99_%ED%81%B4%EB%A1%9C%EB%B2%84",
+    "en": "https://en.wikipedia.org/wiki/Black_Clover"
+  },
+  "characters": [
+    {
+      "id": "asuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "アスタ",
+        "official": {
+          "ko": "아스타",
+          "en": "Asta"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-jsaf2016"
+      }
+    },
+    {
+      "id": "yuno",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユノ",
+        "official": {
+          "ko": "유노",
+          "en": "Yuno"
+        },
+        "aliases": {
+          "ja": [
+            "ユノ・グリンベリオール"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-jsaf2016"
+      }
+    },
+    {
+      "id": "noeru-shiruva",
+      "name": {
+        "original_lang": "ja",
+        "original": "ノエル・シルヴァ",
+        "official": {
+          "ko": "노엘 실버",
+          "en": "Noelle Silva"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "yami-sukehiro",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤミ・スケヒロ",
+        "official": {
+          "ko": "야미 스케히로",
+          "en": "Yami Sukehiro"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "finraru-rurakeisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "フィンラル・ルーラケイス",
+        "official": {
+          "ko": "핀랄 룰러케이스",
+          "en": "Finral Roulacase"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "godon-agurippa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴードン・アグリッパ",
+        "official": {
+          "ko": "고든 어그리퍼",
+          "en": "Gordon Agrippa"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "maguna-suuingu",
+      "name": {
+        "original_lang": "ja",
+        "original": "マグナ・スウィング",
+        "official": {
+          "ko": "마그나 스윙",
+          "en": "Magna Swing"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "banessa-enoteka",
+      "name": {
+        "original_lang": "ja",
+        "original": "バネッサ・エノテーカ",
+        "official": {
+          "ko": "바네사 에노테이커",
+          "en": "Vanessa Enoteca"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "rakku-borutia",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラック・ボルティア",
+        "official": {
+          "ko": "럭 볼티어",
+          "en": "Luck Voltia"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "goshu-adorei",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴーシュ・アドレイ",
+        "official": {
+          "ko": "고슈 아드레이",
+          "en": "Gauche Adlai"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "chami-papittoson",
+      "name": {
+        "original_lang": "ja",
+        "original": "チャーミー・パピットソン",
+        "official": {
+          "ko": "차미 패핏슨",
+          "en": "Charmy Pappitson"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "gurei",
+      "name": {
+        "original_lang": "ja",
+        "original": "グレイ",
+        "official": {
+          "ko": "그레이",
+          "en": "Grey"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "zora-ideare",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゾラ・イデアーレ",
+        "official": {
+          "ko": "졸라",
+          "en": "Zora Ideale"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "henri-regoranto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヘンリー・レゴラント",
+        "official": {
+          "ko": "헨리",
+          "en": "Henry Legorant"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "nahato-fausuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナハト・ファウスト",
+        "official": {
+          "ko": "나하트",
+          "en": "Nacht Faust"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "sekure-suwaroteiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "セクレ・スワロテイル",
+        "official": {
+          "ko": "세크레 스왈로테일",
+          "en": "Secré Swallowtail"
+        },
+        "aliases": {
+          "ko": [
+            "네로"
+          ],
+          "ja": [
+            "ネロ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "uiriamu-vanjansu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウィリアム・ヴァンジャンス",
+        "official": {
+          "ko": "윌리엄 벤전스",
+          "en": "William Vangeance"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "rangirusu-vodo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ランギルス・ヴォード",
+        "official": {
+          "ko": "랭그리스 보드",
+          "en": "Langris Vaude"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "arekudora-sandora",
+      "name": {
+        "original_lang": "ja",
+        "original": "アレクドラ・サンドラー",
+        "official": {
+          "ko": "알렉드라"
+        },
+        "translated": {
+          "en": "Arekudora Sandora"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "kurausu-ryunetto",
+      "name": {
+        "original_lang": "ja",
+        "original": "クラウス・リュネット",
+        "official": {
+          "ko": "클라우스 류넷",
+          "en": "Klaus Lunettes"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "mimoza-vamirion",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミモザ・ヴァーミリオン",
+        "official": {
+          "ko": "미모사 버밀리온",
+          "en": "Mimosa Vermillion"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "shiren-tiumu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シレン・ティウム",
+        "official": {
+          "ko": "시렌",
+          "en": "Shiren Tium"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "hamon-kaseusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハモン・カーセウス",
+        "official": {
+          "ko": "하몬",
+          "en": "Hamon Caseus"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "retua-bekureru",
+      "name": {
+        "original_lang": "ja",
+        "original": "レトゥア・ベクレル",
+        "official": {
+          "ko": "레투아"
+        },
+        "translated": {
+          "en": "Retua Bekureru"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "davido-suwaro",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダヴィド・スワロー",
+        "translated": {
+          "ko": "다비도 스와로",
+          "en": "Davido Suwaro"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "fuegoreon-vamirion",
+      "name": {
+        "original_lang": "ja",
+        "original": "フエゴレオン・ヴァーミリオン",
+        "official": {
+          "ko": "푸에고레온",
+          "en": "Fuegoleon Vermillion"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "reoporudo-vamirion",
+      "name": {
+        "original_lang": "ja",
+        "original": "レオポルド・ヴァーミリオン",
+        "official": {
+          "ko": "레오폴드",
+          "en": "Leopold Vermillion"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "mereoreona-vamirion",
+      "name": {
+        "original_lang": "ja",
+        "original": "メレオレオナ・ヴァーミリオン",
+        "official": {
+          "ko": "메레오레오나 버밀리온",
+          "en": "Mereoleona Vermillion"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "randoru-rufutoeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ランドール・ルフトエール",
+        "official": {
+          "ko": "란돌"
+        },
+        "translated": {
+          "en": "Randoru Rufutoeru"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "foruti-gurisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "フォルティ・グリス",
+        "official": {
+          "ko": "포티"
+        },
+        "translated": {
+          "en": "Foruti Gurisu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "ben-benfanku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベン・ベンファンク",
+        "official": {
+          "ko": "벤"
+        },
+        "translated": {
+          "en": "Ben Benfanku"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "ruben-shaga",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルベン・シャガー",
+        "official": {
+          "ko": "루벤"
+        },
+        "translated": {
+          "en": "Ruben Shaga"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "nozeru-shiruva",
+      "name": {
+        "original_lang": "ja",
+        "original": "ノゼル・シルヴァ",
+        "official": {
+          "ko": "노젤 실버",
+          "en": "Nozel Silva"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "nebura-shiruva",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネブラ・シルヴァ",
+        "official": {
+          "ko": "네브라",
+          "en": "Nebra Silva"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "sorido-shiruva",
+      "name": {
+        "original_lang": "ja",
+        "original": "ソリド・シルヴァ",
+        "official": {
+          "ko": "솔리드 실버",
+          "en": "Solid Silva"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "robu-vitesu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロブ・ヴィテス",
+        "translated": {
+          "ko": "로부 비테스",
+          "en": "Robu Vitesu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "nirusu-ragusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニルス・ラグス",
+        "translated": {
+          "ko": "니루스 라구스",
+          "en": "Nirusu Ragusu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "sharotto-rozurei",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャーロット・ローズレイ",
+        "official": {
+          "ko": "샤롯 로즐레이",
+          "en": "Charlotte Roselei"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "soru-maron",
+      "name": {
+        "original_lang": "ja",
+        "original": "ソル・マロン",
+        "official": {
+          "ko": "솔 마론",
+          "en": "Sol Marron"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "puri-enjeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "プーリ・エンジェル",
+        "official": {
+          "ko": "풀리 엔젤"
+        },
+        "translated": {
+          "en": "Puri Enjeru"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "risakka-ondaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "リサッカ・オンダル",
+        "translated": {
+          "ko": "리삿카 온다루",
+          "en": "Risakka Ondaru"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "jakku-zarippa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャック・ザリッパー",
+        "official": {
+          "ko": "잭 더 리퍼",
+          "en": "Jack The Ripper"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "sekke-buronzazza",
+      "name": {
+        "original_lang": "ja",
+        "original": "セッケ・ブロンザッザ",
+        "official": {
+          "ko": "셋케 브론자차",
+          "en": "Sekke Bronzazza"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "en-ringado",
+      "name": {
+        "original_lang": "ja",
+        "original": "エン・リンガード",
+        "official": {
+          "ko": "엔"
+        },
+        "translated": {
+          "en": "En Ringado"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "riru-bowamorutie",
+      "name": {
+        "original_lang": "ja",
+        "original": "リル・ボワモルティエ",
+        "official": {
+          "ko": "릴",
+          "en": "Rill Boismortier"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "furagiru-torumenta",
+      "name": {
+        "original_lang": "ja",
+        "original": "フラギル・トルメンタ",
+        "official": {
+          "ko": "프라길"
+        },
+        "translated": {
+          "en": "Furagiru Torumenta"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "doroshi-anzuwasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドロシー・アンズワース",
+        "official": {
+          "ko": "도로시",
+          "en": "Dorothy Unsworth"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "kirushu-vamirion",
+      "name": {
+        "original_lang": "ja",
+        "original": "キルシュ・ヴァーミリオン",
+        "official": {
+          "ko": "키르슈 버밀리온",
+          "en": "Kirsch Vermillion"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "rikku-koneru",
+      "name": {
+        "original_lang": "ja",
+        "original": "リック・コーネル",
+        "translated": {
+          "ko": "릿쿠 코네루",
+          "en": "Rikku Koneru"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "gerudoru-poizotto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲルドル・ポイゾット",
+        "official": {
+          "ko": "겔도르",
+          "en": "Gueldre Poizot"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "zakusu-ryuguna",
+      "name": {
+        "original_lang": "ja",
+        "original": "ザクス・リューグナー",
+        "official": {
+          "ko": "잭스 류그너"
+        },
+        "translated": {
+          "en": "Zakusu Ryuguna"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "kaizeru-guranboruka",
+      "name": {
+        "original_lang": "ja",
+        "original": "カイゼル・グランボルカ",
+        "official": {
+          "ko": "카이제르",
+          "en": "Kaiser Granvorka"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "jigito-tarisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジギト・タリス",
+        "translated": {
+          "ko": "지기토 타리스",
+          "en": "Jigito Tarisu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "rebuchi-sariku",
+      "name": {
+        "original_lang": "ja",
+        "original": "レブチ・サリーク",
+        "official": {
+          "ko": "레브치"
+        },
+        "translated": {
+          "en": "Rebuchi Sariku"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-jsaf2016"
+      }
+    },
+    {
+      "id": "terejia-rapuaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "テレジア・ラプアール",
+        "official": {
+          "ko": "테레지아"
+        },
+        "aliases": {
+          "ja": [
+            "シスター・テレジア"
+          ]
+        },
+        "translated": {
+          "en": "Terejia Rapuaru"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "ashie-shiruva",
+      "name": {
+        "original_lang": "ja",
+        "original": "アシエ・シルヴァ",
+        "official": {
+          "ko": "아시에"
+        },
+        "translated": {
+          "en": "Ashie Shiruva"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "zara-ideare",
+      "name": {
+        "original_lang": "ja",
+        "original": "ザラ・イデアーレ",
+        "official": {
+          "ko": "자라"
+        },
+        "translated": {
+          "en": "Zara Ideare"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "damunatio-kira",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダムナティオ・キーラ",
+        "official": {
+          "ko": "담나티오"
+        },
+        "translated": {
+          "en": "Damunatio Kira"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "dazu-tayaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダズー・タヤク",
+        "translated": {
+          "ko": "다즈 타야쿠",
+          "en": "Dazu Tayaku"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "bu-nokude",
+      "name": {
+        "original_lang": "ja",
+        "original": "ボゥ・ノクデ",
+        "official": {
+          "ko": "보"
+        },
+        "translated": {
+          "en": "Bo Nokude"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "kabue-karyon",
+      "name": {
+        "original_lang": "ja",
+        "original": "カブエ・カリョン",
+        "translated": {
+          "ko": "카부에 카룐",
+          "en": "Kabue Karyon"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "shiona-kyabari",
+      "name": {
+        "original_lang": "ja",
+        "original": "シオナ・キャバリー",
+        "official": {
+          "ko": "시오나"
+        },
+        "translated": {
+          "en": "Shiona Kyabari"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "onobi-shifo",
+      "name": {
+        "original_lang": "ja",
+        "original": "オノビー・シーフォ",
+        "official": {
+          "ko": "오노비"
+        },
+        "translated": {
+          "en": "Onobi Shifo"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "oruji-ofai",
+      "name": {
+        "original_lang": "ja",
+        "original": "オルジ・オーファイ",
+        "official": {
+          "ko": "신부",
+          "en": "Father"
+        },
+        "aliases": {
+          "ja": [
+            "神父"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-jsaf2016"
+      }
+    },
+    {
+      "id": "shisuta-riri",
+      "name": {
+        "original_lang": "ja",
+        "original": "シスター・リリー",
+        "official": {
+          "ko": "릴리",
+          "en": "Sister Lily"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-jsaf2016"
+      }
+    },
+    {
+      "id": "rekka",
+      "name": {
+        "original_lang": "ja",
+        "original": "レッカ",
+        "official": {
+          "ko": "레카"
+        },
+        "translated": {
+          "en": "Rekka"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-jsaf2016"
+      }
+    },
+    {
+      "id": "nasshu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナッシュ",
+        "official": {
+          "ko": "내쉬"
+        },
+        "translated": {
+          "en": "Nasshu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-jsaf2016"
+      }
+    },
+    {
+      "id": "aruru",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルル",
+        "official": {
+          "ko": "아를"
+        },
+        "translated": {
+          "en": "Aruru"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-jsaf2016"
+      }
+    },
+    {
+      "id": "horo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ホロ",
+        "official": {
+          "ko": "호로"
+        },
+        "translated": {
+          "en": "Horo"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "sarimu-do-hapushasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "サリム・ド・ハプシャス",
+        "official": {
+          "ko": "살림 드 하프셔스"
+        },
+        "translated": {
+          "en": "Sarimu Do Hapushasu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "seihi",
+      "name": {
+        "original_lang": "ja",
+        "original": "セイヒ",
+        "official": {
+          "ko": "세이히"
+        },
+        "translated": {
+          "en": "Seihi"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "nikku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニック",
+        "official": {
+          "ko": "닉"
+        },
+        "translated": {
+          "en": "Nikku"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "rebekka-sukaretto",
+      "name": {
+        "original_lang": "ja",
+        "original": "レベッカ・スカーレット",
+        "official": {
+          "ko": "레베카"
+        },
+        "translated": {
+          "en": "Rebekka Sukaretto"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "mari-adorei",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリー・アドレイ",
+        "official": {
+          "ko": "마리",
+          "en": "Marie"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "baro",
+      "name": {
+        "original_lang": "ja",
+        "original": "バロ",
+        "official": {
+          "ko": "바로"
+        },
+        "translated": {
+          "en": "Baro"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "neju",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネージュ",
+        "official": {
+          "ko": "네쥬"
+        },
+        "translated": {
+          "en": "Neju"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "fanzeru-kuruga",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファンゼル・クルーガー",
+        "official": {
+          "ko": "판젤 크루거",
+          "en": "Fanzell Kruger"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "dominanto-kodo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドミナント・コード",
+        "official": {
+          "ko": "도미난테"
+        },
+        "translated": {
+          "en": "Dominanto Kodo"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "mariera",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリエラ",
+        "official": {
+          "ko": "마리엘라"
+        },
+        "translated": {
+          "en": "Mariera"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "finesu-karumuruihi",
+      "name": {
+        "original_lang": "ja",
+        "original": "フィーネス・カルムルイヒ",
+        "official": {
+          "ko": "피네스"
+        },
+        "translated": {
+          "en": "Finesu Karumuruihi"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "neisan-agurippa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネイサン・アグリッパ",
+        "official": {
+          "ko": "네이선"
+        },
+        "translated": {
+          "en": "Neisan Agurippa"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "yonna-agurippa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヨンナ・アグリッパ",
+        "official": {
+          "ko": "욘나"
+        },
+        "translated": {
+          "en": "Yonna Agurippa"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "rokusanu-agurippa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロクサーヌ・アグリッパ",
+        "official": {
+          "ko": "록산느"
+        },
+        "translated": {
+          "en": "Rokusanu Agurippa"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "nirenia-agurippa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニレニア・アグリッパ",
+        "official": {
+          "ko": "닐레니아"
+        },
+        "translated": {
+          "en": "Nirenia Agurippa"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "nanari",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナナリー",
+        "official": {
+          "ko": "나날리"
+        },
+        "translated": {
+          "en": "Nanari"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "richita",
+      "name": {
+        "original_lang": "ja",
+        "original": "リチタ",
+        "official": {
+          "ko": "리치타"
+        },
+        "translated": {
+          "en": "Richita"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "augusutusu-kira-kuroba-13-se",
+      "name": {
+        "original_lang": "ja",
+        "original": "アウグストゥス・キーラ・クローバー13世",
+        "translated": {
+          "ko": "아우구스투스 키라 클로버 13세",
+          "en": "Augustus Kira Clover XIII"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "yuriusu-novakurono",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユリウス・ノヴァクロノ",
+        "official": {
+          "ko": "율리우스 노바크로노",
+          "en": "Julius Novachrono"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "marukusu-furansowa",
+      "name": {
+        "original_lang": "ja",
+        "original": "マルクス・フランソワ",
+        "official": {
+          "ko": "마르크스 프랑소와"
+        },
+        "translated": {
+          "en": "Marukusu Furansowa"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "oven",
+      "name": {
+        "original_lang": "ja",
+        "original": "オーヴェン",
+        "official": {
+          "ko": "오언"
+        },
+        "translated": {
+          "en": "Oven"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "kobu-porutaporuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "コブ・ポルタポルト",
+        "official": {
+          "ko": "코브"
+        },
+        "aliases": {
+          "ja": [
+            "ゴブ・ポルタポルト"
+          ]
+        },
+        "translated": {
+          "en": "Kobu Porutaporuto"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "marusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "マルス",
+        "official": {
+          "ko": "마르스",
+          "en": "Mars"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-jsaf2016"
+      }
+    },
+    {
+      "id": "ragasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラガス",
+        "official": {
+          "ko": "라거스"
+        },
+        "translated": {
+          "en": "Ragasu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "yagosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤーゴス",
+        "official": {
+          "ko": "야고스"
+        },
+        "translated": {
+          "en": "Yagosu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "radorosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラドロス",
+        "official": {
+          "ko": "라드로스",
+          "en": "Ladros"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "rotasu-fumoruto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロータス・フーモルト",
+        "official": {
+          "ko": "로터스",
+          "en": "Lotus Whomalt"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "morisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "モリス",
+        "official": {
+          "ko": "모리스"
+        },
+        "aliases": {
+          "ja": [
+            "モリス・リバルダート"
+          ]
+        },
+        "translated": {
+          "en": "Morisu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "roropechika",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロロペチカ",
+        "official": {
+          "ko": "로로페치카",
+          "en": "Loropechika"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "gaja",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガジャ",
+        "official": {
+          "ko": "가쟈"
+        },
+        "translated": {
+          "en": "Gaja"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "potorofu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ポトロフ",
+        "official": {
+          "ko": "포트로프"
+        },
+        "translated": {
+          "en": "Potorofu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "furoga",
+      "name": {
+        "original_lang": "ja",
+        "original": "フローガ",
+        "translated": {
+          "ko": "후로가",
+          "en": "Furoga"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "sarado",
+      "name": {
+        "original_lang": "ja",
+        "original": "サラード",
+        "official": {
+          "ko": "살라도"
+        },
+        "translated": {
+          "en": "Sarado"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "sumuriku",
+      "name": {
+        "original_lang": "ja",
+        "original": "スムリク",
+        "official": {
+          "ko": "스무리크"
+        },
+        "translated": {
+          "en": "Sumuriku"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "dante-zoguratisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダンテ・ゾグラティス",
+        "official": {
+          "ko": "단테",
+          "en": "Dante Zogratis"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "zenon-zoguratisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゼノン・ゾグラティス",
+        "official": {
+          "ko": "제논",
+          "en": "Zenon Zogratis"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "vanika-zoguratisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴァニカ・ゾグラティス",
+        "official": {
+          "ko": "바니카",
+          "en": "Vanica Zogratis"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "gaderoa-godorokku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガデロア・ゴドロック",
+        "translated": {
+          "ko": "가데로아 고도롯쿠",
+          "en": "Gaderoa Godorokku"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "foyaru-migusuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "フォヤル・ミグストー",
+        "translated": {
+          "ko": "포야루 미구스토",
+          "en": "Foyaru Migusuto"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "suvenkin-gatado",
+      "name": {
+        "original_lang": "ja",
+        "original": "スヴェンキン・ガタード",
+        "official": {
+          "ko": "스벤킨"
+        },
+        "translated": {
+          "en": "Suvenkin Gatado"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "shivuwaru-sunairu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シーヴワル・スナイル",
+        "official": {
+          "ko": "시부아르"
+        },
+        "translated": {
+          "en": "Shivuwaru Sunairu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "harubeto-shuvuru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハールベート・シュヴール",
+        "official": {
+          "ko": "할베트"
+        },
+        "translated": {
+          "en": "Harubeto Shuvuru"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "robero-ringeruto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロベロ・リンゲルト",
+        "translated": {
+          "ko": "로베로 린게루토",
+          "en": "Robero Ringeruto"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "rarufu-niafuremu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラルフ・ニアフレム",
+        "official": {
+          "ko": "랄프"
+        },
+        "translated": {
+          "en": "Rarufu Niafuremu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "patori",
+      "name": {
+        "original_lang": "ja",
+        "original": "パトリ",
+        "official": {
+          "ko": "파토리",
+          "en": "Patry"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "rihito",
+      "name": {
+        "original_lang": "ja",
+        "original": "リヒト",
+        "official": {
+          "ko": "리히트",
+          "en": "Licht"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "raia",
+      "name": {
+        "original_lang": "ja",
+        "original": "ライア",
+        "official": {
+          "ko": "라이어",
+          "en": "Rhya"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "vetto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴェット",
+        "official": {
+          "ko": "베토",
+          "en": "Vetto"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "fana",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファナ",
+        "official": {
+          "ko": "파나",
+          "en": "Fana"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "hisu-guraisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒース・グライス",
+        "official": {
+          "ko": "히스",
+          "en": "Heath Grice"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "radesu-supirito",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラデス・スピーリト",
+        "official": {
+          "ko": "라데스",
+          "en": "Rades"
+        },
+        "aliases": {
+          "ja": [
+            "ラデス"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "varutosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴァルトス",
+        "official": {
+          "ko": "발토스",
+          "en": "Valtos"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "kyasarin",
+      "name": {
+        "original_lang": "ja",
+        "original": "キャサリン",
+        "official": {
+          "ko": "캐서린"
+        },
+        "translated": {
+          "en": "Kyasarin"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "sari",
+      "name": {
+        "original_lang": "ja",
+        "original": "サリー",
+        "official": {
+          "ko": "샐리",
+          "en": "Sally"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "georuku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲオルク",
+        "aliases": {
+          "ja": [
+            "ゲオルグ"
+          ]
+        },
+        "translated": {
+          "ko": "게오루쿠",
+          "en": "Georuku"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "zarikku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ザリック",
+        "official": {
+          "ko": "자릭"
+        },
+        "translated": {
+          "en": "Zarikku"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "zuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ズータ",
+        "official": {
+          "ko": "즈타"
+        },
+        "translated": {
+          "en": "Zuta"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "abari",
+      "name": {
+        "original_lang": "ja",
+        "original": "アバリ",
+        "official": {
+          "ko": "아바리"
+        },
+        "translated": {
+          "en": "Abari"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "toike",
+      "name": {
+        "original_lang": "ja",
+        "original": "トイケ",
+        "official": {
+          "ko": "토이케"
+        },
+        "translated": {
+          "en": "Toike"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "jifuso",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジフソ",
+        "official": {
+          "ko": "지프소"
+        },
+        "translated": {
+          "en": "Jifuso"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "kahono",
+      "name": {
+        "original_lang": "ja",
+        "original": "カホノ",
+        "official": {
+          "ko": "카호노",
+          "en": "Kahono"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "kiato",
+      "name": {
+        "original_lang": "ja",
+        "original": "キアト",
+        "official": {
+          "ko": "키아토",
+          "en": "Kiato"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "jio",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジオ",
+        "official": {
+          "ko": "지오"
+        },
+        "translated": {
+          "en": "Jio"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "ma-jo-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔女王",
+        "official": {
+          "ko": "마녀왕",
+          "en": "Witch Queen"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "beru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベル",
+        "official": {
+          "ko": "벨",
+          "en": "Bell"
+        },
+        "aliases": {
+          "ja": [
+            "シルフ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "undine",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウンディーネ",
+        "official": {
+          "ko": "운디네",
+          "en": "Undine"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "rira",
+      "name": {
+        "original_lang": "ja",
+        "original": "リラ",
+        "translated": {
+          "ko": "리라",
+          "en": "Rira"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "kaizeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "カイゼル",
+        "translated": {
+          "ko": "카이제루",
+          "en": "Kaizeru"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "dorowa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドロワ",
+        "translated": {
+          "ko": "도로와",
+          "en": "Dorowa"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "revu",
+      "name": {
+        "original_lang": "ja",
+        "original": "レーヴ",
+        "translated": {
+          "ko": "레브",
+          "en": "Revu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "rufuru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルフル",
+        "translated": {
+          "ko": "루후루",
+          "en": "Rufuru"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "rossa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロッサ",
+        "translated": {
+          "ko": "롯사",
+          "en": "Rossa"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "sharura",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャルラ",
+        "translated": {
+          "ko": "샤루라",
+          "en": "Sharura"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "ratori",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラトリ",
+        "translated": {
+          "ko": "라토리",
+          "en": "Ratori"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "kivun",
+      "name": {
+        "original_lang": "ja",
+        "original": "キヴン",
+        "official": {
+          "ko": "기븐"
+        },
+        "translated": {
+          "en": "Kivun"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "bavaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "バヴァル",
+        "official": {
+          "ko": "바바르"
+        },
+        "translated": {
+          "en": "Bavaru"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "ekura",
+      "name": {
+        "original_lang": "ja",
+        "original": "エクラ",
+        "translated": {
+          "ko": "에쿠라",
+          "en": "Ekura"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "ronne",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロンネ",
+        "translated": {
+          "ko": "론네",
+          "en": "Ronne"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "rumieru-shiruvamirion-kuroba",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルミエル・シルヴァミリオン・クローバー",
+        "official": {
+          "ko": "르미엘",
+          "en": "Lumiere Silvamillion Clover"
+        },
+        "aliases": {
+          "ko": [
+            "초대 마법제"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "tetia",
+      "name": {
+        "original_lang": "ja",
+        "original": "テティア",
+        "official": {
+          "ko": "테티아"
+        },
+        "translated": {
+          "en": "Tetia"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "ribe",
+      "name": {
+        "original_lang": "ja",
+        "original": "リーベ",
+        "official": {
+          "ko": "리베"
+        },
+        "aliases": {
+          "ja": [
+            "アスタの悪魔"
+          ]
+        },
+        "translated": {
+          "en": "Ribe"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "zaguredo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ザグレド",
+        "official": {
+          "en": "Devil"
+        },
+        "aliases": {
+          "ja": [
+            "悪魔"
+          ]
+        },
+        "translated": {
+          "ko": "자구레도"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "megikyura",
+      "name": {
+        "original_lang": "ja",
+        "original": "メギキュラ",
+        "translated": {
+          "ko": "메기큐라",
+          "en": "Megikyura"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "ririsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "リリス",
+        "translated": {
+          "ko": "리리스",
+          "en": "Ririsu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s2"
+      }
+    },
+    {
+      "id": "nahama",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナハマー",
+        "translated": {
+          "ko": "나하마",
+          "en": "Nahama"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s2"
+      }
+    },
+    {
+      "id": "morugen-fausuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "モルゲン・ファウスト",
+        "translated": {
+          "ko": "모루겐 파우스토",
+          "en": "Morugen Fausuto"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s2"
+      }
+    },
+    {
+      "id": "bumoda",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブモダ",
+        "official": {
+          "ko": "브모다"
+        },
+        "translated": {
+          "en": "Bumoda"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "maha",
+      "name": {
+        "original_lang": "ja",
+        "original": "マーハ",
+        "official": {
+          "ko": "마하"
+        },
+        "translated": {
+          "en": "Maha"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "furanshisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "フランシス",
+        "translated": {
+          "ko": "후란시스",
+          "en": "Furanshisu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "rokken",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロッケン",
+        "official": {
+          "ko": "로켄"
+        },
+        "translated": {
+          "en": "Rokken"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "shidan",
+      "name": {
+        "original_lang": "ja",
+        "original": "シダーン",
+        "official": {
+          "ko": "시던"
+        },
+        "translated": {
+          "en": "Shidan"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "shinana",
+      "name": {
+        "original_lang": "ja",
+        "original": "シナナ",
+        "official": {
+          "ko": "시나나"
+        },
+        "translated": {
+          "en": "Shinana"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "budede",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブデデ",
+        "official": {
+          "ko": "부데데"
+        },
+        "translated": {
+          "en": "Budede"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "uinsuton",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウィンストン",
+        "official": {
+          "ko": "윈스턴"
+        },
+        "translated": {
+          "en": "Winsuton"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "nikkusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニックス",
+        "translated": {
+          "ko": "닛쿠스",
+          "en": "Nikkusu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "afuafu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アフアフ",
+        "official": {
+          "ko": "아후아후"
+        },
+        "translated": {
+          "en": "Afuafu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "mohika",
+      "name": {
+        "original_lang": "ja",
+        "original": "モヒーカ",
+        "translated": {
+          "ko": "모히카",
+          "en": "Mohika"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "sesuku",
+      "name": {
+        "original_lang": "ja",
+        "original": "セスク",
+        "translated": {
+          "ko": "세스쿠",
+          "en": "Sesuku"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "medio",
+      "name": {
+        "original_lang": "ja",
+        "original": "メディオ",
+        "translated": {
+          "ko": "메디오",
+          "en": "Medio"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "ramo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラーモ",
+        "translated": {
+          "ko": "라모",
+          "en": "Ramo"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "geparuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲパルト",
+        "translated": {
+          "ko": "게파루토",
+          "en": "Geparuto"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "aruberuto-gadona",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルベルト・ガードナー",
+        "translated": {
+          "ko": "아루베루토 가도나",
+          "en": "Aruberuto Gadona"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "kairu",
+      "name": {
+        "original_lang": "ja",
+        "original": "カイル",
+        "translated": {
+          "ko": "카이루",
+          "en": "Kairu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "meshuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "メシュウ",
+        "translated": {
+          "ko": "메슈",
+          "en": "Meshu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "magi",
+      "name": {
+        "original_lang": "ja",
+        "original": "マギー",
+        "official": {
+          "ko": "마기"
+        },
+        "translated": {
+          "en": "Magi"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "runi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルーニー",
+        "translated": {
+          "ko": "루니",
+          "en": "Runi"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "iraiza-zakkeroni",
+      "name": {
+        "original_lang": "ja",
+        "original": "イライザ・ザッケローニ",
+        "translated": {
+          "ko": "이라이자 잣케로니",
+          "en": "Iraiza Zakkeroni"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "ru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルー",
+        "official": {
+          "ko": "루"
+        },
+        "translated": {
+          "en": "Ru"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "ruka",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルカ",
+        "official": {
+          "ko": "루카"
+        },
+        "translated": {
+          "en": "Ruka"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "pimu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ピム",
+        "official": {
+          "ko": "핌"
+        },
+        "translated": {
+          "en": "Pimu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "カイ",
+        "translated": {
+          "ko": "카이",
+          "en": "Kai"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "karen-rapisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "カレン・ラピス",
+        "translated": {
+          "ko": "카렌 라피스",
+          "en": "Karen Rapisu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "maruko",
+      "name": {
+        "original_lang": "ja",
+        "original": "マルコ",
+        "official": {
+          "ko": "마르코"
+        },
+        "translated": {
+          "en": "Maruko"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "ueinzuri",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウェインズリー",
+        "official": {
+          "ko": "웬즐리"
+        },
+        "translated": {
+          "en": "Weinzuri"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "shaberukinoko-kun",
+      "name": {
+        "original_lang": "ja",
+        "original": "しゃべるキノコ君",
+        "official": {
+          "ko": "버섯"
+        },
+        "translated": {
+          "en": "Talking Mushroom"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ririannu-vodo",
+      "name": {
+        "original_lang": "ja",
+        "original": "リリアンヌ・ヴォード",
+        "translated": {
+          "ko": "리리안누 보도",
+          "en": "Ririannu Vodo"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "aren-fiarein",
+      "name": {
+        "original_lang": "ja",
+        "original": "アレン・フィアレイン",
+        "translated": {
+          "ko": "아렌 피아레인",
+          "en": "Aren Fiarein"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "muha",
+      "name": {
+        "original_lang": "ja",
+        "original": "ムーハ",
+        "official": {
+          "ko": "무하"
+        },
+        "translated": {
+          "en": "Muha"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "vuide",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴイデ",
+        "translated": {
+          "ko": "브이데",
+          "en": "Vuide"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "erenu-babari",
+      "name": {
+        "original_lang": "ja",
+        "original": "エレーヌ・バーバリー",
+        "translated": {
+          "ko": "에레누 바바리",
+          "en": "Erenu Babari"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "roisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロイス",
+        "translated": {
+          "ko": "로이스",
+          "en": "Roisu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "gayaya",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガヤヤ",
+        "official": {
+          "ko": "가야야"
+        },
+        "translated": {
+          "en": "Gayaya"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "kaito",
+      "name": {
+        "original_lang": "ja",
+        "original": "カイト",
+        "official": {
+          "ko": "카이트"
+        },
+        "translated": {
+          "en": "Kaito"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "makusa-nosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "マクサ・ノース",
+        "translated": {
+          "ko": "마쿠사 노스",
+          "en": "Makusa Nosu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "erika-shitate",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリカ・シターテ",
+        "official": {
+          "ko": "에리카"
+        },
+        "translated": {
+          "en": "Erika Shitate"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "eruvira-agire",
+      "name": {
+        "original_lang": "ja",
+        "original": "エルヴィラ・アギーレ",
+        "translated": {
+          "ko": "에루비라 아기레",
+          "en": "Eruvira Agire"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "papuro-esupuma",
+      "name": {
+        "original_lang": "ja",
+        "original": "パプロ・エスプーマ",
+        "official": {
+          "ko": "파플로"
+        },
+        "translated": {
+          "en": "Papuro Esupuma"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "shieru",
+      "name": {
+        "original_lang": "ja",
+        "original": "シエル",
+        "official": {
+          "ko": "시엘"
+        },
+        "translated": {
+          "en": "Shieru"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "garugaria",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガルガリア",
+        "translated": {
+          "ko": "가루가리아",
+          "en": "Garugaria"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "rami",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラミー",
+        "official": {
+          "ko": "라미"
+        },
+        "translated": {
+          "en": "Rami"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "ina",
+      "name": {
+        "original_lang": "ja",
+        "original": "イナ",
+        "official": {
+          "ko": "이나"
+        },
+        "translated": {
+          "en": "Ina"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "akimo",
+      "name": {
+        "original_lang": "ja",
+        "original": "アキモ",
+        "translated": {
+          "ko": "아키모",
+          "en": "Akimo"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "koza",
+      "name": {
+        "original_lang": "ja",
+        "original": "コーザ",
+        "translated": {
+          "ko": "코자",
+          "en": "Koza"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "eimi",
+      "name": {
+        "original_lang": "ja",
+        "original": "エイミ",
+        "official": {
+          "ko": "에이미"
+        },
+        "translated": {
+          "en": "Eimi"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "samansa-kuravittsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "サマンサ・クラヴィッツ",
+        "translated": {
+          "ko": "사만사 쿠라빗츠",
+          "en": "Samansa Kuravittsu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "serena",
+      "name": {
+        "original_lang": "ja",
+        "original": "セレーナ",
+        "translated": {
+          "ko": "세레나",
+          "en": "Serena"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "katasu-uorun",
+      "name": {
+        "original_lang": "ja",
+        "original": "カータス・ウォルン",
+        "official": {
+          "ko": "카터스"
+        },
+        "translated": {
+          "en": "Katasu Worun"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "varuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴァルター",
+        "official": {
+          "ko": "발터"
+        },
+        "translated": {
+          "en": "Varuta"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      }
+    },
+    {
+      "id": "konrato-reto",
+      "name": {
+        "original_lang": "ja",
+        "original": "コンラート・レト",
+        "official": {
+          "en": "Conrad Leto"
+        },
+        "translated": {
+          "ko": "콘라트 레토"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-mahoutei-no-ken"
+      }
+    },
+    {
+      "id": "edowado-abarashe",
+      "name": {
+        "original_lang": "ja",
+        "original": "エドワード・アバーラシェ",
+        "official": {
+          "en": "Edward Avalaché"
+        },
+        "translated": {
+          "ko": "에드워드 아발라셰"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-mahoutei-no-ken"
+      }
+    },
+    {
+      "id": "purinshia-fanibani",
+      "name": {
+        "original_lang": "ja",
+        "original": "プリンシア・ファニーバニー",
+        "official": {
+          "en": "Princia Funnybunny"
+        },
+        "translated": {
+          "ko": "프린시아 퍼니버니"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-mahoutei-no-ken"
+      }
+    },
+    {
+      "id": "jesuta-garandorosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジェスター・ガランドロス",
+        "official": {
+          "en": "Jester Garandros"
+        },
+        "translated": {
+          "ko": "제스터 갈란드로스"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-mahoutei-no-ken"
+      }
+    },
+    {
+      "id": "miri-makusuueru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミリー・マクスウェル",
+        "official": {
+          "en": "Millie Maxwell"
+        },
+        "translated": {
+          "ko": "밀리 맥스웰"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-mahoutei-no-ken"
+      }
+    },
+    {
+      "id": "sou-you-no-ma-dou-sho-no-sei-rei",
+      "name": {
+        "original_lang": "ja",
+        "original": "双葉の魔導書の精霊",
+        "translated": {
+          "ko": "두 잎 마도서의 정령",
+          "en": "Spirit of the Two-Leaf Grimoire"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-grimoire-battle"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bureibutaipu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブレイブタイプ",
+        "translated": {
+          "ko": "브레이브 타입",
+          "en": "Brave Type"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-grimoire-battle"
+      },
+      "nameless": true
+    },
+    {
+      "id": "karuna",
+      "name": {
+        "original_lang": "ja",
+        "original": "カルナ",
+        "translated": {
+          "ko": "카루나",
+          "en": "Karuna"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-quartet-knights"
+      }
+    },
+    {
+      "id": "fureze-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "フレーゼ卿",
+        "translated": {
+          "ko": "프레제 경",
+          "en": "Lord Freise"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-quartet-knights"
+      }
+    },
+    {
+      "id": "minesu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミネス",
+        "translated": {
+          "ko": "미네스",
+          "en": "Minesu"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-quartet-knights"
+      }
+    },
+    {
+      "id": "jien-du",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジエン・ドゥ",
+        "translated": {
+          "ko": "지엔 두",
+          "en": "Jien Du"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-mugen-no-kishidan"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-jsaf2016"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-nen",
+      "name": {
+        "original_lang": "ja",
+        "original": "少年",
+        "translated": {
+          "ko": "소년",
+          "en": "Boy"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-jsaf2016"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人",
+        "translated": {
+          "ko": "마을 사람",
+          "en": "Villager"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-jsaf2016"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "少女",
+        "translated": {
+          "ko": "소녀",
+          "en": "Girl"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ma-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔女",
+        "official": {
+          "ko": "마녀"
+        },
+        "translated": {
+          "en": "Witch"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "女",
+        "translated": {
+          "ko": "여자",
+          "en": "Woman"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "男",
+        "translated": {
+          "ko": "남자",
+          "en": "Man"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性",
+        "translated": {
+          "ko": "여성",
+          "en": "Woman"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-no-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "女の子",
+        "translated": {
+          "ko": "여자아이",
+          "en": "Girl"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒",
+        "translated": {
+          "ko": "학생",
+          "en": "Student"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-shi-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子生徒",
+        "translated": {
+          "ko": "남학생",
+          "en": "Male student"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dou-kyuu-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "同級生",
+        "translated": {
+          "ko": "동급생",
+          "en": "Classmate"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "heki-no-ya-shoku-bi-dan-dan-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "碧の野薔薇団団員",
+        "translated": {
+          "ko": "푸른 들장미단 단원",
+          "en": "Blue Rose Knights member"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "debiru-banissha",
+      "name": {
+        "original_lang": "ja",
+        "original": "デビル・バニッシャー",
+        "translated": {
+          "ko": "데빌 배니셔",
+          "en": "Devil Banisher"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "debiru-biriba",
+      "name": {
+        "original_lang": "ja",
+        "original": "デビル・ビリーバー",
+        "translated": {
+          "ko": "데빌 빌리버",
+          "en": "Devil Believer"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ma-dou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔導士",
+        "translated": {
+          "ko": "마도사",
+          "en": "Mage"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jaku-ishisuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "若いシスター",
+        "translated": {
+          "ko": "젊은 수녀",
+          "en": "Young sister"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ki-zoku-no-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "貴族の女",
+        "translated": {
+          "ko": "귀족 여자",
+          "en": "Noblewoman"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tou-zoku-dan-nobosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "盗賊団のボス",
+        "official": {
+          "ko": "두목"
+        },
+        "translated": {
+          "en": "Bandit boss"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "村長",
+        "official": {
+          "ko": "촌장"
+        },
+        "translated": {
+          "en": "Village chief"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jou-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "城主",
+        "translated": {
+          "ko": "성주",
+          "en": "Castle lord"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ma-dou-sho-tou-no-tou-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔導書塔の塔主",
+        "official": {
+          "ko": "탑주"
+        },
+        "translated": {
+          "en": "Master of the Grimoire Tower"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "magunano-yuu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "マグナの友人",
+        "translated": {
+          "ko": "마그나의 친구",
+          "en": "Magna's friend"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rakkuno-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラックの母",
+        "official": {
+          "ko": "럭 엄마"
+        },
+        "translated": {
+          "en": "Luck's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "riruno-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "リルの母",
+        "official": {
+          "ko": "릴 엄마"
+        },
+        "translated": {
+          "en": "Rill's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gureino-gi-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "グレイの義母",
+        "translated": {
+          "ko": "그레이의 계모",
+          "en": "Grey's stepmother"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gureino-gi-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "グレイの義姉",
+        "translated": {
+          "ko": "그레이의 의붓언니",
+          "en": "Grey's stepsister"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rarufuno-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラルフの父",
+        "translated": {
+          "ko": "랄프의 아버지",
+          "en": "Ralph's father"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "koku-min",
+      "name": {
+        "original_lang": "ja",
+        "original": "国民",
+        "translated": {
+          "ko": "국민",
+          "en": "Citizen"
+        }
+      },
+      "first_appearance": {
+        "work": "mugyutto-black-clover"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "客",
+        "translated": {
+          "ko": "손님",
+          "en": "Customer"
+        }
+      },
+      "first_appearance": {
+        "work": "mugyutto-black-clover"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-motsu-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "見物客",
+        "translated": {
+          "ko": "구경꾼",
+          "en": "Spectator"
+        }
+      },
+      "first_appearance": {
+        "work": "mugyutto-black-clover"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mei-no-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "謎の声",
+        "translated": {
+          "ko": "수수께끼의 목소리",
+          "en": "Mysterious voice"
+        }
+      },
+      "first_appearance": {
+        "work": "mugyutto-black-clover"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gi-mari",
+      "name": {
+        "original_lang": "ja",
+        "original": "偽マリー",
+        "translated": {
+          "ko": "가짜 마리",
+          "en": "Fake Marie"
+        }
+      },
+      "first_appearance": {
+        "work": "mugyutto-black-clover"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mei-no-sen-i-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "謎の占い師",
+        "translated": {
+          "ko": "수수께끼의 점술가",
+          "en": "Mysterious fortune teller"
+        }
+      },
+      "first_appearance": {
+        "work": "mugyutto-black-clover"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ma-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔神",
+        "translated": {
+          "ko": "마신",
+          "en": "Demon god"
+        }
+      },
+      "first_appearance": {
+        "work": "mugyutto-black-clover"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kuroba-koku-min",
+      "name": {
+        "original_lang": "ja",
+        "original": "クローバー国民",
+        "translated": {
+          "ko": "클로버 국민",
+          "en": "Clover citizen"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shu-ka-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "手下A",
+        "translated": {
+          "ko": "부하 A",
+          "en": "Henchman A"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-quartet-knights"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ma-ou-ki-shi-dan-dan-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔王騎士団団員",
+        "translated": {
+          "ko": "마왕기사단 단원",
+          "en": "Demon King Knight member"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-mahoutei-no-ken"
+      },
+      "nameless": true
+    },
+    {
+      "id": "pin-ral-a-ppa",
+      "name": {
+        "original_lang": "ko",
+        "original": "핀랄 아빠",
+        "translated": {
+          "ja": "フィンラルの父",
+          "en": "Finral's father"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "pin-ral-gye-mo",
+      "name": {
+        "original_lang": "ko",
+        "original": "핀랄 계모",
+        "translated": {
+          "ja": "フィンラルの継母",
+          "en": "Finral's stepmother"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "pa-to-ri-eom-ma",
+      "name": {
+        "original_lang": "ko",
+        "original": "파토리 엄마",
+        "translated": {
+          "ja": "パトリの母",
+          "en": "Patri's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yak-sa-ma-nyeo",
+      "name": {
+        "original_lang": "ko",
+        "original": "약사 마녀",
+        "translated": {
+          "ja": "薬師の魔女",
+          "en": "Apothecary witch"
+        }
+      },
+      "first_appearance": {
+        "work": "black-clover-s1"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%90%E3%83%BC",
+      "title": "ブラッククローバー",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/%EB%B8%94%EB%9E%99_%ED%81%B4%EB%A1%9C%EB%B2%84",
+      "title": "블랙 클로버",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://bclover.jp/season1/character/",
+      "title": "Character |TVアニメ『ブラッククローバー』公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s4",
+      "url": "https://bclover.jp/staffcast/",
+      "title": "STAFF&CAST｜TVアニメ「ブラッククローバー」2nd Season公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

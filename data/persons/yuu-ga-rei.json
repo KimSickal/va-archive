@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "yuu-ga-rei",
+  "slug": "yuu-ga-rei",
+  "name": {
+    "original_lang": "ja",
+    "original": "有賀零",
+    "aliases": {
+      "ja": [
+        "ありがれい"
+      ]
+    },
+    "translated": {
+      "ko": "아리가 레이",
+      "en": "Rei Ariga"
+    }
+  },
+  "birth": "2001-10-05",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9C%89%E8%B3%80%E9%9B%B6"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E8%B3%80%E9%9B%B6",
+      "title": "有賀零",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

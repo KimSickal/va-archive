@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "toku-hon-ei-ichi-rou",
+  "slug": "toku-hon-ei-ichi-rou",
+  "name": {
+    "original_lang": "ja",
+    "original": "徳本英一郎",
+    "aliases": {
+      "ja": [
+        "とくもとえいいちろう"
+      ]
+    },
+    "translated": {
+      "ko": "토쿠모토 에이이치로",
+      "en": "Eiichiro Tokumoto"
+    }
+  },
+  "gender": "male",
+  "birth": "1981-10-01",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E6%9C%AC%E8%8B%B1%E4%B8%80%E9%83%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E6%9C%AC%E8%8B%B1%E4%B8%80%E9%83%8E",
+      "title": "徳本英一郎",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

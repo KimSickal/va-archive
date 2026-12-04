@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sa-gen-sei",
+  "slug": "sa-gen-sei",
+  "name": {
+    "original_lang": "ja",
+    "original": "佐原誠",
+    "aliases": {
+      "ja": [
+        "さはらまこと"
+      ]
+    },
+    "translated": {
+      "ko": "사하라 마코토",
+      "en": "Makoto Sahara"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%8E%9F%E8%AA%A0"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%8E%9F%E8%AA%A0",
+      "title": "佐原誠",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
