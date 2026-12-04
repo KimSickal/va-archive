@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "chuu-boku-ryuu-shi",
+  "slug": "ryuji-nakagi",
+  "name": {
+    "original_lang": "ja",
+    "original": "仲木隆司",
+    "latin": "Ryuji Nakagi",
+    "aliases": {
+      "ja": [
+        "なかぎりゅうじ"
+      ]
+    },
+    "translated": {
+      "en": "Ryuji Nakagi",
+      "ko": "나카기 류지"
+    }
+  },
+  "gender": "male",
+  "birth": "1936-10-24",
+  "death": "2026-10-20",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BB%B2%E6%9C%A8%E9%9A%86%E5%8F%B8"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BB%B2%E6%9C%A8%E9%9A%86%E5%8F%B8",
+      "title": "仲木隆司 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=16994",
+      "title": "Ryūji NAKAGI - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

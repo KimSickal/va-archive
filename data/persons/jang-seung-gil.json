@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "jang-seung-gil",
+  "slug": "jang-seung-gil",
+  "name": {
+    "original_lang": "ko",
+    "original": "장승길",
+    "translated": {
+      "en": "Seung-gil Jang",
+      "ja": "チャン・スンギル"
+    }
+  },
+  "nationality": [
+    "KR"
+  ],
+  "birth": "1956-02-26",
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%8A%B9%EA%B8%B8"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%8A%B9%EA%B8%B8",
+      "title": "장승길 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

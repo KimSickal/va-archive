@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "tou-dai-mari-shi",
+  "slug": "mariko-higashiuchi",
+  "name": {
+    "original_lang": "ja",
+    "original": "東内マリ子",
+    "latin": "Mariko Higashiuchi",
+    "translated": {
+      "en": "Mariko Higashiuchi",
+      "ko": "히가시우치 마리코"
+    },
+    "aliases": {
+      "ja": [
+        "ひがしうちまりこ"
+      ]
+    }
+  },
+  "gender": "female",
+  "birth": "1989-12-23",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%86%85%E3%83%9E%E3%83%AA%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%86%85%E3%83%9E%E3%83%AA%E5%AD%90",
+      "title": "東内マリ子 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=126635",
+      "title": "Mariko HIGASHIUCHI - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "en-tou-shun-hei",
+  "slug": "junpei-endo",
+  "name": {
+    "original_lang": "ja",
+    "original": "遠藤純平",
+    "latin": "Junpei Endo",
+    "aliases": {
+      "ja": [
+        "えんどうじゅんぺい"
+      ]
+    },
+    "translated": {
+      "en": "Junpei Endo",
+      "ko": "엔도 준페이"
+    }
+  },
+  "gender": "male",
+  "birth": "1986-09-06",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%81%A0%E8%97%A4%E7%B4%94%E5%B9%B3"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E8%97%A4%E7%B4%94%E5%B9%B3",
+      "title": "遠藤純平 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=99956",
+      "title": "Junpei ENDŌ - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

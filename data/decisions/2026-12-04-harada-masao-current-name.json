@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-harada-masao-current-name",
+  "date": "2026-12-04",
+  "kind": "naming",
+  "subjects": [
+    {
+      "kind": "person",
+      "id": "gen-den-masao"
+    },
+    {
+      "kind": "person",
+      "id": "gen-den-sei-fu"
+    }
+  ],
+  "decision": "original을 현 활동명 原田マサオ로 바꾸고 내부 ID를 gen-den-sei-fu → gen-den-masao로 변경(person-id.ts 기본형). 原田正夫는 aliases.ja. naruto·fma-2003 두 스테이징의 인물 파일(동일 내용)과 NARUTO 1st–3rd STAGE·疾風伝 ch12·鋼の錬金術師(2003)·シャンバラ 크레딧 갱신. 옛 ID는 data/에 없어 redirects 없음 (verify i6)",
+  "rationale": "ja.wikipedia: 현 표기 原田マサオ, 本名・旧芸名 原田正夫, 1975-11-28생. 아츠비전 프로필도 原田 マサオ. 내부 ID는 원어 표기에서 만들며 아직 공개되지 않은 스테이징 ID라 바꿔도 불변 규칙에 걸리지 않음. 같은 날 川村拓央 병합과 같은 기준(현 활동명=original)",
+  "evidence": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%94%B0%E3%83%9E%E3%82%B5%E3%82%AA",
+      "quote": "本名および旧芸名は原田 正夫",
+      "tier": 2
+    },
+    {
+      "url": "https://www.artsvision.co.jp/talent/14310/",
+      "tier": 1
+    }
+  ],
+  "decided_by": "mediator"
+}

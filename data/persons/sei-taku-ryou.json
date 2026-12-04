@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sei-taku-ryou",
+  "slug": "ryo-nishizawa",
+  "name": {
+    "original_lang": "ja",
+    "original": "西澤遼",
+    "latin": "Ryo Nishizawa",
+    "aliases": {
+      "ja": [
+        "にしざわりょう"
+      ]
+    },
+    "translated": {
+      "ko": "니시자와 료",
+      "en": "Ryo Nishizawa"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%BE%A4%E9%81%BC"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%BE%A4%E9%81%BC",
+      "title": "西澤遼",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

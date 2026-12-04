@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kyuu-ya-sei",
+  "slug": "shizuka-miyano",
+  "name": {
+    "original_lang": "ja",
+    "original": "宮野静",
+    "latin": "Shizuka Miyano",
+    "aliases": {
+      "ja": [
+        "みやのしずか",
+        "神谷雫架"
+      ]
+    },
+    "translated": {
+      "ko": "미야노 시즈카",
+      "en": "Shizuka Miyano"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "2002-05-30",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E9%87%8E%E9%9D%99"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E9%87%8E%E9%9D%99",
+      "title": "宮野静",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

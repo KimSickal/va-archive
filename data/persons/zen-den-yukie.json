@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "zen-den-yukie",
+  "slug": "zen-den-yukie",
+  "name": {
+    "original_lang": "ja",
+    "original": "前田ゆきえ",
+    "aliases": {
+      "ja": [
+        "まえだゆきえ"
+      ]
+    },
+    "translated": {
+      "en": "Yukie Maeda",
+      "ko": "마에다 유키에"
+    }
+  },
+  "gender": "female",
+  "birth": "1973-10-14",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%89%8D%E7%94%B0%E3%82%86%E3%81%8D%E3%81%88"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E7%94%B0%E3%82%86%E3%81%8D%E3%81%88",
+      "title": "前田ゆきえ - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=501",
+      "title": "Yukie MAEDA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ka-tou-boku-ken-shi",
+  "slug": "satoshi-katogi",
+  "name": {
+    "original_lang": "ja",
+    "original": "加藤木賢志",
+    "latin": "Satoshi Katogi",
+    "aliases": {
+      "ja": [
+        "かとうぎさとし"
+      ]
+    },
+    "translated": {
+      "ko": "가토기 사토시",
+      "en": "Satoshi Katogi"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1978-07-21",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E6%9C%A8%E8%B3%A2%E5%BF%97"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E6%9C%A8%E8%B3%A2%E5%BF%97",
+      "title": "加藤木賢志 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=24593",
+      "title": "Satoshi KATŌGI:W - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

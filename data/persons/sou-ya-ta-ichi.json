@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sou-ya-ta-ichi",
+  "slug": "taichi-kusano",
+  "name": {
+    "original_lang": "ja",
+    "original": "草野太一",
+    "latin": "Taichi Kusano",
+    "aliases": {
+      "ja": [
+        "くさのたいち"
+      ]
+    },
+    "translated": {
+      "ko": "구사노 다이치",
+      "en": "Taichi Kusano"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%8D%89%E9%87%8E%E5%A4%AA%E4%B8%80"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E9%87%8E%E5%A4%AA%E4%B8%80",
+      "title": "草野太一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

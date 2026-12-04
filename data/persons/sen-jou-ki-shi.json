@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sen-jou-ki-shi",
+  "slug": "takafumi-kawakami",
+  "name": {
+    "original_lang": "ja",
+    "original": "川上貴史",
+    "latin": "Takafumi Kawakami",
+    "aliases": {
+      "ja": [
+        "かわかみたかふみ"
+      ]
+    },
+    "translated": {
+      "en": "Takafumi Kawakami",
+      "ko": "가와카미 다카후미"
+    }
+  },
+  "gender": "male",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E4%B8%8A%E8%B2%B4%E5%8F%B2"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E4%B8%8A%E8%B2%B4%E5%8F%B2",
+      "title": "川上貴史 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=37449",
+      "title": "Takafumi KAWAKAMI - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

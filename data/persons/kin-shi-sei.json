@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kin-shi-sei",
+  "slug": "makoto-kaneko",
+  "name": {
+    "original_lang": "ja",
+    "original": "金子誠",
+    "latin": "Makoto Kaneko",
+    "aliases": {
+      "ja": [
+        "かねこまこと"
+      ]
+    },
+    "translated": {
+      "ko": "가네코 마코토",
+      "en": "Makoto Kaneko"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%AD%90%E8%AA%A0_(%E5%A3%B0%E5%84%AA)"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%AD%90%E8%AA%A0_(%E5%A3%B0%E5%84%AA)",
+      "title": "金子誠 (声優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

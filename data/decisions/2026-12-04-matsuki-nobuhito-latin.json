@@ -1,0 +1,28 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-matsuki-nobuhito-latin",
+  "date": "2026-12-04",
+  "kind": "naming",
+  "subjects": [
+    {
+      "kind": "person",
+      "id": "shou-boku-shin-jin",
+      "field": "/name/latin"
+    }
+  ],
+  "decision": "latin Nobuhito Matsuki, slug nobuhito-matsuki 유지 (fma-2003 verify i1)",
+  "rationale": "ja.wikipedia 읽기 まつき のぶひと가 출처 있는 읽기. ANN 'Shinji'는 伸仁을 다르게 읽은 오독으로, 다른 출처가 뒷받침하지 않음",
+  "evidence": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%A8%E4%BC%B8%E4%BB%81",
+      "quote": "松木 伸仁（まつき のぶひと",
+      "tier": 2
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=39262",
+      "quote": "Shinji MATSUKI",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

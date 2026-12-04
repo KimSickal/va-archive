@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sa-tou-miyu-ki",
+  "slug": "miyuki-sato",
+  "name": {
+    "original_lang": "ja",
+    "original": "佐藤みゆ希",
+    "latin": "Miyuki Sato",
+    "aliases": {
+      "ja": [
+        "さとうみゆき"
+      ]
+    },
+    "translated": {
+      "en": "Miyuki Sato",
+      "ko": "사토 미유키"
+    }
+  },
+  "gender": "female",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E3%81%BF%E3%82%86%E5%B8%8C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E3%81%BF%E3%82%86%E5%B8%8C",
+      "title": "佐藤みゆ希 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=232563",
+      "title": "Miyuki SATŌ (seiyū) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

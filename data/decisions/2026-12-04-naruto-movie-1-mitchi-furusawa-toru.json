@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-naruto-movie-1-mitchi-furusawa-toru",
+  "date": "2026-12-04",
+  "kind": "naming",
+  "subjects": [
+    {
+      "kind": "person",
+      "id": "ko-taku-yuu"
+    },
+    {
+      "kind": "work",
+      "id": "naruto-movie-1"
+    }
+  ],
+  "decision": "古澤徹と古澤融は同一人物（2021年に芸名の漢字表記を変更）。ミッチーはko-taku-yuuのまま、クレジットにcredited_as「古澤徹」、人物に別名「古澤徹」を追加",
+  "rationale": "古澤融のja.wikipediaに「2021年4月1日より、芸名の漢字表記を「古澤徹」から「古澤融」に変更」とあり、本作の助悪郎役（＝ミッチーが劇中劇で演じる役）も載っている。2004年の映画記事の表記は旧芸名",
+  "evidence": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E6%BE%A4%E8%9E%8D",
+      "quote": "芸名の漢字表記を「古澤徹」から「古澤融」に変更",
+      "tier": 2
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%8A%87%E5%A0%B4%E7%89%88_NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%E5%A4%A7%E6%B4%BB%E5%8A%87!%E9%9B%AA%E5%A7%AB%E5%BF%8D%E6%B3%95%E5%B8%96%E3%81%A0%E3%81%A3%E3%81%A6%E3%81%B0%E3%82%88!!",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

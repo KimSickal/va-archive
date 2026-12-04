@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "fuku-den-shin-shou",
+  "slug": "fuku-den-shin-shou",
+  "name": {
+    "original_lang": "ja",
+    "original": "福田信昭",
+    "aliases": {
+      "ja": [
+        "ふくだのぶあき"
+      ]
+    },
+    "translated": {
+      "en": "Nobuaki Fukuda",
+      "ko": "후쿠다 노부아키"
+    }
+  },
+  "gender": "male",
+  "birth": "1950-12-18",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E7%94%B0%E4%BF%A1%E6%98%AD"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E7%94%B0%E4%BF%A1%E6%98%AD",
+      "title": "福田信昭 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=3484",
+      "title": "Nobuaki FUKUDA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

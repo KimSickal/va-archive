@@ -1,0 +1,711 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "naruto-movie-1",
+  "franchise_id": "naruto",
+  "type": "anime_movie",
+  "title": {
+    "original_lang": "ja",
+    "original": "劇場版 NARUTO -ナルト- 大活劇!雪姫忍法帖だってばよ!!",
+    "official": {
+      "en": "Naruto the Movie: Ninja Clash in the Land of Snow"
+    },
+    "aliases": {
+      "ko": [
+        "극장판 -나루토- 대활극! 눈의 공주 인법첩",
+        "나루토 극장판 - 대활극! 눈의 공주 인법첩",
+        "나루토 극장판"
+      ]
+    }
+  },
+  "order": 6,
+  "status": "finished",
+  "start_date": "2004-08-21",
+  "runtime_min": 82,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "studioぴえろ",
+      "latin": "studio Pierrot"
+    }
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "東宝",
+      "latin": "Toho"
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%8A%87%E5%A0%B4%E7%89%88_NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%E5%A4%A7%E6%B4%BB%E5%8A%87!%E9%9B%AA%E5%A7%AB%E5%BF%8D%E6%B3%95%E5%B8%96%E3%81%A0%E3%81%A3%E3%81%A6%E3%81%B0%E3%82%88!!",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%82%98%EB%A3%A8%ED%86%A0_%EA%B7%B9%EC%9E%A5%ED%8C%90",
+    "en": "https://en.wikipedia.org/wiki/Naruto_the_Movie%3A_Ninja_Clash_in_the_Land_of_Snow"
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "en",
+          "ko"
+        ]
+      },
+      "release_date": "2004-08-21",
+      "credits": [
+        {
+          "character": "uzumakinaruto",
+          "person": "chiku-dai-jun-shi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "character": "uchihasasuke",
+          "person": "san-san-ki-shou",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "character": "shun-ya-sakura",
+          "person": "chuu-son-sen-kai",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s6"
+          ]
+        },
+        {
+          "character": "hatakekakashi",
+          "person": "sei-jou-wa-gen",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s7"
+          ]
+        },
+        {
+          "character": "fu-shi-fuu-setsu-kai",
+          "person": "kou-hi-den-yuu-shi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s8"
+          ]
+        },
+        {
+          "character": "fu-shi-fuu-setsu-kai",
+          "person": "bi-san-ka-ren",
+          "role": "supporting",
+          "part": "young",
+          "note": {
+            "original_lang": "ja",
+            "original": "幼少期",
+            "translations": {
+              "ko": "어린 시절",
+              "en": "Childhood"
+            },
+            "translated": [
+              "en",
+              "ko"
+            ]
+          },
+          "source_refs": [
+            "s1",
+            "s2",
+            "s9"
+          ]
+        },
+        {
+          "character": "sen-kan-san-ta-fu",
+          "person": "sei-sen-ki-yuu",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s10"
+          ]
+        },
+        {
+          "character": "makino-kan-toku",
+          "person": "tai-chou-shuu-fu",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s11"
+          ]
+        },
+        {
+          "character": "mitchi",
+          "person": "ko-taku-yuu",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s25"
+          ],
+          "credited_as": "古澤徹"
+        },
+        {
+          "character": "kinchan",
+          "person": "den-chuu-kan",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s23"
+          ]
+        },
+        {
+          "character": "hiderosan",
+          "person": "chuu-ya-yuu",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s24"
+          ]
+        },
+        {
+          "character": "aku-tou-tai-ma-ou",
+          "person": "hou-ki-koku-ju",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s12"
+          ]
+        },
+        {
+          "character": "fuu-ka-sou-setsu",
+          "person": "shaku-chou-ei-gen",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s13"
+          ]
+        },
+        {
+          "character": "fuu-ka-dotou",
+          "person": "ki-bu-ben",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s14"
+          ]
+        },
+        {
+          "character": "rou-ga-nadare",
+          "person": "rei-chi-you-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s15"
+          ]
+        },
+        {
+          "character": "tou-yuu-mizore",
+          "person": "kin-shi-harii",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s16"
+          ]
+        },
+        {
+          "character": "kaku-yoku-fubuki",
+          "person": "tou-taku-jun",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "character": "jo-kan-toku",
+          "person": "kou-rai-u-kou",
+          "role": "minor",
+          "source_refs": [
+            "s18",
+            "s2"
+          ]
+        },
+        {
+          "character": "ei-ga-kan-shu",
+          "person": "to-hen-ei-yuu",
+          "role": "minor",
+          "source_refs": [
+            "s19",
+            "s2"
+          ]
+        },
+        {
+          "character": "shi-kyou-2",
+          "person": "sei-ya-ga-se",
+          "role": "minor",
+          "source_refs": [
+            "s20",
+            "s2"
+          ]
+        },
+        {
+          "character": "shi-kyou-2",
+          "person": "chou-shou-hou",
+          "role": "minor",
+          "source_refs": [
+            "s21",
+            "s2"
+          ]
+        },
+        {
+          "character": "makino-so-kameraman",
+          "person": "kou-kai-shun-shi",
+          "role": "minor",
+          "source_refs": [
+            "s22",
+            "s2"
+          ]
+        },
+        {
+          "character": "shi-kyou-2",
+          "person": "yuki",
+          "role": "minor",
+          "source_refs": [
+            "s2",
+            "s1",
+            "s26"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "ko-tooniverse",
+      "language": "ko",
+      "kind": "dub",
+      "label": {
+        "original_lang": "ko",
+        "original": "한국어 더빙 (투니버스)",
+        "translations": {
+          "ja": "韓国語吹替（トゥーニバース）",
+          "en": "Korean dub (Tooniverse)"
+        },
+        "translated": [
+          "en",
+          "ja"
+        ]
+      },
+      "distributor": {
+        "original_lang": "ko",
+        "original": "투니버스",
+        "latin": "Tooniverse"
+      },
+      "credits": [
+        {
+          "character": "uzumakinaruto",
+          "person": "i-seon-ju",
+          "role": "main",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "uchihasasuke",
+          "person": "gim-yeong-seon",
+          "role": "main",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "shun-ya-sakura",
+          "person": "yeo-min-jeong",
+          "role": "main",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "hatakekakashi",
+          "person": "son-won-il",
+          "role": "main",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "fu-shi-fuu-setsu-kai",
+          "person": "i-hyeon-jin",
+          "role": "main",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "fuu-ka-dotou",
+          "person": "an-jang-hyeok",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sen-kan-san-ta-fu",
+          "person": "seol-yeong-beom",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "rou-ga-nadare",
+          "person": "hong-jin-uk",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "kaku-yoku-fubuki",
+          "person": "gim-sae-hae",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "tou-yuu-mizore",
+          "person": "seon-ho-je",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "mitchi",
+          "person": "seon-ho-je",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "fuu-ka-sou-setsu",
+          "person": "choe-ji-hun",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "jo-kan-toku",
+          "person": "choe-ji-hun",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "makino-kan-toku",
+          "person": "gim-tae-ung",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "kinchan",
+          "person": "gang-ho-cheol",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "hiderosan",
+          "person": "gim-guk-jin",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "aku-tou-tai-ma-ou",
+          "person": "so-jeong-hwan",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "shi-kyou-2",
+          "person": "gim-yeong-eun",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "shi-kyou-2",
+          "person": "gim-yul",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "shi-kyou-2",
+          "person": "bak-ri-na",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8A%87%E5%A0%B4%E7%89%88_NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%E5%A4%A7%E6%B4%BB%E5%8A%87!%E9%9B%AA%E5%A7%AB%E5%BF%8D%E6%B3%95%E5%B8%96%E3%81%A0%E3%81%A3%E3%81%A6%E3%81%B0%E3%82%88!!",
+      "title": "劇場版 NARUTO -ナルト- 大活劇!雪姫忍法帖だってばよ!! - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3381",
+      "title": "Naruto the Movie: Ninja Clash in the Land of Snow (movie) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s3",
+      "url": "https://ko.wikipedia.org/wiki/%EB%82%98%EB%A3%A8%ED%86%A0_%EA%B7%B9%EC%9E%A5%ED%8C%90",
+      "title": "나루토 극장판 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E9%A0%86%E5%AD%90",
+      "title": "竹内順子 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%89%E5%B1%B1%E7%B4%80%E5%BD%B0",
+      "title": "杉山紀彰 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s6",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9D%91%E5%8D%83%E7%B5%B5",
+      "title": "中村千絵 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s7",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E4%B8%8A%E5%92%8C%E5%BD%A6_(%E5%A3%B0%E5%84%AA)",
+      "title": "井上和彦 (声優) - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s8",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E6%96%90%E7%94%B0%E8%A3%95%E5%AD%90",
+      "title": "甲斐田裕子 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s9",
+      "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E5%B1%B1%E5%8A%A0%E6%81%8B",
+      "title": "美山加恋 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s10",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%B7%9D%E5%B9%BE%E9%9B%84",
+      "title": "西川幾雄 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s11",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A1%9A%E5%91%A8%E5%A4%AB",
+      "title": "大塚周夫 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s12",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%9D%E4%BA%80%E5%85%8B%E5%AF%BF",
+      "title": "宝亀克寿 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s13",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%A1%9A%E8%8B%B1%E5%BD%A6",
+      "title": "石塚英彦 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s14",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A3%AF%E9%83%A8%E5%8B%89",
+      "title": "磯部勉 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s15",
+      "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E7%BD%AE%E6%B4%8B%E5%AD%9D",
+      "title": "鈴置洋孝 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s16",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%AD%E3%81%93%E3%81%AF%E3%82%8A%E3%81%84",
+      "title": "かねこはりい - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s17",
+      "url": "https://ja.wikipedia.org/wiki/%E5%94%90%E6%B2%A2%E6%BD%A4",
+      "title": "唐沢潤 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s18",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%80%AC%E5%8F%B3%E5%85%89",
+      "title": "高瀬右光 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s19",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E8%BE%BA%E8%8B%B1%E9%9B%84",
+      "title": "渡辺英雄 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s20",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B4%B0%E9%87%8E%E9%9B%85%E4%B8%96",
+      "title": "細野雅世 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s21",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%8D%E6%9D%BE%E6%9C%8B",
+      "title": "重松朋 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s22",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%9A%8E%E4%BF%8A%E5%97%A3",
+      "title": "高階俊嗣 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s23",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E5%AE%8C",
+      "title": "田中完 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s24",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BB%B2%E9%87%8E%E8%A3%95",
+      "title": "仲野裕 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s25",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E6%BE%A4%E8%9E%8D",
+      "title": "古澤融 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s26",
+      "url": "https://ja.wikipedia.org/wiki/YUKI_(%E6%AD%8C%E6%89%8B)",
+      "title": "YUKI (歌手) - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

@@ -1,0 +1,939 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "battle-spirits-re-zekkai-no-ku",
+  "title": {
+    "original_lang": "ja",
+    "original": "Battle Spirits［Re］絶界の空",
+    "latin": "Battle Spirits Re Zekkai no Ku",
+    "aliases": {
+      "ja": [
+        "ばとるすぴりっつあーるいーぜっかいのくう",
+        "Battle Spirits [Re] 絶界の空",
+        "バトスピ 絶界の空"
+      ]
+    },
+    "translated": {
+      "ko": "배틀스피릿츠 [Re] 절계의 하늘"
+    },
+    "official": {
+      "en": "Battle Spirits [Re] ZEKKAI NO KU"
+    }
+  },
+  "original_media": "other",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/Battle_Spirits%EF%BC%BBRe%EF%BC%BD%E7%B5%B6%E7%95%8C%E3%81%AE%E7%A9%BA"
+  },
+  "characters": [
+    {
+      "id": "ba-shin-kuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "馬神空",
+        "aliases": {
+          "ja": [
+            "ばしんくう"
+          ]
+        },
+        "translated": {
+          "ko": "바신 쿠",
+          "en": "Ku Bashin"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "gi-zetsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "戯絶",
+        "aliases": {
+          "ja": [
+            "あじゃらぜつ"
+          ]
+        },
+        "translated": {
+          "ko": "아자라 제츠",
+          "en": "Zetsu Ajara"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "bou-shou-i-sui",
+      "name": {
+        "original_lang": "ja",
+        "original": "罔象伊吹",
+        "aliases": {
+          "ja": [
+            "みずはいぶき"
+          ]
+        },
+        "translated": {
+          "ko": "미즈하 이부키",
+          "en": "Ibuki Mizuha"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "nan-gen-yui",
+      "name": {
+        "original_lang": "ja",
+        "original": "楠元唯",
+        "aliases": {
+          "ja": [
+            "くすもとゆい"
+          ]
+        },
+        "translated": {
+          "ko": "쿠스모토 유이",
+          "en": "Yui Kusumoto"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "kan-hou-shi-e",
+      "name": {
+        "original_lang": "ja",
+        "original": "甘蜂紫ゑ",
+        "aliases": {
+          "ja": [
+            "あんばちしえ"
+          ]
+        },
+        "translated": {
+          "ko": "안바치 시에",
+          "en": "Shie Anbachi"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "you-san-shin-zan",
+      "name": {
+        "original_lang": "ja",
+        "original": "鷹杉卂塹",
+        "aliases": {
+          "ja": [
+            "たかすぎじんざん"
+          ]
+        },
+        "translated": {
+          "ko": "타카스기 진잔",
+          "en": "Jinzan Takasugi"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "shizu",
+      "name": {
+        "original_lang": "ja",
+        "original": "しず",
+        "translated": {
+          "ko": "시즈",
+          "en": "Shizu"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "shu-hon-ryuu-ga",
+      "name": {
+        "original_lang": "ja",
+        "original": "酒本龍牙",
+        "aliases": {
+          "ja": [
+            "さかもとりょうが"
+          ]
+        },
+        "translated": {
+          "ko": "사카모토 료가",
+          "en": "Ryoga Sakamoto"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "fuku-gan",
+      "name": {
+        "original_lang": "ja",
+        "original": "福丸",
+        "aliases": {
+          "ja": [
+            "ふくまる"
+          ]
+        },
+        "translated": {
+          "ko": "후쿠마루",
+          "en": "Fukumaru"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "ba-shin-sui-boku",
+      "name": {
+        "original_lang": "ja",
+        "original": "馬神翠卜",
+        "aliases": {
+          "ja": [
+            "ばしんすいぼく"
+          ]
+        },
+        "translated": {
+          "ko": "바신 스이보쿠",
+          "en": "Suiboku Bashin"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "nan-gen-mine",
+      "name": {
+        "original_lang": "ja",
+        "original": "楠元ミネ",
+        "aliases": {
+          "ja": [
+            "くすもとみね"
+          ]
+        },
+        "translated": {
+          "ko": "쿠스모토 미네",
+          "en": "Mine Kusumoto"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "shin-ki-shou-ryuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "眞岐翔流",
+        "aliases": {
+          "ja": [
+            "まぎかける"
+          ]
+        },
+        "translated": {
+          "ko": "마기 카케루",
+          "en": "Kakeru Magi"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "en-gou-reforia",
+      "name": {
+        "original_lang": "ja",
+        "original": "炎聱レフォーリア",
+        "translated": {
+          "ko": "엔고 레포리아",
+          "en": "Engo Leforia"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "jitsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "実",
+        "translated": {
+          "ko": "미노루",
+          "en": "Minoru"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "ken-ki-chou-no-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣崎重ノ介",
+        "translated": {
+          "ko": "켄자키 주노스케",
+          "en": "Junosuke Kenzaki"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "shoku-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "職人",
+        "translated": {
+          "ko": "장인",
+          "en": "Craftsman"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rou-jin-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "浪人A",
+        "translated": {
+          "ko": "낭인 A",
+          "en": "Ronin A"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rou-jin-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "浪人B",
+        "translated": {
+          "ko": "낭인 B",
+          "en": "Ronin B"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-hou-gen-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "甘蜂彦次",
+        "translated": {
+          "ko": "안바치 히코지",
+          "en": "Hikoji Anbachi"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "ten-ken-tai-shi-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "天譴隊士A",
+        "translated": {
+          "ko": "천견대 대원 A",
+          "en": "Tenken Corps Member A"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ten-ken-tai-shi-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "天譴隊士B",
+        "translated": {
+          "ko": "천견대 대원 B",
+          "en": "Tenken Corps Member B"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mitsu-tei",
+      "name": {
+        "original_lang": "ja",
+        "original": "密偵",
+        "translated": {
+          "ko": "밀정",
+          "en": "Spy"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ga-han-oku",
+      "name": {
+        "original_lang": "ja",
+        "original": "瓦版屋",
+        "translated": {
+          "ko": "가와라반 장수",
+          "en": "Kawaraban Seller"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chuu-kou-shin-ta",
+      "name": {
+        "original_lang": "ja",
+        "original": "仲岡神多",
+        "translated": {
+          "ko": "나카오카 칸타",
+          "en": "Kanta Nakaoka"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "ji-ta-oku-no-jo-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "寺多屋の女将",
+        "translated": {
+          "ko": "테라다야의 여주인",
+          "en": "Proprietress of Teradaya"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "do-shu-chou-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "土守重三",
+        "translated": {
+          "ko": "츠치모리 주조",
+          "en": "Juzo Tsuchimori"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "gyo-ka-shu-so-tai-shi-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "御禍狩組隊士A",
+        "translated": {
+          "ko": "고카가리구미 대원 A",
+          "en": "Okagarigumi Member A"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gyo-ka-shu-so-tai-shi-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "御禍狩組隊士B",
+        "translated": {
+          "ko": "고카가리구미 대원 B",
+          "en": "Okagarigumi Member B"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-shuu-han-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "長衆藩士",
+        "translated": {
+          "ko": "나가슈 번사",
+          "en": "Nagashu Retainer"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mu-tou-sei-ko",
+      "name": {
+        "original_lang": "ja",
+        "original": "霧島誠瑚",
+        "translated": {
+          "ko": "키리시마 세이고",
+          "en": "Seigo Kirishima"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "nobu",
+      "name": {
+        "original_lang": "ja",
+        "original": "のぶ",
+        "translated": {
+          "ko": "노부",
+          "en": "Nobu"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "shun-shi-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "春之助",
+        "translated": {
+          "ko": "하루노스케",
+          "en": "Harunosuke"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "kou-saku",
+      "name": {
+        "original_lang": "ja",
+        "original": "耕作",
+        "translated": {
+          "ko": "코사쿠",
+          "en": "Kosaku"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "ken-kichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "健吉",
+        "translated": {
+          "ko": "켄키치",
+          "en": "Kenkichi"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "tai-kou-no-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "大工の男",
+        "translated": {
+          "ko": "목수 남자",
+          "en": "Carpenter"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rai-mon-hei-ei",
+      "name": {
+        "original_lang": "ja",
+        "original": "雷門兵衛",
+        "translated": {
+          "ko": "라이몬베에",
+          "en": "Raimonbee"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "ban-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "番頭",
+        "translated": {
+          "ko": "반토",
+          "en": "Head Clerk"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "o-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "お光",
+        "translated": {
+          "ko": "오미츠",
+          "en": "Omitsu"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "u-bu-shin-juu-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "雨部真十郎",
+        "translated": {
+          "ko": "아메베 신주로",
+          "en": "Shinjuro Amebe"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "sa-boku-shi-rou-sa",
+      "name": {
+        "original_lang": "ja",
+        "original": "沙々木只郎佐",
+        "translated": {
+          "ko": "사사키 타다로스케",
+          "en": "Tadarosuke Sasaki"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "kiku-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "菊太郎",
+        "translated": {
+          "ko": "키쿠타로",
+          "en": "Kikutaro"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "kiku-ta-rou-no-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "菊太郎の母",
+        "translated": {
+          "ko": "키쿠타로의 어머니",
+          "en": "Kikutaro's Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ki-i-en-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "忌威延央",
+        "translated": {
+          "ko": "이미이 노부오",
+          "en": "Nobuo Imii"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "natsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "なつ",
+        "translated": {
+          "ko": "나츠",
+          "en": "Natsu"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "kyo",
+      "name": {
+        "original_lang": "ja",
+        "original": "虚",
+        "translated": {
+          "ko": "우츠로",
+          "en": "Utsuro"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "ou-ka-gou-shi-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "押火豪之介",
+        "translated": {
+          "ko": "오시비 고노스케",
+          "en": "Gonosuke Oshibi"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "ha-sen-tei-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "波川定行",
+        "translated": {
+          "ko": "나미카와 사다유키",
+          "en": "Sadayuki Namikawa"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "kan-hou-sato",
+      "name": {
+        "original_lang": "ja",
+        "original": "甘蜂サト",
+        "translated": {
+          "ko": "안바치 사토",
+          "en": "Sato Anbachi"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "katsu-ko-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "葛虎狼",
+        "translated": {
+          "ko": "카즈라 코로",
+          "en": "Koro Kazura"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "男",
+        "translated": {
+          "ko": "남자",
+          "en": "Man"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "商人",
+        "translated": {
+          "ko": "상인",
+          "en": "Merchant"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kou-hi-san-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "岬飛三郎",
+        "translated": {
+          "ko": "미사키 히사부로",
+          "en": "Hisaburo Misaki"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "shou-nen",
+      "name": {
+        "original_lang": "ja",
+        "original": "少年",
+        "translated": {
+          "ko": "소년",
+          "en": "Boy"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "toku-sen-nin",
+      "name": {
+        "original_lang": "ja",
+        "original": "篤川忍",
+        "translated": {
+          "ko": "아츠카와 시노부",
+          "en": "Shinobu Atsukawa"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "koku-kai-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "克海勝",
+        "translated": {
+          "ko": "카츠미 마사루",
+          "en": "Masaru Katsumi"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "tei-oku-shuu-u-ei-mon",
+      "name": {
+        "original_lang": "ja",
+        "original": "綴屋蒐右衛門",
+        "translated": {
+          "ko": "츠즈리야 슈에몬",
+          "en": "Shuemon Tsuzuriya"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    },
+    {
+      "id": "sa-sou-sei-man-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "佐倉井満太郎",
+        "translated": {
+          "ko": "사쿠라이 만타로",
+          "en": "Mantaro Sakurai"
+        }
+      },
+      "first_appearance": {
+        "work": "battle-spirits-re-zekkai-no-ku-tv"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/Battle_Spirits%EF%BC%BBRe%EF%BC%BD%E7%B5%B6%E7%95%8C%E3%81%AE%E7%A9%BA",
+      "title": "Battle Spirits［Re］絶界の空",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.bn-pictures.co.jp/battlespirits/staffcast/",
+      "title": "STAFF&CAST | Battle Spirits［Re］絶界の空",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

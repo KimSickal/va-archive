@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sou-gen-kei-ichi",
+  "slug": "sou-gen-kei-ichi",
+  "name": {
+    "original_lang": "ja",
+    "original": "桑原敬一",
+    "aliases": {
+      "ja": [
+        "くわばらけいいち"
+      ]
+    },
+    "translated": {
+      "en": "Keiichi Kuwabara",
+      "ko": "구와바라 게이이치"
+    }
+  },
+  "gender": "male",
+  "birth": "1980-12-26",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A1%91%E5%8E%9F%E6%95%AC%E4%B8%80_(%E5%A3%B0%E5%84%AA)"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A1%91%E5%8E%9F%E6%95%AC%E4%B8%80_(%E5%A3%B0%E5%84%AA)",
+      "title": "桑原敬一 (声優) - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=66803",
+      "title": "Keiichi KUWABARA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

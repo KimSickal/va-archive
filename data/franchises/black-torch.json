@@ -1,0 +1,912 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "black-torch",
+  "title": {
+    "original_lang": "ja",
+    "original": "BLACK TORCH",
+    "official": {
+      "en": "Black Torch"
+    },
+    "aliases": {
+      "ja": [
+        "ブラックトーチ"
+      ],
+      "ko": [
+        "블랙 토치"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/BLACK_TORCH"
+  },
+  "characters": [
+    {
+      "id": "ga-sai-ni-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "我妻弐郎",
+        "aliases": {
+          "ja": [
+            "あづまじろう"
+          ],
+          "en": [
+            "Jiro Azuma"
+          ]
+        },
+        "translated": {
+          "ko": "아즈마 지로"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "ra-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "羅睺",
+        "aliases": {
+          "ja": [
+            "らごう"
+          ],
+          "en": [
+            "Rago"
+          ]
+        },
+        "translated": {
+          "ko": "라고"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "ki-shi-bo-shin-ichi-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "鬼子母神一華",
+        "aliases": {
+          "ja": [
+            "きしもじんいちか"
+          ],
+          "en": [
+            "Ichika Kishimojin"
+          ]
+        },
+        "translated": {
+          "ko": "키시모진 이치카"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "dou-gen-rei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "桐原零司",
+        "aliases": {
+          "ja": [
+            "きりはられいじ"
+          ],
+          "en": [
+            "Reiji Kirihara"
+          ]
+        },
+        "translated": {
+          "ko": "키리하라 레이지"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "shi-jou-ryou-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "司場涼介",
+        "aliases": {
+          "ja": [
+            "しばりょうすけ"
+          ],
+          "en": [
+            "Ryosuke Shiba"
+          ]
+        },
+        "translated": {
+          "ko": "시바 료스케"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "u-sa-bi-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "宇佐美花",
+        "aliases": {
+          "ja": [
+            "うさみはな"
+          ],
+          "en": [
+            "Hana Usami"
+          ]
+        },
+        "translated": {
+          "ko": "우사미 하나"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "kyuu-chou-tou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "久澄陶子",
+        "aliases": {
+          "ja": [
+            "くすみとうこ"
+          ],
+          "en": [
+            "Toko Kusumi"
+          ]
+        },
+        "translated": {
+          "ko": "쿠스미 토코"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "ji-shi-ban-juu-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "時枝蛮十郎",
+        "aliases": {
+          "ja": [
+            "ときえだばんじゅうろう"
+          ],
+          "en": [
+            "Banjuro Tokieda"
+          ]
+        },
+        "translated": {
+          "ko": "토키에다 반주로"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "ki-chou-man-ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "姫塚万里",
+        "aliases": {
+          "ja": [
+            "ひめづかばんり"
+          ],
+          "en": [
+            "Banri Himezuka"
+          ]
+        },
+        "translated": {
+          "ko": "히메즈카 반리"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "fu-you",
+      "name": {
+        "original_lang": "ja",
+        "original": "芙蓉",
+        "aliases": {
+          "ja": [
+            "ふよう"
+          ],
+          "en": [
+            "Fuyo"
+          ]
+        },
+        "translated": {
+          "ko": "후요"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "i-sui",
+      "name": {
+        "original_lang": "ja",
+        "original": "伊吹",
+        "aliases": {
+          "ja": [
+            "いぶき"
+          ],
+          "en": [
+            "Ibuki"
+          ]
+        },
+        "translated": {
+          "ko": "이부키"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "bun-shu-gan",
+      "name": {
+        "original_lang": "ja",
+        "original": "文殊丸",
+        "aliases": {
+          "ja": [
+            "もんじゅまる"
+          ],
+          "en": [
+            "Monjumaru"
+          ]
+        },
+        "translated": {
+          "ko": "몬주마루"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "kou-ga",
+      "name": {
+        "original_lang": "ja",
+        "original": "咬牙",
+        "aliases": {
+          "ja": [
+            "こうが"
+          ],
+          "en": [
+            "Koga"
+          ]
+        },
+        "translated": {
+          "ko": "코가"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "ten-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "天鬼",
+        "aliases": {
+          "ja": [
+            "あまぎ"
+          ],
+          "en": [
+            "Amagi"
+          ]
+        },
+        "translated": {
+          "ko": "아마기"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "mei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "鳴子",
+        "aliases": {
+          "ja": [
+            "なるこ"
+          ],
+          "en": [
+            "Naruko"
+          ]
+        },
+        "translated": {
+          "ko": "나루코"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "tetsu-rin",
+      "name": {
+        "original_lang": "ja",
+        "original": "鉄輪",
+        "aliases": {
+          "ja": [
+            "かなわ"
+          ],
+          "en": [
+            "Kanawa"
+          ]
+        },
+        "translated": {
+          "ko": "카나와"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "ryo-ren",
+      "name": {
+        "original_lang": "ja",
+        "original": "呂蓮",
+        "aliases": {
+          "ja": [
+            "ろれん"
+          ],
+          "en": [
+            "Roren"
+          ]
+        },
+        "translated": {
+          "ko": "로렌"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "dou-gen-shin-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "桐原真司",
+        "aliases": {
+          "ja": [
+            "きりはらしんじ"
+          ],
+          "en": [
+            "Shinji Kirihara"
+          ]
+        },
+        "translated": {
+          "ko": "키리하라 신지"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "ga-sai-ju-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "我妻寿正",
+        "aliases": {
+          "en": [
+            "Toshimasa Azuma"
+          ]
+        },
+        "translated": {
+          "ko": "아즈마 토시마사"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "kan-mou-ryuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "乾猛流",
+        "aliases": {
+          "en": [
+            "Takeru Inui"
+          ]
+        },
+        "translated": {
+          "ko": "이누이 타케루"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "sou",
+      "name": {
+        "original_lang": "ja",
+        "original": "奏",
+        "aliases": {
+          "en": [
+            "Kanade"
+          ]
+        },
+        "translated": {
+          "ko": "카나데"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "da-chi",
+      "name": {
+        "original_lang": "ja",
+        "original": "那智",
+        "aliases": {
+          "en": [
+            "Nachi"
+          ]
+        },
+        "translated": {
+          "ko": "나치"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "jin-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "仁科",
+        "aliases": {
+          "en": [
+            "Nishina"
+          ]
+        },
+        "translated": {
+          "ko": "니시나"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "ji-rou-hei-ei",
+      "name": {
+        "original_lang": "ja",
+        "original": "治郎兵衛",
+        "aliases": {
+          "en": [
+            "Jirobei"
+          ]
+        },
+        "translated": {
+          "ko": "지로베"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      }
+    },
+    {
+      "id": "dou-gen-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "桐原父",
+        "translated": {
+          "ko": "키리하라의 아버지",
+          "en": "Kirihara's Father"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "fu-ryou",
+      "name": {
+        "original_lang": "ja",
+        "original": "不良",
+        "translated": {
+          "ko": "불량배",
+          "en": "Hoodlum"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "karasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "カラス",
+        "translated": {
+          "ko": "까마귀",
+          "en": "Crow"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "motsu-no-kai-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "物ノ怪・小",
+        "translated": {
+          "ko": "모노노케 (소)",
+          "en": "Mononoke (Small)"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "motsu-no-kai-tai",
+      "name": {
+        "original_lang": "ja",
+        "original": "物ノ怪・大",
+        "translated": {
+          "ko": "모노노케 (대)",
+          "en": "Mononoke (Large)"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "motsu-no-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "物ノ怪",
+        "translated": {
+          "ko": "모노노케",
+          "en": "Mononoke"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyo-kan-no-motsu-no-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "巨漢の物ノ怪",
+        "translated": {
+          "ko": "거구의 모노노케",
+          "en": "Giant Mononoke"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei-no-motsu-no-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性の物ノ怪",
+        "translated": {
+          "ko": "여성 모노노케",
+          "en": "Female Mononoke"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "nou-men-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "能面・女",
+        "translated": {
+          "ko": "노멘 (여자)",
+          "en": "Noh Mask (Woman)"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "nou-men-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "能面・翁",
+        "translated": {
+          "ko": "노멘 (노인)",
+          "en": "Noh Mask (Old Man)"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "nou-men-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "能面・男",
+        "translated": {
+          "ko": "노멘 (남자)",
+          "en": "Noh Mask (Man)"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "nou-men-ki-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "能面・鬼神",
+        "translated": {
+          "ko": "노멘 (귀신)",
+          "en": "Noh Mask (Demon God)"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "nou-men-han-jaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "能面・般若",
+        "translated": {
+          "ko": "노멘 (한냐)",
+          "en": "Noh Mask (Hannya)"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "in-mitsu-kyoku-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "隠密局員",
+        "translated": {
+          "ko": "은밀국 요원",
+          "en": "Covert Bureau Agent"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "in-mitsu-kyoku-kyuu-kyuu-tai-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "隠密局救急隊員",
+        "translated": {
+          "ko": "은밀국 구급대원",
+          "en": "Covert Bureau Paramedic"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei-ripota",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性リポーター",
+        "translated": {
+          "ko": "남성 리포터",
+          "en": "Male Reporter"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei-kyasuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性キャスター",
+        "translated": {
+          "ko": "여성 캐스터",
+          "en": "Female Newscaster"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "長老",
+        "translated": {
+          "ko": "장로",
+          "en": "Elder"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jin-no-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "人々の声",
+        "translated": {
+          "ko": "사람들의 목소리",
+          "en": "Voices of the People"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性",
+        "translated": {
+          "ko": "여성",
+          "en": "Woman"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-shoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "神職",
+        "translated": {
+          "ko": "신관",
+          "en": "Shinto Priest"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "go-ei",
+      "name": {
+        "original_lang": "ja",
+        "original": "護衛",
+        "translated": {
+          "ko": "호위",
+          "en": "Guard"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ya-ryou-byou",
+      "name": {
+        "original_lang": "ja",
+        "original": "野良猫",
+        "translated": {
+          "ko": "길고양이",
+          "en": "Stray Cat"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ri-no-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "里の男",
+        "translated": {
+          "ko": "마을 남자",
+          "en": "Village Man"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kitten",
+      "name": {
+        "original_lang": "en",
+        "original": "Kitten",
+        "translated": {
+          "ja": "子猫",
+          "ko": "새끼 고양이"
+        }
+      },
+      "first_appearance": {
+        "work": "black-torch-tv"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/BLACK_TORCH",
+      "title": "BLACK TORCH",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=35029",
+      "title": "Black Torch (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

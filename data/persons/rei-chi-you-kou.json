@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "rei-chi-you-kou",
+  "slug": "rei-chi-you-kou",
+  "name": {
+    "original_lang": "ja",
+    "original": "鈴置洋孝",
+    "aliases": {
+      "ja": [
+        "すずおきひろたか"
+      ]
+    },
+    "translated": {
+      "en": "Hirotaka Suzuoki",
+      "ko": "스즈오키 히로타카"
+    }
+  },
+  "gender": "male",
+  "birth": "1950-03-06",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%88%B4%E7%BD%AE%E6%B4%8B%E5%AD%9D"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E7%BD%AE%E6%B4%8B%E5%AD%9D",
+      "title": "鈴置洋孝 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=699",
+      "title": "Hirotaka SUZUOKI - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

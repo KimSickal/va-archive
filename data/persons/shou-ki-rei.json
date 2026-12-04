@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-ki-rei",
+  "slug": "rei-matsuzaki",
+  "name": {
+    "original_lang": "ja",
+    "original": "松嵜麗",
+    "latin": "Rei Matsuzaki",
+    "aliases": {
+      "ja": [
+        "まつざきれい"
+      ]
+    },
+    "translated": {
+      "en": "Rei Matsuzaki",
+      "ko": "마쓰자키 레이"
+    }
+  },
+  "gender": "female",
+  "birth": "1985-05-31",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B5%9C%E9%BA%97"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B5%9C%E9%BA%97",
+      "title": "松嵜麗 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=70092",
+      "title": "Rei MATSUZAKI - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

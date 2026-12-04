@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shin-shin-chi-gi",
+  "slug": "tomoyoshi-fukazu",
+  "name": {
+    "original_lang": "ja",
+    "original": "深津智義",
+    "latin": "Tomoyoshi Fukazu",
+    "aliases": {
+      "ja": [
+        "ふかづともよし"
+      ]
+    },
+    "translated": {
+      "en": "Tomoyoshi Fukazu",
+      "ko": "후카즈 도모요시"
+    }
+  },
+  "gender": "male",
+  "birth": "1978-11-19",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E6%B4%A5%E6%99%BA%E7%BE%A9"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E6%B4%A5%E6%99%BA%E7%BE%A9",
+      "title": "深津智義 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=64694",
+      "title": "Tomoyoshi FUKAZU - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

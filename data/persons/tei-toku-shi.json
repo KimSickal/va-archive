@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "tei-toku-shi",
+  "slug": "atsushi-kakehashi",
+  "name": {
+    "original_lang": "ja",
+    "original": "梯篤司",
+    "latin": "Atsushi Kakehashi",
+    "aliases": {
+      "ja": [
+        "かけはしあつし"
+      ]
+    },
+    "translated": {
+      "ko": "가케하시 아쓰시",
+      "en": "Atsushi Kakehashi"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1978-12-20",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A2%AF%E7%AF%A4%E5%8F%B8"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A2%AF%E7%AF%A4%E5%8F%B8",
+      "title": "梯篤司 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=52178",
+      "title": "Atsushi KAKEHASHI:W - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

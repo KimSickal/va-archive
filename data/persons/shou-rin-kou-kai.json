@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-rin-kou-kai",
+  "slug": "kosuke-kobayashi",
+  "name": {
+    "original_lang": "ja",
+    "original": "小林康介",
+    "latin": "Kosuke Kobayashi",
+    "aliases": {
+      "ja": [
+        "こばやしこうすけ"
+      ]
+    },
+    "translated": {
+      "ko": "고바야시 고스케",
+      "en": "Kosuke Kobayashi"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1980-01-28",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E5%BA%B7%E4%BB%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E5%BA%B7%E4%BB%8B",
+      "title": "小林康介",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-naruto-movie-1-undoukai-start-date",
+  "date": "2026-12-04",
+  "kind": "field_value",
+  "subjects": [
+    {
+      "kind": "work",
+      "id": "naruto-movie-1-undoukai",
+      "field": "/start_date"
+    }
+  ],
+  "decision": "start_date は 2004-08-21（劇場版第1作と同時上映）のまま。2006-10-05 はTV放送で初公開ではない",
+  "rationale": "ANNのvintageが両方を挙げ、2004-08-21を第1作との同時上映、2006-10-05をTVスペシャル放送としている。ja.wikipediaのアニメ記事もTV放送中に劇場版を放送したと記す。最初の公開日を採る",
+  "evidence": [
+    {
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=7837",
+      "tier": 2
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_(%E3%82%A2%E3%83%8B%E3%83%A1)",
+      "quote": "途中、劇場版の『木ノ葉の里の大うん動会』も放送。",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

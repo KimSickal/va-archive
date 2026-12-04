@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sen-son-taku-ou",
+  "slug": "takuo-kawamura",
+  "name": {
+    "original_lang": "ja",
+    "original": "川村拓央",
+    "latin": "Takuo Kawamura",
+    "aliases": {
+      "ja": [
+        "かわむら拓央",
+        "かわむらたくお"
+      ]
+    },
+    "translated": {
+      "ko": "가와무라 다쿠오",
+      "en": "Takuo Kawamura"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1975-07-04",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E6%9D%91%E6%8B%93%E5%A4%AE"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E6%9D%91%E6%8B%93%E5%A4%AE",
+      "title": "川村拓央 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=13183",
+      "title": "Takuo KAWAMURA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s3",
+      "url": "http://bellpro.jp/2022/06/23/965/",
+      "title": "川村 拓央（Kawamura Takuo） - ベルプロダクション",
+      "publisher": "agency",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

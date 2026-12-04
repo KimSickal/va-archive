@@ -1,0 +1,2763 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "fullmetal-alchemist-2003",
+  "title": {
+    "original_lang": "ja",
+    "original": "鋼の錬金術師",
+    "latin": "Hagane no Renkinjutsushi",
+    "official": {
+      "en": "Fullmetal Alchemist",
+      "ko": "강철의 연금술사"
+    },
+    "aliases": {
+      "ja": [
+        "鋼の錬金術師 (2003年のアニメ)",
+        "はがねのれんきんじゅつし"
+      ],
+      "ko": [
+        "강철의 연금술사 (2003)"
+      ],
+      "en": [
+        "Fullmetal Alchemist (2003)"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%8B%BC%E3%81%AE%E9%8C%AC%E9%87%91%E8%A1%93%E5%B8%AB_(%E3%82%A2%E3%83%8B%E3%83%A1)",
+    "en": "https://en.wikipedia.org/wiki/Fullmetal_Alchemist_(TV_series)",
+    "ko": "https://ko.wikipedia.org/wiki/%EA%B0%95%EC%B2%A0%EC%9D%98_%EC%97%B0%EA%B8%88%EC%88%A0%EC%82%AC_(%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98)"
+  },
+  "characters": [
+    {
+      "id": "surousu",
+      "name": {
+        "original_lang": "ja",
+        "original": "スロウス",
+        "official": {
+          "ko": "슬로스",
+          "en": "Sloth"
+        },
+        "aliases": {
+          "ja": [
+            "ジュリエット・ダグラス"
+          ],
+          "ko": [
+            "더글라스 줄리엣"
+          ],
+          "en": [
+            "Juliet Douglas"
+          ]
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "「怠惰」の名を持つアニメオリジナルのホムンクルス。",
+        "translations": {
+          "ko": "\"나태\"의 이름을 가진 애니메이션 오리지널 호문쿨루스.",
+          "en": "An anime-original homunculus bearing the name \"Sloth\"."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "rasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラース",
+        "official": {
+          "ko": "라스",
+          "en": "Wrath"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "「憤怒」の名を持つアニメオリジナルのホムンクルスの少年。",
+        "translations": {
+          "ko": "\"분노\"의 이름을 가진 애니메이션 오리지널 호문쿨루스 소년.",
+          "en": "An anime-original homunculus boy bearing the name \"Wrath\"."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "dante",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダンテ",
+        "official": {
+          "ko": "단테",
+          "en": "Dante"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "イズミの師匠である錬金術師。",
+        "translations": {
+          "ko": "이즈미의 스승인 연금술사.",
+          "en": "An alchemist who was Izumi's teacher."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "furanku-acha",
+      "name": {
+        "original_lang": "ja",
+        "original": "フランク・アーチャー",
+        "official": {
+          "ko": "프랭크 아처",
+          "en": "Frank Archer"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "中央司令部の野心的な軍人。",
+        "translations": {
+          "ko": "중앙사령부의 야심 많은 군인.",
+          "en": "An ambitious officer of Central Command."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "uiruson",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウィルソン",
+        "official": {
+          "ko": "윌슨",
+          "en": "Wilson"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "アメストリス軍の大尉。",
+        "translations": {
+          "ko": "아메스트리스군의 대위.",
+          "en": "A captain in the Amestrian military."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "rou-shou-gun",
+      "name": {
+        "original_lang": "ja",
+        "original": "老将軍",
+        "aliases": {
+          "ja": [
+            "ろうしょうぐん"
+          ]
+        },
+        "translated": {
+          "ko": "노장군",
+          "en": "Old General"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "東方司令部を統括する将軍。",
+        "translations": {
+          "ko": "동방사령부를 통괄하는 장군.",
+          "en": "The general in charge of Eastern Command."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rikku",
+      "name": {
+        "original_lang": "ja",
+        "original": "リック",
+        "official": {
+          "ko": "릭",
+          "en": "Rick"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "イシュヴァール人の少年。",
+        "translations": {
+          "ko": "이슈발 사람 소년.",
+          "en": "An Ishvalan boy."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "reo",
+      "name": {
+        "original_lang": "ja",
+        "original": "レオ",
+        "official": {
+          "ko": "레오"
+        },
+        "translated": {
+          "en": "Leo"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "リックの兄であるイシュヴァール人の青年。",
+        "translations": {
+          "ko": "릭의 형인 이슈발 사람 청년.",
+          "en": "An Ishvalan youth, Rick's older brother."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "rikkutoreono-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "リックとレオの母",
+        "translated": {
+          "ko": "릭과 레오의 어머니",
+          "en": "Leo and Rick's Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kein",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケイン",
+        "official": {
+          "ko": "케인"
+        },
+        "translated": {
+          "en": "Kain"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "リオールに現れるロゼの恋人。",
+        "translations": {
+          "ko": "리오르에 나타난 로제의 연인.",
+          "en": "Rose's lover who appears in Liore."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "raira",
+      "name": {
+        "original_lang": "ja",
+        "original": "ライラ",
+        "official": {
+          "ko": "라일라",
+          "en": "Lyra"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "ユースウェルで登場し、後にダンテの弟子となる女性。",
+        "translations": {
+          "ko": "유스웰에서 등장해 훗날 단테의 제자가 되는 여성.",
+          "en": "A woman met in Youswell who later becomes Dante's apprentice."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "majiharu",
+      "name": {
+        "original_lang": "ja",
+        "original": "マジハール",
+        "official": {
+          "ko": "매지할",
+          "en": "Majihal"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "リンター村に住む錬金術師。",
+        "translations": {
+          "ko": "린터 마을에 사는 연금술사.",
+          "en": "An alchemist living in the village of Lynter."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "karin",
+      "name": {
+        "original_lang": "ja",
+        "original": "カリン",
+        "official": {
+          "en": "Karin"
+        },
+        "aliases": {
+          "ja": [
+            "レビ"
+          ],
+          "en": [
+            "Lebi"
+          ]
+        },
+        "translated": {
+          "ko": "카린"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "マジハールの元恋人。",
+        "translations": {
+          "ko": "매지할의 옛 연인.",
+          "en": "Majihal's former lover."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "kuroze",
+      "name": {
+        "original_lang": "ja",
+        "original": "クローゼ",
+        "official": {
+          "ko": "클로제",
+          "en": "Clause"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "リンター村で父親と暮らす少女。",
+        "translations": {
+          "ko": "린터 마을에서 아버지와 사는 소녀.",
+          "en": "A girl living with her father in Lynter."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "kurozeno-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "クローゼの父",
+        "translated": {
+          "ko": "클로제의 아버지",
+          "en": "Clause's Father"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kurara",
+      "name": {
+        "original_lang": "ja",
+        "original": "クララ",
+        "official": {
+          "en": "Clara"
+        },
+        "aliases": {
+          "ja": [
+            "サイレーン"
+          ],
+          "ko": [
+            "사이렌"
+          ],
+          "en": [
+            "Psiren"
+          ]
+        },
+        "translated": {
+          "ko": "클라라"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "怪盗サイレーンとして盗みを働く女性。",
+        "translations": {
+          "ko": "괴도 사이렌으로 도둑질을 하는 여성.",
+          "en": "A woman who steals as the phantom thief Psiren."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "rasseru-toringamu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラッセル・トリンガム",
+        "official": {
+          "ko": "러셀 트링검",
+          "en": "Russell Tringham"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "ゼノタイムでエルリック兄弟を名乗っていた兄弟の兄。",
+        "translations": {
+          "ko": "제노타임에서 엘릭 형제를 사칭한 형제의 형.",
+          "en": "The elder of two brothers who posed as the Elric brothers in Xenotime."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "furetcha-toringamu",
+      "name": {
+        "original_lang": "ja",
+        "original": "フレッチャー・トリンガム",
+        "official": {
+          "ko": "플레쳐 트링검",
+          "en": "Fletcher Tringham"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "ラッセルの弟。",
+        "translations": {
+          "ko": "러셀의 동생.",
+          "en": "Russell's younger brother."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "nasshu-toringamu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナッシュ・トリンガム",
+        "official": {
+          "ko": "낫슈 트링검"
+        },
+        "translated": {
+          "en": "Nash Tringham"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "トリンガム兄弟の父である錬金術師。",
+        "translations": {
+          "ko": "트링검 형제의 아버지인 연금술사.",
+          "en": "An alchemist, father of the Tringham brothers."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "maguwaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "マグワール",
+        "official": {
+          "ko": "매그웰",
+          "en": "Mugear"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "ゼノタイムの鉱山主。",
+        "translations": {
+          "ko": "제노타임의 광산주.",
+          "en": "The owner of the mines in Xenotime."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "berushio",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベルシオ",
+        "official": {
+          "ko": "베르시오"
+        },
+        "translated": {
+          "en": "Belsio"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "ゼノタイムの住人。",
+        "translations": {
+          "ko": "제노타임의 주민.",
+          "en": "A resident of Xenotime."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "erisa",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリサ",
+        "official": {
+          "ko": "엘리사"
+        },
+        "translated": {
+          "en": "Elisa"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "ベルシオの娘。",
+        "translations": {
+          "ko": "베르시오의 딸.",
+          "en": "Belsio's daughter."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "remakku",
+      "name": {
+        "original_lang": "ja",
+        "original": "レマック",
+        "official": {
+          "ko": "레마크"
+        },
+        "translated": {
+          "en": "Lemac"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "マグワールの部下。",
+        "translations": {
+          "ko": "매그웰의 부하.",
+          "en": "One of Mugear's men."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "derufino",
+      "name": {
+        "original_lang": "ja",
+        "original": "デルフィーノ",
+        "official": {
+          "ko": "델피노",
+          "en": "Delfino"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "マグワールの部下。",
+        "translations": {
+          "ko": "매그웰의 부하.",
+          "en": "One of Mugear's men."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "marin",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリン",
+        "official": {
+          "ko": "마린"
+        },
+        "translated": {
+          "en": "Marin"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "列車に乗っていた少女。",
+        "translations": {
+          "ko": "열차에 타고 있던 소녀.",
+          "en": "A girl riding the train."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "marinno-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリンの母",
+        "aliases": {
+          "ja": [
+            "マリンのママ"
+          ]
+        },
+        "translated": {
+          "ko": "마린의 엄마",
+          "en": "Marin's Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rujon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルジョン",
+        "official": {
+          "ko": "루젼",
+          "en": "Lujon"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "イシュヴァール殲滅戦の生き残りの若者。",
+        "translations": {
+          "ko": "이슈발 섬멸전에서 살아남은 젊은이.",
+          "en": "A young survivor of the Ishvalan war."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "ribia",
+      "name": {
+        "original_lang": "ja",
+        "original": "リビア",
+        "official": {
+          "ko": "리비아",
+          "en": "Lydia"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "ルジョンの恋人。",
+        "translations": {
+          "ko": "루젼의 연인.",
+          "en": "Lujon's lover."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "edowado",
+      "name": {
+        "original_lang": "ja",
+        "original": "エドワード",
+        "translated": {
+          "ko": "에드워드",
+          "en": "Edward"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "現実世界のロンドンに住む、エドに相当する青年。",
+        "translations": {
+          "ko": "현실 세계의 런던에 사는, 에드에 해당하는 청년.",
+          "en": "A young man in London of the real world, the counterpart of Ed."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "karu-hausuhofa",
+      "name": {
+        "original_lang": "ja",
+        "original": "カール・ハウスホーファー",
+        "official": {
+          "ko": "칼 하우스호퍼",
+          "en": "Karl Haushofer"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "現実世界でホーエンハイムと関わる人物。",
+        "translations": {
+          "ko": "현실 세계에서 호엔하임과 관계된 인물.",
+          "en": "A man in the real world associated with Hohenheim."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "wikipedia": {
+        "ja": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%8F%E3%82%A6%E3%82%B9%E3%83%9B%E3%83%BC%E3%83%95%E3%82%A1%E3%83%BC"
+      }
+    },
+    {
+      "id": "doku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドク",
+        "official": {
+          "ko": "도크",
+          "en": "Doc"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "グリードの部下のキメラ。",
+        "translations": {
+          "ko": "그리드의 부하인 키메라.",
+          "en": "A chimera among Greed's followers."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "agohige",
+      "name": {
+        "original_lang": "ja",
+        "original": "アゴヒゲ",
+        "official": {
+          "en": "Agohige"
+        },
+        "translated": {
+          "ko": "턱수염"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "グリードの部下のキメラ。",
+        "translations": {
+          "ko": "그리드의 부하인 키메라.",
+          "en": "A chimera among Greed's followers."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      }
+    },
+    {
+      "id": "arufonsu-haiderihi",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルフォンス・ハイデリヒ",
+        "official": {
+          "en": "Alfons Heiderich"
+        },
+        "translated": {
+          "ko": "알폰스 하이데리히"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "ミュンヘンでエドと暮らすロケット研究者の青年。",
+        "translations": {
+          "ko": "뮌헨에서 에드와 함께 사는 로켓 연구자 청년.",
+          "en": "A young rocket researcher living with Ed in Munich."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      }
+    },
+    {
+      "id": "noa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ノーア",
+        "official": {
+          "ko": "노아",
+          "en": "Noah"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "人の心を読む力を持つロマの少女。",
+        "translations": {
+          "ko": "사람의 마음을 읽는 힘을 가진 로마 소녀.",
+          "en": "A Romani girl able to read people's minds."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      }
+    },
+    {
+      "id": "detorinde-ekkaruto",
+      "name": {
+        "original_lang": "ja",
+        "original": "デートリンデ・エッカルト",
+        "official": {
+          "en": "Dietlinde Eckhart"
+        },
+        "translated": {
+          "ko": "디트린데 에카르트"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "トゥーレ協会の女性。",
+        "translations": {
+          "ko": "툴레 협회의 여성.",
+          "en": "A woman of the Thule Society."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      }
+    },
+    {
+      "id": "rudorufu-hesu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルドルフ・ヘス",
+        "official": {
+          "ko": "루돌프 헤스",
+          "en": "Rudolf Hess"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "トゥーレ協会に関わる軍人。",
+        "translations": {
+          "ko": "툴레 협회에 관련된 군인.",
+          "en": "A soldier involved with the Thule Society."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      },
+      "wikipedia": {
+        "ja": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%83%89%E3%83%AB%E3%83%95%E3%83%BB%E3%83%98%E3%82%B9"
+      }
+    },
+    {
+      "id": "furittsu-rangu",
+      "name": {
+        "original_lang": "ja",
+        "original": "フリッツ・ラング",
+        "official": {
+          "en": "Fritz Lang"
+        },
+        "aliases": {
+          "ja": [
+            "マブゼ"
+          ]
+        },
+        "translated": {
+          "ko": "프리츠 랑"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "ミュンヘンで出会う映画監督。",
+        "translations": {
+          "ko": "뮌헨에서 만나는 영화감독.",
+          "en": "A film director met in Munich."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      },
+      "wikipedia": {
+        "ja": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AA%E3%83%83%E3%83%84%E3%83%BB%E3%83%A9%E3%83%B3%E3%82%B0"
+      }
+    },
+    {
+      "id": "erikku-yan-hanussen",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリック・ヤン・ハヌッセン",
+        "official": {
+          "en": "Erik Jan Hanussen"
+        },
+        "translated": {
+          "ko": "에릭 얀 하누센"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "ミュンヘンの興行師。",
+        "translations": {
+          "ko": "뮌헨의 흥행사.",
+          "en": "A showman in Munich."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      },
+      "wikipedia": {
+        "ja": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AA%E3%83%83%E3%82%AF%E3%83%BB%E3%83%A4%E3%83%B3%E3%83%BB%E3%83%8F%E3%83%8C%E3%83%83%E3%82%BB%E3%83%B3"
+      }
+    },
+    {
+      "id": "hyuzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒューズ",
+        "official": {
+          "en": "Officer Hughes"
+        },
+        "translated": {
+          "ko": "휴즈"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "ミュンヘンの警官。現実世界のヒューズに相当する人物。",
+        "translations": {
+          "ko": "뮌헨의 경관. 현실 세계의 휴즈에 해당하는 인물.",
+          "en": "A Munich police officer, the real-world counterpart of Hughes."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      }
+    },
+    {
+      "id": "gureishia",
+      "name": {
+        "original_lang": "ja",
+        "original": "グレイシア",
+        "official": {
+          "ko": "그레이시아",
+          "en": "Gracia"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "ミュンヘンの下宿の女主人。",
+        "translations": {
+          "ko": "뮌헨 하숙집의 여주인.",
+          "en": "The landlady of a Munich boarding house."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      }
+    },
+    {
+      "id": "hasukison",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハスキソン",
+        "official": {
+          "ko": "허스키슨",
+          "en": "Huskisson"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "トゥーレ協会に関わる人物。",
+        "translations": {
+          "ko": "툴레 협회에 관련된 인물.",
+          "en": "A man involved with the Thule Society."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      }
+    },
+    {
+      "id": "yozefu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヨゼフ",
+        "official": {
+          "en": "Josef"
+        },
+        "translated": {
+          "ko": "요제프"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "ミュンヘンの酒場の男。",
+        "translations": {
+          "ko": "뮌헨 술집의 남자.",
+          "en": "A man at a Munich bar."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      }
+    },
+    {
+      "id": "tai-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "隊長",
+        "translated": {
+          "ko": "대장",
+          "en": "Commander"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-no-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "女の子",
+        "translated": {
+          "ko": "여자아이",
+          "en": "Girl"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-no-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "女の子",
+        "translated": {
+          "ko": "여자아이",
+          "en": "Girl"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-no-rou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "村の老人",
+        "translated": {
+          "ko": "마을 노인",
+          "en": "Village Elder"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "老人",
+        "translated": {
+          "ko": "노인",
+          "en": "Old Man"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "長老",
+        "translated": {
+          "ko": "장로",
+          "en": "Elder"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rou-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "老人",
+        "translated": {
+          "ko": "노인",
+          "en": "Old Man"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "男",
+        "translated": {
+          "ko": "남자",
+          "en": "Man"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "男",
+        "translated": {
+          "ko": "남자",
+          "en": "Man"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "男",
+        "translated": {
+          "ko": "남자",
+          "en": "Man"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-8",
+      "name": {
+        "original_lang": "ja",
+        "original": "男",
+        "translated": {
+          "ko": "남자",
+          "en": "Man"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gyarari",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギャラリー",
+        "translated": {
+          "ko": "구경꾼",
+          "en": "Onlooker"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gyarari-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギャラリー",
+        "translated": {
+          "ko": "구경꾼",
+          "en": "Onlooker"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "男A",
+        "translated": {
+          "ko": "남자 A",
+          "en": "Man A"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-a-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "男A",
+        "translated": {
+          "ko": "남자 A",
+          "en": "Man A"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "un-ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "運転手",
+        "translated": {
+          "ko": "운전사",
+          "en": "Driver"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "女将",
+        "translated": {
+          "ko": "여주인",
+          "en": "Landlady"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "男5",
+        "translated": {
+          "ko": "남자 5",
+          "en": "Man 5"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-5-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "男5",
+        "translated": {
+          "ko": "남자 5",
+          "en": "Man 5"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shefu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シェフ",
+        "translated": {
+          "ko": "셰프",
+          "en": "Chef"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "oyaji",
+      "name": {
+        "original_lang": "ja",
+        "original": "オヤジ",
+        "translated": {
+          "ko": "아저씨",
+          "en": "Old Man"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-shu-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "看守A",
+        "translated": {
+          "ko": "간수 A",
+          "en": "Jailer A"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "you-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "傭兵",
+        "translated": {
+          "ko": "용병",
+          "en": "Mercenary"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "店主",
+        "translated": {
+          "ko": "가게 주인",
+          "en": "Shopkeeper"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sangurasu-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "サングラス男",
+        "translated": {
+          "ko": "선글라스 남자",
+          "en": "Man with Sunglasses"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "masuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "マスター",
+        "translated": {
+          "ko": "마스터",
+          "en": "Bar Master"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ten-shu-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "店主",
+        "translated": {
+          "ko": "가게 주인",
+          "en": "Shopkeeper"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sangurasu-dan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "サングラス男",
+        "translated": {
+          "ko": "선글라스 남자",
+          "en": "Man with Sunglasses"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gun-jin-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "軍人B",
+        "translated": {
+          "ko": "군인 B",
+          "en": "Soldier B"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gun-jin-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "軍人A",
+        "translated": {
+          "ko": "군인 A",
+          "en": "Soldier A"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hei-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "兵A",
+        "translated": {
+          "ko": "병사 A",
+          "en": "Soldier A"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hei-a-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "兵A",
+        "translated": {
+          "ko": "병사 A",
+          "en": "Soldier A"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hei-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "兵B",
+        "translated": {
+          "ko": "병사 B",
+          "en": "Soldier B"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hei-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "兵C",
+        "translated": {
+          "ko": "병사 C",
+          "en": "Soldier C"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-shu-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "看守B",
+        "translated": {
+          "ko": "간수 B",
+          "en": "Jailer B"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ju-ken-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "受験者",
+        "translated": {
+          "ko": "수험자",
+          "en": "Examinee"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ju-ken-sha-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "受験者",
+        "translated": {
+          "ko": "수험자",
+          "en": "Examinee"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "係員",
+        "translated": {
+          "ko": "담당자",
+          "en": "Attendant"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shoku-in-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "職員A",
+        "translated": {
+          "ko": "직원 A",
+          "en": "Staff Member A"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shoku-in-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "職員B",
+        "translated": {
+          "ko": "직원 B",
+          "en": "Staff Member B"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-no-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "男の子",
+        "translated": {
+          "ko": "남자아이",
+          "en": "Boy"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-no-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "男の子",
+        "translated": {
+          "ko": "남자아이",
+          "en": "Boy"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-no-shi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "男の子",
+        "translated": {
+          "ko": "남자아이",
+          "en": "Boy"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei",
+      "name": {
+        "original_lang": "ja",
+        "original": "兄",
+        "translated": {
+          "ko": "오빠",
+          "en": "Brother"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mai",
+      "name": {
+        "original_lang": "ja",
+        "original": "妹",
+        "translated": {
+          "ko": "여동생",
+          "en": "Sister"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rou-kei-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "老警官",
+        "translated": {
+          "ko": "노경관",
+          "en": "Old Policeman"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "男3",
+        "translated": {
+          "ko": "남자 3",
+          "en": "Man 3"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-3-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "男3",
+        "translated": {
+          "ko": "남자 3",
+          "en": "Man 3"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hittakurino-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ひったくりの男",
+        "translated": {
+          "ko": "날치기 남자",
+          "en": "Purse Snatcher"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tan-kou-no-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "炭鉱の男",
+        "translated": {
+          "ko": "탄광 남자",
+          "en": "Coal Miner"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "男B",
+        "translated": {
+          "ko": "남자 B",
+          "en": "Man B"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-b-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "男B",
+        "translated": {
+          "ko": "남자 B",
+          "en": "Man B"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "男1",
+        "translated": {
+          "ko": "남자 1",
+          "en": "Man 1"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-1-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "男1",
+        "translated": {
+          "ko": "남자 1",
+          "en": "Man 1"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-1-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "男1",
+        "translated": {
+          "ko": "남자 1",
+          "en": "Man 1"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "部下",
+        "translated": {
+          "ko": "부하",
+          "en": "Subordinate"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "nou-min",
+      "name": {
+        "original_lang": "ja",
+        "original": "農民",
+        "translated": {
+          "ko": "농민",
+          "en": "Farmer"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "you-hei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "傭兵",
+        "translated": {
+          "ko": "용병",
+          "en": "Mercenary"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "男2",
+        "translated": {
+          "ko": "남자 2",
+          "en": "Man 2"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-2-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "男2",
+        "translated": {
+          "ko": "남자 2",
+          "en": "Man 2"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-bi-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "警備員",
+        "translated": {
+          "ko": "경비원",
+          "en": "Security Guard"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-bi-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "警備兵",
+        "translated": {
+          "ko": "경비병",
+          "en": "Guard"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "you-hei-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "傭兵",
+        "translated": {
+          "ko": "용병",
+          "en": "Mercenary"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-oku-ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "薬屋店主",
+        "translated": {
+          "ko": "약방 주인",
+          "en": "Pharmacist"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "soku-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "息子",
+        "translated": {
+          "ko": "아들",
+          "en": "Son"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "母親",
+        "translated": {
+          "ko": "어머니",
+          "en": "Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bo-shin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "母親",
+        "translated": {
+          "ko": "어머니",
+          "en": "Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "男4",
+        "translated": {
+          "ko": "남자 4",
+          "en": "Man 4"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "男C",
+        "translated": {
+          "ko": "남자 C",
+          "en": "Man C"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-c-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "男C",
+        "translated": {
+          "ko": "남자 C",
+          "en": "Man C"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "i-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "医師",
+        "translated": {
+          "ko": "의사",
+          "en": "Doctor"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "i-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "医師",
+        "translated": {
+          "ko": "의사",
+          "en": "Doctor"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "ko": "아이",
+          "en": "Child"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性",
+        "translated": {
+          "ko": "여성",
+          "en": "Woman"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chuu-nen-kei-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "中年刑事",
+        "translated": {
+          "ko": "중년 형사",
+          "en": "Middle-aged Detective"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官",
+        "translated": {
+          "ko": "경관",
+          "en": "Policeman"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "兵士",
+        "translated": {
+          "ko": "병사",
+          "en": "Soldier"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "you-hei-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "傭兵",
+        "translated": {
+          "ko": "용병",
+          "en": "Mercenary"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "you-hei-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "傭兵",
+        "translated": {
+          "ko": "용병",
+          "en": "Mercenary"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "男D",
+        "translated": {
+          "ko": "남자 D",
+          "en": "Man D"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "obaachan",
+      "name": {
+        "original_lang": "ja",
+        "original": "おばあちゃん",
+        "translated": {
+          "ko": "할머니",
+          "en": "Grandma"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shu-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "主婦",
+        "translated": {
+          "ko": "주부",
+          "en": "Housewife"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "女",
+        "translated": {
+          "ko": "여자",
+          "en": "Woman"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "町人",
+        "translated": {
+          "ko": "마을 사람",
+          "en": "Townsperson"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mercenary",
+      "name": {
+        "original_lang": "en",
+        "original": "Mercenary",
+        "translated": {
+          "ko": "용병",
+          "ja": "傭兵"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "woman",
+      "name": {
+        "original_lang": "en",
+        "original": "Woman",
+        "translated": {
+          "ko": "여자",
+          "ja": "女"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "女優",
+        "translated": {
+          "ko": "여배우",
+          "en": "Actress"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      },
+      "nameless": true
+    },
+    {
+      "id": "myunhen-tai-gaku-no-gaku-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミュンヘン大学の学生",
+        "translated": {
+          "ko": "뮌헨 대학 학생",
+          "en": "Munich University Student"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      },
+      "nameless": true
+    },
+    {
+      "id": "myunhen-tai-gaku-no-gaku-sei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミュンヘン大学の学生",
+        "translated": {
+          "ko": "뮌헨 대학 학생",
+          "en": "Munich University Student"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      },
+      "nameless": true
+    },
+    {
+      "id": "better",
+      "name": {
+        "original_lang": "en",
+        "original": "Better",
+        "translated": {
+          "ko": "내기꾼",
+          "ja": "賭けをする男"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      },
+      "nameless": true
+    },
+    {
+      "id": "better-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Better",
+        "translated": {
+          "ko": "내기꾼",
+          "ja": "賭けをする男"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      },
+      "nameless": true
+    },
+    {
+      "id": "better-3",
+      "name": {
+        "original_lang": "en",
+        "original": "Better",
+        "translated": {
+          "ko": "내기꾼",
+          "ja": "賭けをする男"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      },
+      "nameless": true
+    },
+    {
+      "id": "munich-soldier",
+      "name": {
+        "original_lang": "en",
+        "original": "Munich Soldier",
+        "translated": {
+          "ko": "뮌헨 병사",
+          "ja": "ミュンヘンの兵士"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      },
+      "nameless": true
+    },
+    {
+      "id": "munich-soldier-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Munich Soldier",
+        "translated": {
+          "ko": "뮌헨 병사",
+          "ja": "ミュンヘンの兵士"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      },
+      "nameless": true
+    },
+    {
+      "id": "slave-trader",
+      "name": {
+        "original_lang": "en",
+        "original": "Slave Trader",
+        "translated": {
+          "ko": "노예 상인",
+          "ja": "奴隷商人"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gypsy",
+      "name": {
+        "original_lang": "en",
+        "original": "Gypsy",
+        "translated": {
+          "ko": "집시",
+          "ja": "ジプシー"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gypsy-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Gypsy",
+        "translated": {
+          "ko": "집시",
+          "ja": "ジプシー"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      },
+      "nameless": true
+    },
+    {
+      "id": "liore-bartender",
+      "name": {
+        "original_lang": "en",
+        "original": "Liore Bartender",
+        "translated": {
+          "ko": "리오르 바텐더",
+          "ja": "リオールのバーテンダー"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      },
+      "nameless": true
+    },
+    {
+      "id": "college-student",
+      "name": {
+        "original_lang": "en",
+        "original": "College Student",
+        "translated": {
+          "ko": "대학생",
+          "ja": "大学生"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "translated": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "translated": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "first_appearance": {
+        "work": "fullmetal-alchemist-2003-conqueror-of-shamballa"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%8B%BC%E3%81%AE%E9%8C%AC%E9%87%91%E8%A1%93%E5%B8%AB_(%E3%82%A2%E3%83%8B%E3%83%A1)",
+      "title": "鋼の錬金術師 (アニメ) - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E9%8B%BC%E3%81%AE%E9%8C%AC%E9%87%91%E8%A1%93%E5%B8%AB%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9%E4%B8%80%E8%A6%A7_(%E3%82%A2%E3%83%8B%E3%83%A1)",
+      "title": "鋼の錬金術師の登場人物一覧 (アニメ) - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8A%87%E5%A0%B4%E7%89%88_%E9%8B%BC%E3%81%AE%E9%8C%AC%E9%87%91%E8%A1%93%E5%B8%AB_%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%90%E3%83%A9%E3%82%92%E5%BE%81%E3%81%8F%E8%80%85",
+      "title": "劇場版 鋼の錬金術師 シャンバラを征く者 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.hagaren.jp/staffcast/",
+      "title": "STAFF/CAST | TVアニメ「鋼の錬金術師」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s5",
+      "url": "https://m.cafe.daum.net/CastingBank/2z2C/195",
+      "title": "[(ㄱ)][애니원] '강철의 연금술사' 성우진",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s6",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2960",
+      "title": "Fullmetal Alchemist (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s7",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=4176",
+      "title": "Fullmetal Alchemist: The Movie - Conqueror of Shamballa - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

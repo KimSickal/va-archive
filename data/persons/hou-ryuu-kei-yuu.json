@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hou-ryuu-kei-yuu",
+  "slug": "keisuke-aigasa",
+  "name": {
+    "original_lang": "ja",
+    "original": "逢笠恵祐",
+    "latin": "Keisuke Aigasa",
+    "aliases": {
+      "ja": [
+        "あいがさけいすけ"
+      ]
+    },
+    "translated": {
+      "en": "Keisuke Aigasa",
+      "ko": "아이가사 케이스케"
+    }
+  },
+  "gender": "male",
+  "birth": "1986-12-03",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%80%A2%E7%AC%A0%E6%81%B5%E7%A5%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%80%A2%E7%AC%A0%E6%81%B5%E7%A5%90",
+      "title": "逢笠恵祐 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=129739",
+      "title": "Keisuke AIGASA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

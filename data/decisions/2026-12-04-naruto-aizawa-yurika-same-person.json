@@ -1,0 +1,25 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-naruto-aizawa-yurika-same-person",
+  "date": "2026-12-04",
+  "kind": "same_person",
+  "subjects": [
+    {
+      "kind": "person",
+      "id": "hou-taku-yurika"
+    },
+    {
+      "kind": "work",
+      "id": "naruto-shippuden-ch20"
+    }
+  ],
+  "decision": "あいざわゆりか = 기존 逢沢ゆりか(hou-taku-yurika). 새 인물을 만들지 않음(데이터 변경 없음)",
+  "rationale": "ja.wikipedia あいざわゆりか가 逢沢ゆりか로 넘겨주기되고 기존 인물 파일 aliases.ja에 あいざわゆりか가 있음",
+  "evidence": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%80%A2%E6%B2%A2%E3%82%86%E3%82%8A%E3%81%8B",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

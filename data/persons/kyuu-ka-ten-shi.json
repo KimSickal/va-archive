@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kyuu-ka-ten-shi",
+  "slug": "noriko-miyashita",
+  "name": {
+    "original_lang": "ja",
+    "original": "宮下典子",
+    "latin": "Noriko Miyashita",
+    "aliases": {
+      "ja": [
+        "みやしたのりこ"
+      ]
+    },
+    "translated": {
+      "en": "Noriko Miyashita",
+      "ko": "미야시타 노리코"
+    }
+  },
+  "gender": "female",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E4%B8%8B%E5%85%B8%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E4%B8%8B%E5%85%B8%E5%AD%90",
+      "title": "宮下典子 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=95256",
+      "title": "Noriko MIYASHITA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

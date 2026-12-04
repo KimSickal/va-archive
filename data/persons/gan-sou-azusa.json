@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "gan-sou-azusa",
+  "slug": "azusa-iwakura",
+  "name": {
+    "original_lang": "ja",
+    "original": "岩倉あずさ",
+    "latin": "Azusa Iwakura",
+    "aliases": {
+      "ja": [
+        "いわくらあずさ"
+      ]
+    },
+    "translated": {
+      "ko": "이와쿠라 아즈사",
+      "en": "Azusa Iwakura"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "2000-03-22",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%80%89%E3%81%82%E3%81%9A%E3%81%95"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%80%89%E3%81%82%E3%81%9A%E3%81%95",
+      "title": "岩倉あずさ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

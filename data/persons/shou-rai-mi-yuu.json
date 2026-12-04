@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-rai-mi-yuu",
+  "slug": "shou-rai-mi-yuu",
+  "name": {
+    "original_lang": "ja",
+    "original": "松来未祐",
+    "aliases": {
+      "ja": [
+        "まつきみゆ"
+      ]
+    },
+    "translated": {
+      "en": "Miyu Matsuki",
+      "ko": "마쓰키 미유"
+    }
+  },
+  "gender": "female",
+  "birth": "1977-09-14",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9D%A5%E6%9C%AA%E7%A5%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9D%A5%E6%9C%AA%E7%A5%90",
+      "title": "松来未祐 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=444",
+      "title": "Miyu MATSUKI - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

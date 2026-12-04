@@ -1,0 +1,255 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "naruto-ova-clover",
+  "franchise_id": "naruto",
+  "type": "anime_special",
+  "title": {
+    "original_lang": "ja",
+    "original": "紅き四つ葉のクローバーを探せ",
+    "aliases": {
+      "ja": [
+        "NARUTO -ナルト- 紅き四つ葉のクローバーを探せ",
+        "あかきよつばのくろーばーをさがせ"
+      ],
+      "en": [
+        "Find the Crimson Four-leaf Clover!"
+      ]
+    },
+    "translated": {
+      "ko": "나루토 붉은 네잎클로버를 찾아라"
+    }
+  },
+  "order": 2,
+  "status": "finished",
+  "start_date": "2002-12",
+  "episodes": 1,
+  "runtime_min": 13,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "studioぴえろ",
+      "latin": "studio Pierrot"
+    }
+  ],
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "en",
+          "ko"
+        ]
+      },
+      "release_date": "2002-12",
+      "credits": [
+        {
+          "character": "uzumakinaruto",
+          "person": "chiku-dai-jun-shi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "character": "uchihasasuke",
+          "person": "san-san-ki-shou",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "character": "shun-ya-sakura",
+          "person": "chuu-son-sen-kai",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s6"
+          ]
+        },
+        {
+          "character": "hatakekakashi",
+          "person": "sei-jou-wa-gen",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s7"
+          ]
+        },
+        {
+          "character": "nichi-kou-hinata",
+          "person": "sui-ju-na",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "character": "en-hi-boku-no-you-gan",
+          "person": "tai-koku-iku-kou",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s9"
+          ]
+        },
+        {
+          "character": "ki-ya-kaede",
+          "person": "sen-den-myou-shi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s10"
+          ]
+        },
+        {
+          "character": "shou-jo-2",
+          "person": "zou-den-yuki",
+          "role": "minor",
+          "source_refs": [
+            "s11",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "shou-jo-2",
+          "person": "shou-bo-ei-ma",
+          "role": "minor",
+          "source_refs": [
+            "s12",
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_(%E3%82%A2%E3%83%8B%E3%83%A1)",
+      "title": "NARUTO -ナルト- (アニメ) - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3499",
+      "title": "Naruto: Akaki Yotsuba no Clover o Sagase (OAV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s3",
+      "url": "https://naruto.fandom.com/wiki/Find_the_Four-Leaf_Red_Clover%21",
+      "title": "Find the Four-Leaf Red Clover! | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E9%A0%86%E5%AD%90",
+      "title": "竹内順子 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%89%E5%B1%B1%E7%B4%80%E5%BD%B0",
+      "title": "杉山紀彰 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s6",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9D%91%E5%8D%83%E7%B5%B5",
+      "title": "中村千絵 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s7",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E4%B8%8A%E5%92%8C%E5%BD%A6_(%E5%A3%B0%E5%84%AA)",
+      "title": "井上和彦 (声優) - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s8",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%A8%B9%E5%A5%88%E3%80%85",
+      "title": "水樹奈々 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s9",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B0%B7%E8%82%B2%E6%B1%9F",
+      "title": "大谷育江 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s10",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E7%94%B0%E5%A6%99%E5%AD%90",
+      "title": "川田妙子 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s11",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A2%97%E7%94%B0%E3%82%86%E3%81%8D",
+      "title": "増田ゆき - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s12",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9A%AE%E8%8B%B1%E9%BA%BB",
+      "title": "小暮英麻 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

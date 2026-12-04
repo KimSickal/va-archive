@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "tan-shin-kou",
+  "slug": "tan-shin-kou",
+  "name": {
+    "original_lang": "ja",
+    "original": "檀臣幸",
+    "aliases": {
+      "ja": [
+        "だんともゆき"
+      ]
+    },
+    "translated": {
+      "en": "Tomoyuki Dan",
+      "ko": "단 도모유키"
+    }
+  },
+  "gender": "male",
+  "birth": "1963-08-06",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%AA%80%E8%87%A3%E5%B9%B8"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%AA%80%E8%87%A3%E5%B9%B8",
+      "title": "檀臣幸 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=17450",
+      "title": "Tomoyuki DAN - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

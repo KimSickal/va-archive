@@ -1,0 +1,1368 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "okiraku-ryoushu",
+  "title": {
+    "original_lang": "ja",
+    "original": "お気楽領主の楽しい領地防衛 〜生産系魔術で名もなき村を最強の城塞都市に〜",
+    "latin": "Okiraku Ryoshu no Tanoshii Ryochi Boei: Seisan-kei Majutsu de Na mo Naki Mura o Saikyo no Josai Toshi ni",
+    "official": {
+      "ko": "무사태평 영주의 즐거운 영지 방어",
+      "en": "Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City"
+    },
+    "aliases": {
+      "ja": [
+        "おきらくりょうしゅのたのしいりょうちぼうえいせいさんけいまじゅつでなもなきむらをさいきょうのじょうさいとしに",
+        "お気楽領主の楽しい領地防衛",
+        "お気楽領主"
+      ],
+      "en": [
+        "Easygoing Territory Defense by the Optimistic Lord"
+      ]
+    }
+  },
+  "original_media": "web_novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%81%8A%E6%B0%97%E6%A5%BD%E9%A0%98%E4%B8%BB%E3%81%AE%E6%A5%BD%E3%81%97%E3%81%84%E9%A0%98%E5%9C%B0%E9%98%B2%E8%A1%9B_%E3%80%9C%E7%94%9F%E7%94%A3%E7%B3%BB%E9%AD%94%E8%A1%93%E3%81%A7%E5%90%8D%E3%82%82%E3%81%AA%E3%81%8D%E6%9D%91%E3%82%92%E6%9C%80%E5%BC%B7%E3%81%AE%E5%9F%8E%E5%A1%9E%E9%83%BD%E5%B8%82%E3%81%AB%E3%80%9C"
+  },
+  "characters": [
+    {
+      "id": "van-nei-ferutio",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴァン・ネイ・フェルティオ",
+        "aliases": {
+          "en": [
+            "Van Ne Feltio"
+          ]
+        },
+        "translated": {
+          "ko": "반 네이 페르티오"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "tiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ティル",
+        "aliases": {
+          "en": [
+            "Till"
+          ]
+        },
+        "translated": {
+          "ko": "티르"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "kamushin",
+      "name": {
+        "original_lang": "ja",
+        "original": "カムシン",
+        "aliases": {
+          "en": [
+            "Khamsin"
+          ]
+        },
+        "translated": {
+          "ko": "캄신"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "arute-on-ferudinatto",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルテ・オン・フェルディナット",
+        "aliases": {
+          "en": [
+            "Arte Ann Ferdinand"
+          ]
+        },
+        "translated": {
+          "ko": "아르테 온 페르디나트"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "esupada",
+      "name": {
+        "original_lang": "ja",
+        "original": "エスパーダ",
+        "aliases": {
+          "en": [
+            "Esparda"
+          ]
+        },
+        "translated": {
+          "ko": "에스파다"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "di",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディー",
+        "aliases": {
+          "en": [
+            "Dee"
+          ]
+        },
+        "translated": {
+          "ko": "디"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "abu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アーブ",
+        "aliases": {
+          "en": [
+            "Arb"
+          ]
+        },
+        "translated": {
+          "ko": "아브"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロウ",
+        "aliases": {
+          "en": [
+            "Row"
+          ]
+        },
+        "translated": {
+          "ko": "로"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "oruto-shito",
+      "name": {
+        "original_lang": "ja",
+        "original": "オルト・シート",
+        "aliases": {
+          "en": [
+            "Ortho"
+          ]
+        },
+        "translated": {
+          "ko": "오르토 시토"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "pururieru",
+      "name": {
+        "original_lang": "ja",
+        "original": "プルリエル",
+        "aliases": {
+          "en": [
+            "Puriel"
+          ]
+        },
+        "translated": {
+          "ko": "푸르리엘"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "kusara",
+      "name": {
+        "original_lang": "ja",
+        "original": "クサラ",
+        "aliases": {
+          "en": [
+            "Kusara"
+          ]
+        },
+        "translated": {
+          "ko": "쿠사라"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "radapuriora",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラダプリオラ",
+        "aliases": {
+          "en": [
+            "Lada Priora"
+          ]
+        },
+        "translated": {
+          "ko": "라다프리오라"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "radavesuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラダヴェスタ",
+        "aliases": {
+          "en": [
+            "Lada Vesta"
+          ]
+        },
+        "translated": {
+          "ko": "라다베스타"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "ronda",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロンダ",
+        "aliases": {
+          "en": [
+            "Ronda"
+          ]
+        },
+        "translated": {
+          "ko": "론다"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "maraga",
+      "name": {
+        "original_lang": "ja",
+        "original": "マラガ",
+        "aliases": {
+          "en": [
+            "Malaga"
+          ]
+        },
+        "translated": {
+          "ko": "마라가"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "beru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベル",
+        "aliases": {
+          "en": [
+            "Bell"
+          ]
+        },
+        "translated": {
+          "ko": "베르"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "rango",
+      "name": {
+        "original_lang": "ja",
+        "original": "ランゴ",
+        "aliases": {
+          "en": [
+            "Rango"
+          ]
+        },
+        "translated": {
+          "ko": "란고"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "furamiria-sutoratosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "フラミリア・ストラトス",
+        "aliases": {
+          "en": [
+            "Flamiria"
+          ]
+        },
+        "translated": {
+          "ko": "플라미리아 스트라토스"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "dino-en-tsora-berurineto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディーノ・エン・ツォーラ・ベルリネート",
+        "aliases": {
+          "en": [
+            "Dino"
+          ]
+        },
+        "translated": {
+          "ko": "디노 엔 초라 베를리네토"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "aperuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "アペルタ",
+        "aliases": {
+          "en": [
+            "Aperta"
+          ]
+        },
+        "translated": {
+          "ko": "아페르타"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "jarupa-buru-ati-ferutio",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャルパ・ブル・アティ・フェルティオ",
+        "aliases": {
+          "en": [
+            "Jalpa"
+          ]
+        },
+        "translated": {
+          "ko": "자르파 부르 아티 페르티오"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "yarudo-gai-ferutio",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤルド・ガイ・フェルティオ",
+        "aliases": {
+          "en": [
+            "Yardo"
+          ]
+        },
+        "translated": {
+          "ko": "야르도 가이 페르티오"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "sesuto-ere-ferutio",
+      "name": {
+        "original_lang": "ja",
+        "original": "セスト・エレ・フェルティオ",
+        "aliases": {
+          "en": [
+            "Sesto"
+          ]
+        },
+        "translated": {
+          "ko": "세스토 에레 페르티오"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "murushia-erago-ferutio",
+      "name": {
+        "original_lang": "ja",
+        "original": "ムルシア・エラゴ・フェルティオ",
+        "aliases": {
+          "en": [
+            "Murcia"
+          ]
+        },
+        "translated": {
+          "ko": "무르시아 에라고 페르티오"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "rozari",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロザリー",
+        "aliases": {
+          "en": [
+            "Rosalie"
+          ]
+        },
+        "translated": {
+          "ko": "로잘리"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "bariatto-shirokko-ferudinatto",
+      "name": {
+        "original_lang": "ja",
+        "original": "バリアット・シロッコ・フェルディナット",
+        "aliases": {
+          "en": [
+            "Count Ferdinand"
+          ]
+        },
+        "translated": {
+          "ko": "바리아트 시로코 페르디나트"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "sharan-tora-ferudinatto",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャラン・トーラ・フェルディナット",
+        "aliases": {
+          "en": [
+            "Sharan"
+          ]
+        },
+        "translated": {
+          "ko": "샤란 토라 페르디나트"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "panamera-karera-kaien",
+      "name": {
+        "original_lang": "ja",
+        "original": "パナメラ・カレラ・カイエン",
+        "aliases": {
+          "en": [
+            "Panamera Carrera Cayenne"
+          ]
+        },
+        "translated": {
+          "ko": "파나메라 카레라 카이엔"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "unimogu-ierinetta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウニモグ・イェリネッタ",
+        "aliases": {
+          "en": [
+            "Unimog"
+          ]
+        },
+        "translated": {
+          "ko": "우니모그 예리네타"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "bashizu-ierinetta",
+      "name": {
+        "original_lang": "ja",
+        "original": "バシーズ・イェリネッタ",
+        "aliases": {
+          "en": [
+            "Bassies"
+          ]
+        },
+        "translated": {
+          "ko": "바시즈 예리네타"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      }
+    },
+    {
+      "id": "kamushin-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "カムシン父",
+        "translated": {
+          "ko": "캄신의 아버지",
+          "en": "Khamsin's Father"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "arute-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルテ母",
+        "translated": {
+          "ko": "아르테의 어머니",
+          "en": "Arte's Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "arute-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルテ姉",
+        "translated": {
+          "ko": "아르테의 언니",
+          "en": "Arte's Sister"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人",
+        "translated": {
+          "ko": "마을 사람",
+          "en": "Villager"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人A",
+        "translated": {
+          "ko": "마을 사람 A",
+          "en": "Villager A"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人B",
+        "translated": {
+          "ko": "마을 사람 B",
+          "en": "Villager B"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人C",
+        "translated": {
+          "ko": "마을 사람 C",
+          "en": "Villager C"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人D",
+        "translated": {
+          "ko": "마을 사람 D",
+          "en": "Villager D"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "ko": "아이",
+          "en": "Child"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rin-son-no-juu-min-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "隣村の住民A",
+        "translated": {
+          "ko": "이웃 마을 주민 A",
+          "en": "Neighboring Village Resident A"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rin-son-no-juu-min-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "隣村の住民B",
+        "translated": {
+          "ko": "이웃 마을 주민 B",
+          "en": "Neighboring Village Resident B"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ki-zoku-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "貴族A",
+        "translated": {
+          "ko": "귀족 A",
+          "en": "Noble A"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ki-zoku-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "貴族B",
+        "translated": {
+          "ko": "귀족 B",
+          "en": "Noble B"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ki-zoku-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "貴族C",
+        "translated": {
+          "ko": "귀족 C",
+          "en": "Noble C"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ierinetta-shi-ki-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "イェリネッタ指揮官",
+        "translated": {
+          "ko": "예리네타 지휘관",
+          "en": "Yelinetta Commander"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "waiban",
+      "name": {
+        "original_lang": "ja",
+        "original": "ワイバーン",
+        "translated": {
+          "ko": "와이번",
+          "en": "Wyvern"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-jin-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "商人A",
+        "translated": {
+          "ko": "상인 A",
+          "en": "Merchant A"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-jin-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "商人B",
+        "translated": {
+          "ko": "상인 B",
+          "en": "Merchant B"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-jin-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "商人C",
+        "translated": {
+          "ko": "상인 C",
+          "en": "Merchant C"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "oku-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "オークA",
+        "translated": {
+          "ko": "오크 A",
+          "en": "Orc A"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "oku-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "オークB",
+        "translated": {
+          "ko": "오크 B",
+          "en": "Orc B"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ki-shi-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "騎士B",
+        "translated": {
+          "ko": "기사 B",
+          "en": "Knight B"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ki-shi-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "騎士C",
+        "translated": {
+          "ko": "기사 C",
+          "en": "Knight C"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ierinetta-hei-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "イェリネッタ兵A",
+        "translated": {
+          "ko": "예리네타 병사 A",
+          "en": "Yelinetta Soldier A"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ierinetta-hei-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "イェリネッタ兵B",
+        "translated": {
+          "ko": "예리네타 병사 B",
+          "en": "Yelinetta Soldier B"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hei-shi-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "兵士B",
+        "translated": {
+          "ko": "병사 B",
+          "en": "Soldier B"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shitsu-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "執事",
+        "translated": {
+          "ko": "집사",
+          "en": "Butler"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tou-zoku-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "盗賊A",
+        "translated": {
+          "ko": "도적 A",
+          "en": "Thief A"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tou-zoku-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "盗賊B",
+        "translated": {
+          "ko": "도적 B",
+          "en": "Thief B"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tou-zoku-tou-ryou",
+      "name": {
+        "original_lang": "ja",
+        "original": "盗賊頭領",
+        "translated": {
+          "ko": "도적 두목",
+          "en": "Bandit Leader"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mohikan-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "モヒカンA",
+        "translated": {
+          "ko": "모히칸 A",
+          "en": "Mohawk A"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mohikan-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "モヒカンC",
+        "translated": {
+          "ko": "모히칸 C",
+          "en": "Mohawk C"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "apukaruru-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "アプカルルA",
+        "translated": {
+          "ko": "아프카루루 A",
+          "en": "Apkaruru A"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "apukaruru-shi-kyou-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "アプカルル子供B",
+        "translated": {
+          "ko": "아프카루루 아이 B",
+          "en": "Apkaruru Child B"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "apukaruru-shi-kyou-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "アプカルル子供C",
+        "translated": {
+          "ko": "아프카루루 아이 C",
+          "en": "Apkaruru Child C"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "villager-d",
+      "name": {
+        "original_lang": "en",
+        "original": "Villager D",
+        "translated": {
+          "ja": "村人D",
+          "ko": "마을 사람 D"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "soldier-chief",
+      "name": {
+        "original_lang": "en",
+        "original": "Soldier Chief",
+        "translated": {
+          "ja": "兵士長",
+          "ko": "병사장"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "adventurer-a",
+      "name": {
+        "original_lang": "en",
+        "original": "Adventurer A",
+        "translated": {
+          "ja": "冒険者A",
+          "ko": "모험가 A"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "daughter",
+      "name": {
+        "original_lang": "en",
+        "original": "Daughter",
+        "translated": {
+          "ja": "娘",
+          "ko": "딸"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "maid-a",
+      "name": {
+        "original_lang": "en",
+        "original": "Maid A",
+        "translated": {
+          "ja": "メイドA",
+          "ko": "메이드 A"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "villager-c",
+      "name": {
+        "original_lang": "en",
+        "original": "Villager C",
+        "translated": {
+          "ja": "村人C",
+          "ko": "마을 사람 C"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "maid-b",
+      "name": {
+        "original_lang": "en",
+        "original": "Maid B",
+        "translated": {
+          "ja": "メイドB",
+          "ko": "메이드 B"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "villager-b",
+      "name": {
+        "original_lang": "en",
+        "original": "Villager B",
+        "translated": {
+          "ja": "村人B",
+          "ko": "마을 사람 B"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "soldier-a",
+      "name": {
+        "original_lang": "en",
+        "original": "Soldier A",
+        "translated": {
+          "ja": "兵士A",
+          "ko": "병사 A"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "wyvern-soldier",
+      "name": {
+        "original_lang": "en",
+        "original": "Wyvern Soldier",
+        "translated": {
+          "ja": "ワイバーン兵",
+          "ko": "와이번 병사"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yelinetta-soldier",
+      "name": {
+        "original_lang": "en",
+        "original": "Yelinetta Soldier",
+        "translated": {
+          "ja": "イェリネッタ兵",
+          "ko": "옐리네타 병사"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "apkaruru-child-a",
+      "name": {
+        "original_lang": "en",
+        "original": "Apkaruru Child A",
+        "translated": {
+          "ja": "アプカルル子供A",
+          "ko": "아프카루루 아이 A"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "knight-a",
+      "name": {
+        "original_lang": "en",
+        "original": "Knight A",
+        "translated": {
+          "ja": "騎士A",
+          "ko": "기사 A"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "scuderia-soldier",
+      "name": {
+        "original_lang": "en",
+        "original": "Scuderia Soldier",
+        "translated": {
+          "ja": "スクデーリア兵",
+          "ko": "스쿠데리아 병사"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "apkaruru-b",
+      "name": {
+        "original_lang": "en",
+        "original": "Apkaruru B",
+        "translated": {
+          "ja": "アプカルルB",
+          "ko": "아프카루루 B"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mohawk-b",
+      "name": {
+        "original_lang": "en",
+        "original": "Mohawk B",
+        "translated": {
+          "ja": "モヒカンB",
+          "ko": "모히칸 B"
+        }
+      },
+      "first_appearance": {
+        "work": "okiraku-ryoushu-tv"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E6%B0%97%E6%A5%BD%E9%A0%98%E4%B8%BB%E3%81%AE%E6%A5%BD%E3%81%97%E3%81%84%E9%A0%98%E5%9C%B0%E9%98%B2%E8%A1%9B_%E3%80%9C%E7%94%9F%E7%94%A3%E7%B3%BB%E9%AD%94%E8%A1%93%E3%81%A7%E5%90%8D%E3%82%82%E3%81%AA%E3%81%8D%E6%9D%91%E3%82%92%E6%9C%80%E5%BC%B7%E3%81%AE%E5%9F%8E%E5%A1%9E%E9%83%BD%E5%B8%82%E3%81%AB%E3%80%9C",
+      "title": "お気楽領主の楽しい領地防衛 〜生産系魔術で名もなき村を最強の城塞都市に〜",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ridibooks.com/books/1987002731",
+      "title": "무사태평 영주의 즐거운 영지 방어 - 리디",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://penguinrandomhouse.com/series/G6E/easygoing-territory-defense-by-the-optimistic-lord-production-magic-turns-a-nameless-village-into-the-strongest-fortified-city-manga/",
+      "title": "Easygoing Territory Defense by the Optimistic Lord (Manga) Series",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

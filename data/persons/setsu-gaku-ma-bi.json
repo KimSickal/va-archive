@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "setsu-gaku-ma-bi",
+  "slug": "setsu-gaku-ma-bi",
+  "name": {
+    "original_lang": "ja",
+    "original": "設楽麻美",
+    "aliases": {
+      "ja": [
+        "したらまみ"
+      ]
+    },
+    "translated": {
+      "en": "Mami Shitara",
+      "ko": "시타라 마미"
+    }
+  },
+  "gender": "female",
+  "birth": "1984-02-29",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%A8%AD%E6%A5%BD%E9%BA%BB%E7%BE%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A8%AD%E6%A5%BD%E9%BA%BB%E7%BE%8E",
+      "title": "設楽麻美 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=62455",
+      "title": "Mami SHITARA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

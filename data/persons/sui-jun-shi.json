@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sui-jun-shi",
+  "slug": "sui-jun-shi",
+  "name": {
+    "original_lang": "ja",
+    "original": "翠準子",
+    "aliases": {
+      "ja": [
+        "みどりじゅんこ"
+      ]
+    },
+    "translated": {
+      "en": "Junko Midori",
+      "ko": "미도리 준코"
+    }
+  },
+  "gender": "female",
+  "birth": "1933-01-01",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%BF%A0%E6%BA%96%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%BF%A0%E6%BA%96%E5%AD%90",
+      "title": "翠準子 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=37270",
+      "title": "Junko MIDORI - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

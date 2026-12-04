@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shi-dou-shin-ou",
+  "slug": "mao-ichimichi",
+  "name": {
+    "original_lang": "ja",
+    "original": "市道真央",
+    "latin": "Mao Ichimichi",
+    "aliases": {
+      "ja": [
+        "いちみちまお",
+        "M・A・O"
+      ],
+      "en": [
+        "M.A.O"
+      ]
+    },
+    "translated": {
+      "ko": "이치미치 마오",
+      "en": "Mao Ichimichi"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1992-02-01",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B8%82%E9%81%93%E7%9C%9F%E5%A4%AE"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B8%82%E9%81%93%E7%9C%9F%E5%A4%AE",
+      "title": "市道真央",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

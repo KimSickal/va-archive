@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-kawamura-takuo-same-person",
+  "date": "2026-12-04",
+  "kind": "same_person",
+  "subjects": [
+    {
+      "kind": "person",
+      "id": "sen-son-taku-ou"
+    },
+    {
+      "kind": "person",
+      "id": "kawamura-taku-ou"
+    }
+  ],
+  "decision": "같은 사람. 현재 활동명 川村拓央 기준 내부 ID sen-son-taku-ou로 병합(かわむら拓央는 aliases.ja). naruto 스테이징의 kawamura-taku-ou 파일 삭제, NARUTO 1st STAGE·疾風伝 ch11 크레딧을 sen-son-taku-ou로 변경. 두 스테이징의 인물 파일 동일. kawamura-taku-ou는 data/에 없던 ID라 redirects 없음",
+  "rationale": "ja.wikipedia 川村拓央: 1975-07-04생, 旧芸名 かわむら拓央, 출연란에 NARUTO(シグレ)·疾風伝(岩次)·鋼の錬金術師(受験者). 현 소속사 벨프로덕션 프로필 표기도 川村 拓央. 두 레코드 출생일 동일. 크레딧별 명의 시기는 출처가 없어 credited_as는 달지 않음",
+  "evidence": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E6%9D%91%E6%8B%93%E5%A4%AE",
+      "quote": "旧芸名：かわむら 拓央",
+      "tier": 2
+    },
+    {
+      "url": "http://bellpro.jp/2022/06/23/965/",
+      "quote": "川村 拓央（Kawamura Takuo）",
+      "tier": 1
+    }
+  ],
+  "decided_by": "mediator"
+}

@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "fullmetal-alchemist-2003-festival-tales-of-another",
+  "franchise_id": "fullmetal-alchemist-2003",
+  "type": "anime_ova",
+  "title": {
+    "original_lang": "ja",
+    "original": "鋼の錬金術師 FESTIVAL -Tales of another もうひとつの物語-",
+    "aliases": {
+      "en": [
+        "Fullmetal Alchemist: Reflections",
+        "Reflections"
+      ]
+    },
+    "translated": {
+      "ko": "강철의 연금술사 FESTIVAL -Tales of another 또 하나의 이야기-",
+      "en": "Fullmetal Alchemist FESTIVAL: Tales of Another"
+    }
+  },
+  "order": 2,
+  "status": "finished",
+  "start_date": "2005-04-27",
+  "runtime_min": 50,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "ボンズ",
+      "latin": "Bones",
+      "official": {
+        "en": "Bones",
+        "ko": "본즈"
+      }
+    }
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "アニプレックス",
+      "latin": "Aniplex",
+      "official": {
+        "en": "Aniplex",
+        "ko": "애니플렉스"
+      }
+    }
+  ],
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2005-04-27",
+      "credits": [
+        {
+          "character": "fullmetal-alchemist/arufonsu-erurikku",
+          "person": "tei-kyuu-ri-kei",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "fullmetal-alchemist/uinri-rokkuberu",
+          "person": "hou-kou-megumi",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "fullmetal-alchemist/roi-masutangu",
+          "person": "tai-sen-tou",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "fullmetal-alchemist/masu-hyuzu",
+          "person": "tou-gen-kei-ji",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "fullmetal-alchemist/envi",
+          "person": "san-kou-shin-kyuu",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ],
+          "verification": "unverified"
+        }
+      ],
+      "source_refs": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sonymusic.co.jp/Animation/lineup/anime/hagaren/blu_ray.html",
+      "title": "Blu-ray／DVD | 鋼の錬金術師 | Aniplex | アニプレックス オフィシャルサイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/List_of_Fullmetal_Alchemist_episodes",
+      "title": "List of Fullmetal Alchemist episodes - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

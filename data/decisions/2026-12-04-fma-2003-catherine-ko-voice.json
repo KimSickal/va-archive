@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-fma-2003-catherine-ko-voice",
+  "date": "2026-12-04",
+  "kind": "field_value",
+  "subjects": [
+    {
+      "kind": "work",
+      "id": "fullmetal-alchemist-2003"
+    },
+    {
+      "kind": "person",
+      "id": "yun-mi-na"
+    },
+    {
+      "kind": "person",
+      "id": "choe-eun-ae"
+    }
+  ],
+  "decision": "애니원판 キャスリン・エル・アームストロング = 윤미나 유지. 최은애 크레딧은 넣지 않음 (verify i3)",
+  "rationale": "ko.wikipedia 윤미나 문서가 2003년판 항목(BROTHERHOOD는 하위 항목으로 따로)에 캐슬린 엘 암스트롱을 적음(Tier 2). 최은애는 캐스팅뱅크 37화(Tier 3)만 있고 최은애 본인 문서의 강철의 연금술사 배역은 마텔·단테뿐",
+  "evidence": [
+    {
+      "url": "https://ko.wikipedia.org/wiki/%EC%9C%A4%EB%AF%B8%EB%82%98",
+      "quote": "강철의 연금술사 (애니원/애니박스) - 알폰스 엘릭, 캐슬린 엘 암스트롱",
+      "tier": 2
+    },
+    {
+      "url": "https://ko.wikipedia.org/wiki/%EC%B5%9C%EC%9D%80%EC%95%A0",
+      "quote": "강철의 연금술사(애니원, 챔프) - 마텔, 단테",
+      "tier": 2
+    },
+    {
+      "url": "https://m.cafe.daum.net/CastingBank/2z2C/195",
+      "tier": 3
+    }
+  ],
+  "decided_by": "mediator"
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "fuku-sei-bi-ju",
+  "slug": "miki-fukui",
+  "name": {
+    "original_lang": "ja",
+    "original": "福井美樹",
+    "latin": "Miki Fukui",
+    "aliases": {
+      "ja": [
+        "ふくいみき"
+      ]
+    },
+    "translated": {
+      "en": "Miki Fukui",
+      "ko": "후쿠이 미키"
+    }
+  },
+  "gender": "female",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E4%BA%95%E7%BE%8E%E6%A8%B9"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E4%BA%95%E7%BE%8E%E6%A8%B9",
+      "title": "福井美樹 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=37252",
+      "title": "Miki FUKUI - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

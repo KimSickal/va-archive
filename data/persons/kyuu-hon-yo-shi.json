@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kyuu-hon-yo-shi",
+  "slug": "takayuki-miyamoto",
+  "name": {
+    "original_lang": "ja",
+    "original": "宮本誉之",
+    "latin": "Takayuki Miyamoto",
+    "aliases": {
+      "ja": [
+        "みやもとたかゆき"
+      ]
+    },
+    "translated": {
+      "ko": "미야모토 다카유키",
+      "en": "Takayuki Miyamoto"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1989-06-17",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E6%9C%AC%E8%AA%89%E4%B9%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E6%9C%AC%E8%AA%89%E4%B9%8B",
+      "title": "宮本誉之",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

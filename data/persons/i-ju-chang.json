@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "i-ju-chang",
+  "slug": "i-ju-chang",
+  "name": {
+    "original_lang": "ko",
+    "original": "이주창",
+    "translated": {
+      "en": "Ju-chang Lee",
+      "ja": "イ・ジュチャン"
+    }
+  },
+  "nationality": [
+    "KR"
+  ],
+  "birth": "1970-01-15",
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%A3%BC%EC%B0%BD"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%A3%BC%EC%B0%BD",
+      "title": "이주창 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

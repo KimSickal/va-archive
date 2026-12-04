@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ritsu-den-kei",
+  "slug": "kei-kurita",
+  "name": {
+    "original_lang": "ja",
+    "original": "栗田圭",
+    "latin": "Kei Kurita",
+    "aliases": {
+      "ja": [
+        "くりたけい"
+      ]
+    },
+    "translated": {
+      "ko": "구리타 게이",
+      "en": "Kei Kurita"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1970-11-01",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A0%97%E7%94%B0%E5%9C%AD"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A0%97%E7%94%B0%E5%9C%AD",
+      "title": "栗田圭 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=21698",
+      "title": "Kei KURITA:W - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

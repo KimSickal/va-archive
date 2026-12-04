@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-shimokawa-ena-gender",
+  "date": "2026-12-04",
+  "kind": "field_value",
+  "subjects": [
+    {
+      "kind": "person",
+      "id": "ka-sen-kou-da",
+      "field": "/gender"
+    }
+  ],
+  "decision": "gender null → female (verify-p2a-2 w9)",
+  "rationale": "ja.wikipedia 도입문이 '日本の女優、声優'로 소개(여배우). 반대 출처 없음",
+  "evidence": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%B7%9D%E6%B1%9F%E9%82%A3",
+      "quote": "日本の女優、声優",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

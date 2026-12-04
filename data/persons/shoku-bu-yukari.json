@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shoku-bu-yukari",
+  "slug": "yukari-oribe",
+  "name": {
+    "original_lang": "ja",
+    "original": "織部ゆかり",
+    "latin": "Yukari Oribe",
+    "aliases": {
+      "ja": [
+        "おりべゆかり"
+      ]
+    },
+    "translated": {
+      "en": "Yukari Oribe",
+      "ko": "오리베 유카리"
+    }
+  },
+  "gender": "female",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%B9%94%E9%83%A8%E3%82%86%E3%81%8B%E3%82%8A"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B9%94%E9%83%A8%E3%82%86%E3%81%8B%E3%82%8A",
+      "title": "織部ゆかり - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=105323",
+      "title": "Yukari ORIBE - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

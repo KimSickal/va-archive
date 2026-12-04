@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kichi-den-shin-kyuu",
+  "slug": "mayumi-yoshida",
+  "name": {
+    "original_lang": "ja",
+    "original": "吉田真弓",
+    "latin": "Mayumi Yoshida",
+    "aliases": {
+      "ja": [
+        "よしだまゆみ"
+      ]
+    },
+    "translated": {
+      "ko": "요시다 마유미",
+      "en": "Mayumi Yoshida"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1982-08-26",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E7%9C%9F%E5%BC%93_(%E5%A3%B0%E5%84%AA)"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E7%9C%9F%E5%BC%93_(%E5%A3%B0%E5%84%AA)",
+      "title": "吉田真弓 (声優) - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=10405",
+      "title": "Mayumi YOSHIDA (seiyū):W - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

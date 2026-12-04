@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "yun-yeo-jin",
+  "slug": "yun-yeo-jin",
+  "name": {
+    "original_lang": "ko",
+    "original": "윤여진",
+    "translated": {
+      "en": "Yeo-jin Yoon",
+      "ja": "ユン・ヨジン"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "KR"
+  ],
+  "birth": "1974-09-03",
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EC%9C%A4%EC%97%AC%EC%A7%84"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9C%A4%EC%97%AC%EC%A7%84",
+      "title": "윤여진 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "zou-sen-you-ichi",
+  "slug": "zou-sen-you-ichi",
+  "name": {
+    "original_lang": "ja",
+    "original": "増川洋一",
+    "aliases": {
+      "ja": [
+        "ますかわよういち"
+      ]
+    },
+    "translated": {
+      "en": "Yoichi Masukawa",
+      "ko": "마스카와 요이치"
+    }
+  },
+  "gender": "male",
+  "birth": "1978-12-27",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%A2%97%E5%B7%9D%E6%B4%8B%E4%B8%80"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A2%97%E5%B7%9D%E6%B4%8B%E4%B8%80",
+      "title": "増川洋一 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=14217",
+      "title": "Yōichi MASUKAWA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}
