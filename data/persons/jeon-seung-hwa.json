@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "jeon-seung-hwa",
+  "slug": "jeon-seung-hwa",
+  "name": {
+    "original_lang": "ko",
+    "original": "전승화",
+    "translated": {
+      "en": "Jeon Seung-hwa",
+      "ja": "チョン・スンファ"
+    }
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EB%A3%A8%ED%86%A0",
+      "title": "보루토 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%8A%B9%ED%99%94",
+      "title": "전승화 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  },
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%8A%B9%ED%99%94"
+  }
+}

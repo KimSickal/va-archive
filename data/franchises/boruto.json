@@ -1,0 +1,2566 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "boruto",
+  "title": {
+    "original_lang": "ja",
+    "original": "BORUTO-ボルト-",
+    "latin": "BORUTO",
+    "official": {
+      "ko": "보루토",
+      "en": "Boruto: Naruto Next Generations"
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/BORUTO-%E3%83%9C%E3%83%AB%E3%83%88-_-NARUTO_NEXT_GENERATIONS-",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EB%A3%A8%ED%86%A0",
+    "en": "https://en.wikipedia.org/wiki/Boruto%3A_Naruto_Next_Generations"
+  },
+  "characters": [
+    {
+      "id": "tai-tou-boku-momoshiki",
+      "name": {
+        "original_lang": "ja",
+        "original": "大筒木モモシキ",
+        "official": {
+          "ko": "오오츠츠키 모모시키"
+        },
+        "aliases": {
+          "en": [
+            "Momoshiki Ōtsutsuki"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      }
+    },
+    {
+      "id": "tai-tou-boku-kinshiki",
+      "name": {
+        "original_lang": "ja",
+        "original": "大筒木キンシキ",
+        "official": {
+          "ko": "오오츠츠키 킨시키"
+        },
+        "aliases": {
+          "en": [
+            "Kinshiki Ōtsutsuki"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      }
+    },
+    {
+      "id": "uchihasarada",
+      "name": {
+        "original_lang": "ja",
+        "original": "うちはサラダ",
+        "official": {
+          "ko": "우치하 사라다"
+        },
+        "aliases": {
+          "en": [
+            "Sarada Uchiha"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      }
+    },
+    {
+      "id": "mitsuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミツキ",
+        "official": {
+          "ko": "미츠키"
+        },
+        "aliases": {
+          "en": [
+            "Mitsuki"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      }
+    },
+    {
+      "id": "san-chuu-inojin",
+      "name": {
+        "original_lang": "ja",
+        "original": "山中いのじん",
+        "official": {
+          "ko": "야마나카 이노진"
+        },
+        "aliases": {
+          "en": [
+            "Inojin Yamanaka"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      }
+    },
+    {
+      "id": "na-ryou-shikadai",
+      "name": {
+        "original_lang": "ja",
+        "original": "奈良シカダイ",
+        "official": {
+          "ko": "나라 시카다이"
+        },
+        "aliases": {
+          "en": [
+            "Shikadai Nara"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      }
+    },
+    {
+      "id": "shuu-dou-chouchou",
+      "name": {
+        "original_lang": "ja",
+        "original": "秋道チョウチョウ",
+        "official": {
+          "ko": "아키미치 쵸쵸"
+        },
+        "aliases": {
+          "en": [
+            "Chōchō Akimichi"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      }
+    },
+    {
+      "id": "yurui",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユルイ",
+        "official": {
+          "ko": "유루이"
+        },
+        "aliases": {
+          "en": [
+            "Yurui"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      }
+    },
+    {
+      "id": "en-ya-katasuke",
+      "name": {
+        "original_lang": "ja",
+        "original": "遠野カタスケ",
+        "official": {
+          "ko": "카타스케"
+        },
+        "aliases": {
+          "en": [
+            "Katasuke Tōno"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      }
+    },
+    {
+      "id": "kousuke",
+      "name": {
+        "original_lang": "ja",
+        "original": "コウスケ",
+        "aliases": {
+          "en": [
+            "Kōsuke"
+          ]
+        },
+        "translated": {
+          "ko": "코우스케"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      }
+    },
+    {
+      "id": "boku-no-you-no-ri-no-min",
+      "name": {
+        "original_lang": "ja",
+        "original": "木ノ葉の里の民",
+        "translated": {
+          "ko": "나뭇잎마을 주민",
+          "en": "Hidden Leaf villager"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      },
+      "nameless": true
+    },
+    {
+      "id": "nyusukyasuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニュースキャスター",
+        "translated": {
+          "ko": "뉴스캐스터",
+          "en": "Newscaster"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bu-ha",
+      "name": {
+        "original_lang": "ko",
+        "original": "부하",
+        "translated": {
+          "en": "Subordinate",
+          "ja": "部下"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gwang-go",
+      "name": {
+        "original_lang": "ko",
+        "original": "광고",
+        "translated": {
+          "en": "Commercial",
+          "ja": "広告"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shinki",
+      "name": {
+        "original_lang": "ja",
+        "original": "シンキ",
+        "official": {
+          "ko": "신키"
+        },
+        "aliases": {
+          "en": [
+            "Shinki"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      }
+    },
+    {
+      "id": "keo-peul-yeo",
+      "name": {
+        "original_lang": "ko",
+        "original": "커플여",
+        "translated": {
+          "en": "Woman in a couple",
+          "ja": "カップルの女性"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      },
+      "nameless": true
+    },
+    {
+      "id": "san-ka-san-kei-tei",
+      "name": {
+        "original_lang": "ja",
+        "original": "撰歌三兄弟",
+        "aliases": {
+          "en": [
+            "Three Senka Brothers"
+          ]
+        },
+        "translated": {
+          "ko": "센카 삼형제"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      }
+    },
+    {
+      "id": "bun-seok-nin-ja",
+      "name": {
+        "original_lang": "ko",
+        "original": "분석 닌자",
+        "translated": {
+          "en": "Analysis ninja",
+          "ja": "分析忍者"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ha-geup-nin-ja-1",
+      "name": {
+        "original_lang": "ko",
+        "original": "하급 닌자1",
+        "translated": {
+          "en": "Genin 1",
+          "ja": "下忍1"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shuu-dou-choubee",
+      "name": {
+        "original_lang": "ja",
+        "original": "秋道チョウベエ",
+        "aliases": {
+          "en": [
+            "Chōbee Akimichi"
+          ]
+        },
+        "translated": {
+          "ko": "아키미치 쵸베"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-ova-jf2016"
+      }
+    },
+    {
+      "id": "rai-mon-denki",
+      "name": {
+        "original_lang": "ja",
+        "original": "雷門デンキ",
+        "official": {
+          "ko": "카미나리몬 덴키"
+        },
+        "aliases": {
+          "en": [
+            "Denki Kaminarimon"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "i-tou-ya-wasabi",
+      "name": {
+        "original_lang": "ja",
+        "original": "伊豆野ワサビ",
+        "official": {
+          "ko": "이즈노 와사비"
+        },
+        "aliases": {
+          "en": [
+            "Wasabi Izuno"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "jaku-dai-namida",
+      "name": {
+        "original_lang": "ja",
+        "original": "雀乃なみだ",
+        "official": {
+          "ko": "스즈메노 나미다"
+        },
+        "aliases": {
+          "en": [
+            "Namida Suzumeno"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "rai-mon-ereki",
+      "name": {
+        "original_lang": "ja",
+        "original": "雷門エレキ",
+        "aliases": {
+          "en": [
+            "Ereki Kaminarimon"
+          ]
+        },
+        "translated": {
+          "ko": "카미나리몬 에레키"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "motorman",
+      "name": {
+        "original_lang": "en",
+        "original": "Motorman",
+        "translated": {
+          "ja": "運転士",
+          "ko": "운전사"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      },
+      "nameless": true
+    },
+    {
+      "id": "boys",
+      "name": {
+        "original_lang": "en",
+        "original": "Boys",
+        "translated": {
+          "ja": "少年たち",
+          "ko": "소년들"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-sumire",
+      "name": {
+        "original_lang": "ja",
+        "original": "筧スミレ",
+        "official": {
+          "ko": "카게이 스미레"
+        },
+        "aliases": {
+          "en": [
+            "Sumire Kakei"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "ketsu-dai-iwabee",
+      "name": {
+        "original_lang": "ja",
+        "original": "結乃イワベエ",
+        "official": {
+          "ko": "유이노 이와베"
+        },
+        "aliases": {
+          "en": [
+            "Iwabee Yuino"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "ou-kutsu-kuwa",
+      "name": {
+        "original_lang": "ja",
+        "original": "横堀クワ",
+        "aliases": {
+          "en": [
+            "Kuwa Yokohori"
+          ]
+        },
+        "translated": {
+          "ko": "요코호리 쿠와"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "jei-jei",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジェイ・ジェイ",
+        "aliases": {
+          "en": [
+            "JJ"
+          ]
+        },
+        "translated": {
+          "ko": "제이 제이"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "ko-ase",
+      "name": {
+        "original_lang": "en",
+        "original": "Kō Ase",
+        "translated": {
+          "ja": "アセ・コウ",
+          "ko": "아세 코우"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "go-etsu-doushu",
+      "name": {
+        "original_lang": "ja",
+        "original": "呉越ドウシュ",
+        "aliases": {
+          "en": [
+            "Dōshu Goetsu"
+          ]
+        },
+        "translated": {
+          "ko": "고에츠 도슈"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "koku-bou-renga",
+      "name": {
+        "original_lang": "ja",
+        "original": "国防レンガ",
+        "official": {
+          "ko": "코쿠보 렌가"
+        },
+        "aliases": {
+          "en": [
+            "Renga Kokubō"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "metaru-ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "メタル・リー",
+        "official": {
+          "ko": "메탈 리"
+        },
+        "aliases": {
+          "en": [
+            "Metal Lee"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "gen-jou-kan-toku",
+      "name": {
+        "original_lang": "ja",
+        "original": "現場監督",
+        "translated": {
+          "ko": "현장 감독",
+          "en": "Site supervisor"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-sei-tsuru",
+      "name": {
+        "original_lang": "ja",
+        "original": "糸井つる",
+        "aliases": {
+          "en": [
+            "Tsuru Itoi"
+          ]
+        },
+        "translated": {
+          "ko": "이토이 츠루"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "chi-sen-ahiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "池川あひる",
+        "aliases": {
+          "en": [
+            "Ahiru Ikegawa"
+          ]
+        },
+        "translated": {
+          "ko": "이케가와 아히루"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "ki-yuu-enko",
+      "name": {
+        "original_lang": "ja",
+        "original": "鬼熊えんこ",
+        "aliases": {
+          "en": [
+            "Enko Onikuma"
+          ]
+        },
+        "translated": {
+          "ko": "오니쿠마 엔코"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "gama-go-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガマ五郎",
+        "aliases": {
+          "en": [
+            "Gamagorō"
+          ]
+        },
+        "translated": {
+          "ko": "가마고로"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "public-worker-shinobi",
+      "name": {
+        "original_lang": "en",
+        "original": "Public worker shinobi",
+        "translated": {
+          "ja": "公務員の忍",
+          "ko": "공무원 닌자"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      },
+      "nameless": true
+    },
+    {
+      "id": "giant-boy",
+      "name": {
+        "original_lang": "en",
+        "original": "Giant boy",
+        "translated": {
+          "ja": "大柄な少年",
+          "ko": "덩치 큰 소년"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      },
+      "nameless": true
+    },
+    {
+      "id": "in-sa-magire",
+      "name": {
+        "original_lang": "ja",
+        "original": "隠蓑マギレ",
+        "aliases": {
+          "en": [
+            "Magire Kakuremino"
+          ]
+        },
+        "translated": {
+          "ko": "카쿠레미노 마기레"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "kei-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "景政",
+        "aliases": {
+          "en": [
+            "Kagemasa"
+          ]
+        },
+        "translated": {
+          "ko": "카게마사"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "boy-in-play",
+      "name": {
+        "original_lang": "en",
+        "original": "Boy in play",
+        "translated": {
+          "ja": "劇中の少年",
+          "ko": "극 중 소년"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      },
+      "nameless": true
+    },
+    {
+      "id": "geki-chuu-no-shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "劇中の子供",
+        "translated": {
+          "ko": "극 중 아이",
+          "en": "Child in the play"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      },
+      "nameless": true
+    },
+    {
+      "id": "play-agents",
+      "name": {
+        "original_lang": "en",
+        "original": "Play agents",
+        "translated": {
+          "ja": "劇中の工作員",
+          "ko": "극 중 요원"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      },
+      "nameless": true
+    },
+    {
+      "id": "komame",
+      "name": {
+        "original_lang": "ja",
+        "original": "コマメ",
+        "aliases": {
+          "en": [
+            "Komame"
+          ]
+        },
+        "translated": {
+          "ko": "코마메"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "kuroyagi-tayori",
+      "name": {
+        "original_lang": "ja",
+        "original": "クロヤギ・タヨリ",
+        "official": {
+          "ko": "쿠로야기 타요리"
+        },
+        "aliases": {
+          "en": [
+            "Tayori Kuroyagi"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "delivery-destination-landlord",
+      "name": {
+        "original_lang": "en",
+        "original": "Delivery destination landlord",
+        "translated": {
+          "ja": "配達先の家主",
+          "ko": "배달처 집주인"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-bou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "消防士",
+        "translated": {
+          "ko": "소방관",
+          "en": "Firefighter"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      },
+      "nameless": true
+    },
+    {
+      "id": "pyrotechnician",
+      "name": {
+        "original_lang": "en",
+        "original": "Pyrotechnician",
+        "translated": {
+          "ja": "花火師",
+          "ko": "불꽃놀이 기술자"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      },
+      "nameless": true
+    },
+    {
+      "id": "katsugigen",
+      "name": {
+        "original_lang": "ja",
+        "original": "かつぎゲン",
+        "aliases": {
+          "en": [
+            "Gen Katsugi"
+          ]
+        },
+        "translated": {
+          "ko": "카츠기 겐"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "jou-ka-sayuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "上下サユウ",
+        "aliases": {
+          "en": [
+            "Sayū Jōge"
+          ]
+        },
+        "translated": {
+          "ko": "조게 사유"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "konoha-shinobi",
+      "name": {
+        "original_lang": "en",
+        "original": "Konoha shinobi",
+        "translated": {
+          "ja": "木ノ葉の忍",
+          "ko": "나뭇잎마을 닌자"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "鵺",
+        "official": {
+          "ko": "누에"
+        },
+        "aliases": {
+          "en": [
+            "Nue"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "shin-gaku-tanuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "信楽タヌキ",
+        "aliases": {
+          "en": [
+            "Tanuki Shigaraki"
+          ]
+        },
+        "translated": {
+          "ko": "시가라키 타누키"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "shin-gaku-hakobe",
+      "name": {
+        "original_lang": "ja",
+        "original": "信楽ハコベ",
+        "aliases": {
+          "en": [
+            "Hakobe Shigaraki"
+          ]
+        },
+        "translated": {
+          "ko": "시가라키 하코베"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      }
+    },
+    {
+      "id": "villagers",
+      "name": {
+        "original_lang": "en",
+        "original": "Villagers",
+        "translated": {
+          "ja": "村人たち",
+          "ko": "마을 사람들"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      },
+      "nameless": true
+    },
+    {
+      "id": "academy-staff-member",
+      "name": {
+        "original_lang": "en",
+        "original": "Academy staff member",
+        "translated": {
+          "ja": "アカデミー職員",
+          "ko": "아카데미 직원"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc01"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ka-sai-gen-jou-no-dan-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "火災現場の男性",
+        "translated": {
+          "ko": "화재 현장의 남자",
+          "en": "Man at the fire site"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc02"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "母親",
+        "translated": {
+          "ko": "어머니",
+          "en": "Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc02"
+      },
+      "nameless": true
+    },
+    {
+      "id": "girl",
+      "name": {
+        "original_lang": "en",
+        "original": "Girl",
+        "translated": {
+          "ja": "少女",
+          "ko": "소녀"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc02"
+      },
+      "nameless": true
+    },
+    {
+      "id": "nurse",
+      "name": {
+        "original_lang": "en",
+        "original": "Nurse",
+        "translated": {
+          "ja": "看護師",
+          "ko": "간호사"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc02"
+      },
+      "nameless": true
+    },
+    {
+      "id": "madamu",
+      "name": {
+        "original_lang": "ja",
+        "original": "マダム",
+        "translated": {
+          "ko": "마담",
+          "en": "Madame"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc02"
+      },
+      "nameless": true
+    },
+    {
+      "id": "setsu-fu-noobaasan",
+      "name": {
+        "original_lang": "ja",
+        "original": "切符のおばあさん",
+        "translated": {
+          "ko": "표 파는 할머니",
+          "en": "Ticket old lady"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc02"
+      },
+      "nameless": true
+    },
+    {
+      "id": "cloth-lady",
+      "name": {
+        "original_lang": "en",
+        "original": "Cloth lady",
+        "translated": {
+          "ja": "布屋の女性",
+          "ko": "옷감 가게 여자"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc02"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sha-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "車掌",
+        "translated": {
+          "ko": "차장",
+          "en": "Conductor"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc02"
+      },
+      "nameless": true
+    },
+    {
+      "id": "lost-and-found-item-clerk",
+      "name": {
+        "original_lang": "en",
+        "original": "Lost and found item clerk",
+        "translated": {
+          "ja": "遺失物係",
+          "ko": "분실물 담당자"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc02"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-shuu-oku-no-ba-you",
+      "name": {
+        "original_lang": "ja",
+        "original": "刺繍屋の婆様",
+        "translated": {
+          "ko": "자수 가게 할머니",
+          "en": "Embroidery shop old woman"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc02"
+      },
+      "nameless": true
+    },
+    {
+      "id": "inauguration-ceremony-staff",
+      "name": {
+        "original_lang": "en",
+        "original": "Inauguration ceremony staff",
+        "translated": {
+          "ja": "就任式スタッフ",
+          "ko": "취임식 스태프"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc02"
+      },
+      "nameless": true
+    },
+    {
+      "id": "document-centre-staffer",
+      "name": {
+        "original_lang": "en",
+        "original": "Document centre staffer",
+        "translated": {
+          "ja": "資料センター職員",
+          "ko": "자료 센터 직원"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc02"
+      },
+      "nameless": true
+    },
+    {
+      "id": "uchihashin",
+      "name": {
+        "original_lang": "ja",
+        "original": "うちはシン",
+        "official": {
+          "ko": "신"
+        },
+        "aliases": {
+          "en": [
+            "Shin Uchiha"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc02"
+      }
+    },
+    {
+      "id": "uchihashin-kuron-tei",
+      "name": {
+        "original_lang": "ja",
+        "original": "うちはシン（クローン体）",
+        "aliases": {
+          "en": [
+            "Shin Uchiha (Clones)"
+          ]
+        },
+        "translated": {
+          "ko": "신 (클론)"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc02"
+      }
+    },
+    {
+      "id": "reporter",
+      "name": {
+        "original_lang": "en",
+        "original": "Reporter",
+        "translated": {
+          "ja": "レポーター",
+          "ko": "리포터"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc02"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ku-kitsu-kagura",
+      "name": {
+        "original_lang": "ja",
+        "original": "枸橘かぐら",
+        "official": {
+          "ko": "카라타치 카구라"
+        },
+        "aliases": {
+          "en": [
+            "Kagura Karatachi"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc03"
+      }
+    },
+    {
+      "id": "kan-shi-shi-chou-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "干柿屍澄真",
+        "official": {
+          "ko": "시즈마"
+        },
+        "aliases": {
+          "en": [
+            "Shizuma Hoshigaki"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc03"
+      }
+    },
+    {
+      "id": "bi-dou-hachi-saku",
+      "name": {
+        "original_lang": "ja",
+        "original": "尾道八朔",
+        "official": {
+          "ko": "핫사쿠"
+        },
+        "aliases": {
+          "en": [
+            "Hassaku Onomichi"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc03"
+      }
+    },
+    {
+      "id": "hou-koku-chou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "蜂谷釣糸",
+        "official": {
+          "ko": "하치야"
+        },
+        "aliases": {
+          "en": [
+            "Tsurushi Hachiya"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc03"
+      }
+    },
+    {
+      "id": "chou-shi-no-shi-bun",
+      "name": {
+        "original_lang": "ja",
+        "original": "釣糸の子分",
+        "translated": {
+          "ko": "츠루시의 부하",
+          "en": "Tsurushi's henchman"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc03"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hou-koku-no-chuu-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "蜂谷の仲間",
+        "translated": {
+          "ko": "하치야의 동료",
+          "en": "Hachiya's comrade"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc03"
+      },
+      "nameless": true
+    },
+    {
+      "id": "koku-jo-bun-tan",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒鋤文淡",
+        "official": {
+          "ko": "분탄"
+        },
+        "aliases": {
+          "en": [
+            "Buntan Kurosuki"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc03"
+      }
+    },
+    {
+      "id": "ja-mai",
+      "name": {
+        "original_lang": "ja",
+        "original": "蛇苺",
+        "official": {
+          "ko": "헤비이치고"
+        },
+        "aliases": {
+          "en": [
+            "Hebiichigo"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc03"
+      }
+    },
+    {
+      "id": "ki-yuu-shi-ichi-rou-ta",
+      "name": {
+        "original_lang": "ja",
+        "original": "鬼柚子一朗太",
+        "official": {
+          "ko": "이치로우타"
+        },
+        "aliases": {
+          "en": [
+            "Ichirōta Oniyuzu"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc03"
+      }
+    },
+    {
+      "id": "teki-sui-kyo-hou",
+      "name": {
+        "original_lang": "ja",
+        "original": "笛吹巨峰",
+        "official": {
+          "ko": "쿄호"
+        },
+        "aliases": {
+          "en": [
+            "Kyohō Fuefuki"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc03"
+      }
+    },
+    {
+      "id": "academy-students",
+      "name": {
+        "original_lang": "en",
+        "original": "Academy students",
+        "translated": {
+          "ja": "アカデミー生徒たち",
+          "ko": "아카데미 학생들"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc03"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bun-tan-no-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "文淡の母",
+        "official": {
+          "ko": "분탄 엄마"
+        },
+        "translated": {
+          "en": "Buntan's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc03"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ren-sou-gongorou",
+      "name": {
+        "original_lang": "ja",
+        "original": "鎌倉ゴンゴロウ",
+        "aliases": {
+          "en": [
+            "Gongorō Kamakura"
+          ]
+        },
+        "translated": {
+          "ko": "카마쿠라 곤고로"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc04"
+      }
+    },
+    {
+      "id": "kan-ri-jin-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "管理人さん",
+        "translated": {
+          "ko": "관리인",
+          "en": "Building manager"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc04"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bu-nitora",
+      "name": {
+        "original_lang": "ja",
+        "original": "武にとら",
+        "official": {
+          "ko": "니토라"
+        },
+        "aliases": {
+          "en": [
+            "Nitora Take"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc04"
+      }
+    },
+    {
+      "id": "chiku-shu-houki",
+      "name": {
+        "original_lang": "ja",
+        "original": "竹取ホウキ",
+        "official": {
+          "ko": "타케토리 호우키"
+        },
+        "aliases": {
+          "en": [
+            "Hōki Taketori"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc04"
+      }
+    },
+    {
+      "id": "koku-i-hako",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒衣ハコ",
+        "official": {
+          "ko": "쿠로이 하코"
+        },
+        "aliases": {
+          "en": [
+            "Hako Kuroi"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc04"
+      }
+    },
+    {
+      "id": "ki-ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "伎璃",
+        "official": {
+          "ko": "키리"
+        },
+        "aliases": {
+          "en": [
+            "Kiri"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      }
+    },
+    {
+      "id": "shou-you",
+      "name": {
+        "original_lang": "ja",
+        "original": "松葉",
+        "official": {
+          "ko": "마츠바"
+        },
+        "aliases": {
+          "en": [
+            "Matsuba"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      }
+    },
+    {
+      "id": "hidari",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒダリ",
+        "official": {
+          "ko": "히다리"
+        },
+        "aliases": {
+          "en": [
+            "Hidari"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      }
+    },
+    {
+      "id": "i-gan",
+      "name": {
+        "original_lang": "ja",
+        "original": "葦丸",
+        "official": {
+          "ko": "아시마루"
+        },
+        "aliases": {
+          "en": [
+            "Ashimaru"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      }
+    },
+    {
+      "id": "i-shoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "衣織",
+        "official": {
+          "ko": "이오리"
+        },
+        "aliases": {
+          "en": [
+            "Iori"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      }
+    },
+    {
+      "id": "to-fuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "斗風",
+        "official": {
+          "ko": "토후"
+        },
+        "aliases": {
+          "en": [
+            "Tofu"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      }
+    },
+    {
+      "id": "haguruma",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハグルマ",
+        "aliases": {
+          "en": [
+            "Haguruma"
+          ]
+        },
+        "translated": {
+          "ko": "하구루마"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      }
+    },
+    {
+      "id": "fuu-ma-koutarou",
+      "name": {
+        "original_lang": "ja",
+        "original": "風魔コウタロウ",
+        "official": {
+          "ko": "코우타로"
+        },
+        "aliases": {
+          "en": [
+            "Kōtarō Fūma"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      }
+    },
+    {
+      "id": "kan-on-ji-suika",
+      "name": {
+        "original_lang": "ja",
+        "original": "観音寺スイカ",
+        "official": {
+          "ko": "스이카"
+        },
+        "aliases": {
+          "en": [
+            "Suika Kannonji"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      }
+    },
+    {
+      "id": "toy-shop-clerk",
+      "name": {
+        "original_lang": "en",
+        "original": "Toy shop clerk",
+        "translated": {
+          "ja": "おもちゃ屋の店員",
+          "ko": "장난감 가게 점원"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ryougi",
+      "name": {
+        "original_lang": "ja",
+        "original": "リョウギ",
+        "official": {
+          "ko": "료우기"
+        },
+        "aliases": {
+          "en": [
+            "Ryōgi"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      }
+    },
+    {
+      "id": "gekkou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲッコウ",
+        "official": {
+          "ko": "겟코"
+        },
+        "aliases": {
+          "en": [
+            "Gekkō"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      }
+    },
+    {
+      "id": "girl-s-mother",
+      "name": {
+        "original_lang": "en",
+        "original": "Girl's mother",
+        "translated": {
+          "ja": "少女の母",
+          "ko": "소녀의 어머니"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      },
+      "nameless": true
+    },
+    {
+      "id": "oko",
+      "name": {
+        "original_lang": "ja",
+        "original": "オコ",
+        "official": {
+          "ko": "오코"
+        },
+        "aliases": {
+          "en": [
+            "Oko"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      }
+    },
+    {
+      "id": "ryougino-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "リョウギの母",
+        "translated": {
+          "ko": "료우기의 어머니",
+          "en": "Ryōgi's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ryo-u-gi-a-ppa",
+      "name": {
+        "original_lang": "ko",
+        "original": "료우기 아빠",
+        "translated": {
+          "ja": "リョウギの父",
+          "en": "Ryōgi's father"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      },
+      "nameless": true
+    },
+    {
+      "id": "old-man",
+      "name": {
+        "original_lang": "en",
+        "original": "Old man",
+        "translated": {
+          "ja": "老人",
+          "ko": "노인"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      },
+      "nameless": true
+    },
+    {
+      "id": "haku-ya-dan-dan-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "白夜団・団員",
+        "translated": {
+          "ko": "백야단 단원",
+          "en": "Byakuya Gang member"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      },
+      "nameless": true
+    },
+    {
+      "id": "director",
+      "name": {
+        "original_lang": "en",
+        "original": "Director",
+        "translated": {
+          "ja": "監督"
+        },
+        "official": {
+          "ko": "감독"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      },
+      "nameless": true
+    },
+    {
+      "id": "announcer",
+      "name": {
+        "original_lang": "en",
+        "original": "Announcer",
+        "translated": {
+          "ja": "アナウンサー",
+          "ko": "아나운서"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc05"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "町長",
+        "translated": {
+          "ko": "촌장",
+          "en": "Town mayor"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc06"
+      },
+      "nameless": true
+    },
+    {
+      "id": "thunder-train-thieves",
+      "name": {
+        "original_lang": "en",
+        "original": "Thunder Train thieves",
+        "translated": {
+          "ja": "雷車の盗賊",
+          "ko": "번개 열차 도둑"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc06"
+      },
+      "nameless": true
+    },
+    {
+      "id": "konoha-genin",
+      "name": {
+        "original_lang": "en",
+        "original": "Konoha genin",
+        "translated": {
+          "ja": "木ノ葉の下忍",
+          "ko": "나뭇잎마을 하급닌자"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc06"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tai-tou-boku-urashiki",
+      "name": {
+        "original_lang": "ja",
+        "original": "大筒木ウラシキ",
+        "aliases": {
+          "en": [
+            "Urashiki Ōtsutsuki"
+          ]
+        },
+        "translated": {
+          "ko": "오오츠츠키 우라시키"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc06"
+      }
+    },
+    {
+      "id": "araya",
+      "name": {
+        "original_lang": "ja",
+        "original": "アラヤ",
+        "aliases": {
+          "en": [
+            "Araya"
+          ]
+        },
+        "translated": {
+          "ko": "아라야"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc06"
+      }
+    },
+    {
+      "id": "yodo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヨド",
+        "aliases": {
+          "en": [
+            "Yodo"
+          ]
+        },
+        "translated": {
+          "ko": "요도"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc06"
+      }
+    },
+    {
+      "id": "tarui",
+      "name": {
+        "original_lang": "ja",
+        "original": "タルイ",
+        "aliases": {
+          "en": [
+            "Tarui"
+          ]
+        },
+        "translated": {
+          "ko": "타루이"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc06"
+      }
+    },
+    {
+      "id": "toroi",
+      "name": {
+        "original_lang": "ja",
+        "original": "トロイ",
+        "aliases": {
+          "en": [
+            "Toroi"
+          ]
+        },
+        "translated": {
+          "ko": "토로이"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc06"
+      }
+    },
+    {
+      "id": "sekki",
+      "name": {
+        "original_lang": "ja",
+        "original": "セッキ",
+        "aliases": {
+          "en": [
+            "Sekki"
+          ]
+        },
+        "translated": {
+          "ko": "셋키"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc06"
+      }
+    },
+    {
+      "id": "examiner",
+      "name": {
+        "original_lang": "en",
+        "original": "Examiner",
+        "translated": {
+          "ja": "試験官",
+          "ko": "시험관"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-movie"
+      },
+      "nameless": true
+    },
+    {
+      "id": "boku-no-you-no-nin-kakashino-bu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "木ノ葉の忍・カカシの部下",
+        "translated": {
+          "ko": "나뭇잎마을 닌자 (카카시의 부하)",
+          "en": "Konoha shinobi (Kakashi's subordinate)"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc06"
+      },
+      "nameless": true
+    },
+    {
+      "id": "children",
+      "name": {
+        "original_lang": "en",
+        "original": "Children",
+        "translated": {
+          "ja": "子供たち",
+          "ko": "아이들"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc06"
+      },
+      "nameless": true
+    },
+    {
+      "id": "audience",
+      "name": {
+        "original_lang": "en",
+        "original": "Audience",
+        "translated": {
+          "ja": "観客",
+          "ko": "관객"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc06"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tomaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "トマル",
+        "aliases": {
+          "en": [
+            "Tomaru"
+          ]
+        },
+        "translated": {
+          "ko": "토마루"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc07"
+      }
+    },
+    {
+      "id": "ashina",
+      "name": {
+        "original_lang": "ja",
+        "original": "アシナ",
+        "aliases": {
+          "en": [
+            "Ashina"
+          ]
+        },
+        "translated": {
+          "ko": "아시나"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc07"
+      }
+    },
+    {
+      "id": "purodeyusa",
+      "name": {
+        "original_lang": "ja",
+        "original": "プロデューサー",
+        "translated": {
+          "ko": "프로듀서",
+          "en": "Producer"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc07"
+      },
+      "nameless": true
+    },
+    {
+      "id": "direkuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディレクター",
+        "translated": {
+          "ko": "디렉터",
+          "en": "Director"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc07"
+      },
+      "nameless": true
+    },
+    {
+      "id": "female-extra",
+      "name": {
+        "original_lang": "en",
+        "original": "Female extra",
+        "translated": {
+          "ja": "女性エキストラ",
+          "ko": "여성 엑스트라"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc07"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gas-masked-shinobi",
+      "name": {
+        "original_lang": "en",
+        "original": "Gas-masked Shinobi",
+        "translated": {
+          "ja": "ガスマスクの忍",
+          "ko": "방독면 닌자"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc07"
+      },
+      "nameless": true
+    },
+    {
+      "id": "staff",
+      "name": {
+        "original_lang": "en",
+        "original": "Staff",
+        "translated": {
+          "ja": "スタッフ",
+          "ko": "스태프"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc07"
+      },
+      "nameless": true
+    },
+    {
+      "id": "uou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウオウ",
+        "aliases": {
+          "en": [
+            "Uō"
+          ]
+        },
+        "translated": {
+          "ko": "우오"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc08"
+      }
+    },
+    {
+      "id": "saou",
+      "name": {
+        "original_lang": "ja",
+        "original": "サオウ",
+        "aliases": {
+          "en": [
+            "Saō"
+          ]
+        },
+        "translated": {
+          "ko": "사오"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc08"
+      }
+    },
+    {
+      "id": "kokuyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "コクヨウ",
+        "aliases": {
+          "en": [
+            "Kokuyō"
+          ]
+        },
+        "translated": {
+          "ko": "코쿠요"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc08"
+      }
+    },
+    {
+      "id": "tagitsuhime",
+      "name": {
+        "original_lang": "ja",
+        "original": "タギツヒメ",
+        "aliases": {
+          "en": [
+            "Tagitsuhime"
+          ]
+        },
+        "translated": {
+          "ko": "타기츠히메"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc08"
+      }
+    },
+    {
+      "id": "tagorihime",
+      "name": {
+        "original_lang": "ja",
+        "original": "タゴリヒメ",
+        "aliases": {
+          "en": [
+            "Tagorihime"
+          ]
+        },
+        "translated": {
+          "ko": "타고리히메"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc08"
+      }
+    },
+    {
+      "id": "ichikishimahime",
+      "name": {
+        "original_lang": "ja",
+        "original": "イチキシマヒメ",
+        "aliases": {
+          "en": [
+            "Ichikishimahime"
+          ]
+        },
+        "translated": {
+          "ko": "이치키시마히메"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc08"
+      }
+    },
+    {
+      "id": "haku-ja-sen-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "白蛇仙人",
+        "aliases": {
+          "en": [
+            "White Snake Sage"
+          ]
+        },
+        "translated": {
+          "ko": "백사선인"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc08"
+      }
+    },
+    {
+      "id": "garaga",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガラガ",
+        "aliases": {
+          "en": [
+            "Garaga"
+          ]
+        },
+        "translated": {
+          "ko": "가라가"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc08"
+      }
+    },
+    {
+      "id": "sekiei",
+      "name": {
+        "original_lang": "ja",
+        "original": "セキエイ",
+        "aliases": {
+          "en": [
+            "Sekiei"
+          ]
+        },
+        "translated": {
+          "ko": "세키에이"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc08"
+      }
+    },
+    {
+      "id": "kirara",
+      "name": {
+        "original_lang": "ja",
+        "original": "キララ",
+        "aliases": {
+          "en": [
+            "Kirara"
+          ]
+        },
+        "translated": {
+          "ko": "키라라"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc08"
+      }
+    },
+    {
+      "id": "garagano-setsu-yaku-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガラガの契約者",
+        "translated": {
+          "ko": "가라가의 계약자",
+          "en": "Garaga's contractor"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc08"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kon-tsuchi",
+      "name": {
+        "original_lang": "ja",
+        "original": "紺ツチ",
+        "aliases": {
+          "en": [
+            "Kontsuchi"
+          ]
+        },
+        "translated": {
+          "ko": "콘츠치"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc08"
+      }
+    },
+    {
+      "id": "kuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "空",
+        "aliases": {
+          "en": [
+            "Kū"
+          ]
+        },
+        "translated": {
+          "ko": "쿠"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc08"
+      }
+    },
+    {
+      "id": "kakou",
+      "name": {
+        "original_lang": "ja",
+        "original": "カコウ",
+        "aliases": {
+          "en": [
+            "Kakō"
+          ]
+        },
+        "translated": {
+          "ko": "카코"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc08"
+      }
+    },
+    {
+      "id": "dokuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドクター",
+        "aliases": {
+          "en": [
+            "Doctor"
+          ]
+        },
+        "translated": {
+          "ko": "닥터"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc08"
+      }
+    },
+    {
+      "id": "konoha-chunin",
+      "name": {
+        "original_lang": "en",
+        "original": "Konoha chūnin",
+        "translated": {
+          "ja": "木ノ葉の中忍",
+          "ko": "나뭇잎마을 중급닌자"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc08"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "芥",
+        "aliases": {
+          "en": [
+            "Akuta"
+          ]
+        },
+        "translated": {
+          "ko": "아쿠타"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc08"
+      }
+    },
+    {
+      "id": "iwagakure-people",
+      "name": {
+        "original_lang": "en",
+        "original": "Iwagakure people",
+        "translated": {
+          "ja": "岩隠れの人々",
+          "ko": "바위마을 사람들"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc08"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shoku-dou-no-ya-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "食堂の爺さん",
+        "translated": {
+          "ko": "식당 할아버지",
+          "en": "Diner old man"
+        }
+      },
+      "first_appearance": {
+        "work": "boruto-tv-arc08"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/BORUTO-%E3%83%9C%E3%83%AB%E3%83%88-_-NARUTO_NEXT_GENERATIONS-",
+      "title": "BORUTO-ボルト- -NARUTO NEXT GENERATIONS- - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EB%A3%A8%ED%86%A0",
+      "title": "보루토 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://naruto.fandom.com/wiki/Narutopedia",
+      "title": "Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

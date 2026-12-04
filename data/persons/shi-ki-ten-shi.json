@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shi-ki-ten-shi",
+  "slug": "noriko-shibasaki",
+  "name": {
+    "original_lang": "ja",
+    "original": "芝崎典子",
+    "latin": "Noriko Shibasaki",
+    "aliases": {
+      "ja": [
+        "しばさきのりこ"
+      ]
+    },
+    "translated": {
+      "ko": "시바사키 노리코",
+      "en": "Noriko Shibasaki"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1991-09-14",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%8A%9D%E5%B4%8E%E5%85%B8%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%9D%E5%B4%8E%E5%85%B8%E5%AD%90",
+      "title": "芝崎典子 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
