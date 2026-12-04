@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "an-yong-uk",
+  "slug": "an-yong-uk",
+  "name": {
+    "original_lang": "ko",
+    "original": "안용욱",
+    "translated": {
+      "en": "Yong-uk Ahn",
+      "ja": "アン・ヨンウク"
+    }
+  },
+  "nationality": [
+    "KR"
+  ],
+  "birth": "1970-08-06",
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%9A%A9%EC%9A%B1"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%9A%A9%EC%9A%B1",
+      "title": "안용욱 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

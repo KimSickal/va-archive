@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sai-tou-ryou",
+  "slug": "aya-saito",
+  "name": {
+    "original_lang": "ja",
+    "original": "齋藤綾",
+    "latin": "Aya Saito",
+    "aliases": {
+      "ja": [
+        "さいとうあや"
+      ]
+    },
+    "translated": {
+      "en": "Aya Saito",
+      "ko": "사이토 아야"
+    }
+  },
+  "gender": "female",
+  "birth": "1993-02-17",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%BD%8B%E8%97%A4%E7%B6%BE"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%BD%8B%E8%97%A4%E7%B6%BE",
+      "title": "齋藤綾 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=149093",
+      "title": "Aya SAITŌ (seiyū) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
