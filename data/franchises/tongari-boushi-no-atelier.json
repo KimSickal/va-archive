@@ -1,0 +1,741 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "tongari-boushi-no-atelier",
+  "title": {
+    "original_lang": "ja",
+    "original": "とんがり帽子のアトリエ",
+    "latin": "Tongari Boshi no Atelier",
+    "official": {
+      "ko": "고깔모자의 아틀리에",
+      "en": "Witch Hat Atelier"
+    },
+    "aliases": {
+      "ja": [
+        "とんがりぼうしのあとりえ"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%82%93%E3%81%8C%E3%82%8A%E5%B8%BD%E5%AD%90%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%82%A8"
+  },
+  "characters": [
+    {
+      "id": "koko",
+      "name": {
+        "original_lang": "ja",
+        "original": "ココ",
+        "aliases": {
+          "en": [
+            "Coco"
+          ]
+        },
+        "translated": {
+          "ko": "코코"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "kifuri",
+      "name": {
+        "original_lang": "ja",
+        "original": "キーフリー",
+        "aliases": {
+          "en": [
+            "Qifrey"
+          ]
+        },
+        "translated": {
+          "ko": "키프리"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "agatto",
+      "name": {
+        "original_lang": "ja",
+        "original": "アガット",
+        "aliases": {
+          "en": [
+            "Agott"
+          ]
+        },
+        "translated": {
+          "ko": "아가트"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "tetia",
+      "name": {
+        "original_lang": "ja",
+        "original": "テティア",
+        "aliases": {
+          "en": [
+            "Tetia"
+          ]
+        },
+        "translated": {
+          "ko": "테티아"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "riche",
+      "name": {
+        "original_lang": "ja",
+        "original": "リチェ",
+        "aliases": {
+          "en": [
+            "Richeh"
+          ]
+        },
+        "translated": {
+          "ko": "리체"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "orugio",
+      "name": {
+        "original_lang": "ja",
+        "original": "オルーギオ",
+        "aliases": {
+          "en": [
+            "Olruggio"
+          ]
+        },
+        "translated": {
+          "ko": "오루기오"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "araira",
+      "name": {
+        "original_lang": "ja",
+        "original": "アライラ",
+        "aliases": {
+          "en": [
+            "Alaira"
+          ]
+        },
+        "translated": {
+          "ko": "아라이라"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "fudemushi",
+      "name": {
+        "original_lang": "ja",
+        "original": "フデムシ",
+        "aliases": {
+          "en": [
+            "Brushbuddy"
+          ]
+        },
+        "translated": {
+          "ko": "후데무시"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "iguin",
+      "name": {
+        "original_lang": "ja",
+        "original": "イグイーン",
+        "aliases": {
+          "en": [
+            "Iguin"
+          ]
+        },
+        "translated": {
+          "ko": "이구인"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "yuini",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユイニィ",
+        "aliases": {
+          "en": [
+            "Euini"
+          ]
+        },
+        "translated": {
+          "ko": "유이니"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "tata",
+      "name": {
+        "original_lang": "ja",
+        "original": "タータ",
+        "aliases": {
+          "en": [
+            "Tartah"
+          ]
+        },
+        "translated": {
+          "ko": "타타"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "norunoa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ノルノア",
+        "aliases": {
+          "en": [
+            "Nolnoa"
+          ]
+        },
+        "translated": {
+          "ko": "노르노아"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "isuhisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "イースヒース",
+        "aliases": {
+          "en": [
+            "Easthies"
+          ]
+        },
+        "translated": {
+          "ko": "이스히스"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "utouin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウトウィン",
+        "aliases": {
+          "en": [
+            "Utowin"
+          ]
+        },
+        "translated": {
+          "ko": "우토윈"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "garuga",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガルガ",
+        "aliases": {
+          "en": [
+            "Galga"
+          ]
+        },
+        "translated": {
+          "ko": "가르가"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "rurushi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルルシィ",
+        "aliases": {
+          "en": [
+            "Luluci"
+          ]
+        },
+        "translated": {
+          "ko": "루루시"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "daguda",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダグダ",
+        "aliases": {
+          "en": [
+            "Dagda"
+          ]
+        },
+        "translated": {
+          "ko": "다그다"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "kusutasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "クスタス",
+        "aliases": {
+          "en": [
+            "Custas"
+          ]
+        },
+        "translated": {
+          "ko": "쿠스타스"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "sasaran",
+      "name": {
+        "original_lang": "ja",
+        "original": "ササラン",
+        "aliases": {
+          "en": [
+            "Sasaran"
+          ]
+        },
+        "translated": {
+          "ko": "사사란"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "totorei",
+      "name": {
+        "original_lang": "ja",
+        "original": "トトレイ",
+        "aliases": {
+          "en": [
+            "Thotrey"
+          ]
+        },
+        "translated": {
+          "ko": "토토레이"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "tanaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "タナル",
+        "aliases": {
+          "en": [
+            "Tanerl"
+          ]
+        },
+        "translated": {
+          "ko": "타나루"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "kukkurou",
+      "name": {
+        "original_lang": "ja",
+        "original": "クックロウ",
+        "aliases": {
+          "en": [
+            "Kukrow"
+          ]
+        },
+        "translated": {
+          "ko": "쿡크로"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "ririfin",
+      "name": {
+        "original_lang": "ja",
+        "original": "リリフィン",
+        "aliases": {
+          "en": [
+            "Riliphin"
+          ]
+        },
+        "translated": {
+          "ko": "리리핀"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "kamla",
+      "name": {
+        "original_lang": "en",
+        "original": "Kamla",
+        "translated": {
+          "ko": "카믈라",
+          "ja": "カムラ"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      }
+    },
+    {
+      "id": "kokono-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ココの母",
+        "translated": {
+          "ko": "코코의 어머니",
+          "en": "Coco's Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "長女",
+        "translated": {
+          "ko": "장녀",
+          "en": "Eldest Daughter"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ji-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "次女",
+        "translated": {
+          "ko": "차녀",
+          "en": "Second Daughter"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "san-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "三女",
+        "translated": {
+          "ko": "삼녀",
+          "en": "Third Daughter"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "totoreino-shi-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "トトレイの師匠",
+        "translated": {
+          "ko": "토토레이의 스승",
+          "en": "Thotrey's Master"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "richeno-sen-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "リチェの先生",
+        "translated": {
+          "ko": "리체의 선생님",
+          "en": "Richeh's Teacher"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ma-hou-shi-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔法使い",
+        "translated": {
+          "ko": "마법사",
+          "en": "Witch"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "karunno-juu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "カルンの住人",
+        "translated": {
+          "ko": "카룬의 주민",
+          "en": "Kalhn Resident"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "in-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "院長",
+        "translated": {
+          "ko": "원장",
+          "en": "Director"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "romonon-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロモノーン人",
+        "translated": {
+          "ko": "로모논 사람",
+          "en": "Romonon Person"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gyo-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "御者",
+        "translated": {
+          "ko": "마부",
+          "en": "Coachman"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "i-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "医者",
+        "translated": {
+          "ko": "의사",
+          "en": "Doctor"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-nen",
+      "name": {
+        "original_lang": "ja",
+        "original": "少年",
+        "translated": {
+          "ko": "소년",
+          "en": "Boy"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jou-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "乗客",
+        "translated": {
+          "ko": "승객",
+          "en": "Passenger"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mon-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "門兵",
+        "translated": {
+          "ko": "문지기",
+          "en": "Gate Guard"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "doragon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドラゴン",
+        "translated": {
+          "ko": "드래곤",
+          "en": "Dragon"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "witch",
+      "name": {
+        "original_lang": "en",
+        "original": "witch",
+        "translated": {
+          "ja": "魔法使い",
+          "ko": "마법사"
+        }
+      },
+      "first_appearance": {
+        "work": "tongari-boushi-no-atelier-s1"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%82%93%E3%81%8C%E3%82%8A%E5%B8%BD%E5%AD%90%E3%81%AE%E3%82%A2%E3%83%88%E3%83%AA%E3%82%A8",
+      "title": "とんがり帽子のアトリエ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.netflix.com/kr/title/82741721",
+      "title": "고깔모자의 아틀리에 | 넷플릭스",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://tongari-anime.com/staffcast/",
+      "title": "STAFF&CAST | TVアニメ「とんがり帽子のアトリエ」",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

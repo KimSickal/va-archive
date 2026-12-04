@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "taku-den-bin-shi",
+  "slug": "toshiko-sawada",
+  "name": {
+    "original_lang": "ja",
+    "original": "沢田敏子",
+    "latin": "Toshiko Sawada",
+    "aliases": {
+      "ja": [
+        "さわだとしこ"
+      ]
+    },
+    "translated": {
+      "ko": "사와다 도시코",
+      "en": "Toshiko Sawada"
+    }
+  },
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1936-09-14",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B2%A2%E7%94%B0%E6%95%8F%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%A2%E7%94%B0%E6%95%8F%E5%AD%90",
+      "title": "沢田敏子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

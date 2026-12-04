@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-san-ka-ju-shi",
+  "slug": "kazuko-sugiyama",
+  "name": {
+    "original_lang": "ja",
+    "original": "杉山佳寿子",
+    "latin": "Kazuko Sugiyama",
+    "aliases": {
+      "ja": [
+        "すぎやまかずこ"
+      ]
+    },
+    "translated": {
+      "ko": "스기야마 가즈코",
+      "en": "Kazuko Sugiyama"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1947-04-09",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9D%89%E5%B1%B1%E4%BD%B3%E5%AF%BF%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%89%E5%B1%B1%E4%BD%B3%E5%AF%BF%E5%AD%90",
+      "title": "杉山佳寿子 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=1533",
+      "title": "Kazuko SUGIYAMA:W - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

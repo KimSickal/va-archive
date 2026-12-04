@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "tai-sou-shin-shi",
+  "slug": "shinya-otaki",
+  "name": {
+    "original_lang": "ja",
+    "original": "大滝進矢",
+    "latin": "Shinya Otaki",
+    "aliases": {
+      "ja": [
+        "おおたきしんや"
+      ]
+    },
+    "translated": {
+      "ko": "오타키 신야",
+      "en": "Shinya Otaki"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1953-07-29",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%BB%9D%E9%80%B2%E7%9F%A2"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%BB%9D%E9%80%B2%E7%9F%A2",
+      "title": "大滝進矢 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=1313",
+      "title": "Shinya ŌTAKI:W - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

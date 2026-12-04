@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-higashiuchi-mariko-birth",
+  "date": "2026-12-04",
+  "kind": "field_value",
+  "subjects": [
+    {
+      "kind": "person",
+      "id": "tou-dai-mari-shi",
+      "field": "/birth"
+    }
+  ],
+  "decision": "birth 1989-12-23 유지 (ANN의 1990-12-23 기각)",
+  "rationale": "ja.wikipedia가 본인 2017-12-23 트윗을 근거로 1989년생을 적음. 본인 발언(1차)에 기댄 값이 근거 표시 없는 ANN보다 우선",
+  "evidence": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%86%85%E3%83%9E%E3%83%AA%E5%AD%90",
+      "quote": "1989年12月23日",
+      "tier": 2
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=126635",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

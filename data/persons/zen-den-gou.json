@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "zen-den-gou",
+  "slug": "takeshi-maeda",
+  "name": {
+    "original_lang": "ja",
+    "original": "前田剛",
+    "latin": "Takeshi Maeda",
+    "aliases": {
+      "ja": [
+        "まえだたけし"
+      ]
+    },
+    "translated": {
+      "en": "Takeshi Maeda",
+      "ko": "마에다 다케시"
+    }
+  },
+  "gender": "male",
+  "birth": "1975-01-10",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%89%8D%E7%94%B0%E5%89%9B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E7%94%B0%E5%89%9B",
+      "title": "前田剛 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=14825",
+      "title": "Takeshi MAEDA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

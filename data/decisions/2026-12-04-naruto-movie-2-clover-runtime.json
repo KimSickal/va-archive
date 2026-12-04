@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-naruto-movie-2-clover-runtime",
+  "date": "2026-12-04",
+  "kind": "field_value",
+  "subjects": [
+    {
+      "kind": "work",
+      "id": "naruto-movie-2",
+      "field": "/runtime_min"
+    },
+    {
+      "kind": "work",
+      "id": "naruto-ova-clover",
+      "field": "/runtime_min"
+    }
+  ],
+  "decision": "上映時間は movie-2 97分、紅き四つ葉のクローバーを探せ 13分のまま",
+  "rationale": "どちらもja.wikipediaが明記（映画記事の基本情報「97分」、アニメ記事「時間13分」）。ANNの96分・17分は出典が示されず、日本側の記載を優先",
+  "evidence": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%8A%87%E5%A0%B4%E7%89%88_NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%E5%A4%A7%E6%BF%80%E7%AA%81!%E5%B9%BB%E3%81%AE%E5%9C%B0%E5%BA%95%E9%81%BA%E8%B7%A1%E3%81%A0%E3%81%A3%E3%81%A6%E3%81%B0%E3%82%88",
+      "quote": "97分",
+      "tier": 2
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_(%E3%82%A2%E3%83%8B%E3%83%A1)",
+      "quote": "時間13分。",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sa-ko-shin-kyuu",
+  "slug": "mayumi-sako",
+  "name": {
+    "original_lang": "ja",
+    "original": "佐古真弓",
+    "latin": "Mayumi Sako",
+    "aliases": {
+      "ja": [
+        "さこまゆみ"
+      ]
+    },
+    "translated": {
+      "ko": "사코 마유미",
+      "en": "Mayumi Sako"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1978-01-13",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%8F%A4%E7%9C%9F%E5%BC%93"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%8F%A4%E7%9C%9F%E5%BC%93",
+      "title": "佐古真弓",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kichi-den-toku-shi",
+  "slug": "atsushi-yoshida",
+  "name": {
+    "original_lang": "ja",
+    "original": "吉田篤司",
+    "latin": "Atsushi Yoshida",
+    "aliases": {
+      "ja": [
+        "よしだあつし"
+      ]
+    },
+    "translated": {
+      "en": "Atsushi Yoshida",
+      "ko": "요시다 아쓰시"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1973-08-16",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E7%AF%A4%E5%8F%B8"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E7%AF%A4%E5%8F%B8",
+      "title": "吉田篤司 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=91362",
+      "title": "Atsushi Yoshida - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

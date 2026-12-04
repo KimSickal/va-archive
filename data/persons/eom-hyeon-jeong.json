@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "eom-hyeon-jeong",
+  "slug": "eom-hyeon-jeong",
+  "name": {
+    "original_lang": "ko",
+    "original": "엄현정",
+    "translated": {
+      "en": "Hyeon-jeong Eom",
+      "ja": "オム・ヒョンジョン"
+    }
+  },
+  "nationality": [
+    "KR"
+  ],
+  "birth": "1974-08-13",
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EC%97%84%ED%98%84%EC%A0%95"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EC%97%84%ED%98%84%EC%A0%95",
+      "title": "엄현정 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

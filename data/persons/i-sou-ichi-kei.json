@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "i-sou-ichi-kei",
+  "slug": "kazue-ikura",
+  "name": {
+    "original_lang": "ja",
+    "original": "伊倉一恵",
+    "latin": "Kazue Ikura",
+    "aliases": {
+      "ja": [
+        "いくらかずえ"
+      ]
+    },
+    "translated": {
+      "en": "Kazue Ikura",
+      "ko": "이쿠라 가즈에"
+    }
+  },
+  "gender": "female",
+  "birth": "1959-03-23",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%80%89%E4%B8%80%E6%81%B5"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%80%89%E4%B8%80%E6%81%B5",
+      "title": "伊倉一恵 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=303",
+      "title": "Kazue IKURA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

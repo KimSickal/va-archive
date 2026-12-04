@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "rei-boku-rei-shi",
+  "slug": "reiko-suzuki",
+  "name": {
+    "original_lang": "ja",
+    "original": "鈴木れい子",
+    "latin": "Reiko Suzuki",
+    "aliases": {
+      "ja": [
+        "すずきれいこ"
+      ]
+    },
+    "translated": {
+      "ko": "스즈키 레이코",
+      "en": "Reiko Suzuki"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1944-08-15",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E3%82%8C%E3%81%84%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E3%82%8C%E3%81%84%E5%AD%90",
+      "title": "鈴木れい子 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=1576",
+      "title": "Reiko SUZUKI (seiyū):W - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

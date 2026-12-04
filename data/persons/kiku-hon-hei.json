@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kiku-hon-hei",
+  "slug": "taira-kikumoto",
+  "name": {
+    "original_lang": "ja",
+    "original": "菊本平",
+    "latin": "Taira Kikumoto",
+    "aliases": {
+      "ja": [
+        "きくもとたいら"
+      ]
+    },
+    "translated": {
+      "en": "Taira Kikumoto",
+      "ko": "기쿠모토 다이라"
+    }
+  },
+  "gender": "male",
+  "birth": "1979-06-11",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%9C%AC%E5%B9%B3"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%9C%AC%E5%B9%B3",
+      "title": "菊本平 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=81022",
+      "title": "Taira KIKUMOTO - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-naruto-existing-person-birth-years-kept",
+  "date": "2026-12-04",
+  "kind": "field_value",
+  "subjects": [
+    {
+      "kind": "franchise",
+      "id": "naruto"
+    }
+  ],
+  "decision": "伊藤栄次・辻親八・有本欽隆・勝生真沙子・沢海陽子の生年は既存data/の値のまま。今回のステージングでは変更しない",
+  "rationale": "既存値はja.wikipedia（tier 2）由来。ANNの別の年は同じtierで出典が示されず、既存の値を覆す新しい根拠にならない",
+  "decided_by": "mediator"
+}

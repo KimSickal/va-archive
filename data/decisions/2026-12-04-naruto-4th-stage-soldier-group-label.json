@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-naruto-4th-stage-soldier-group-label",
+  "date": "2026-12-04",
+  "kind": "naming",
+  "subjects": [
+    {
+      "kind": "character",
+      "id": "naruto/soldier"
+    },
+    {
+      "kind": "character",
+      "id": "naruto/hei-shi"
+    },
+    {
+      "kind": "work",
+      "id": "naruto-tv-4th-stage"
+    }
+  ],
+  "decision": "4th STAGEの en-original「Soldier」(細谷佳正)を同じ作品の群衆ラベル「兵士」(hei-shi)に統合。細谷佳正の兵士クレジットは1件にまとめ（出典 s123+s125, unverified のまま）、soldier キャラクターを削除",
+  "rationale": "既に適用済みの規則（同じ作品の既存群衆ラベルと一致する役はそれに合流、i12）に従う。Soldier の translated.ja は「兵士」で、同じ作品・同じ人物に同じ意味のラベルが二つあった。名前のない一般兵の役で、別の集団と区別する出典はない",
+  "evidence": [
+    {
+      "url": "https://naruto.fandom.com/wiki/Battle_at_Sea%3A_The_Power_Unleashed%21",
+      "tier": 3
+    },
+    {
+      "url": "https://naruto.fandom.com/wiki/Despair%3A_A_Fractured_Heart",
+      "tier": 3
+    }
+  ],
+  "decided_by": "mediator"
+}

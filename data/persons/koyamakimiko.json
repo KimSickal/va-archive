@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "koyamakimiko",
+  "slug": "kimiko-koyama",
+  "name": {
+    "original_lang": "ja",
+    "original": "こやまきみこ",
+    "latin": "Kimiko Koyama",
+    "aliases": {
+      "ja": [
+        "こやまきみこ"
+      ]
+    },
+    "translated": {
+      "ko": "고야마 기미코",
+      "en": "Kimiko Koyama"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1979-01-27",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%81%93%E3%82%84%E3%81%BE%E3%81%8D%E3%81%BF%E3%81%93"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%93%E3%82%84%E3%81%BE%E3%81%8D%E3%81%BF%E3%81%93",
+      "title": "こやまきみこ - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=5750",
+      "title": "Kimiko KOYAMA:W - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

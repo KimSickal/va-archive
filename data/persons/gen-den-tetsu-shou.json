@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "gen-den-tetsu-shou",
+  "slug": "gen-den-tetsu-shou",
+  "name": {
+    "original_lang": "ja",
+    "original": "玄田哲章",
+    "aliases": {
+      "ja": [
+        "げんだてっしょう"
+      ]
+    },
+    "translated": {
+      "en": "Tessho Genda",
+      "ko": "겐다 뎃쇼"
+    }
+  },
+  "gender": "male",
+  "birth": "1948-05-20",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%8E%84%E7%94%B0%E5%93%B2%E7%AB%A0"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%8E%84%E7%94%B0%E5%93%B2%E7%AB%A0",
+      "title": "玄田哲章 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=1250",
+      "title": "Tesshō GENDA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

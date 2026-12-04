@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-bi-gen-sei",
+  "slug": "shou-bi-gen-sei",
+  "name": {
+    "original_lang": "ja",
+    "original": "小尾元政",
+    "aliases": {
+      "ja": [
+        "おびゆきまさ"
+      ]
+    },
+    "translated": {
+      "en": "Yukimasa Obi",
+      "ko": "오비 유키마사"
+    }
+  },
+  "gender": "male",
+  "birth": "1978-09-22",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B0%BE%E5%85%83%E6%94%BF"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B0%BE%E5%85%83%E6%94%BF",
+      "title": "小尾元政 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=8384",
+      "title": "Yukimasa OBI - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

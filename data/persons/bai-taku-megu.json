@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "bai-taku-megu",
+  "slug": "megu-umezawa",
+  "name": {
+    "original_lang": "ja",
+    "original": "梅澤めぐ",
+    "latin": "Megu Umezawa",
+    "aliases": {
+      "ja": [
+        "うめざわめぐ"
+      ]
+    },
+    "translated": {
+      "ko": "우메자와 메구",
+      "en": "Megu Umezawa"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A2%85%E6%BE%A4%E3%82%81%E3%81%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E6%BE%A4%E3%82%81%E3%81%90",
+      "title": "梅澤めぐ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

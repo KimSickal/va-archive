@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "i-seon",
+  "slug": "lee-seon",
+  "name": {
+    "original_lang": "ko",
+    "original": "이선",
+    "latin": "Lee Seon",
+    "translated": {
+      "en": "Seon Lee",
+      "ja": "イ・ソン"
+    }
+  },
+  "nationality": [
+    "KR"
+  ],
+  "birth": "1972-05-19",
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%84%A0_(%EC%84%B1%EC%9A%B0)"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%84%A0_(%EC%84%B1%EC%9A%B0)",
+      "title": "이선 (성우) - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

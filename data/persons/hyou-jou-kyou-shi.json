@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hyou-jou-kyou-shi",
+  "slug": "hyou-jou-kyou-shi",
+  "name": {
+    "original_lang": "ja",
+    "original": "氷上恭子",
+    "aliases": {
+      "ja": [
+        "ひかみきょうこ"
+      ]
+    },
+    "translated": {
+      "en": "Kyoko Hikami",
+      "ko": "히카미 교코"
+    }
+  },
+  "gender": "female",
+  "birth": "1969-01-11",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E4%B8%8A%E6%81%AD%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E4%B8%8A%E6%81%AD%E5%AD%90",
+      "title": "氷上恭子 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=807",
+      "title": "Kyōko HIKAMI - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

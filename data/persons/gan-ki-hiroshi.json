@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "gan-ki-hiroshi",
+  "slug": "gan-ki-hiroshi",
+  "name": {
+    "original_lang": "ja",
+    "original": "岩崎ひろし",
+    "aliases": {
+      "ja": [
+        "いわさきひろし"
+      ]
+    },
+    "translated": {
+      "en": "Hiroshi Iwasaki",
+      "ko": "이와사키 히로시"
+    }
+  },
+  "gender": "male",
+  "birth": "1953-05-29",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%B4%8E%E3%81%B2%E3%82%8D%E3%81%97"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%B4%8E%E3%81%B2%E3%82%8D%E3%81%97",
+      "title": "岩崎ひろし - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=2137",
+      "title": "Hiroshi IWASAKI (seiyū) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

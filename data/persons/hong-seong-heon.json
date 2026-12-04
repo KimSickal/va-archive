@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hong-seong-heon",
+  "slug": "hong-seong-heon",
+  "name": {
+    "original_lang": "ko",
+    "original": "홍성헌",
+    "translated": {
+      "en": "Seong-heon Hong",
+      "ja": "ホン・ソンホン"
+    }
+  },
+  "nationality": [
+    "KR"
+  ],
+  "birth": "1965-01-08",
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%ED%99%8D%EC%84%B1%ED%97%8C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%ED%99%8D%EC%84%B1%ED%97%8C",
+      "title": "홍성헌 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

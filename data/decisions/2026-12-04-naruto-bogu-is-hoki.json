@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-naruto-bogu-is-hoki",
+  "date": "2026-12-04",
+  "kind": "other",
+  "subjects": [
+    {
+      "kind": "character",
+      "id": "naruto/hou-ki"
+    },
+    {
+      "kind": "character",
+      "id": "naruto/bo-gu"
+    },
+    {
+      "kind": "work",
+      "id": "naruto-tv-5th-stage"
+    }
+  ],
+  "decision": "투니버스판 「보구」(김용준, 216~219화)는 宝亀(hou-ki)와 같은 캐릭터. bo-gu 를 삭제하고 크레딧을 hou-ki 로 옮김(role supporting). hou-ki 의 official.ko = 보구(더빙 이름), translated.ko 호키 삭제",
+  "rationale": "TV도쿄 공식 사이트상 216~219화는 匠隠れ 에피소드(「消えた匠 狙われた守鶴」~「よみがえった究極兵器」)이고, 宝亀는 그 에피소드의 「四天象人」 리더다. 보구는 宝亀의 한자음(宝=보, 亀=구, 예: 龜尾 구미)과 일치하고, 이 에피소드의 다른 인물(竜眼·水虎·孔雀·セイメイ)과는 맞지 않는다. 같은 범위의 김현지-마츠리도 같은 에피소드다. bo-gu 는 스테이징에만 있었으므로 redirect 불필요",
+  "evidence": [
+    {
+      "url": "https://ko.wikipedia.org/wiki/%EB%82%98%EB%A3%A8%ED%86%A0_(%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98)",
+      "quote": "김용준 - 보구 役 (216~219화)",
+      "tier": 2
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/contents/naruto2002/episodes/episodes216_220/index.html",
+      "tier": 1
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_(%E3%82%A2%E3%83%8B%E3%83%A1)",
+      "quote": "匠隠れの里の忍で「四天象人」のリーダー。",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

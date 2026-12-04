@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sei-sui-bin-kou",
+  "slug": "sei-sui-bin-kou",
+  "name": {
+    "original_lang": "ja",
+    "original": "清水敏孝",
+    "aliases": {
+      "ja": [
+        "しみずとしたか"
+      ]
+    },
+    "translated": {
+      "en": "Toshitaka Shimizu",
+      "ko": "시미즈 도시타카"
+    }
+  },
+  "gender": "male",
+  "birth": "1968-12-15",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E6%95%8F%E5%AD%9D"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E6%95%8F%E5%AD%9D",
+      "title": "清水敏孝 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=13189",
+      "title": "Toshitaka SHIMIZU - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

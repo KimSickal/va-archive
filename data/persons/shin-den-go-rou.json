@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shin-den-go-rou",
+  "slug": "gorou-sanada",
+  "name": {
+    "original_lang": "ja",
+    "original": "真田五郎",
+    "latin": "Gorou Sanada",
+    "aliases": {
+      "ja": [
+        "さなだごろう"
+      ]
+    },
+    "translated": {
+      "en": "Gorou Sanada",
+      "ko": "사나다 고로"
+    }
+  },
+  "gender": "male",
+  "birth": "1944-08-03",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E7%94%B0%E4%BA%94%E9%83%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E7%94%B0%E4%BA%94%E9%83%8E",
+      "title": "真田五郎 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=86534",
+      "title": "Gorou SANADA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

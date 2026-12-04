@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kichi-sen-kou-kou",
+  "slug": "yukihiro-yoshikawa",
+  "name": {
+    "original_lang": "ja",
+    "original": "吉川幸宏",
+    "latin": "Yukihiro Yoshikawa",
+    "aliases": {
+      "ja": [
+        "よしかわゆきひろ"
+      ]
+    },
+    "translated": {
+      "ko": "요시카와 유키히로",
+      "en": "Yukihiro Yoshikawa"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%B7%9D%E5%B9%B8%E5%AE%8F"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%B7%9D%E5%B9%B8%E5%AE%8F",
+      "title": "吉川幸宏",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

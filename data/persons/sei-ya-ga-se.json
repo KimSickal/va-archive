@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sei-ya-ga-se",
+  "slug": "sei-ya-ga-se",
+  "name": {
+    "original_lang": "ja",
+    "original": "細野雅世",
+    "aliases": {
+      "ja": [
+        "ほそのまさよ"
+      ]
+    },
+    "translated": {
+      "en": "Masayo Hosono",
+      "ko": "호소노 마사요"
+    }
+  },
+  "gender": "female",
+  "birth": "1978-01-05",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%B4%B0%E9%87%8E%E9%9B%85%E4%B8%96"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B4%B0%E9%87%8E%E9%9B%85%E4%B8%96",
+      "title": "細野雅世 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=18266",
+      "title": "Masayo HOSONO - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

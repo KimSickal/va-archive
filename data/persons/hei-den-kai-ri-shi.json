@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hei-den-kai-ri-shi",
+  "slug": "hei-den-kai-ri-shi",
+  "name": {
+    "original_lang": "ja",
+    "original": "平田絵里子",
+    "aliases": {
+      "ja": [
+        "ひらたえりこ"
+      ]
+    },
+    "translated": {
+      "en": "Eriko Hirata",
+      "ko": "히라타 에리코"
+    }
+  },
+  "gender": "female",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E7%94%B0%E7%B5%B5%E9%87%8C%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E7%94%B0%E7%B5%B5%E9%87%8C%E5%AD%90",
+      "title": "平田絵里子 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=37295",
+      "title": "Eriko HIRATA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ryuu-gen-ryuu-bi",
+  "slug": "rumi-kasahara",
+  "name": {
+    "original_lang": "ja",
+    "original": "笠原留美",
+    "latin": "Rumi Kasahara",
+    "aliases": {
+      "ja": [
+        "かさはらるみ"
+      ]
+    },
+    "translated": {
+      "ko": "가사하라 루미",
+      "en": "Rumi Kasahara"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1970-03-08",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%AC%A0%E5%8E%9F%E7%95%99%E7%BE%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AC%A0%E5%8E%9F%E7%95%99%E7%BE%8E",
+      "title": "笠原留美 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=609",
+      "title": "Rumi KASAHARA:W - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

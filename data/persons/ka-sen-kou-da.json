@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ka-sen-kou-da",
+  "slug": "ka-sen-kou-da",
+  "name": {
+    "original_lang": "ja",
+    "original": "下川江那",
+    "aliases": {
+      "ja": [
+        "しもかわえな",
+        "下川清子"
+      ]
+    },
+    "translated": {
+      "en": "Ena Shimokawa",
+      "ko": "시모카와 에나"
+    }
+  },
+  "gender": "female",
+  "birth": "1940-09-18",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%B7%9D%E6%B1%9F%E9%82%A3"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%B7%9D%E6%B1%9F%E9%82%A3",
+      "title": "下川江那 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

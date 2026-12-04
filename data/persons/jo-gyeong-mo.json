@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "jo-gyeong-mo",
+  "slug": "jo-gyeong-mo",
+  "name": {
+    "original_lang": "ko",
+    "original": "조경모",
+    "translated": {
+      "en": "Gyeong-mo Cho",
+      "ja": "チョ・ギョンモ"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "KR"
+  ],
+  "birth": "1957-01-24",
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EA%B2%BD%EB%AA%A8"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EA%B2%BD%EB%AA%A8",
+      "title": "조경모 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

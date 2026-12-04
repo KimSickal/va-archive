@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sei-ya-yuu-ten",
+  "slug": "yusuke-hoshino",
+  "name": {
+    "original_lang": "ja",
+    "original": "星野佑典",
+    "latin": "Yusuke Hoshino",
+    "aliases": {
+      "ja": [
+        "ほしのゆうすけ"
+      ]
+    },
+    "translated": {
+      "ko": "호시노 유스케",
+      "en": "Yusuke Hoshino"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%98%9F%E9%87%8E%E4%BD%91%E5%85%B8"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E9%87%8E%E4%BD%91%E5%85%B8",
+      "title": "星野佑典",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

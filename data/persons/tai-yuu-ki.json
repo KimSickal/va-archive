@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "tai-yuu-ki",
+  "slug": "yuki-tai",
+  "name": {
+    "original_lang": "ja",
+    "original": "泰勇気",
+    "latin": "Yuki Tai",
+    "aliases": {
+      "ja": [
+        "たいゆうき"
+      ]
+    },
+    "translated": {
+      "en": "Yuki Tai",
+      "ko": "다이 유키"
+    }
+  },
+  "gender": "male",
+  "birth": "1977-10-06",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B3%B0%E5%8B%87%E6%B0%97"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B3%B0%E5%8B%87%E6%B0%97",
+      "title": "泰勇気 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=13317",
+      "title": "Yūki TAI - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

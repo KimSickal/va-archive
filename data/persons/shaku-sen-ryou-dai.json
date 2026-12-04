@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shaku-sen-ryou-dai",
+  "slug": "ayano-ishikawa",
+  "name": {
+    "original_lang": "ja",
+    "original": "石川綾乃",
+    "latin": "Ayano Ishikawa",
+    "aliases": {
+      "ja": [
+        "いしかわあやの"
+      ]
+    },
+    "translated": {
+      "en": "Ayano Ishikawa",
+      "ko": "이시카와 아야노"
+    }
+  },
+  "gender": "female",
+  "birth": "1981-11-17",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B7%9D%E7%B6%BE%E4%B9%83"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B7%9D%E7%B6%BE%E4%B9%83",
+      "title": "石川綾乃 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=64692",
+      "title": "Ayano ISHIKAWA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

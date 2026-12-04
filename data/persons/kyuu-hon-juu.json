@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kyuu-hon-juu",
+  "slug": "kyuu-hon-juu",
+  "name": {
+    "original_lang": "ja",
+    "original": "宮本充",
+    "aliases": {
+      "ja": [
+        "みやもとみつる"
+      ]
+    },
+    "translated": {
+      "en": "Mitsuru Miyamoto",
+      "ko": "미야모토 미쓰루"
+    }
+  },
+  "gender": "male",
+  "birth": "1958-09-08",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E6%9C%AC%E5%85%85"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E6%9C%AC%E5%85%85",
+      "title": "宮本充 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=2132",
+      "title": "Mitsuru MIYAMOTO - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

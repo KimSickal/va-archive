@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sen-you-kou-hei",
+  "slug": "kohei-chiba",
+  "name": {
+    "original_lang": "ja",
+    "original": "千葉航平",
+    "latin": "Kohei Chiba",
+    "aliases": {
+      "ja": [
+        "ちばこうへい"
+      ]
+    },
+    "translated": {
+      "ko": "지바 고헤이",
+      "en": "Kohei Chiba"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E8%88%AA%E5%B9%B3"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E8%88%AA%E5%B9%B3",
+      "title": "千葉航平",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

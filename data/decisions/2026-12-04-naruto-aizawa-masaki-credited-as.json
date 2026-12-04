@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-naruto-aizawa-masaki-credited-as",
+  "date": "2026-12-04",
+  "kind": "naming",
+  "subjects": [
+    {
+      "kind": "person",
+      "id": "shou-taku-masaki"
+    },
+    {
+      "kind": "work",
+      "id": "naruto-tv-4th-stage"
+    }
+  ],
+  "decision": "相沢正輝は既存の相沢まさき(shou-taku-masaki)と同一人物（旧芸名）。新規人物を作らず、クレジットに credited_as「相沢正輝」",
+  "rationale": "相沢まさきのja.wikipediaが旧芸名を相沢正輝としており、NARUTO（2005年）ハンザキ役も同ページに載る。既存人物ファイルも別名に相沢正輝を持つ",
+  "evidence": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E6%B2%A2%E3%81%BE%E3%81%95%E3%81%8D",
+      "quote": "NARUTO -ナルト-（2005年、ハンザキ）",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

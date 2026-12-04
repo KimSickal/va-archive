@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "tou-sei-jitsu",
+  "slug": "masami-azuma",
+  "name": {
+    "original_lang": "ja",
+    "original": "東正実",
+    "latin": "Masami Azuma",
+    "aliases": {
+      "ja": [
+        "あずままさみ"
+      ]
+    },
+    "translated": {
+      "en": "Masami Azuma",
+      "ko": "아즈마 마사미"
+    }
+  },
+  "gender": "male",
+  "birth": "1980-05-05",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%AD%A3%E5%AE%9F"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%AD%A3%E5%AE%9F",
+      "title": "東正実 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=72763",
+      "title": "Masami AZUMA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

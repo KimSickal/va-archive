@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-naruto-movie-1-kinchan-hiderosan-voices",
+  "date": "2026-12-04",
+  "kind": "field_value",
+  "subjects": [
+    {
+      "kind": "work",
+      "id": "naruto-movie-1"
+    },
+    {
+      "kind": "character",
+      "id": "naruto/kinchan"
+    },
+    {
+      "kind": "character",
+      "id": "naruto/hiderosan"
+    }
+  ],
+  "decision": "キンちゃん=田中完、ヒデローさん=仲野裕のまま（ANNの入れ替わった記載は採らない）。両クレジットに出演者本人のja.wikipediaを出典追加",
+  "rationale": "映画記事はキンちゃんを「鰤金斗を演じる俳優」、ヒデローさんを「獅子丸を演じる俳優」と説明する。田中完のja.wikipediaは本作の役を鰤金斗、仲野裕のja.wikipediaは獅子丸としており、三つの記載が一致する。ANNだけが逆",
+  "evidence": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%8A%87%E5%A0%B4%E7%89%88_NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%E5%A4%A7%E6%B4%BB%E5%8A%87!%E9%9B%AA%E5%A7%AB%E5%BF%8D%E6%B3%95%E5%B8%96%E3%81%A0%E3%81%A3%E3%81%A6%E3%81%B0%E3%82%88!!",
+      "quote": "『風雲姫』シリーズで鰤金斗（ぶりきんと）を演じるスキンヘッドの俳優",
+      "tier": 2
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E5%AE%8C",
+      "quote": "劇場版 NARUTO -ナルト- 大活劇!雪姫忍法帖だってばよ!!（2004年、鰤金斗）",
+      "tier": 2
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E4%BB%B2%E9%87%8E%E8%A3%95",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

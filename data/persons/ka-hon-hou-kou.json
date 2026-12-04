@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ka-hon-hou-kou",
+  "slug": "ka-hon-hou-kou",
+  "name": {
+    "original_lang": "ja",
+    "original": "河本邦弘",
+    "aliases": {
+      "ja": [
+        "かわもとくにひろ"
+      ]
+    },
+    "translated": {
+      "en": "Kunihiro Kawamoto",
+      "ko": "가와모토 구니히로"
+    }
+  },
+  "gender": "male",
+  "birth": "1975-09-01",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E6%9C%AC%E9%82%A6%E5%BC%98"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E6%9C%AC%E9%82%A6%E5%BC%98",
+      "title": "河本邦弘 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=18800",
+      "title": "Kunihiro KAWAMOTO - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "song-deok-hui",
+  "slug": "song-deok-hui",
+  "name": {
+    "original_lang": "ko",
+    "original": "송덕희",
+    "translated": {
+      "en": "Deok-hui Song",
+      "ja": "ソン・ドクヒ"
+    }
+  },
+  "nationality": [
+    "KR"
+  ],
+  "birth": "1965-02-06",
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EC%86%A1%EB%8D%95%ED%9D%AC"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EC%86%A1%EB%8D%95%ED%9D%AC",
+      "title": "송덕희 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

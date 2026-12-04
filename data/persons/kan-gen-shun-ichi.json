@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kan-gen-shun-ichi",
+  "slug": "junichi-sugawara",
+  "name": {
+    "original_lang": "ja",
+    "original": "菅原淳一",
+    "latin": "Junichi Sugawara",
+    "aliases": {
+      "ja": [
+        "すがわらじゅんいち"
+      ]
+    },
+    "translated": {
+      "en": "Junichi Sugawara",
+      "ko": "스가와라 준이치"
+    }
+  },
+  "gender": "male",
+  "birth": "1959-03-27",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%8F%85%E5%8E%9F%E6%B7%B3%E4%B8%80"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8F%85%E5%8E%9F%E6%B7%B3%E4%B8%80",
+      "title": "菅原淳一 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=3062",
+      "title": "Junichi SUGAWARA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

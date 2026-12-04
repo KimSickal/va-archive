@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "rei-boku-sei-wa",
+  "slug": "rei-boku-sei-wa",
+  "name": {
+    "original_lang": "ja",
+    "original": "鈴木正和",
+    "aliases": {
+      "ja": [
+        "すずきまさかず"
+      ]
+    },
+    "translated": {
+      "en": "Masakazu Suzuki",
+      "ko": "스즈키 마사카즈"
+    }
+  },
+  "gender": "male",
+  "birth": "1971-01-27",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E6%AD%A3%E5%92%8C_(%E5%A3%B0%E5%84%AA)"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E6%AD%A3%E5%92%8C_(%E5%A3%B0%E5%84%AA)",
+      "title": "鈴木正和 (声優) - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=455",
+      "title": "Masakazu SUZUKI (seiyū) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-11-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.7.0"
+  }
+}

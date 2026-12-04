@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shi-ki-bun-ya",
+  "slug": "fumiya-yazaki",
+  "name": {
+    "original_lang": "ja",
+    "original": "矢崎文也",
+    "latin": "Fumiya Yazaki",
+    "aliases": {
+      "ja": [
+        "やざきふみや"
+      ]
+    },
+    "translated": {
+      "en": "Fumiya Yazaki",
+      "ko": "야자키 후미야"
+    }
+  },
+  "gender": "male",
+  "birth": "1970-02-25",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E5%B4%8E%E6%96%87%E4%B9%9F"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E5%B4%8E%E6%96%87%E4%B9%9F",
+      "title": "矢崎文也 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=66754",
+      "title": "Fumiya YAZAKI - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sei-boku-sei",
+  "slug": "makoto-aoki",
+  "name": {
+    "original_lang": "ja",
+    "original": "青木誠",
+    "latin": "Makoto Aoki",
+    "aliases": {
+      "ja": [
+        "あおきまこと"
+      ]
+    },
+    "translated": {
+      "ko": "아오키 마코토",
+      "en": "Makoto Aoki"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1975-10-07",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%9C%A8%E8%AA%A0_(%E5%A3%B0%E5%84%AA)"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%9C%A8%E8%AA%A0_(%E5%A3%B0%E5%84%AA)",
+      "title": "青木誠 (声優) - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=19673",
+      "title": "Makoto AOKI (seiyū):W - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

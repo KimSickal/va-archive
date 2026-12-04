@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ji-ei-you",
+  "slug": "you-tokinaga",
+  "name": {
+    "original_lang": "ja",
+    "original": "時永洋",
+    "latin": "You Tokinaga",
+    "aliases": {
+      "ja": [
+        "時永ヨウ",
+        "ときながよう"
+      ]
+    },
+    "translated": {
+      "en": "You Tokinaga",
+      "ko": "도키나가 요"
+    }
+  },
+  "gender": "male",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%99%82%E6%B0%B8%E3%83%A8%E3%82%A6"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%99%82%E6%B0%B8%E3%83%A8%E3%82%A6",
+      "title": "時永ヨウ - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=134699",
+      "title": "You TOKINAGA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

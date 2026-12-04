@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "jaku-san-shi-on",
+  "slug": "shion-wakayama",
+  "name": {
+    "original_lang": "ja",
+    "original": "若山詩音",
+    "latin": "Shion Wakayama",
+    "aliases": {
+      "ja": [
+        "わかやましおん"
+      ]
+    },
+    "translated": {
+      "ko": "와카야마 시온",
+      "en": "Shion Wakayama"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1998-02-10",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E5%B1%B1%E8%A9%A9%E9%9F%B3"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E5%B1%B1%E8%A9%A9%E9%9F%B3",
+      "title": "若山詩音",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
