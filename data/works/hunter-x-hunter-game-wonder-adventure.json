@@ -1,0 +1,129 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "hunter-x-hunter-game-wonder-adventure",
+  "franchise_id": "hunter-x-hunter",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "HUNTER×HUNTER ワンダーアドベンチャー",
+    "latin": "Hunter x Hunter: Wonder Adventure",
+    "translated": {
+      "ko": "헌터X헌터 원더 어드벤처",
+      "en": "Hunter x Hunter: Wonder Adventure"
+    }
+  },
+  "order": 2,
+  "status": "released",
+  "start_date": "2012-09-20",
+  "platforms": [
+    "other"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "バンダイナムコゲームス",
+      "latin": "Namco Bandai Games",
+      "official": {
+        "en": "Namco Bandai Games"
+      }
+    }
+  ],
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "スパイク・チュンソフト",
+      "latin": "Spike Chunsoft",
+      "official": {
+        "en": "Spike Chunsoft",
+        "ko": "스파이크 춘소프트"
+      }
+    }
+  ],
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2012-09-20",
+      "credits": [
+        {
+          "character": "shin-han-ten-kuu-tou-gi-jou",
+          "person": "son-jou-yuu-sai",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "shi-ken-kan",
+          "person": "ya-han-shou-ya",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "tou-min",
+          "person": "sou-hata-yuu-fu",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ],
+          "verification": "unverified"
+        }
+      ],
+      "source_refs": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://raido.moe/staff/psp/psp_hunter_x_hunter.html",
+      "title": "PSP - Hunter x Hunter: Wonder Adventure - Staff Credits",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.4gamer.net/games/169/G016974/",
+      "title": "PSP版 HUNTER×HUNTER ワンダーアドベンチャー まとめページ",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/HUNTER%C3%97HUNTER",
+      "title": "HUNTER×HUNTER",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  },
+  "cast_follows_anime": true
+}

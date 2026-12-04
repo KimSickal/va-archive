@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-hon-bi-getsu",
+  "slug": "san-hon-bi-getsu",
+  "name": {
+    "original_lang": "ja",
+    "original": "山本美月",
+    "aliases": {
+      "ja": [
+        "やまもとみづき"
+      ]
+    },
+    "translated": {
+      "en": "Mizuki Yamamoto",
+      "ko": "야마모토 미즈키"
+    }
+  },
+  "gender": "female",
+  "birth": "1991-07-18",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9C%AC%E7%BE%8E%E6%9C%88"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9C%AC%E7%BE%8E%E6%9C%88",
+      "title": "山本美月",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

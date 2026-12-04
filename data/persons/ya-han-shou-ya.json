@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ya-han-shou-ya",
+  "slug": "ya-han-shou-ya",
+  "name": {
+    "original_lang": "ja",
+    "original": "野坂尚也",
+    "aliases": {
+      "ja": [
+        "のさかなおや"
+      ]
+    },
+    "translated": {
+      "en": "Naoya Nosaka",
+      "ko": "노사카 나오야"
+    }
+  },
+  "birth": "1975-06-08",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%87%8E%E5%9D%82%E5%B0%9A%E4%B9%9F"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E5%9D%82%E5%B0%9A%E4%B9%9F",
+      "title": "野坂尚也",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
