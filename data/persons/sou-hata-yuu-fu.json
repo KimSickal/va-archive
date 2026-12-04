@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sou-hata-yuu-fu",
+  "slug": "sou-hata-yuu-fu",
+  "name": {
+    "original_lang": "ja",
+    "original": "桑畑裕輔",
+    "aliases": {
+      "ja": [
+        "くわはたゆうすけ"
+      ]
+    },
+    "translated": {
+      "en": "Yusuke Kuwahata",
+      "ko": "구와하타 유스케"
+    }
+  },
+  "gender": "male",
+  "birth": "1988-11-15",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A1%91%E7%95%91%E8%A3%95%E8%BC%94"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A1%91%E7%95%91%E8%A3%95%E8%BC%94",
+      "title": "桑畑裕輔",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

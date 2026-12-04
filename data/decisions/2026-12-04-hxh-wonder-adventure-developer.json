@@ -1,0 +1,17 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-hxh-wonder-adventure-developer",
+  "date": "2026-12-04",
+  "kind": "field_value",
+  "subjects": [
+    { "kind": "work", "id": "hunter-x-hunter-game-wonder-adventure" }
+  ],
+  "decision": "開発元（developers）はスパイク・チュンソフト。バンダイナムコゲームスは発売元（publishers）のまま",
+  "rationale": "ゲーム本編のスタッフロール（raido.moe 転記）は＜制作＞スパイク・チュンソフトと＜製作＞バンダイナムコゲームスを分けて記載しており、制作＝開発、製作＝出資・発売という慣用の区別に合う。4Gamerの『発売元・開発元』は一つの欄に現社名バンダイナムコエンターテインメント（2015年改称後）を入れた一般的な発売元表記で、開発会社を個別に示したものではない。impress Game Watch等の報道も発売元しか挙げない。スタッフロールは作品自体の一次情報なので優先する",
+  "evidence": [
+    { "url": "https://raido.moe/staff/psp/psp_hunter_x_hunter.html", "tier": 3 },
+    { "url": "https://www.4gamer.net/games/169/G016974/", "tier": 2 },
+    { "url": "https://game.watch.impress.co.jp/docs/news/551279.html", "tier": 2 }
+  ],
+  "decided_by": "mediator"
+}
