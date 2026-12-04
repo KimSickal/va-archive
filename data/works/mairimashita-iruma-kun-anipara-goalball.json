@@ -1,0 +1,102 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "mairimashita-iruma-kun-anipara-goalball",
+  "franchise_id": "mairimashita-iruma-kun",
+  "type": "anime_special",
+  "title": {
+    "original_lang": "ja",
+    "original": "アニ×パラ〜あなたのヒーローは誰ですか〜 episode18 ゴールボール",
+    "aliases": {
+      "ja": [
+        "魔入りました!入間くん × ゴールボール"
+      ]
+    },
+    "translated": {
+      "ko": "애니×패럴 ~당신의 히어로는 누구입니까~ episode18 골볼",
+      "en": "Ani×Para: Who's Your Hero? Episode 18: Goalball"
+    }
+  },
+  "order": 4,
+  "status": "finished",
+  "start_date": "2024-03-22",
+  "end_date": "2024-03-22",
+  "episodes": 1,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "BNピクチャーズ",
+      "latin": "BN Pictures"
+    }
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "NHK",
+      "latin": "NHK"
+    }
+  ],
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2024-03-22",
+      "credits": [
+        {
+          "character": "rei-boku-nyuu-kan",
+          "person": "son-rai-ho",
+          "role": "main",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "uaraku-kurara",
+          "person": "chou-sei-sai-ka",
+          "role": "main",
+          "source_refs": [
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AD%94%E5%85%A5%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F!%E5%85%A5%E9%96%93%E3%81%8F%E3%82%93",
+      "title": "魔入りました!入間くん",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://mantan-web.jp/article/20240318dog00m200027000c.html",
+      "title": "魔入りました！入間くん：「アニ×パラ」でゴールボールとコラボ",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

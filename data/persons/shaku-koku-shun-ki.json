@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shaku-koku-shun-ki",
+  "slug": "shaku-koku-shun-ki",
+  "name": {
+    "original_lang": "ja",
+    "original": "石谷春貴",
+    "aliases": {
+      "ja": [
+        "いしやはるき"
+      ]
+    },
+    "translated": {
+      "ko": "이시야 하루키",
+      "en": "Haruki Ishiya"
+    }
+  },
+  "gender": "male",
+  "birth": "1992-01-14",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E8%B0%B7%E6%98%A5%E8%B2%B4"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E8%B0%B7%E6%98%A5%E8%B2%B4",
+      "title": "石谷春貴",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

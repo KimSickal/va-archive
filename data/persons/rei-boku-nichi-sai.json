@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "rei-boku-nichi-sai",
+  "slug": "rei-boku-nichi-sai",
+  "name": {
+    "original_lang": "ja",
+    "original": "鈴木日菜",
+    "aliases": {
+      "ja": [
+        "すずきひな"
+      ]
+    },
+    "translated": {
+      "ko": "스즈키 히나",
+      "en": "Hina Suzuki"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E6%97%A5%E8%8F%9C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E6%97%A5%E8%8F%9C",
+      "title": "鈴木日菜",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

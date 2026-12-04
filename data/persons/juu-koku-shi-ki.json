@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "juu-koku-shi-ki",
+  "slug": "juu-koku-shi-ki",
+  "name": {
+    "original_lang": "ja",
+    "original": "澁谷梓希",
+    "aliases": {
+      "ja": [
+        "しぶやあずき"
+      ]
+    },
+    "translated": {
+      "ko": "시부야 아즈키",
+      "en": "Azuki Shibuya"
+    }
+  },
+  "gender": "female",
+  "birth": "1993-08-11",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%BE%81%E8%B0%B7%E6%A2%93%E5%B8%8C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%BE%81%E8%B0%B7%E6%A2%93%E5%B8%8C",
+      "title": "澁谷梓希",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

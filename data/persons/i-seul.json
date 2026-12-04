@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "i-seul",
+  "slug": "i-seul",
+  "name": {
+    "original_lang": "ko",
+    "original": "이슬",
+    "translated": {
+      "ja": "イ・スル",
+      "en": "Lee Seul"
+    }
+  },
+  "gender": "female",
+  "birth": "1989-07-01",
+  "nationality": [
+    "KR"
+  ],
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%8A%AC_(%EC%84%B1%EC%9A%B0)"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%8A%AC_(%EC%84%B1%EC%9A%B0)",
+      "title": "이슬 (성우)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

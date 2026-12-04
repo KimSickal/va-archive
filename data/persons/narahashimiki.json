@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "narahashimiki",
+  "slug": "narahashimiki",
+  "name": {
+    "original_lang": "ja",
+    "original": "ならはしみき",
+    "translated": {
+      "ko": "나라하시 미키",
+      "en": "Miki Narahashi"
+    }
+  },
+  "gender": "female",
+  "birth": "1960-01-25",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%81%AA%E3%82%89%E3%81%AF%E3%81%97%E3%81%BF%E3%81%8D"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%AA%E3%82%89%E3%81%AF%E3%81%97%E3%81%BF%E3%81%8D",
+      "title": "ならはしみき",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}
