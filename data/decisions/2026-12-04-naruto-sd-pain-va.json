@@ -1,0 +1,18 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-naruto-sd-pain-va",
+  "date": "2026-12-04",
+  "kind": "field_value",
+  "subjects": [
+    { "kind": "credit", "id": "naruto-sd-tv#ja#42" },
+    { "kind": "character", "id": "naruto/chou-mon" }
+  ],
+  "decision": "SD(ロック・リーの青春フルパワー忍伝)의 ペイン = 堀内賢雄(kutsu-dai-ken-yuu) 유지(naruto/chou-mon part other, note ペイン). 長門 = 森田順平(shin-den-jun-hei) 크레딧은 추가하지 않음. 데이터 변경 없음.",
+  "rationale": "ja.wikipedia SD 문서가 작품 고유 배역 목록에서 'ペイン 声 - 堀内賢雄 / 天道のみ登場'으로 명시(長門 본체 미등장). 森田順平 ja.wikipedia 출연 목록에 SD 없음. en.wikipedia SD 캐스트 표의 'Nagato — Junpei Morita / Vic Mignogna'는 BTVA의 NARUTO 본편 프랜차이즈 캐스트 페이지(Naruto – Japanese cast, Naruto)를 출처로 단 일반 캐스트 표이며 SD 작품 고유 크레딧 근거가 아니다(Vic Mignogna도 본편 長門 영어 성우). 작품 고유 출처가 더 직접적이므로 ja 쪽 채택.",
+  "evidence": [
+    { "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%83%E3%82%AF%E3%83%BB%E3%83%AA%E3%83%BC%E3%81%AE%E9%9D%92%E6%98%A5%E3%83%95%E3%83%AB%E3%83%91%E3%83%AF%E3%83%BC%E5%BF%8D%E4%BC%9D", "quote": "ペイン 声 - 堀内賢雄 / 天道のみ登場。", "tier": 2 },
+    { "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E7%94%B0%E9%A0%86%E5%B9%B3", "quote": "TV anime list: NARUTO (宝亀), 疾風伝 (長門) only; no SD entry", "tier": 2 },
+    { "url": "https://en.wikipedia.org/wiki/Rock_Lee_%26_His_Ninja_Pals", "quote": "cast table cites behindthevoiceactors.com/tv-shows/Naruto/japanese-cast/ (franchise page, not SD)", "tier": 2 }
+  ],
+  "decided_by": "mediator"
+}
