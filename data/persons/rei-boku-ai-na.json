@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "rei-boku-ai-na",
+  "slug": "rei-boku-ai-na",
+  "name": {
+    "original_lang": "ja",
+    "original": "鈴木愛奈",
+    "aliases": {
+      "ja": [
+        "すずきあいな"
+      ]
+    },
+    "translated": {
+      "ko": "스즈키 아이나",
+      "en": "Aina Suzuki"
+    }
+  },
+  "gender": "female",
+  "birth": "1995-07-23",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E6%84%9B%E5%A5%88"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E6%84%9B%E5%A5%88",
+      "title": "鈴木愛奈",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

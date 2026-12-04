@@ -1,0 +1,21 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-mf-ghost-wakaba-is-wakana",
+  "date": "2026-12-04",
+  "kind": "other",
+  "subjects": [
+    { "kind": "character", "id": "mf-ghost/jaku-sai" },
+    { "kind": "character", "id": "mf-ghost/jaku-you" },
+    { "kind": "person", "id": "ei-sei-shin-ri-shi" },
+    { "kind": "credit", "id": "mf-ghost-s2#ja#27" },
+    { "kind": "credit", "id": "mf-ghost-s3#ja#31" }
+  ],
+  "decision": "MFゴースト 1期 第1話の永井真里子の役『若葉』は若菜（jaku-sai）と同じキャラクター。若葉（jaku-you）キャラクターと mf-ghost-s1 の若葉 Credit を削除し、若菜 Credit に統合。s1–s3 の若菜 Credit に ANN 出典を追加し unverified を解除（s2 #20-21・s3 #30-32,#34 は若菜と確定、verify-2 r2-1 も解決）。若葉は誤記とみなし aliases には入れない",
+  "rationale": "ANN の永井真里子ページは MF Ghost の役を全シーズン『Wakana』1役のみとし、1期は eps 1, 10、2期 eps 20-21、3期 eps 30-32, 34 と話数付きで記載。作品 ja.wikipedia の登場人物も若菜（恋のクラスメート）のみで若葉という人物はいない。ja.wikipedia 永井真里子の『若葉{{ep|1}}』は第1話の若菜の誤記と判断",
+  "evidence": [
+    { "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=163576", "quote": "MF Ghost (TV) as Wakana (eps 1, 10)", "tier": 2 },
+    { "url": "https://ja.wikipedia.org/wiki/MFゴースト", "quote": "若菜（わかな） 声 - 永井真里子 恋の友人のクラスメート。", "tier": 2 },
+    { "url": "https://ja.wikipedia.org/wiki/永井真里子", "tier": 2 }
+  ],
+  "decided_by": "mediator"
+}

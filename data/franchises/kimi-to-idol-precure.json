@@ -1,0 +1,1856 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "kimi-to-idol-precure",
+  "title": {
+    "original_lang": "ja",
+    "original": "キミとアイドルプリキュア♪",
+    "official": {
+      "ko": "너랑 아이돌 프리큐어",
+      "en": "You and Idol Precure♪"
+    },
+    "aliases": {
+      "ko": [
+        "너와 아이돌 프리큐어♪"
+      ],
+      "en": [
+        "You and Idol Pretty Cure"
+      ]
+    }
+  },
+  "original_media": "anime_original",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%9F%E3%81%A8%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%97%E3%83%AA%E3%82%AD%E3%83%A5%E3%82%A2%E2%99%AA",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%84%88%EC%99%80_%EC%95%84%EC%9D%B4%EB%8F%8C_%ED%94%84%EB%A6%AC%ED%81%90%EC%96%B4%E2%99%AA",
+    "en": "https://en.wikipedia.org/wiki/You_and_Idol_Pretty_Cure"
+  },
+  "characters": [
+    {
+      "id": "shou-ryou-uta",
+      "name": {
+        "original_lang": "ja",
+        "original": "咲良うた",
+        "official": {
+          "ko": "송라라"
+        },
+        "aliases": {
+          "ja": [
+            "さくらうた",
+            "キュアアイドル"
+          ],
+          "ko": [
+            "사쿠라 우타"
+          ]
+        },
+        "translated": {
+          "en": "Uta Sakura"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "sou-fuu-nana",
+      "name": {
+        "original_lang": "ja",
+        "original": "蒼風なな",
+        "official": {
+          "ko": "청유솔"
+        },
+        "aliases": {
+          "ja": [
+            "あおかぜなな",
+            "キュアウインク"
+          ],
+          "ko": [
+            "아오카제 나나"
+          ]
+        },
+        "translated": {
+          "en": "Nana Aokaze"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "shi-u-kokoro",
+      "name": {
+        "original_lang": "ja",
+        "original": "紫雨こころ",
+        "official": {
+          "ko": "보라율"
+        },
+        "aliases": {
+          "ja": [
+            "しぐれこころ",
+            "キュアキュンキュン"
+          ],
+          "ko": [
+            "시구레 코코로"
+          ]
+        },
+        "translated": {
+          "en": "Kokoro Shigure"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "purirun",
+      "name": {
+        "original_lang": "ja",
+        "original": "プリルン",
+        "official": {
+          "ko": "푸리룬"
+        },
+        "aliases": {
+          "ko": [
+            "프리룬"
+          ],
+          "ja": [
+            "キュアズキューン",
+            "田中ぷりん"
+          ]
+        },
+        "translated": {
+          "en": "Purirun"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "meroron",
+      "name": {
+        "original_lang": "ja",
+        "original": "メロロン",
+        "official": {
+          "ko": "메로론"
+        },
+        "aliases": {
+          "ja": [
+            "キュアキッス",
+            "田中めろん"
+          ]
+        },
+        "translated": {
+          "en": "Meroron"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "tanakan",
+      "name": {
+        "original_lang": "ja",
+        "original": "タナカーン",
+        "official": {
+          "ko": "다누칸"
+        },
+        "aliases": {
+          "ko": [
+            "타나칸"
+          ],
+          "ja": [
+            "田中"
+          ]
+        },
+        "translated": {
+          "en": "Tanakaan"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "pikarine",
+      "name": {
+        "original_lang": "ja",
+        "original": "ピカリーネ",
+        "official": {
+          "ko": "피카리네"
+        },
+        "translated": {
+          "en": "Pikarine"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "dakuine",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダークイーネ",
+        "official": {
+          "ko": "다크이네"
+        },
+        "translated": {
+          "en": "Darkine"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "chokkirinu",
+      "name": {
+        "original_lang": "ja",
+        "original": "チョッキリーヌ",
+        "official": {
+          "ko": "시저린느"
+        },
+        "aliases": {
+          "ko": [
+            "춋키리느"
+          ],
+          "ja": [
+            "チョッキリン"
+          ]
+        },
+        "translated": {
+          "en": "Chokkiriine"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "katti",
+      "name": {
+        "original_lang": "ja",
+        "original": "カッティー",
+        "official": {
+          "ko": "커티"
+        },
+        "aliases": {
+          "ja": [
+            "カッティン"
+          ]
+        },
+        "translated": {
+          "en": "Kattie"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "zakkuri",
+      "name": {
+        "original_lang": "ja",
+        "original": "ザックリー",
+        "official": {
+          "ko": "재클리"
+        },
+        "aliases": {
+          "ko": [
+            "잣쿠리"
+          ],
+          "ja": [
+            "ザックリン"
+          ]
+        },
+        "translated": {
+          "en": "Zakkurie"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "jogi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョギ",
+        "aliases": {
+          "ja": [
+            "燈夜カズマ"
+          ]
+        },
+        "translated": {
+          "ko": "조기",
+          "en": "Jogi"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "spoiler": true
+    },
+    {
+      "id": "bassarina",
+      "name": {
+        "original_lang": "ja",
+        "original": "バッサリーナ",
+        "translated": {
+          "ko": "밧사리나",
+          "en": "Bassariina"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "makkuranda",
+      "name": {
+        "original_lang": "ja",
+        "original": "マックランダー",
+        "official": {
+          "ko": "새카만다"
+        },
+        "aliases": {
+          "ko": [
+            "맛쿠란다"
+          ]
+        },
+        "translated": {
+          "en": "Makkurander"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "kurayaminda",
+      "name": {
+        "original_lang": "ja",
+        "original": "クラヤミンダー",
+        "translated": {
+          "ko": "쿠라야민다",
+          "en": "Kurayaminder"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "dakuranda",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダークランダー",
+        "translated": {
+          "ko": "다크란다",
+          "en": "Darklander"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "shou-ryou-wa",
+      "name": {
+        "original_lang": "ja",
+        "original": "咲良和",
+        "aliases": {
+          "ja": [
+            "さくらかず"
+          ]
+        },
+        "translated": {
+          "ko": "사쿠라 카즈",
+          "en": "Kazu Sakura"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "shou-ryou-on",
+      "name": {
+        "original_lang": "ja",
+        "original": "咲良音",
+        "aliases": {
+          "ja": [
+            "さくらおと"
+          ]
+        },
+        "translated": {
+          "ko": "사쿠라 오토",
+          "en": "Oto Sakura"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "shou-ryou-hamori",
+      "name": {
+        "original_lang": "ja",
+        "original": "咲良はもり",
+        "official": {
+          "ko": "송하라"
+        },
+        "aliases": {
+          "ja": [
+            "さくらはもり"
+          ]
+        },
+        "translated": {
+          "en": "Hamori Sakura"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "kyutarou",
+      "name": {
+        "original_lang": "ja",
+        "original": "きゅーたろう",
+        "official": {
+          "ko": "절미"
+        },
+        "translated": {
+          "en": "Kyutaro"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "shou-ryou-hei-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "咲良平治",
+        "aliases": {
+          "ja": [
+            "さくらへいじ"
+          ]
+        },
+        "translated": {
+          "ko": "사쿠라 헤이지",
+          "en": "Heiji Sakura"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "shou-ryou-on-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "咲良温子",
+        "aliases": {
+          "ja": [
+            "さくらあつこ"
+          ]
+        },
+        "translated": {
+          "ko": "사쿠라 아츠코",
+          "en": "Atsuko Sakura"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "sou-fuu-ichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "蒼風一",
+        "aliases": {
+          "ja": [
+            "あおかぜはじめ"
+          ]
+        },
+        "translated": {
+          "ko": "아오카제 하지메",
+          "en": "Hajime Aokaze"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "sou-fuu-boku-bi",
+      "name": {
+        "original_lang": "ja",
+        "original": "蒼風睦美",
+        "aliases": {
+          "ja": [
+            "あおかぜむつみ"
+          ]
+        },
+        "translated": {
+          "ko": "아오카제 무츠미",
+          "en": "Mutsumi Aokaze"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "shi-u-shin-ni",
+      "name": {
+        "original_lang": "ja",
+        "original": "紫雨信二",
+        "aliases": {
+          "ja": [
+            "しぐれしんじ"
+          ]
+        },
+        "translated": {
+          "ko": "시구레 신지",
+          "en": "Shinji Shigure"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "shi-u-ai",
+      "name": {
+        "original_lang": "ja",
+        "original": "紫雨愛",
+        "aliases": {
+          "ja": [
+            "しぐれあい"
+          ]
+        },
+        "translated": {
+          "ko": "시구레 아이",
+          "en": "Ai Shigure"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "sei-son-kei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "西村恵子",
+        "aliases": {
+          "ja": [
+            "にしむらけいこ"
+          ]
+        },
+        "translated": {
+          "ko": "니시무라 케이코",
+          "en": "Keiko Nishimura"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "shou-kyuu-kai-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "小宮絵真",
+        "aliases": {
+          "ja": [
+            "こみやえま"
+          ]
+        },
+        "translated": {
+          "ko": "코미야 에마",
+          "en": "Ema Komiya"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "jou-ren-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "城蓮司",
+        "aliases": {
+          "ja": [
+            "じょうれんじ"
+          ]
+        },
+        "translated": {
+          "ko": "조 렌지",
+          "en": "Renji Jo"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "kurikyuuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "くりきゅうた",
+        "official": {
+          "ko": "프리크노"
+        },
+        "translated": {
+          "en": "Kurikyuta"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "kyou-kaito",
+      "name": {
+        "original_lang": "ja",
+        "original": "響カイト",
+        "aliases": {
+          "ja": [
+            "ひびきかいと",
+            "キュアコネクト"
+          ]
+        },
+        "translated": {
+          "ko": "히비키 카이토",
+          "en": "Kaito Hibiki"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "shin-koharu",
+      "name": {
+        "original_lang": "ja",
+        "original": "森こはる",
+        "aliases": {
+          "ja": [
+            "もりこはる"
+          ]
+        },
+        "translated": {
+          "ko": "모리 코하루",
+          "en": "Koharu Mori"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "arisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ありす",
+        "translated": {
+          "ko": "아리스",
+          "en": "Alice"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "ki-tou-tsumugu",
+      "name": {
+        "original_lang": "ja",
+        "original": "貴島つむぐ",
+        "aliases": {
+          "ja": [
+            "きじまつむぐ"
+          ]
+        },
+        "translated": {
+          "ko": "키지마 츠무구",
+          "en": "Tsumugu Kijima"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "gan-san-purodeyusa",
+      "name": {
+        "original_lang": "ja",
+        "original": "丸山プロデューサー",
+        "aliases": {
+          "ja": [
+            "まるやま"
+          ]
+        },
+        "translated": {
+          "ko": "마루야마 프로듀서",
+          "en": "Producer Maruyama"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "tenko",
+      "name": {
+        "original_lang": "ja",
+        "original": "テンコ",
+        "translated": {
+          "ko": "텐코",
+          "en": "Tenko"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "mei",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイ",
+        "translated": {
+          "ko": "메이",
+          "en": "Mei"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "ka-ya-hanae",
+      "name": {
+        "original_lang": "ja",
+        "original": "夏野はなえ",
+        "aliases": {
+          "ja": [
+            "なつのはなえ"
+          ]
+        },
+        "translated": {
+          "ko": "나츠노 하나에",
+          "en": "Hanae Natsuno"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "ryoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "力",
+        "aliases": {
+          "ja": [
+            "ちから"
+          ]
+        },
+        "translated": {
+          "ko": "치카라",
+          "en": "Chikara"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "shou-gen-sei-hiroshi",
+      "name": {
+        "original_lang": "ja",
+        "original": "小原井ヒロシ",
+        "aliases": {
+          "ja": [
+            "おわらいひろし"
+          ]
+        },
+        "translated": {
+          "ko": "오와라이 히로시",
+          "en": "Hiroshi Owarai"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "sha-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "社長",
+        "translated": {
+          "ko": "사장",
+          "en": "President"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "fu-shi-ken",
+      "name": {
+        "original_lang": "ja",
+        "original": "富士見",
+        "official": {
+          "ko": "남경일"
+        },
+        "aliases": {
+          "ja": [
+            "ふじみ"
+          ]
+        },
+        "translated": {
+          "en": "Fujimi"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "tou-chuu-mikoto",
+      "name": {
+        "original_lang": "ja",
+        "original": "東中みこと",
+        "official": {
+          "ko": "신나연"
+        },
+        "aliases": {
+          "ja": [
+            "ひがしなかみこと"
+          ]
+        },
+        "translated": {
+          "en": "Mikoto Higashinaka"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "shin-kyou-wakaba",
+      "name": {
+        "original_lang": "ja",
+        "original": "新橋わかば",
+        "aliases": {
+          "ja": [
+            "しんばしわかば"
+          ]
+        },
+        "translated": {
+          "ko": "신바시 와카바",
+          "en": "Wakaba Shinbashi"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "han-jou-ruka",
+      "name": {
+        "original_lang": "ja",
+        "original": "坂上るか",
+        "aliases": {
+          "ja": [
+            "さかうえるか"
+          ]
+        },
+        "translated": {
+          "ko": "사카우에 루카",
+          "en": "Ruka Sakaue"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "shin-ya-mio",
+      "name": {
+        "original_lang": "ja",
+        "original": "新野みお",
+        "translated": {
+          "ko": "니이노 미오",
+          "en": "Mio Niino"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "sun-den-yaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "寸田躍",
+        "official": {
+          "ko": "도무영"
+        },
+        "aliases": {
+          "ja": [
+            "すんだおどる"
+          ]
+        },
+        "translated": {
+          "en": "Odoru Sunda"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "u-chou-boku-tai-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "宇釣木大輔",
+        "aliases": {
+          "ja": [
+            "うつりぎだいすけ"
+          ]
+        },
+        "translated": {
+          "ko": "우츠리기 다이스케",
+          "en": "Daisuke Utsurigi"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "ji-den-iku",
+      "name": {
+        "original_lang": "ja",
+        "original": "持田育",
+        "aliases": {
+          "ja": [
+            "もちだいく"
+          ]
+        },
+        "translated": {
+          "ko": "모치다 이쿠",
+          "en": "Iku Mochida"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "kou-hi-chiyo",
+      "name": {
+        "original_lang": "ja",
+        "original": "甲斐ちよ",
+        "aliases": {
+          "ja": [
+            "かいちよ"
+          ]
+        },
+        "translated": {
+          "ko": "카이 치요",
+          "en": "Chiyo Kai"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "sun-den-shuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "寸田周",
+        "translated": {
+          "ko": "슨다 슈",
+          "en": "Shu Sunda"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "shaku-sei-ami",
+      "name": {
+        "original_lang": "ja",
+        "original": "石井あみ",
+        "aliases": {
+          "ja": [
+            "いしいあみ"
+          ]
+        },
+        "translated": {
+          "ko": "이시이 아미",
+          "en": "Ami Ishii"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "yuu-den-sen-on",
+      "name": {
+        "original_lang": "ja",
+        "original": "熊田茜音",
+        "aliases": {
+          "ja": [
+            "くまだあかね"
+          ]
+        },
+        "translated": {
+          "ko": "쿠마다 아카네",
+          "en": "Akane Kumada"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "kichi-bu-sen-satsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "吉武千颯",
+        "aliases": {
+          "ja": [
+            "よしたけちはや"
+          ]
+        },
+        "translated": {
+          "ko": "요시타케 치하야",
+          "en": "Chihaya Yoshitake"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "zundoko-tan-tei",
+      "name": {
+        "original_lang": "ja",
+        "original": "ズンドコ探偵",
+        "translated": {
+          "ko": "즌도코 탐정",
+          "en": "Zundoko Detective"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-ta-sen-hai",
+      "name": {
+        "original_lang": "ja",
+        "original": "翔太先輩",
+        "translated": {
+          "ko": "쇼타 선배",
+          "en": "Shota-senpai"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "tou-ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "藤野",
+        "translated": {
+          "ko": "후지노",
+          "en": "Fujino"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "miyu",
+      "name": {
+        "original_lang": "ja",
+        "original": "みゆ",
+        "translated": {
+          "ko": "미유",
+          "en": "Miyu"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "miyuno-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "みゆの母",
+        "translated": {
+          "ko": "미유의 어머니",
+          "en": "Miyu's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "zou-den-meiko",
+      "name": {
+        "original_lang": "ja",
+        "original": "増田めいこ",
+        "translated": {
+          "ko": "마스다 메이코",
+          "en": "Meiko Masuda"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "kii",
+      "name": {
+        "original_lang": "ja",
+        "original": "キイ",
+        "translated": {
+          "ko": "키이",
+          "en": "Kii"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョウ",
+        "translated": {
+          "ko": "조",
+          "en": "Jo"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "ponpeko",
+      "name": {
+        "original_lang": "ja",
+        "original": "ポンペコ",
+        "translated": {
+          "ko": "폰페코",
+          "en": "Ponpeko"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      }
+    },
+    {
+      "id": "direkuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディレクター",
+        "translated": {
+          "ko": "디렉터",
+          "en": "Director"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "man-ga-no-sen-hai",
+      "name": {
+        "original_lang": "ja",
+        "original": "漫画の先輩",
+        "translated": {
+          "ko": "만화 속 선배",
+          "en": "Senpai in the manga"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "man-ga-nohiroin",
+      "name": {
+        "original_lang": "ja",
+        "original": "漫画のヒロイン",
+        "translated": {
+          "ko": "만화 속 히로인",
+          "en": "Heroine in the manga"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "arisuno-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ありすの母",
+        "translated": {
+          "ko": "앨리스의 어머니",
+          "en": "Alice's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kitsu-cha-gurittano-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "喫茶グリッターの客",
+        "translated": {
+          "ko": "찻집 글리터의 손님",
+          "en": "Café Glitter customer"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-kyuu-kai-kai-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "研究会会員",
+        "translated": {
+          "ko": "연구회 회원",
+          "en": "Fan club member"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gai-no-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人",
+        "translated": {
+          "ko": "마을 사람",
+          "en": "Townsperson"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "fan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファン",
+        "translated": {
+          "ko": "팬",
+          "en": "Fan"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kirakirandono-you-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "キラキランドの妖精",
+        "translated": {
+          "ko": "키라키랜드의 요정",
+          "en": "Kirakiland fairy"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-no-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "男の子",
+        "translated": {
+          "ko": "남자아이",
+          "en": "Boy"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "係員",
+        "translated": {
+          "ko": "직원",
+          "en": "Attendant"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "toreiruranna",
+      "name": {
+        "original_lang": "ja",
+        "original": "トレイルランナー",
+        "translated": {
+          "ko": "트레일 러너",
+          "en": "Trail runner"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性店員",
+        "translated": {
+          "ko": "여성 점원",
+          "en": "Female clerk"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "pan-oku-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "パン屋さん",
+        "translated": {
+          "ko": "빵집 주인",
+          "en": "Baker"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tai-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "大家",
+        "translated": {
+          "ko": "집주인",
+          "en": "Landlord"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-ka-ten-no-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "青果店の店員",
+        "translated": {
+          "ko": "청과점 점원",
+          "en": "Greengrocer clerk"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sho-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "書店員",
+        "translated": {
+          "ko": "서점 직원",
+          "en": "Bookstore clerk"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "konkuruno-shutsu-en-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "コンクールの出演者",
+        "translated": {
+          "ko": "콩쿠르 출연자",
+          "en": "Contest performer"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "fuu-sen-noo-shi-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "風船のお姉さん",
+        "translated": {
+          "ko": "풍선 언니",
+          "en": "Balloon lady"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-sho",
+      "name": {
+        "original_lang": "ja",
+        "original": "司書",
+        "translated": {
+          "ko": "사서",
+          "en": "Librarian"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "ko": "아이",
+          "en": "Child"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hou-sou-bu-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "放送部員",
+        "translated": {
+          "ko": "방송부원",
+          "en": "Broadcasting club member"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dou-kyuu-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "同級生",
+        "translated": {
+          "ko": "동급생",
+          "en": "Classmate"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "anaunsa",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナウンサー",
+        "translated": {
+          "ko": "아나운서",
+          "en": "Announcer"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "puritisutoano-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "プリティストアの客",
+        "translated": {
+          "ko": "프리티 스토어의 손님",
+          "en": "Pretty Store customer"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "totto",
+      "name": {
+        "original_lang": "ja",
+        "original": "トット",
+        "translated": {
+          "ko": "토토",
+          "en": "Totto"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-movie-kirakki-live"
+      }
+    },
+    {
+      "id": "tera",
+      "name": {
+        "original_lang": "ja",
+        "original": "テラ",
+        "translated": {
+          "ko": "테라",
+          "en": "Terra"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-movie-kirakki-live"
+      }
+    },
+    {
+      "id": "amasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アマス",
+        "translated": {
+          "ko": "아마스",
+          "en": "Amasu"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-movie-kirakki-live"
+      }
+    },
+    {
+      "id": "den-setsu-noaidoru",
+      "name": {
+        "original_lang": "ja",
+        "original": "伝説のアイドル",
+        "translated": {
+          "ko": "전설의 아이돌",
+          "en": "Legendary idol"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-movie-kirakki-live"
+      },
+      "nameless": true
+    },
+    {
+      "id": "midori",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミドリ",
+        "translated": {
+          "ko": "미도리",
+          "en": "Midori"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-movie-kirakki-live"
+      }
+    },
+    {
+      "id": "san-ko-you-sei-noojisan",
+      "name": {
+        "original_lang": "ja",
+        "original": "珊瑚妖精のおじさん",
+        "translated": {
+          "ko": "산호 요정 아저씨",
+          "en": "Coral fairy man"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-movie-kirakki-live"
+      },
+      "nameless": true
+    },
+    {
+      "id": "san-ko-you-sei-no-chou-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "珊瑚妖精の長老",
+        "translated": {
+          "ko": "산호 요정 장로",
+          "en": "Coral fairy elder"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-movie-kirakki-live"
+      },
+      "nameless": true
+    },
+    {
+      "id": "san-ko-you-sei-no-shi-domotachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "珊瑚妖精の子どもたち",
+        "translated": {
+          "ko": "산호 요정 아이들",
+          "en": "Coral fairy children"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-movie-kirakki-live"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yamikurage",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤミクラゲ",
+        "translated": {
+          "ko": "야미쿠라게",
+          "en": "Yamikurage"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-movie-kirakki-live"
+      }
+    },
+    {
+      "id": "gorira",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴリラ",
+        "translated": {
+          "ko": "고릴라",
+          "en": "Gorilla"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-movie-kirakki-live"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yagi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤギ",
+        "translated": {
+          "ko": "염소",
+          "en": "Goat"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-movie-kirakki-live"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ressa",
+      "name": {
+        "original_lang": "ja",
+        "original": "レッサー",
+        "translated": {
+          "ko": "레서",
+          "en": "Lesser"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-movie-kirakki-live"
+      },
+      "nameless": true
+    },
+    {
+      "id": "fenekku",
+      "name": {
+        "original_lang": "ja",
+        "original": "フェネック",
+        "translated": {
+          "ko": "페넥",
+          "en": "Fennec"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-movie-kirakki-live"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shika",
+      "name": {
+        "original_lang": "ja",
+        "original": "シカ",
+        "translated": {
+          "ko": "사슴",
+          "en": "Deer"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-movie-kirakki-live"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kiji",
+      "name": {
+        "original_lang": "ja",
+        "original": "キジ",
+        "translated": {
+          "ko": "꿩",
+          "en": "Pheasant"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-movie-kirakki-live"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ookami",
+      "name": {
+        "original_lang": "ja",
+        "original": "オオカミ",
+        "translated": {
+          "ko": "늑대",
+          "en": "Wolf"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-movie-kirakki-live"
+      },
+      "nameless": true
+    },
+    {
+      "id": "zonbiaidoru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゾンビアイドル",
+        "translated": {
+          "ko": "좀비 아이돌",
+          "en": "Zombie idol"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-movie-kirakki-live"
+      },
+      "nameless": true
+    },
+    {
+      "id": "antianzunorida",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンティアンズのリーダー",
+        "translated": {
+          "ko": "앤티앤즈의 리더",
+          "en": "Leader of the Antiants"
+        }
+      },
+      "first_appearance": {
+        "work": "kimi-to-idol-precure-movie-kirakki-live"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%9F%E3%81%A8%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%97%E3%83%AA%E3%82%AD%E3%83%A5%E3%82%A2%E2%99%AA",
+      "title": "キミとアイドルプリキュア♪",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/%EB%84%88%EC%99%80_%EC%95%84%EC%9D%B4%EB%8F%8C_%ED%94%84%EB%A6%AC%ED%81%90%EC%96%B4%E2%99%AA",
+      "title": "너와 아이돌 프리큐어♪",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/You_and_Idol_Pretty_Cure",
+      "title": "You and Idol Pretty Cure",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "rei-boku-kyou-na",
+  "slug": "rei-boku-kyou-na",
+  "name": {
+    "original_lang": "ja",
+    "original": "鈴木杏奈",
+    "aliases": {
+      "ja": [
+        "すずきあんな"
+      ]
+    },
+    "translated": {
+      "ko": "스즈키 안나",
+      "en": "Anna Suzuki"
+    }
+  },
+  "gender": "female",
+  "birth": "2003-12-05",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E6%9D%8F%E5%A5%88"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E6%9D%8F%E5%A5%88",
+      "title": "鈴木杏奈",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-04",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-04"
+    },
+    "skill_version": "0.9.0"
+  }
+}

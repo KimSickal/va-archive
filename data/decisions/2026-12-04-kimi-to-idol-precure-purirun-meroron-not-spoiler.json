@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-04-kimi-to-idol-precure-purirun-meroron-not-spoiler",
+  "date": "2026-12-04",
+  "kind": "field_value",
+  "subjects": [
+    {
+      "kind": "character",
+      "id": "kimi-to-idol-precure/purirun",
+      "field": "/spoiler"
+    },
+    {
+      "kind": "character",
+      "id": "kimi-to-idol-precure/meroron",
+      "field": "/spoiler"
+    }
+  ],
+  "decision": "プリルン・メロロンは spoiler にしない（現状維持、aliases のキュアズキューン/キュアキッスもそのまま）。Credit.spoiler も付けない",
+  "rationale": "docs/06 5-1 の基準は『存在や正体そのものが作品中盤以降に明かされる』キャラ。両名は第1話からの主要キャラで存在は隠されていない。キュアズキューン/キュアキッスは第17話初登場、第19話で正体（プリルン/メロロン）が明かされ、全49話の中盤より前。第17・18話は変身後の声優クレジットが『？？？』だったが、Credit の対象であるプリルン/メロロン自体の声優は第1話から公開されており、シークレットキャストには当たらない",
+  "evidence": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/キミとアイドルプリキュア♪",
+      "tier": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/You_and_Idol_Pretty_Cure",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}
