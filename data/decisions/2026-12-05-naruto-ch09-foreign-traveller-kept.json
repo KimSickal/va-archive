@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-05-naruto-ch09-foreign-traveller-kept",
+  "date": "2026-12-05",
+  "kind": "field_value",
+  "subjects": [
+    {
+      "kind": "character",
+      "id": "naruto/foreign-traveller"
+    },
+    {
+      "kind": "character",
+      "id": "naruto/gai-jin-no-ryo-jin"
+    },
+    {
+      "kind": "work",
+      "id": "naruto-shippuden-ch09"
+    }
+  ],
+  "decision": "ch09의 'Foreign traveller'(河西健吾, unverified)와 外人の旅人(東正実) 두 캐릭터를 그대로 유지. 데이터 변경 없음.",
+  "rationale": "Narutopedia 186화는 東正実 'Traveller', 河西健吾 'Foreign traveller'로 따로 적고 일본어 1차 출처가 없음. 중재 추천 A, 사용자 사전 승인(2026-12-05).",
+  "evidence": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%AD%A3%E5%AE%9F",
+      "tier": 2
+    },
+    {
+      "url": "https://naruto.fandom.com/wiki/Ah,_the_Medicine_of_Youth",
+      "tier": 3
+    }
+  ],
+  "decided_by": "user"
+}

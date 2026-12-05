@@ -1,0 +1,70 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-05-naruto-romaji-only-performers",
+  "date": "2026-12-05",
+  "kind": "other",
+  "subjects": [
+    {
+      "kind": "person",
+      "id": "kentaro-kazama"
+    },
+    {
+      "kind": "person",
+      "id": "yusuke"
+    },
+    {
+      "kind": "person",
+      "id": "suguru-inoue"
+    },
+    {
+      "kind": "person",
+      "id": "yuki-2"
+    },
+    {
+      "kind": "person",
+      "id": "yuki-kanno"
+    },
+    {
+      "kind": "person",
+      "id": "takuya-iwahana"
+    },
+    {
+      "kind": "work",
+      "id": "naruto-shippuden-ch09"
+    },
+    {
+      "kind": "work",
+      "id": "naruto-shippuden-ch11"
+    },
+    {
+      "kind": "work",
+      "id": "naruto-shippuden-ch13"
+    },
+    {
+      "kind": "work",
+      "id": "naruto-shippuden-ch15"
+    },
+    {
+      "kind": "work",
+      "id": "naruto-shippuden-ch20"
+    }
+  ],
+  "decision": "Narutopedia 회차 크레딧에 로마자로만 나오는 일본 출연자를 original_lang en 인물(latin 없음)로 만들고 크레딧은 unverified로 기록: Kentaro Kazama(ch09 仮面の忍), Yusuke(ch11 Yūsuke), Suguru Inoue(ch11 Kiri chūnin), Yuki(ch13 雲隠れの里の人々, YUKI(가수)와 별인으로 yuki-2), Yuki Kanno(ch15 連合の忍 — 300화는 ch15 범위라 이전 보고의 ch16을 바로잡음), Takuya Iwahana(ch20 Muyami). Seiko Ueda(ch11 Girls)는 うえだ星子(ja.wikipedia 출연 목록 '疾風伝（女の子）')로 확인되어 기존 인물 ueda-sei-shi의 女の子 크레딧으로 기록. ch09의 나머지 생략분(逢笠恵祐·東正実·塩谷綾子·溝邉祐子·笹井千恵子)과 Yusuke Ochiai(落合佑介)는 이미 반영되어 있음.",
+  "rationale": "사용자 결정(2026-12-05, docs/03 §5 '로마자로만 알려진 일본 출연자'): 완전성 우선, 일본어 이름을 찾으면 병합. 중재 추천(A 생략)은 사용자 답으로 대체됨. 'Yuki'는 person-id가 가수 YUKI(1972년생, JUDY AND MARY)를 표기 일치로 reuse 제안했으나 동일인 근거가 없어 별도 인물.",
+  "evidence": [
+    {
+      "url": "https://naruto.fandom.com/wiki/Gaara%27s_Bond",
+      "tier": 3
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%88%E3%81%A0%E6%98%9F%E5%AD%90",
+      "quote": "NARUTO -ナルト- 疾風伝（女の子）",
+      "tier": 2
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=135062",
+      "tier": 2
+    }
+  ],
+  "decided_by": "user"
+}

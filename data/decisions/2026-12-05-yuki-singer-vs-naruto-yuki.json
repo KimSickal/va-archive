@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-05-yuki-singer-vs-naruto-yuki",
+  "date": "2026-12-05",
+  "kind": "different_person",
+  "subjects": [
+    {
+      "kind": "person",
+      "id": "yuki"
+    },
+    {
+      "kind": "person",
+      "id": "yuki-2"
+    }
+  ],
+  "decision": "yuki(YUKI, 가수, 1972년생)와 yuki-2(Narutopedia 282화 'Kumo people' 출연자 'Yuki', 로마자만 알려짐)는 다른 사람으로 둔다.",
+  "rationale": "표기만 같을 뿐 동일인 근거가 없다. YUKI(JUDY AND MARY)의 ja.wikipedia는 주제가를 부른 劇場版 NARUTO 대활극!雪姫忍法帖(2004)의 子供 역 카메오만 적고 疾風伝 TV 출연은 없다. 疾風伝 282화 'Yuki'는 다른 단역 성우 4명과 함께 묶인 군중 크레딧이라 가수 본인으로 볼 근거가 없다. 일본어 이름을 찾으면 다시 병합 여부를 본다.",
+  "evidence": [
+    {
+      "url": "https://naruto.fandom.com/wiki/The_Secret_Origin_of_the_Ultimate_Tag_Team!!",
+      "tier": 3
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/YUKI_(%E6%AD%8C%E6%89%8B)",
+      "tier": 2,
+      "quote": "劇場版 NARUTO -ナルト- 大活劇!雪姫忍法帖だってばよ!!（2004年） - 子供 役"
+    }
+  ],
+  "decided_by": "user"
+}
