@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "jo-yeong-mi",
+  "slug": "jo-yeong-mi",
+  "name": {
+    "original_lang": "ko",
+    "original": "조영미",
+    "translated": {
+      "en": "Yeong-mi Jo",
+      "ja": "チョ・ヨンミ"
+    }
+  },
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%98%81%EB%AF%B8"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%98%81%EB%AF%B8",
+      "title": "조영미",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "hunter-x-hunter-pilot-1998",
+  "franchise_id": "hunter-x-hunter",
+  "type": "anime_special",
+  "title": {
+    "original_lang": "ja",
+    "original": "HUNTER×HUNTER パイロット版",
+    "aliases": {
+      "ja": [
+        "ジャンプ・スーパー・アニメツアー'98 HUNTER×HUNTER"
+      ]
+    },
+    "translated": {
+      "ko": "헌터×헌터 파일럿판",
+      "en": "Hunter x Hunter (pilot)"
+    }
+  },
+  "order": 1,
+  "status": "finished",
+  "start_date": "1998",
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "スタジオぴえろ",
+      "latin": "Studio Pierrot",
+      "official": {
+        "en": "Studio Pierrot",
+        "ko": "스튜디오 피에로"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/HUNTER%C3%97HUNTER#パイロット版"
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "en",
+          "ko"
+        ]
+      },
+      "credits": [
+        {
+          "character": "gon-furikusu",
+          "person": "shou-hon-ri-kou",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "kurapika",
+          "person": "nichi-kou-nori-shi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "character": "reorio-paradinaito",
+          "person": "shin-na-en-nen",
+          "role": "main",
+          "credited_as": "林延年",
+          "source_refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "character": "kaito",
+          "person": "chuu-gen-mo",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "character": "mito",
+          "person": "kou-son-mei-bi",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "character": "gonno-so-so-bo",
+          "person": "bi-shou-hei-shi-shin-kou",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "character": "sen-chou",
+          "person": "dai-kai-ken-ni",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "character": "sen-in",
+          "person": "shou-wa-den-kou-hei",
+          "role": "minor",
+          "source_refs": [
+            "s9"
+          ]
+        },
+        {
+          "character": "son-jin",
+          "person": "boku-dai-shuu-shin",
+          "role": "minor",
+          "source_refs": [
+            "s10"
+          ]
+        },
+        {
+          "character": "yaku-mei-nashi-10",
+          "person": "fu-kashi-gi-haku",
+          "role": "minor",
+          "note": {
+            "original_lang": "ja",
+            "original": "役柄不明",
+            "translations": {
+              "ko": "배역 미상",
+              "en": "Role unknown"
+            },
+            "translated": [
+              "en",
+              "ko"
+            ]
+          },
+          "source_refs": [
+            "s11"
+          ],
+          "verification": "unverified"
+        }
+      ],
+      "source_refs": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/HUNTER%C3%97HUNTER",
+      "title": "HUNTER×HUNTER",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E6%A2%A8%E9%A6%99",
+      "title": "松本梨香",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%AB%99%E3%81%AE%E3%82%8A%E5%AD%90",
+      "title": "日髙のり子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%A5%88%E5%BB%B6%E5%B9%B4",
+      "title": "神奈延年",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%8E%9F%E8%8C%82",
+      "title": "中原茂",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s6",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E6%9D%91%E6%98%8E%E7%BE%8E",
+      "title": "岡村明美",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s7",
+      "url": "https://ja.wikipedia.org/wiki/HUNTER%C3%97HUNTER%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9",
+      "title": "HUNTER×HUNTERの登場人物",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s8",
+      "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E6%B5%B7%E8%B3%A2%E4%BA%8C",
+      "title": "内海賢二",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s9",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%92%8C%E7%94%B0%E8%B2%A2%E5%B9%B3",
+      "title": "小和田貢平",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s10",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E5%86%85%E7%A7%80%E4%BF%A1",
+      "title": "木内秀信",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s11",
+      "url": "https://ja.wikipedia.org/wiki/%E5%86%A8%E6%A8%AB%E7%BE%A9%E5%8D%9A",
+      "title": "冨樫義博",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

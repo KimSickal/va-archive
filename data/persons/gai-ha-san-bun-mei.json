@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "gai-ha-san-bun-mei",
+  "slug": "bunmei-tobayama",
+  "name": {
+    "original_lang": "ja",
+    "original": "外波山文明",
+    "latin": "Bunmei Tobayama",
+    "aliases": {
+      "ja": [
+        "とばやまぶんめい"
+      ]
+    },
+    "translated": {
+      "ko": "도바야마 분메이",
+      "en": "Bunmei Tobayama"
+    }
+  },
+  "birth": "1947-01-11",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%A4%96%E6%B3%A2%E5%B1%B1%E6%96%87%E6%98%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=14091",
+      "title": "Bunmei Tobayama - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E6%B3%A2%E5%B1%B1%E6%96%87%E6%98%8E",
+      "title": "外波山文明",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

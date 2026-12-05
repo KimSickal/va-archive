@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shaku-sen-tai-kai",
+  "slug": "daisuke-ishikawa",
+  "name": {
+    "original_lang": "ja",
+    "original": "石川大介",
+    "latin": "Daisuke Ishikawa",
+    "aliases": {
+      "ja": [
+        "いしかわだいすけ"
+      ]
+    },
+    "translated": {
+      "ko": "이시카와 다이스케",
+      "en": "Daisuke Ishikawa"
+    }
+  },
+  "gender": "male",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B7%9D%E5%A4%A7%E4%BB%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=9393",
+      "title": "Daisuke Ishikawa - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B7%9D%E5%A4%A7%E4%BB%8B",
+      "title": "石川大介",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

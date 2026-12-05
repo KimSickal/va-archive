@@ -1,0 +1,835 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "hunter-x-hunter-1999-ova",
+  "franchise_id": "hunter-x-hunter",
+  "type": "anime_ova",
+  "title": {
+    "original_lang": "ja",
+    "original": "HUNTER×HUNTER ORIGINAL VIDEO ANIMATION",
+    "official": {
+      "ko": "헌터X헌터 OVA"
+    },
+    "aliases": {
+      "ja": [
+        "HUNTER×HUNTER（OVA第1期）",
+        "HUNTER×HUNTER OVA"
+      ],
+      "en": [
+        "Hunter x Hunter (OAV)",
+        "Hunter x Hunter: Yorknew City"
+      ]
+    },
+    "translated": {
+      "en": "Hunter x Hunter OVA"
+    }
+  },
+  "order": 5,
+  "status": "finished",
+  "start_date": "2002-01-17",
+  "end_date": "2002-04-17",
+  "episodes": 8,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "日本アニメーション",
+      "latin": "Nippon Animation",
+      "official": {
+        "en": "Nippon Animation",
+        "ko": "닛폰 애니메이션"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/HUNTER%C3%97HUNTER_%281999%E5%B9%B4%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%29",
+    "ko": "https://ko.wikipedia.org/wiki/%ED%97%8C%ED%84%B0_%C3%97_%ED%97%8C%ED%84%B0_%281999%EB%85%84_%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98%29"
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "en",
+          "ko"
+        ]
+      },
+      "release_date": "2002-01-17",
+      "last_release_date": "2002-04-17",
+      "credits": [
+        {
+          "character": "gon-furikusu",
+          "person": "chiku-dai-jun-shi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "kirua-zorudikku",
+          "person": "san-kyou-ka-na-shi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "character": "kurapika",
+          "person": "kou-hi-den-yuki",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "character": "reorio-paradinaito",
+          "person": "kyou-den-hozumi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "character": "hisoka",
+          "person": "kou-kyou-kou-ju",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "machi-komachine",
+          "person": "hei-boku-nori-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "character": "senritsu",
+          "person": "tarako",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "character": "kuroro-rushirufuru",
+          "person": "ei-ya-zen-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s9"
+          ]
+        },
+        {
+          "character": "pakunoda",
+          "person": "sei-kan-ka-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s10"
+          ]
+        },
+        {
+          "character": "feitan-potoo",
+          "person": "nichi-hi-ya-shu-ri",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s11"
+          ]
+        },
+        {
+          "character": "shizuku-murasaki",
+          "person": "bungoatsuko",
+          "role": "supporting",
+          "credited_as": "豊後敦子",
+          "source_refs": [
+            "s1",
+            "s12"
+          ]
+        },
+        {
+          "character": "miruki-zorudikku",
+          "person": "shaku-chou-ken",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s13"
+          ]
+        },
+        {
+          "character": "eriza",
+          "person": "sei-sui-mina",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "sukuwara",
+          "person": "morinori-kyuu",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s14"
+          ]
+        },
+        {
+          "character": "un-ten-shu-b",
+          "person": "kaku-kou-sou",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s15"
+          ]
+        },
+        {
+          "character": "nobunaga-hazama",
+          "person": "shou-san-you-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "korutopi",
+          "person": "ten-shin-yuu-kai",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s6",
+            "s16"
+          ]
+        },
+        {
+          "character": "irumi-zorudikku",
+          "person": "kou-dai-rei",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s17"
+          ]
+        },
+        {
+          "character": "sharunaku",
+          "person": "kou-ko-sei-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s18"
+          ]
+        },
+        {
+          "character": "finkusu-magukabu",
+          "person": "shou-hon-yoshirou",
+          "role": "supporting",
+          "credited_as": "松本吉朗",
+          "source_refs": [
+            "s1",
+            "s19"
+          ]
+        },
+        {
+          "character": "furankurin-borudo",
+          "person": "kin-shi-kou-shin",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "character": "neon-nosutorado",
+          "person": "zen-sen-yuu-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s20"
+          ]
+        },
+        {
+          "character": "ubogin",
+          "person": "chiku-hon-ei-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s21"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s22",
+        "s1"
+      ]
+    },
+    {
+      "id": "ko-anibox",
+      "language": "ko",
+      "kind": "dub",
+      "label": {
+        "original_lang": "ko",
+        "original": "한국어 더빙 (애니박스)",
+        "translations": {
+          "ja": "韓国語吹替（アニボックス）",
+          "en": "Korean dub (Anibox)"
+        },
+        "translated": [
+          "en",
+          "ja"
+        ]
+      },
+      "distributor": {
+        "original_lang": "ko",
+        "original": "애니박스",
+        "latin": "Anibox",
+        "official": {
+          "en": "Anibox"
+        }
+      },
+      "credits": [
+        {
+          "character": "gon-furikusu",
+          "person": "bae-jeong-min",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s23"
+          ]
+        },
+        {
+          "character": "kirua-zorudikku",
+          "person": "ji-mi-ae",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s24"
+          ]
+        },
+        {
+          "character": "kurapika",
+          "person": "cha-myeong-hwa",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s25"
+          ]
+        },
+        {
+          "character": "reorio-paradinaito",
+          "person": "choe-won-hyeong",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s26"
+          ]
+        },
+        {
+          "character": "senritsu",
+          "person": "gi-gyeong-ok",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s27"
+          ]
+        },
+        {
+          "character": "machi-komachine",
+          "person": "o-ju-yeon",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "hisoka",
+          "person": "jang-seong-ho",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "kuroro-rushirufuru",
+          "person": "song-jun-seok",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s28"
+          ]
+        },
+        {
+          "character": "pakunoda",
+          "person": "so-yeon",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s29"
+          ]
+        },
+        {
+          "character": "korutopi",
+          "person": "jang-eun-suk",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s30"
+          ]
+        },
+        {
+          "character": "finkusu-magukabu",
+          "person": "wi-hun",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s31"
+          ]
+        },
+        {
+          "character": "furankurin-borudo",
+          "person": "im-chae-heon",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s32"
+          ]
+        },
+        {
+          "character": "neon-nosutorado",
+          "person": "jeong-so-yeong",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s33"
+          ]
+        },
+        {
+          "character": "shizuku-murasaki",
+          "person": "i-ju-hui",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s34"
+          ]
+        },
+        {
+          "character": "sharunaku",
+          "person": "i-sang-hun",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s35"
+          ]
+        },
+        {
+          "character": "feitan-potoo",
+          "person": "yun-mi-na",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s36"
+          ]
+        },
+        {
+          "character": "nobunaga-hazama",
+          "person": "i-sang-heon",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s37"
+          ]
+        },
+        {
+          "character": "miruki-zorudikku",
+          "person": "eom-sang-hyeon",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "irumi-zorudikku",
+          "person": "i-seon",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ubogin",
+          "person": "gwon-yeong-ho",
+          "role": "supporting",
+          "source_refs": [
+            "s38"
+          ]
+        },
+        {
+          "character": "nikoru",
+          "person": "sin-han-ho",
+          "role": "minor",
+          "source_refs": [
+            "s40"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "kanaria",
+          "person": "yun-mi-na",
+          "role": "minor",
+          "source_refs": [
+            "s36"
+          ],
+          "verification": "unverified"
+        }
+      ],
+      "source_refs": [
+        "s1",
+        "s23",
+        "s39"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1135",
+      "title": "Hunter X Hunter (OAV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E9%A0%86%E5%AD%90",
+      "title": "竹内順子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%A9%8B%E5%8A%A0%E5%A5%88%E5%AD%90",
+      "title": "三橋加奈子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E6%96%90%E7%94%B0%E3%82%86%E3%81%8D",
+      "title": "甲斐田ゆき",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E9%83%B7%E7%94%B0%E3%81%BB%E3%81%A5%E3%81%BF",
+      "title": "郷田ほづみ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s6",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B9%BB%E5%BD%B1%E6%97%85%E5%9B%A3",
+      "title": "幻影旅団",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s7",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%A6%E6%9C%A8%E3%81%AE%E3%82%8A%E5%AD%90",
+      "title": "並木のり子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s8",
+      "url": "https://ja.wikipedia.org/wiki/TARAKO",
+      "title": "TARAKO",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s9",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E9%87%8E%E5%96%84%E4%B8%80",
+      "title": "永野善一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s10",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E9%96%A2%E4%BD%B3%E5%AD%90",
+      "title": "井関佳子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s11",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%AF%94%E9%87%8E%E6%9C%B1%E9%87%8C",
+      "title": "日比野朱里",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s12",
+      "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%BE%8C%E6%95%A6%E5%AD%90",
+      "title": "豊後敦子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s13",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%A1%9A%E5%A0%85",
+      "title": "石塚堅",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s14",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%AA%E3%83%8E%E3%83%AA%E4%B9%85",
+      "title": "モリノリ久",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s15",
+      "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E5%B2%A1%E8%81%A1",
+      "title": "鶴岡聡",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s16",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%A5%9E%E6%9C%89%E6%B5%B7",
+      "title": "天神有海",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s17",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E4%B9%83%E9%BA%97",
+      "title": "高乃麗",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s18",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%88%B8%E9%9D%96%E5%BA%83",
+      "title": "高戸靖広",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s19",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E3%83%A8%E3%82%B7%E3%83%AD%E3%82%A6",
+      "title": "松本ヨシロウ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s20",
+      "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E5%B7%9D%E5%84%AA%E5%AD%90",
+      "title": "前川優子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s21",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E6%9C%AC%E8%8B%B1%E5%8F%B2",
+      "title": "竹本英史",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s22",
+      "url": "https://ja.wikipedia.org/wiki/HUNTER%C3%97HUNTER_%281999%E5%B9%B4%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%29",
+      "title": "HUNTER×HUNTER (1999年のアニメ)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s23",
+      "url": "https://ko.wikipedia.org/wiki/%EB%B0%B0%EC%A0%95%EB%AF%BC",
+      "title": "배정민",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s24",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EB%AF%B8%EC%95%A0",
+      "title": "지미애",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s25",
+      "url": "https://ko.wikipedia.org/wiki/%EC%B0%A8%EB%AA%85%ED%99%94",
+      "title": "차명화",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s26",
+      "url": "https://ko.wikipedia.org/wiki/%EC%B5%9C%EC%9B%90%ED%98%95",
+      "title": "최원형",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s27",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EA%B2%BD%EC%98%A5",
+      "title": "기경옥",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s28",
+      "url": "https://ko.wikipedia.org/wiki/%EC%86%A1%EC%A4%80%EC%84%9D_%28%EC%84%B1%EC%9A%B0%29",
+      "title": "송준석 (성우)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s29",
+      "url": "https://ko.wikipedia.org/wiki/%EC%86%8C%EC%97%B0_%28%EC%84%B1%EC%9A%B0%29",
+      "title": "소연 (성우)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s30",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%9D%80%EC%88%99_%28%EC%84%B1%EC%9A%B0%29",
+      "title": "장은숙 (성우)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s31",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9C%84%ED%9B%88",
+      "title": "위훈",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s32",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9E%84%EC%B1%84%ED%97%8C",
+      "title": "임채헌",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s33",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%86%8C%EC%98%81_%28%EC%84%B1%EC%9A%B0%29",
+      "title": "정소영 (성우)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s34",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%A3%BC%ED%9D%AC_%28%EC%84%B1%EC%9A%B0%29",
+      "title": "이주희 (성우)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s35",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%83%81%ED%9B%88_%28%EC%84%B1%EC%9A%B0%29",
+      "title": "이상훈 (성우)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s36",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9C%A4%EB%AF%B8%EB%82%98",
+      "title": "윤미나",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s37",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%83%81%ED%97%8C_%28%EC%84%B1%EC%9A%B0%29",
+      "title": "이상헌 (성우)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s38",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B6%8C%EC%98%81%ED%98%B8_%28%EC%84%B1%EC%9A%B0%29",
+      "title": "권영호 (성우)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s39",
+      "url": "https://namu.wiki/w/%ED%97%8C%ED%84%B0%C3%97%ED%97%8C%ED%84%B0%281999%EB%85%84%20%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98%29",
+      "title": "헌터×헌터(1999년 애니메이션) - 나무위키",
+      "publisher": "namuwiki",
+      "tier": 3,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s40",
+      "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%ED%95%9C%ED%98%B8",
+      "title": "신한호",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}
