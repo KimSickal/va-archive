@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sa-tou-shuu-ki",
+  "slug": "shuki-sato",
+  "name": {
+    "original_lang": "ja",
+    "original": "佐藤愁貴",
+    "latin": "Shuki Sato",
+    "aliases": {
+      "ja": [
+        "さとうしゅうき"
+      ]
+    },
+    "translated": {
+      "ko": "사토 슈키",
+      "en": "Shuki Sato"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E6%84%81%E8%B2%B4"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E6%84%81%E8%B2%B4",
+      "title": "佐藤愁貴",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

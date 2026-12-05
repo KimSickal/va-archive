@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shin-fuku-ou",
+  "slug": "sakura-shinfuku",
+  "name": {
+    "original_lang": "ja",
+    "original": "新福桜",
+    "latin": "Sakura Shinfuku",
+    "aliases": {
+      "ja": [
+        "しんふくさくら"
+      ]
+    },
+    "translated": {
+      "ko": "신푸쿠 사쿠라",
+      "en": "Sakura Shinfuku"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%96%B0%E7%A6%8F%E6%A1%9C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E7%A6%8F%E6%A1%9C",
+      "title": "新福桜",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

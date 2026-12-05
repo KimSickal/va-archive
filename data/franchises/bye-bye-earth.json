@@ -1,0 +1,1590 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "bye-bye-earth",
+  "title": {
+    "original_lang": "ja",
+    "original": "ばいばい、アース",
+    "official": {
+      "en": "Bye Bye, Earth"
+    },
+    "translated": {
+      "ko": "바이바이, 어스"
+    }
+  },
+  "original_media": "novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%81%B0%E3%81%84%E3%81%B0%E3%81%84%E3%80%81%E3%82%A2%E3%83%BC%E3%82%B9"
+  },
+  "characters": [
+    {
+      "id": "raburakku-beru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラブラック＝ベル",
+        "official": {
+          "en": "Belle Lablac"
+        },
+        "translated": {
+          "ko": "라브락=벨"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "raburakku-shian",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラブラック＝シアン",
+        "official": {
+          "en": "Sian Lablac"
+        },
+        "translated": {
+          "ko": "라브락=시안"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "shandi-gafu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャンディ＝ガフ",
+        "official": {
+          "en": "Gaf Shandy"
+        },
+        "translated": {
+          "ko": "샨디=가프"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "kuesution-adonisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "クエスティオン＝アドニス",
+        "official": {
+          "en": "Adonis the Question"
+        },
+        "translated": {
+          "ko": "퀘스티온=아도니스"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "ginesu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギネス",
+        "official": {
+          "en": "Guinness"
+        },
+        "translated": {
+          "ko": "기네스"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "benedikutin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベネディクティン",
+        "aliases": {
+          "ja": [
+            "ベネティクティン",
+            "ベネット"
+          ],
+          "en": [
+            "Bennett"
+          ]
+        },
+        "official": {
+          "en": "Benedictine"
+        },
+        "translated": {
+          "ko": "베네딕틴"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "kiti-za-oru",
+      "name": {
+        "original_lang": "ja",
+        "original": "キティ＝ザ・オール",
+        "official": {
+          "en": "Kitty the All"
+        },
+        "translated": {
+          "ko": "키티=더 올"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "sheri",
+      "name": {
+        "original_lang": "ja",
+        "original": "シェリー",
+        "official": {
+          "en": "Shelly"
+        },
+        "translated": {
+          "ko": "셰리"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "doranbui",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドランブイ",
+        "official": {
+          "en": "Doranvi"
+        },
+        "translated": {
+          "ko": "드람부이"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "rohaido-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ローハイド王",
+        "official": {
+          "en": "King Lowhide"
+        },
+        "translated": {
+          "ko": "로하이드 왕"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "misuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミスト",
+        "official": {
+          "en": "Mist"
+        },
+        "translated": {
+          "ko": "미스트"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "kuraudo",
+      "name": {
+        "original_lang": "ja",
+        "original": "クラウド",
+        "official": {
+          "en": "Cloud"
+        },
+        "translated": {
+          "ko": "클라우드"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "titsiano",
+      "name": {
+        "original_lang": "ja",
+        "original": "ティツィアーノ",
+        "official": {
+          "en": "Titian"
+        },
+        "translated": {
+          "ko": "티치아노"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "kiru-rowaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "キール＝ロワール",
+        "official": {
+          "en": "Kir-Loire"
+        },
+        "translated": {
+          "ko": "키르=루아르"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "gaidansu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガイダンス",
+        "official": {
+          "en": "Guidance"
+        },
+        "translated": {
+          "ko": "가이던스"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "rundingu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルンディング",
+        "official": {
+          "en": "Lunding"
+        },
+        "translated": {
+          "ko": "룬딩"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "beruno-you-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベルの養母",
+        "translated": {
+          "ko": "벨의 양모",
+          "en": "Belle's adoptive mother"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "beruno-you-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベルの養父",
+        "translated": {
+          "ko": "벨의 양부",
+          "en": "Belle's adoptive father"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "perie",
+      "name": {
+        "original_lang": "ja",
+        "original": "ペリエ",
+        "official": {
+          "en": "Perry"
+        },
+        "translated": {
+          "ko": "페리에"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "jinbakku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジンバック",
+        "official": {
+          "en": "Jin Buck"
+        },
+        "translated": {
+          "ko": "진벅"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "tomu-korinzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "トム＝コリンズ",
+        "official": {
+          "en": "Tom Collins"
+        },
+        "translated": {
+          "ko": "톰=콜린스"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "neguroni",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネグローニ",
+        "official": {
+          "en": "Negroni"
+        },
+        "translated": {
+          "ko": "네그로니"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "kanpari",
+      "name": {
+        "original_lang": "ja",
+        "original": "カンパリ",
+        "official": {
+          "en": "Campari"
+        },
+        "translated": {
+          "ko": "캄파리"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "furozu",
+      "name": {
+        "original_lang": "ja",
+        "original": "フローズ",
+        "official": {
+          "en": "Froze"
+        },
+        "translated": {
+          "ko": "프로즈"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤー",
+        "official": {
+          "en": "Ja"
+        },
+        "translated": {
+          "ko": "야"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "sunou",
+      "name": {
+        "original_lang": "ja",
+        "original": "スノウ",
+        "official": {
+          "en": "Snow"
+        },
+        "translated": {
+          "ko": "스노우"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "kashisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "カシス",
+        "official": {
+          "en": "Cassis"
+        },
+        "translated": {
+          "ko": "카시스"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "hagisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハギス",
+        "official": {
+          "en": "Haggis"
+        },
+        "translated": {
+          "ko": "해기스"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "godon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴードン",
+        "official": {
+          "en": "Gordon"
+        },
+        "translated": {
+          "ko": "고든"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "sandi-korinzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "サンディ＝コリンズ",
+        "official": {
+          "en": "Sandy Collins"
+        },
+        "translated": {
+          "ko": "샌디=콜린스"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "tudi",
+      "name": {
+        "original_lang": "ja",
+        "original": "トゥディ",
+        "official": {
+          "en": "Today"
+        },
+        "translated": {
+          "ko": "투데이"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "poppusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ポップス",
+        "official": {
+          "en": "Pop"
+        },
+        "translated": {
+          "ko": "팝스"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "koraru",
+      "name": {
+        "original_lang": "ja",
+        "original": "コラル",
+        "official": {
+          "en": "Coral"
+        },
+        "translated": {
+          "ko": "코랄"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "vermouth",
+      "name": {
+        "original_lang": "en",
+        "original": "Vermouth",
+        "translated": {
+          "ja": "ベルモット",
+          "ko": "베르무트"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      }
+    },
+    {
+      "id": "kou-shou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "行商人",
+        "translated": {
+          "ko": "행상인",
+          "en": "Peddler"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "老人",
+        "translated": {
+          "ko": "노인",
+          "en": "Old man"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "getsu-shi-zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "月歯族",
+        "translated": {
+          "ko": "월치족",
+          "en": "Moon Tooth tribesman"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyuu-dou-zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "弓瞳族",
+        "translated": {
+          "ko": "궁동족",
+          "en": "Bow Eye tribesman"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ain",
+      "name": {
+        "original_lang": "ja",
+        "original": "アイン",
+        "official": {
+          "en": "Ain"
+        },
+        "translated": {
+          "ko": "아인"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      }
+    },
+    {
+      "id": "kaneru-korinzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "カーネル＝コリンズ",
+        "official": {
+          "en": "Colonel Collins"
+        },
+        "translated": {
+          "ko": "커널=콜린스"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      }
+    },
+    {
+      "id": "banbu",
+      "name": {
+        "original_lang": "ja",
+        "original": "バンブー",
+        "official": {
+          "en": "Bamboo"
+        },
+        "translated": {
+          "ko": "뱀부"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      }
+    },
+    {
+      "id": "tsuvai",
+      "name": {
+        "original_lang": "ja",
+        "original": "ツヴァイ",
+        "official": {
+          "en": "Zwei"
+        },
+        "translated": {
+          "ko": "츠바이"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      }
+    },
+    {
+      "id": "dorai",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドライ",
+        "official": {
+          "en": "Dry"
+        },
+        "translated": {
+          "ko": "드라이"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      }
+    },
+    {
+      "id": "gaidansuno-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガイダンスの鳥",
+        "translated": {
+          "ko": "가이던스의 새",
+          "en": "Guidance's bird"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "使者",
+        "translated": {
+          "ko": "사자",
+          "en": "Messenger"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "町人",
+        "translated": {
+          "ko": "마을 사람",
+          "en": "Townsperson"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "町人 2",
+        "translated": {
+          "ko": "마을 사람 2",
+          "en": "Townsperson 2"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-jin-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "町人 3",
+        "translated": {
+          "ko": "마을 사람 3",
+          "en": "Townsperson 3"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-jin-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "町人 4",
+        "translated": {
+          "ko": "마을 사람 4",
+          "en": "Townsperson 4"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-jin-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "町人 5",
+        "translated": {
+          "ko": "마을 사람 5",
+          "en": "Townsperson 5"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-jin-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "町人 6",
+        "translated": {
+          "ko": "마을 사람 6",
+          "en": "Townsperson 6"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士",
+        "translated": {
+          "ko": "검사",
+          "en": "Swordsman"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士 2",
+        "translated": {
+          "ko": "검사 2",
+          "en": "Swordsman 2"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士 3",
+        "translated": {
+          "ko": "검사 3",
+          "en": "Swordsman 3"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士 4",
+        "translated": {
+          "ko": "검사 4",
+          "en": "Swordsman 4"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shi-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士 5",
+        "translated": {
+          "ko": "검사 5",
+          "en": "Swordsman 5"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shi-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士 6",
+        "translated": {
+          "ko": "검사 6",
+          "en": "Swordsman 6"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shi-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士 7",
+        "translated": {
+          "ko": "검사 7",
+          "en": "Swordsman 7"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shi-8",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士 8",
+        "translated": {
+          "ko": "검사 8",
+          "en": "Swordsman 8"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shi-9",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士 9",
+        "translated": {
+          "ko": "검사 9",
+          "en": "Swordsman 9"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shi-10",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士 10",
+        "translated": {
+          "ko": "검사 10",
+          "en": "Swordsman 10"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shi-11",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士 11",
+        "translated": {
+          "ko": "검사 11",
+          "en": "Swordsman 11"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shi-12",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士 12",
+        "translated": {
+          "ko": "검사 12",
+          "en": "Swordsman 12"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shi-13",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士 13",
+        "translated": {
+          "ko": "검사 13",
+          "en": "Swordsman 13"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shi-14",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士 14",
+        "translated": {
+          "ko": "검사 14",
+          "en": "Swordsman 14"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shi-15",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士 15",
+        "translated": {
+          "ko": "검사 15",
+          "en": "Swordsman 15"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shi-16",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士 16",
+        "translated": {
+          "ko": "검사 16",
+          "en": "Swordsman 16"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shi-17",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士 17",
+        "translated": {
+          "ko": "검사 17",
+          "en": "Swordsman 17"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shi-18",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士 18",
+        "translated": {
+          "ko": "검사 18",
+          "en": "Swordsman 18"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shi-19",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士 19",
+        "translated": {
+          "ko": "검사 19",
+          "en": "Swordsman 19"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "神官",
+        "translated": {
+          "ko": "신관",
+          "en": "Priest"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-kan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "神官 2",
+        "translated": {
+          "ko": "신관 2",
+          "en": "Priest 2"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-kan-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "神官 3",
+        "translated": {
+          "ko": "신관 3",
+          "en": "Priest 3"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-kan-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "神官 4",
+        "translated": {
+          "ko": "신관 4",
+          "en": "Priest 4"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-kan-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "神官 5",
+        "translated": {
+          "ko": "신관 5",
+          "en": "Priest 5"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-kan-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "神官 6",
+        "translated": {
+          "ko": "신관 6",
+          "en": "Priest 6"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-kan-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "神官 7",
+        "translated": {
+          "ko": "신관 7",
+          "en": "Priest 7"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "priest-8",
+      "name": {
+        "original_lang": "en",
+        "original": "Priest 8",
+        "translated": {
+          "ja": "神官 8",
+          "ko": "신관 8"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客",
+        "translated": {
+          "ko": "관객",
+          "en": "Audience member"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-kyaku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客 2",
+        "translated": {
+          "ko": "관객 2",
+          "en": "Audience member 2"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-kyaku-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客 3",
+        "translated": {
+          "ko": "관객 3",
+          "en": "Audience member 3"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-kyaku-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客 4",
+        "translated": {
+          "ko": "관객 4",
+          "en": "Audience member 4"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "蛍族",
+        "translated": {
+          "ko": "반딧불이족",
+          "en": "Firefly tribesman"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-zoku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "蛍族 2",
+        "translated": {
+          "ko": "반딧불이족 2",
+          "en": "Firefly tribesman 2"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-zoku-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "蛍族 3",
+        "translated": {
+          "ko": "반딧불이족 3",
+          "en": "Firefly tribesman 3"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ki-zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "貴族",
+        "translated": {
+          "ko": "귀족",
+          "en": "Noble"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ki-zoku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "貴族 2",
+        "translated": {
+          "ko": "귀족 2",
+          "en": "Noble 2"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ki-zoku-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "貴族 3",
+        "translated": {
+          "ko": "귀족 3",
+          "en": "Noble 3"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ki-zoku-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "貴族 4",
+        "translated": {
+          "ko": "귀족 4",
+          "en": "Noble 4"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jin-kei",
+      "name": {
+        "original_lang": "ja",
+        "original": "人形",
+        "translated": {
+          "ko": "인형",
+          "en": "Doll"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jin-kei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "人形 2",
+        "translated": {
+          "ko": "인형 2",
+          "en": "Doll 2"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jin-kei-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "人形 3",
+        "translated": {
+          "ko": "인형 3",
+          "en": "Doll 3"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sairen",
+      "name": {
+        "original_lang": "ja",
+        "original": "サイレーン",
+        "translated": {
+          "ko": "사이렌",
+          "en": "Siren"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sairen-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "サイレーン 2",
+        "translated": {
+          "ko": "사이렌 2",
+          "en": "Siren 2"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "priest-9",
+      "name": {
+        "original_lang": "en",
+        "original": "Priest 9",
+        "translated": {
+          "ja": "神官 9",
+          "ko": "신관 9"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "swordsman-20",
+      "name": {
+        "original_lang": "en",
+        "original": "Swordsman 20",
+        "translated": {
+          "ja": "剣士 20",
+          "ko": "검사 20"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "doll-4",
+      "name": {
+        "original_lang": "en",
+        "original": "Doll 4",
+        "translated": {
+          "ja": "人形 4",
+          "ko": "인형 4"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "doll-5",
+      "name": {
+        "original_lang": "en",
+        "original": "Doll 5",
+        "translated": {
+          "ja": "人形 5",
+          "ko": "인형 5"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "doll-6",
+      "name": {
+        "original_lang": "en",
+        "original": "Doll 6",
+        "translated": {
+          "ja": "人形 6",
+          "ko": "인형 6"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "doll-7",
+      "name": {
+        "original_lang": "en",
+        "original": "Doll 7",
+        "translated": {
+          "ja": "人形 7",
+          "ko": "인형 7"
+        }
+      },
+      "first_appearance": {
+        "work": "bye-bye-earth-s2"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%B0%E3%81%84%E3%81%B0%E3%81%84%E3%80%81%E3%82%A2%E3%83%BC%E3%82%B9",
+      "title": "ばいばい、アース",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26581",
+      "title": "Bye Bye, Earth (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}
