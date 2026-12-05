@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-05-generic-labels-split-per-va",
+  "date": "2026-12-05",
+  "kind": "other",
+  "subjects": [
+    {
+      "kind": "franchise",
+      "id": "vigilante"
+    },
+    {
+      "kind": "franchise",
+      "id": "black-clover"
+    },
+    {
+      "kind": "franchise",
+      "id": "kimetsu-no-yaiba"
+    }
+  ],
+  "decision": "같은 일반 역명을 여러 성우가 맡은 nameless 캐릭터 365개를 성우별로 분리(기존 ID는 첫 성우, 나머지는 「역명 n」 새 캐릭터 921개, 36개 프랜차이즈). 疾風怒濤三兄弟는 크레딧 표기 1·2·3 순으로 분리하고 표기는 note. 한국어 더빙 크레딧도 같은 규칙을 적용: 출처가 일본어판 특정 배역에 대응시키지 않으면 한국어 출처의 역명(original_lang ko)으로 한국어 성우마다 별개 캐릭터를 둔다(그 작품의 해당 역명 크레딧이 일본어판·한국어판 각 1명뿐이면 그 일본어판 배역에 둔다). 특정 개인을 가리키는 역명(公女殿下の家庭教師 教授, 池谷の母親, 夢子の母/父, オガミ婆の孫, ナレーション)과 hunter-x-hunter·fullmetal-alchemist의 판 간 대응 캐릭터는 제외",
+  "rationale": "사용자 결정(2026-12-05): 일반 역명(少年 등)을 여러 성우가 맡으면 성우마다 별개 캐릭터, 같은 인물 출처가 있을 때만 병합. 비질란테 中재 m3(1명 vs 3명)도 이 규칙으로 정리",
+  "decided_by": "user"
+}

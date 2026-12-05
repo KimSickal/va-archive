@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-05-mha-m5-m7-keep",
+  "date": "2026-12-05",
+  "kind": "field_value",
+  "subjects": [
+    {
+      "kind": "work",
+      "id": "my-hero-academia-s2"
+    },
+    {
+      "kind": "work",
+      "id": "my-hero-academia-s3"
+    },
+    {
+      "kind": "franchise",
+      "id": "my-hero-academia"
+    }
+  ],
+  "decision": "m5 한국어 S2/S3 release_date 비움 유지, m6 More 한국어 방영일 비움 유지, m7 More 한국어 프레젠트 마이크(황창영) 크레딧 그대로 유지(unverified)",
+  "rationale": "m5: 유일한 출처(namu)가 자기모순. m6: 방영 예정 글뿐이고 실제 방영 출처 없음. m7: 한국어 크레딧 표기대로. 중재 추천 A를 2026-12-05 사용자 결정(이전 배치 미결은 오늘 규칙+추천안대로)으로 반영",
+  "evidence": [
+    {
+      "url": "https://m.cafe.daum.net/CastingBank/5AC4/277",
+      "tier": 3
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=38146",
+      "tier": 2
+    }
+  ],
+  "decided_by": "user"
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-05-ff14-wedge-ko-va",
+  "date": "2026-12-05",
+  "kind": "field_value",
+  "subjects": [
+    {
+      "kind": "franchise",
+      "id": "final-fantasy-14"
+    },
+    {
+      "kind": "person",
+      "id": "gim-yeong-chan"
+    }
+  ],
+  "decision": "FF14 한국어판 웨지는 김영찬 유지(verification unverified, 충돌 note 유지). 김소형(인벤) 크레딧은 추가하지 않음",
+  "rationale": "ko.wikipedia 김영찬 문서(Tier 2, 재확인)는 웨지를 명시. 인벤 목록(Tier 3)은 비그스·웨지 칸에 같은 값(김소형)을 넣어 복사 오류로 보임(verify-2). 2026-12-05 사용자 결정(이전 배치 미결은 추천안대로)",
+  "evidence": [
+    {
+      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%98%81%EC%B0%AC_(%EC%84%B1%EC%9A%B0)",
+      "tier": 2
+    },
+    {
+      "url": "https://www.inven.co.kr/board/ff14/4338/4182",
+      "tier": 3
+    }
+  ],
+  "decided_by": "user"
+}
