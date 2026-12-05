@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hi-go-makoto",
+  "slug": "makoto-higo",
+  "name": {
+    "original_lang": "ja",
+    "original": "肥後マコト",
+    "latin": "Makoto Higo",
+    "aliases": {
+      "ja": [
+        "肥後誠",
+        "ひごまこと"
+      ]
+    },
+    "translated": {
+      "ko": "히고 마코토",
+      "en": "Makoto Higo"
+    }
+  },
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%82%A5%E5%BE%8C%E3%83%9E%E3%82%B3%E3%83%88"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=943",
+      "title": "Makoto Higo - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E8%82%A5%E5%BE%8C%E3%83%9E%E3%82%B3%E3%83%88",
+      "title": "肥後マコト",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

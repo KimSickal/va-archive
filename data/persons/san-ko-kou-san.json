@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-ko-kou-san",
+  "slug": "kozo-mito",
+  "name": {
+    "original_lang": "ja",
+    "original": "三戸耕三",
+    "latin": "Kōzō Mito",
+    "aliases": {
+      "ja": [
+        "みとこうぞう"
+      ]
+    },
+    "translated": {
+      "ko": "미토 코조",
+      "en": "Kōzō Mito"
+    }
+  },
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%88%B8%E8%80%95%E4%B8%89"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=16594",
+      "title": "Kōzō Mito - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%88%B8%E8%80%95%E4%B8%89",
+      "title": "三戸耕三",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

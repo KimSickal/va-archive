@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "t-kimura",
+  "slug": "t-kimura",
+  "name": {
+    "original_lang": "ja",
+    "original": "t-kimura",
+    "latin": "t-kimura",
+    "official": {
+      "en": "t-kimura"
+    },
+    "translated": {
+      "ko": "티키무라"
+    }
+  },
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/T-kimura"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/T-kimura",
+      "title": "T-kimura",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}
