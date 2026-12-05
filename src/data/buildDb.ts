@@ -16,9 +16,13 @@ export interface BuildInput {
 const uniq = <T>(xs: T[]) => [...new Set(xs)];
 const keysOf = (forms: string[]) => uniq(forms.map(normalize).filter(Boolean));
 
+/** order(음수·소수 가능)를 문자열 비교로도 숫자 순서가 되도록 고정폭으로 바꾼다 (-100000 < order < 900000, 소수 셋째 자리까지) */
+const orderKey = (order: number | undefined) =>
+  String(Math.round(((order ?? 999) + 100000) * 1000)).padStart(10, '0');
+
 /** 작품 정렬 키: 시작일 → order → id */
 export function workSortKey(w: Work): string {
-  return `${w.start_date ? partialDateStart(w.start_date) : '9999-99-99'}|${String(w.order ?? 999).padStart(4, '0')}|${w.id}`;
+  return `${w.start_date ? partialDateStart(w.start_date) : '9999-99-99'}|${orderKey(w.order)}|${w.id}`;
 }
 
 export function buildDb(input: BuildInput, builtAt = new Date().toISOString()): Db {
