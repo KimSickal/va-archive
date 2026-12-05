@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-taku-ki-you",
+  "slug": "takahiro-miyake",
+  "name": {
+    "original_lang": "ja",
+    "original": "三宅貴洋",
+    "latin": "Takahiro Miyake",
+    "aliases": {
+      "ja": [
+        "みやけたかひろ"
+      ]
+    },
+    "translated": {
+      "ko": "미야케 타카히로",
+      "en": "Takahiro Miyake"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%AE%85%E8%B2%B4%E6%B4%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%AE%85%E8%B2%B4%E6%B4%8B",
+      "title": "三宅貴洋",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

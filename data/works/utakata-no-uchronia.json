@@ -1,0 +1,413 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "utakata-no-uchronia",
+  "franchise_id": "utakata-no-uchronia",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "泡沫のユークロニア",
+    "latin": "Utakata no Uchronia",
+    "aliases": {
+      "ja": [
+        "うたかたのゆーくろにあ"
+      ]
+    },
+    "translated": {
+      "ko": "포말의 유크로니아",
+      "en": "Utakata no Uchronia"
+    }
+  },
+  "order": 1,
+  "status": "released",
+  "start_date": "2024-04-11",
+  "platforms": [
+    "switch"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "ブロッコリー",
+      "latin": "Broccoli",
+      "official": {
+        "en": "Broccoli"
+      },
+      "translated": {
+        "ko": "브로콜리"
+      }
+    }
+  ],
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2024-04-11",
+      "credits": [
+        {
+          "character": "shi-dai",
+          "person": "shou-rin-sen-kou",
+          "role": "main",
+          "source_refs": [
+            "s3",
+            "s1"
+          ]
+        },
+        {
+          "character": "i",
+          "person": "kou-hon-shin-gen",
+          "role": "main",
+          "source_refs": [
+            "s4",
+            "s1"
+          ]
+        },
+        {
+          "character": "tan-setsu",
+          "person": "sei-tou-sou-ba",
+          "role": "main",
+          "source_refs": [
+            "s5",
+            "s1"
+          ]
+        },
+        {
+          "character": "i-2",
+          "person": "kou-kou-taku-ya",
+          "role": "main",
+          "source_refs": [
+            "s6",
+            "s1"
+          ]
+        },
+        {
+          "character": "ro-sou",
+          "person": "shou-kou-tei-shou",
+          "role": "main",
+          "source_refs": [
+            "s7",
+            "s1"
+          ]
+        },
+        {
+          "character": "shaku-ro",
+          "person": "a-za-jou-you-hei",
+          "role": "supporting",
+          "source_refs": [
+            "s8",
+            "s1"
+          ]
+        },
+        {
+          "character": "tai-ju",
+          "person": "hou-ei-ri-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s9",
+            "s1"
+          ]
+        },
+        {
+          "character": "ran-haku",
+          "person": "ko-koku-kiku-shi-kai",
+          "role": "supporting",
+          "source_refs": [
+            "s10",
+            "s1"
+          ]
+        },
+        {
+          "character": "ku-kitsu",
+          "person": "fuku-san-jun",
+          "role": "supporting",
+          "source_refs": [
+            "s11",
+            "s1"
+          ]
+        },
+        {
+          "character": "chou-ro",
+          "person": "kichi-son-wa-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s12",
+            "s1"
+          ]
+        },
+        {
+          "character": "suzu-on",
+          "person": "gan-den-you-ki",
+          "role": "supporting",
+          "source_refs": [
+            "s13",
+            "s1"
+          ]
+        },
+        {
+          "character": "ken-boku",
+          "person": "san-jou-tetsu",
+          "role": "supporting",
+          "source_refs": [
+            "s14",
+            "s1"
+          ]
+        },
+        {
+          "character": "u-getsu",
+          "person": "shou-rin-yuu-kai",
+          "role": "supporting",
+          "source_refs": [
+            "s15",
+            "s1"
+          ]
+        },
+        {
+          "character": "mei-shin",
+          "person": "nichi-ya-sou",
+          "role": "supporting",
+          "source_refs": [
+            "s16",
+            "s1"
+          ]
+        },
+        {
+          "character": "shou-haku",
+          "person": "gan-ki-sei-jitsu",
+          "role": "supporting",
+          "source_refs": [
+            "s17",
+            "s1"
+          ]
+        },
+        {
+          "character": "ki",
+          "person": "shaku-ken-bu-sai-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s18",
+            "s1"
+          ]
+        },
+        {
+          "character": "rou",
+          "person": "hin-den-ken-ni",
+          "role": "supporting",
+          "source_refs": [
+            "s19",
+            "s1"
+          ]
+        },
+        {
+          "character": "sen-chou",
+          "person": "kutsu-kou-shun",
+          "role": "supporting",
+          "source_refs": [
+            "s20",
+            "s1"
+          ]
+        },
+        {
+          "character": "saku",
+          "person": "yuu-boku-heki",
+          "role": "supporting",
+          "source_refs": [
+            "s21",
+            "s1"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://licobits-game.com/uchronia/",
+      "title": "泡沫のユークロニア ｜ Nintendo Switch用ソフト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.licobits-game.com/uchronia/product/",
+      "title": "PRODUCT [製品情報] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s3",
+      "url": "https://licobits-game.com/uchronia/character/detail.php?id=yashiro",
+      "title": "矢代(やしろ) - Yashiro ｜ CHARACTER [登場人物] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s4",
+      "url": "https://licobits-game.com/uchronia/character/detail.php?id=tobari",
+      "title": "帷(とばり) - Tobari ｜ CHARACTER [登場人物] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s5",
+      "url": "https://licobits-game.com/uchronia/character/detail.php?id=awayuki",
+      "title": "淡雪(あわゆき) - Awayuki ｜ CHARACTER [登場人物] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s6",
+      "url": "https://licobits-game.com/uchronia/character/detail.php?id=yori",
+      "title": "依(より) - Yori ｜ CHARACTER [登場人物] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s7",
+      "url": "https://licobits-game.com/uchronia/character/detail.php?id=tsuyukusa",
+      "title": "露草(つゆくさ) - Tsuyukusa ｜ CHARACTER [登場人物] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s8",
+      "url": "https://licobits-game.com/uchronia/character/detail.php?id=tsuwabuki",
+      "title": "石蕗(つわぶき) - Tsuwabuki ｜ CHARACTER [登場人物] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s9",
+      "url": "https://licobits-game.com/uchronia/character/detail.php?id=taijyu",
+      "title": "大樹(たいじゅ) - Taijyu ｜ CHARACTER [登場人物] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s10",
+      "url": "https://licobits-game.com/uchronia/character/detail.php?id=aijiro",
+      "title": "藍白(あいじろ) - Aijiro ｜ CHARACTER [登場人物] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s11",
+      "url": "https://licobits-game.com/uchronia/character/detail.php?id=karatachi",
+      "title": "枸橘(からたち) - Karatachi ｜ CHARACTER [登場人物] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s12",
+      "url": "https://licobits-game.com/uchronia/character/detail.php?id=shioji",
+      "title": "潮路(しおじ) - Shioji ｜ CHARACTER [登場人物] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s13",
+      "url": "https://licobits-game.com/uchronia/character/detail.php?id=suzune",
+      "title": "すず音(すずね) - Suzune ｜ CHARACTER [登場人物] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s14",
+      "url": "https://licobits-game.com/uchronia/character/detail.php?id=sakaki",
+      "title": "賢木(さかき) - Sakaki ｜ CHARACTER [登場人物] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s15",
+      "url": "https://licobits-game.com/uchronia/character/detail.php?id=ugetsu",
+      "title": "雨月(うげつ) - Ugetsu ｜ CHARACTER [登場人物] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s16",
+      "url": "https://licobits-game.com/uchronia/character/detail.php?id=narukami",
+      "title": "鳴神(なるかみ) - Narukami ｜ CHARACTER [登場人物] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s17",
+      "url": "https://licobits-game.com/uchronia/character/detail.php?id=syohaku",
+      "title": "松柏(しょうはく) - Syohaku ｜ CHARACTER [登場人物] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s18",
+      "url": "https://licobits-game.com/uchronia/character/detail.php?id=aoi",
+      "title": "葵(あおい) - Aoi ｜ CHARACTER [登場人物] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s19",
+      "url": "https://licobits-game.com/uchronia/character/detail.php?id=oboro",
+      "title": "朧(おぼろ) - Oboro ｜ CHARACTER [登場人物] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s20",
+      "url": "https://licobits-game.com/uchronia/character/detail.php?id=chidori",
+      "title": "千鳥(ちどり) - Chidori ｜ CHARACTER [登場人物] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s21",
+      "url": "https://licobits-game.com/uchronia/character/detail.php?id=saku",
+      "title": "朔(さく) - Saku ｜ CHARACTER [登場人物] ｜ 泡沫のユークロニア",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

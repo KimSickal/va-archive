@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "boku-son-kou-ou-ri",
+  "slug": "kaori-kimura",
+  "name": {
+    "original_lang": "ja",
+    "original": "木村香央里",
+    "latin": "Kaori Kimura",
+    "aliases": {
+      "ja": [
+        "きむらかおり"
+      ]
+    },
+    "translated": {
+      "ko": "키무라 카오리",
+      "en": "Kaori Kimura"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9D%91%E9%A6%99%E5%A4%AE%E9%87%8C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9D%91%E9%A6%99%E5%A4%AE%E9%87%8C",
+      "title": "木村香央里",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

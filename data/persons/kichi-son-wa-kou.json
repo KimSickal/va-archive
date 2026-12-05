@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kichi-son-wa-kou",
+  "slug": "kazuhiro-yoshimura",
+  "name": {
+    "original_lang": "ja",
+    "original": "吉村和紘",
+    "latin": "Kazuhiro Yoshimura",
+    "aliases": {
+      "ja": [
+        "よしむらかずひろ"
+      ]
+    },
+    "translated": {
+      "ko": "요시무라 카즈히로",
+      "en": "Kazuhiro Yoshimura"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1983-07-21",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%90%89%E6%9D%91%E5%92%8C%E7%B4%98"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E6%9D%91%E5%92%8C%E7%B4%98",
+      "title": "吉村和紘",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

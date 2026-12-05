@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-den-yuu-shi",
+  "slug": "yuichi-matsuda",
+  "name": {
+    "original_lang": "ja",
+    "original": "松田裕市",
+    "latin": "Yuichi Matsuda",
+    "aliases": {
+      "ja": [
+        "まつだゆういち"
+      ]
+    },
+    "translated": {
+      "ko": "마츠다 유이치",
+      "en": "Yuichi Matsuda"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E7%94%B0%E8%A3%95%E5%B8%82"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E7%94%B0%E8%A3%95%E5%B8%82",
+      "title": "松田裕市",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}
