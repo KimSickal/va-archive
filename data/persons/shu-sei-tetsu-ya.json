@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shu-sei-tetsu-ya",
+  "slug": "tetsuya-sakai",
+  "name": {
+    "original_lang": "ja",
+    "original": "酒井哲也",
+    "latin": "Tetsuya Sakai",
+    "aliases": {
+      "ja": [
+        "さかいてつや"
+      ]
+    },
+    "translated": {
+      "ko": "사카이 테츠야",
+      "en": "Tetsuya Sakai"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1972-12-27",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%85%92%E4%BA%95%E5%93%B2%E4%B9%9F"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%85%92%E4%BA%95%E5%93%B2%E4%B9%9F",
+      "title": "酒井哲也",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=17634",
+      "title": "Tetsuya Sakai - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

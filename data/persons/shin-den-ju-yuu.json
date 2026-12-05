@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shin-den-ju-yuu",
+  "slug": "kiyu-morita",
+  "name": {
+    "original_lang": "ja",
+    "original": "森田樹優",
+    "latin": "Kiyu Morita",
+    "aliases": {
+      "ja": [
+        "もりたきゆ"
+      ]
+    },
+    "translated": {
+      "ko": "모리타 키유",
+      "en": "Kiyu Morita"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1966-07-01",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E7%94%B0%E6%A8%B9%E5%84%AA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E7%94%B0%E6%A8%B9%E5%84%AA",
+      "title": "森田樹優",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=9886",
+      "title": "Chiaki Morita - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}
