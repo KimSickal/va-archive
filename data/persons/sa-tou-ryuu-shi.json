@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sa-tou-ryuu-shi",
+  "slug": "ryuji-sato",
+  "name": {
+    "original_lang": "ja",
+    "original": "佐藤流司",
+    "latin": "Ryuji Sato",
+    "aliases": {
+      "ja": [
+        "さとうりゅうじ"
+      ]
+    },
+    "translated": {
+      "en": "Ryuji Sato",
+      "ko": "사토 류지"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1995-01-17",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E6%B5%81%E5%8F%B8"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=214363",
+      "title": "Ryūji Satō - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E6%B5%81%E5%8F%B8",
+      "title": "佐藤流司",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

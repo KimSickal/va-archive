@@ -1,0 +1,1885 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "trigun-stampede",
+  "title": {
+    "original_lang": "ja",
+    "original": "TRIGUN STAMPEDE",
+    "latin": "Trigun Stampede",
+    "official": {
+      "ko": "트라이건 스탬피드",
+      "en": "Trigun Stampede"
+    },
+    "aliases": {
+      "ja": [
+        "トライガン スタンピード"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Trigun_Stampede"
+  },
+  "characters": [
+    {
+      "id": "roberuto-deniro",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロベルト・デニーロ",
+        "official": {
+          "en": "Roberto De Niro"
+        },
+        "translated": {
+          "ko": "로베르토 데니로"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "ベルナルデリ通信社のベテラン記者でメリルの教育係",
+        "translations": {
+          "ko": "베르나르델리 통신사의 베테랑 기자이자 메릴의 선배",
+          "en": "Veteran Bernardelli News reporter who mentors Meryl"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      }
+    },
+    {
+      "id": "chakku-ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "チャック・リー",
+        "official": {
+          "en": "Chuck Lee"
+        },
+        "translated": {
+          "ko": "척 리"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      }
+    },
+    {
+      "id": "roza",
+      "name": {
+        "original_lang": "ja",
+        "original": "ローザ",
+        "official": {
+          "en": "Rosa"
+        },
+        "translated": {
+          "ko": "로자"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      }
+    },
+    {
+      "id": "rajio-dj",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラジオDJ",
+        "official": {
+          "en": "Radio DJ"
+        },
+        "translated": {
+          "ko": "라디오 DJ"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rajio-dj-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラジオDJ",
+        "official": {
+          "en": "Radio DJ"
+        },
+        "translated": {
+          "ko": "라디오 DJ"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shuu-kyou-rajio",
+      "name": {
+        "original_lang": "ja",
+        "original": "宗教ラジオ",
+        "official": {
+          "en": "Religious radio"
+        },
+        "translated": {
+          "ko": "종교 라디오"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "desuku",
+      "name": {
+        "original_lang": "ja",
+        "original": "デスク",
+        "official": {
+          "en": "Desk"
+        },
+        "translated": {
+          "ko": "데스크"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rorono-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロロの母",
+        "official": {
+          "en": "Lolo's mother"
+        },
+        "translated": {
+          "ko": "롤로의 어머니"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ryou-shi-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "猟師A",
+        "official": {
+          "en": "Hunter A"
+        },
+        "translated": {
+          "ko": "사냥꾼 A"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ryou-shi-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "猟師B",
+        "official": {
+          "en": "Hunter B"
+        },
+        "translated": {
+          "ko": "사냥꾼 B"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ryou-shi-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "猟師C",
+        "official": {
+          "en": "Hunter C"
+        },
+        "translated": {
+          "ko": "사냥꾼 C"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "girl",
+      "name": {
+        "original_lang": "en",
+        "original": "Girl",
+        "translated": {
+          "ja": "少女",
+          "ko": "소녀"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sutoratto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ストラット",
+        "official": {
+          "en": "Strut"
+        },
+        "translated": {
+          "ko": "스트럿"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      }
+    },
+    {
+      "id": "jasumin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャスミン",
+        "official": {
+          "en": "Jasmine"
+        },
+        "translated": {
+          "ko": "재스민"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      }
+    },
+    {
+      "id": "erikusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリクス",
+        "official": {
+          "en": "Eriks"
+        },
+        "translated": {
+          "ko": "에릭스"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      }
+    },
+    {
+      "id": "shanika",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャニカ",
+        "official": {
+          "en": "Shanika"
+        },
+        "translated": {
+          "ko": "샤니카"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      }
+    },
+    {
+      "id": "birdie",
+      "name": {
+        "original_lang": "en",
+        "original": "Birdie",
+        "translated": {
+          "ja": "バーディ",
+          "ko": "버디"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      }
+    },
+    {
+      "id": "haikurifu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハイクリフ",
+        "official": {
+          "en": "Highcliff"
+        },
+        "translated": {
+          "ko": "하이클리프"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      }
+    },
+    {
+      "id": "ken-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "憲兵",
+        "aliases": {
+          "ja": [
+            "けんぺい"
+          ]
+        },
+        "translated": {
+          "en": "Military police",
+          "ko": "헌병"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "military-policeman",
+      "name": {
+        "original_lang": "en",
+        "original": "Military policeman",
+        "translated": {
+          "ja": "憲兵",
+          "ko": "헌병"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "purato",
+      "name": {
+        "original_lang": "ja",
+        "original": "プラトー",
+        "official": {
+          "en": "Plateau"
+        },
+        "translated": {
+          "ko": "플라토"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      }
+    },
+    {
+      "id": "ossan",
+      "name": {
+        "original_lang": "ja",
+        "original": "おっさん",
+        "official": {
+          "en": "Old man"
+        },
+        "translated": {
+          "ko": "아저씨"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "merani",
+      "name": {
+        "original_lang": "ja",
+        "original": "メラニィ",
+        "official": {
+          "en": "Melanie"
+        },
+        "translated": {
+          "ko": "멜라니"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      }
+    },
+    {
+      "id": "wanpa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ワンパ",
+        "official": {
+          "en": "Wampa"
+        },
+        "translated": {
+          "ko": "왐파"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      }
+    },
+    {
+      "id": "mei-monaki-shou-nen",
+      "name": {
+        "original_lang": "ja",
+        "original": "名もなき少年",
+        "aliases": {
+          "ja": [
+            "なもなきしょうねん"
+          ]
+        },
+        "official": {
+          "en": "Nameless boy"
+        },
+        "translated": {
+          "ko": "이름 없는 소년"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rajio-dj-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラジオDJ",
+        "official": {
+          "en": "Radio DJ"
+        },
+        "translated": {
+          "ko": "라디오 DJ"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "oyabin",
+      "name": {
+        "original_lang": "ja",
+        "original": "おやびん",
+        "translated": {
+          "en": "Boss",
+          "ko": "두목"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shu-jou-nomasuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "酒場のマスター",
+        "aliases": {
+          "ja": [
+            "さかばのますたー"
+          ]
+        },
+        "translated": {
+          "en": "Bar master",
+          "ko": "술집 주인"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-domo",
+      "name": {
+        "original_lang": "ja",
+        "original": "子ども",
+        "aliases": {
+          "ja": [
+            "こども"
+          ]
+        },
+        "translated": {
+          "en": "Child",
+          "ko": "아이"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "little-child",
+      "name": {
+        "original_lang": "en",
+        "original": "Little child",
+        "translated": {
+          "ja": "幼い子ども",
+          "ko": "어린아이"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "official": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 3",
+        "official": {
+          "ko": "이름 없는 캐릭터 3",
+          "en": "Unnamed character 3"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 4",
+        "official": {
+          "ko": "이름 없는 캐릭터 4",
+          "en": "Unnamed character 4"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 5",
+        "official": {
+          "ko": "이름 없는 캐릭터 5",
+          "en": "Unnamed character 5"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 6",
+        "official": {
+          "ko": "이름 없는 캐릭터 6",
+          "en": "Unnamed character 6"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 7",
+        "official": {
+          "ko": "이름 없는 캐릭터 7",
+          "en": "Unnamed character 7"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-8",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 8",
+        "official": {
+          "ko": "이름 없는 캐릭터 8",
+          "en": "Unnamed character 8"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-9",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 9",
+        "official": {
+          "ko": "이름 없는 캐릭터 9",
+          "en": "Unnamed character 9"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-10",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 10",
+        "official": {
+          "ko": "이름 없는 캐릭터 10",
+          "en": "Unnamed character 10"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-11",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 11",
+        "official": {
+          "ko": "이름 없는 캐릭터 11",
+          "en": "Unnamed character 11"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-12",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 12",
+        "official": {
+          "ko": "이름 없는 캐릭터 12",
+          "en": "Unnamed character 12"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-13",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 13",
+        "official": {
+          "ko": "이름 없는 캐릭터 13",
+          "en": "Unnamed character 13"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-14",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 14",
+        "official": {
+          "ko": "이름 없는 캐릭터 14",
+          "en": "Unnamed character 14"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-15",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 15",
+        "official": {
+          "ko": "이름 없는 캐릭터 15",
+          "en": "Unnamed character 15"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-16",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 16",
+        "official": {
+          "ko": "이름 없는 캐릭터 16",
+          "en": "Unnamed character 16"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-17",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 17",
+        "official": {
+          "ko": "이름 없는 캐릭터 17",
+          "en": "Unnamed character 17"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-18",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 18",
+        "official": {
+          "ko": "이름 없는 캐릭터 18",
+          "en": "Unnamed character 18"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-19",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 19",
+        "official": {
+          "ko": "이름 없는 캐릭터 19",
+          "en": "Unnamed character 19"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-20",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 20",
+        "official": {
+          "ko": "이름 없는 캐릭터 20",
+          "en": "Unnamed character 20"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-21",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 21",
+        "official": {
+          "ko": "이름 없는 캐릭터 21",
+          "en": "Unnamed character 21"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-22",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 22",
+        "official": {
+          "ko": "이름 없는 캐릭터 22",
+          "en": "Unnamed character 22"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-23",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 23",
+        "official": {
+          "ko": "이름 없는 캐릭터 23",
+          "en": "Unnamed character 23"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-1-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-2-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "official": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-3-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 3",
+        "official": {
+          "ko": "이름 없는 캐릭터 3",
+          "en": "Unnamed character 3"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-4-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 4",
+        "official": {
+          "ko": "이름 없는 캐릭터 4",
+          "en": "Unnamed character 4"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-5-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 5",
+        "official": {
+          "ko": "이름 없는 캐릭터 5",
+          "en": "Unnamed character 5"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-6-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 6",
+        "official": {
+          "ko": "이름 없는 캐릭터 6",
+          "en": "Unnamed character 6"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-7-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 7",
+        "official": {
+          "ko": "이름 없는 캐릭터 7",
+          "en": "Unnamed character 7"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-8-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 8",
+        "official": {
+          "ko": "이름 없는 캐릭터 8",
+          "en": "Unnamed character 8"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-9-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 9",
+        "official": {
+          "ko": "이름 없는 캐릭터 9",
+          "en": "Unnamed character 9"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-10-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 10",
+        "official": {
+          "ko": "이름 없는 캐릭터 10",
+          "en": "Unnamed character 10"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-11-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 11",
+        "official": {
+          "ko": "이름 없는 캐릭터 11",
+          "en": "Unnamed character 11"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-12-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 12",
+        "official": {
+          "ko": "이름 없는 캐릭터 12",
+          "en": "Unnamed character 12"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-13-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 13",
+        "official": {
+          "ko": "이름 없는 캐릭터 13",
+          "en": "Unnamed character 13"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-14-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 14",
+        "official": {
+          "ko": "이름 없는 캐릭터 14",
+          "en": "Unnamed character 14"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-15-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 15",
+        "official": {
+          "ko": "이름 없는 캐릭터 15",
+          "en": "Unnamed character 15"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-16-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 16",
+        "official": {
+          "ko": "이름 없는 캐릭터 16",
+          "en": "Unnamed character 16"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-17-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 17",
+        "official": {
+          "ko": "이름 없는 캐릭터 17",
+          "en": "Unnamed character 17"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-18-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 18",
+        "official": {
+          "ko": "이름 없는 캐릭터 18",
+          "en": "Unnamed character 18"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-19-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 19",
+        "official": {
+          "ko": "이름 없는 캐릭터 19",
+          "en": "Unnamed character 19"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-20-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 20",
+        "official": {
+          "ko": "이름 없는 캐릭터 20",
+          "en": "Unnamed character 20"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-21-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 21",
+        "official": {
+          "ko": "이름 없는 캐릭터 21",
+          "en": "Unnamed character 21"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-22-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 22",
+        "official": {
+          "ko": "이름 없는 캐릭터 22",
+          "en": "Unnamed character 22"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-23-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 23",
+        "official": {
+          "ko": "이름 없는 캐릭터 23",
+          "en": "Unnamed character 23"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-24",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 24",
+        "official": {
+          "ko": "이름 없는 캐릭터 24",
+          "en": "Unnamed character 24"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-25",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 25",
+        "official": {
+          "ko": "이름 없는 캐릭터 25",
+          "en": "Unnamed character 25"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-26",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 26",
+        "official": {
+          "ko": "이름 없는 캐릭터 26",
+          "en": "Unnamed character 26"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-27",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 27",
+        "official": {
+          "ko": "이름 없는 캐릭터 27",
+          "en": "Unnamed character 27"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-28",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 28",
+        "official": {
+          "ko": "이름 없는 캐릭터 28",
+          "en": "Unnamed character 28"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-29",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 29",
+        "official": {
+          "ko": "이름 없는 캐릭터 29",
+          "en": "Unnamed character 29"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-30",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 30",
+        "official": {
+          "ko": "이름 없는 캐릭터 30",
+          "en": "Unnamed character 30"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-31",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 31",
+        "official": {
+          "ko": "이름 없는 캐릭터 31",
+          "en": "Unnamed character 31"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-32",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 32",
+        "official": {
+          "ko": "이름 없는 캐릭터 32",
+          "en": "Unnamed character 32"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-33",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 33",
+        "official": {
+          "ko": "이름 없는 캐릭터 33",
+          "en": "Unnamed character 33"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-34",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 34",
+        "official": {
+          "ko": "이름 없는 캐릭터 34",
+          "en": "Unnamed character 34"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-35",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 35",
+        "official": {
+          "ko": "이름 없는 캐릭터 35",
+          "en": "Unnamed character 35"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-36",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 36",
+        "official": {
+          "ko": "이름 없는 캐릭터 36",
+          "en": "Unnamed character 36"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-37",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 37",
+        "official": {
+          "ko": "이름 없는 캐릭터 37",
+          "en": "Unnamed character 37"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-38",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 38",
+        "official": {
+          "ko": "이름 없는 캐릭터 38",
+          "en": "Unnamed character 38"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-39",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 39",
+        "official": {
+          "ko": "이름 없는 캐릭터 39",
+          "en": "Unnamed character 39"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-40",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 40",
+        "official": {
+          "ko": "이름 없는 캐릭터 40",
+          "en": "Unnamed character 40"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-41",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 41",
+        "official": {
+          "ko": "이름 없는 캐릭터 41",
+          "en": "Unnamed character 41"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-42",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 42",
+        "official": {
+          "ko": "이름 없는 캐릭터 42",
+          "en": "Unnamed character 42"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-43",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 43",
+        "official": {
+          "ko": "이름 없는 캐릭터 43",
+          "en": "Unnamed character 43"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-44",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 44",
+        "official": {
+          "ko": "이름 없는 캐릭터 44",
+          "en": "Unnamed character 44"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-45",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 45",
+        "official": {
+          "ko": "이름 없는 캐릭터 45",
+          "en": "Unnamed character 45"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-46",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 46",
+        "official": {
+          "ko": "이름 없는 캐릭터 46",
+          "en": "Unnamed character 46"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-47",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 47",
+        "official": {
+          "ko": "이름 없는 캐릭터 47",
+          "en": "Unnamed character 47"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-48",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 48",
+        "official": {
+          "ko": "이름 없는 캐릭터 48",
+          "en": "Unnamed character 48"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-49",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 49",
+        "official": {
+          "ko": "이름 없는 캐릭터 49",
+          "en": "Unnamed character 49"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-24-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 24",
+        "official": {
+          "ko": "이름 없는 캐릭터 24",
+          "en": "Unnamed character 24"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-25-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 25",
+        "official": {
+          "ko": "이름 없는 캐릭터 25",
+          "en": "Unnamed character 25"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-26-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 26",
+        "official": {
+          "ko": "이름 없는 캐릭터 26",
+          "en": "Unnamed character 26"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stampede-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-50",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 50",
+        "official": {
+          "ko": "이름 없는 캐릭터 50",
+          "en": "Unnamed character 50"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-51",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 51",
+        "official": {
+          "ko": "이름 없는 캐릭터 51",
+          "en": "Unnamed character 51"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-52",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 52",
+        "official": {
+          "ko": "이름 없는 캐릭터 52",
+          "en": "Unnamed character 52"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-53",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 53",
+        "official": {
+          "ko": "이름 없는 캐릭터 53",
+          "en": "Unnamed character 53"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-54",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 54",
+        "official": {
+          "ko": "이름 없는 캐릭터 54",
+          "en": "Unnamed character 54"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-55",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 55",
+        "official": {
+          "ko": "이름 없는 캐릭터 55",
+          "en": "Unnamed character 55"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-56",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 56",
+        "official": {
+          "ko": "이름 없는 캐릭터 56",
+          "en": "Unnamed character 56"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-57",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 57",
+        "official": {
+          "ko": "이름 없는 캐릭터 57",
+          "en": "Unnamed character 57"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-58",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 58",
+        "official": {
+          "ko": "이름 없는 캐릭터 58",
+          "en": "Unnamed character 58"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-59",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 59",
+        "official": {
+          "ko": "이름 없는 캐릭터 59",
+          "en": "Unnamed character 59"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-60",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 60",
+        "official": {
+          "ko": "이름 없는 캐릭터 60",
+          "en": "Unnamed character 60"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-61",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 61",
+        "official": {
+          "ko": "이름 없는 캐릭터 61",
+          "en": "Unnamed character 61"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-stargaze-tv"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A9%E3%82%A4%E3%82%AC%E3%83%B3",
+      "title": "トライガン",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/Trigun_Stampede",
+      "title": "Trigun Stampede",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s3",
+      "url": "https://trigun-anime.com/",
+      "title": "アニメ『TRIGUN STARGAZE』『TRIGUN STAMPEDE』公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.tving.com/contents/P001693849",
+      "title": "트라이건 스탬피드",
+      "publisher": "broadcaster",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "chi-den-hou-shi",
+  "slug": "tomoko-ikeda",
+  "name": {
+    "original_lang": "ja",
+    "original": "池田朋子",
+    "latin": "Tomoko Ikeda",
+    "aliases": {
+      "ja": [
+        "いけだともこ"
+      ]
+    },
+    "translated": {
+      "en": "Tomoko Ikeda",
+      "ko": "이케다 토모코"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1987-11-20",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E7%94%B0%E6%9C%8B%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=128258",
+      "title": "Tomoko Ikeda - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E7%94%B0%E6%9C%8B%E5%AD%90",
+      "title": "池田朋子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shaku-den-bin-rou",
+  "slug": "toshiro-ishida",
+  "name": {
+    "original_lang": "ja",
+    "original": "石田敏朗",
+    "latin": "Toshiro Ishida",
+    "aliases": {
+      "ja": [
+        "いしだとしろう"
+      ]
+    },
+    "translated": {
+      "en": "Toshiro Ishida",
+      "ko": "이시다 토시로"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1987-07-07",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%94%B0%E6%95%8F%E6%9C%97"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=89767",
+      "title": "Toshirō Ishida - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%94%B0%E6%95%8F%E6%9C%97",
+      "title": "石田敏朗",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

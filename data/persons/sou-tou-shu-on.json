@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sou-tou-shu-on",
+  "slug": "sou-tou-shu-on",
+  "name": {
+    "original_lang": "ja",
+    "original": "薮島朱音",
+    "aliases": {
+      "ja": [
+        "やぶしまあかね"
+      ]
+    },
+    "translated": {
+      "en": "Akane Yabushima",
+      "ko": "야부시마 아카네"
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=223382",
+      "title": "Akane Yabushima - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E8%96%AE%E5%B3%B6%E6%9C%B1%E9%9F%B3",
+      "title": "薮島朱音",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "2001-07-18",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%96%AE%E5%B3%B6%E6%9C%B1%E9%9F%B3"
+  }
+}
