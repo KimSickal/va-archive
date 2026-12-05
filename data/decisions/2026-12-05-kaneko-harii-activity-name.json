@@ -1,0 +1,21 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-05-kaneko-harii-activity-name",
+  "date": "2026-12-05",
+  "kind": "naming",
+  "subjects": [
+    { "kind": "person", "id": "kin-shi-harii" },
+    { "kind": "person", "id": "kanekoharii" }
+  ],
+  "decision": "현재 활동명은 金子はりい로 본다. 원어 표기·ID kin-shi-harii 유지(정리 작업의 かねこはりい/kanekoharii 변경 취소), かねこはりい·カネコハリー는 aliases.ja. naruto-movie-1 Credit은 kin-shi-harii 그대로, redirect kin-shi-harii→kanekoharii 삭제",
+  "rationale": "ja.wikipedia는 2006년 '芸名変更'으로 문서를 かねこはりい로 옮겼으나 출처가 없고, かねこはりい 명의의 크레딧은 확인되지 않았다. 소속사 希楽星 프로필(2016 보존본, 1등급)은 カネコハリー였지만 현재 希楽星 남우 목록에는 없다. 반면 최근 출연작(ウルトラマンZ 2020, ウルトラギャラクシーファイト 2020–2022)의 크레딧은 金子はりい로 기재되어 있고 ANN 항목도 金子 はりい다. 가장 최근 실제 사용 명의를 활동명으로 택했다.",
+  "evidence": [
+    { "url": "https://web.archive.org/web/20160104205137/http://www.kira-boshi.com/prof-kaneko_harii.html", "tier": 1, "quote": "カネコハリー 1969年8月26日生まれ東京都出身" },
+    { "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%AB%E3%83%88%E3%83%A9%E3%82%AE%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%95%E3%82%A1%E3%82%A4%E3%83%88_%E5%A4%A7%E3%81%84%E3%81%AA%E3%82%8B%E9%99%B0%E8%AC%80", "tier": 2, "quote": "レイバトス、モルド・スペクター - 金子はりい" },
+    { "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%AB%E3%83%88%E3%83%A9%E3%83%9E%E3%83%B3Z", "tier": 2, "quote": "バラバ - 金子はりい (19)" },
+    { "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=115416", "tier": 2, "quote": "Holly KANEKO 金子 はりい" },
+    { "url": "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%AD%E3%81%93%E3%81%AF%E3%82%8A%E3%81%84", "tier": 2, "quote": "旧芸名は金子 はりい。希楽星でのプロフィールでの表記はカネコ ハリー。" },
+    { "url": "https://www.kira-boshi.com/danyuuitiran.html", "tier": 1, "quote": "(2026-12-05 현재 남우 목록에 prof-kaneko_harii 없음)" }
+  ],
+  "decided_by": "user"
+}
