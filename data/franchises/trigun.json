@@ -1,0 +1,3731 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "trigun",
+  "title": {
+    "original_lang": "ja",
+    "original": "トライガン",
+    "official": {
+      "ko": "트라이건",
+      "en": "Trigun"
+    },
+    "aliases": {
+      "ja": [
+        "TRIGUN",
+        "トライガン・マキシマム"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A9%E3%82%A4%E3%82%AC%E3%83%B3",
+    "ko": "https://ko.wikipedia.org/wiki/%ED%8A%B8%EB%9D%BC%EC%9D%B4%EA%B1%B4",
+    "en": "https://en.wikipedia.org/wiki/Trigun"
+  },
+  "characters": [
+    {
+      "id": "vasshu-za-sutanpido",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴァッシュ・ザ・スタンピード",
+        "official": {
+          "en": "Vash the Stampede"
+        },
+        "aliases": {
+          "ko": [
+            "밧슈 더 스탬피드"
+          ]
+        },
+        "translated": {
+          "ko": "바쉬 더 스탬피드"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "600億$$の賞金首として追われる凄腕のガンマン",
+        "translations": {
+          "ko": "600억 더블 달러의 현상금이 걸린 총잡이",
+          "en": "A gunman with a 60-billion-double-dollar bounty on his head"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "meriru-sutoraifu",
+      "name": {
+        "original_lang": "ja",
+        "original": "メリル・ストライフ",
+        "official": {
+          "en": "Meryl Stryfe"
+        },
+        "translated": {
+          "ko": "메릴 스트라이프"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "miri-tonpuson",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミリィ・トンプソン",
+        "official": {
+          "en": "Milly Thompson"
+        },
+        "translated": {
+          "ko": "밀리 톰슨"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "nikorasu-d-urufuuddo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニコラス・D・ウルフウッド",
+        "official": {
+          "en": "Nicholas D. Wolfwood"
+        },
+        "aliases": {
+          "ja": [
+            "ウルフウッド",
+            "ニコラス・ザ・パニッシャー"
+          ],
+          "ko": [
+            "니콜라스 D. 울프우드"
+          ],
+          "en": [
+            "Nicholas the Punisher"
+          ]
+        },
+        "translated": {
+          "ko": "니콜라스 D. 울프우드"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "remu-seiburemu",
+      "name": {
+        "original_lang": "ja",
+        "original": "レム・セイブレム",
+        "official": {
+          "en": "Rem Saverem"
+        },
+        "translated": {
+          "ko": "렘 세이브렘"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "mirionzu-naibuzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミリオンズ・ナイブズ",
+        "official": {
+          "en": "Millions Knives"
+        },
+        "aliases": {
+          "ja": [
+            "ナイブズ"
+          ]
+        },
+        "translated": {
+          "ko": "밀리언즈 나이브즈"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "regato-burusamazu",
+      "name": {
+        "original_lang": "ja",
+        "original": "レガート・ブルーサマーズ",
+        "official": {
+          "en": "Legato Bluesummers"
+        },
+        "translated": {
+          "ko": "레가토 블루서머즈"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "monevu-za-geiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "モネヴ・ザ・ゲイル",
+        "official": {
+          "en": "Monev the Gale"
+        },
+        "translated": {
+          "ko": "모네브 더 게일"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "main-za-eg-main",
+      "name": {
+        "original_lang": "ja",
+        "original": "マイン・ザ・EGマイン",
+        "official": {
+          "en": "E.G. Mine"
+        },
+        "aliases": {
+          "ja": [
+            "E・G・ザ・マイン",
+            "E.G.ザ・マイン"
+          ],
+          "en": [
+            "E.G. the Mine"
+          ]
+        },
+        "translated": {
+          "ko": "E.G. 마인"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "dominiku-za-saikuropusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドミニク・ザ・サイクロプス",
+        "official": {
+          "en": "Dominique the Cyclops"
+        },
+        "translated": {
+          "ko": "도미니크 더 사이클롭스"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "reonofu-za-papettomasuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "レオノフ・ザ・パペットマスター",
+        "official": {
+          "en": "Leonof the Puppetmaster"
+        },
+        "aliases": {
+          "en": [
+            "Leonov the Puppetmaster"
+          ]
+        },
+        "translated": {
+          "ko": "레오노프 더 퍼펫마스터"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "hoppado-za-gantoretto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ホッパード・ザ・ガントレット",
+        "official": {
+          "en": "Hoppered the Gauntlet"
+        },
+        "translated": {
+          "ko": "호퍼드 더 건틀릿"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "middobarei-za-honfuriku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミッドバレイ・ザ・ホーンフリーク",
+        "official": {
+          "en": "Midvalley the Hornfreak"
+        },
+        "translated": {
+          "ko": "미드밸리 더 혼프릭"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "rai-dei-za-buredo",
+      "name": {
+        "original_lang": "ja",
+        "original": "雷泥・ザ・ブレード",
+        "official": {
+          "en": "Rai-Dei the Blade"
+        },
+        "aliases": {
+          "ja": [
+            "らいでいざぶれーど"
+          ]
+        },
+        "translated": {
+          "ko": "라이데이 더 블레이드"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "zaji-za-bisuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ザジ・ザ・ビースト",
+        "official": {
+          "en": "Zazie the Beast"
+        },
+        "translated": {
+          "ko": "자지 더 비스트"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "chaperu-za-ebagurin",
+      "name": {
+        "original_lang": "ja",
+        "original": "チャペル・ザ・エバーグリーン",
+        "official": {
+          "en": "Chapel the Evergreen"
+        },
+        "translated": {
+          "ko": "채플 더 에버그린"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "buririanto-dainamaitsu-neon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブリリアント・ダイナマイツ・ネオン",
+        "official": {
+          "en": "Brilliant Dynamites Neon"
+        },
+        "aliases": {
+          "ja": [
+            "B.D.ネオン"
+          ]
+        },
+        "translated": {
+          "ko": "브릴리언트 다이너마이츠 네온"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "kaito",
+      "name": {
+        "original_lang": "ja",
+        "original": "カイト",
+        "official": {
+          "en": "Kaite"
+        },
+        "translated": {
+          "ko": "카이토"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "rina",
+      "name": {
+        "original_lang": "ja",
+        "original": "リィナ",
+        "official": {
+          "en": "Lina"
+        },
+        "translated": {
+          "ko": "리나"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "sen-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "先生",
+        "aliases": {
+          "ja": [
+            "せんせい"
+          ]
+        },
+        "translated": {
+          "en": "Doctor",
+          "ko": "선생"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "burado",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブラド",
+        "official": {
+          "en": "Brad"
+        },
+        "translated": {
+          "ko": "브래드"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "jeshika",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジェシカ",
+        "official": {
+          "en": "Jessica"
+        },
+        "translated": {
+          "ko": "제시카"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "furanku-maron",
+      "name": {
+        "original_lang": "ja",
+        "original": "フランク・マーロン",
+        "official": {
+          "en": "Frank Marlon"
+        },
+        "translated": {
+          "ko": "프랭크 말론"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "dekaruto",
+      "name": {
+        "original_lang": "ja",
+        "original": "デカルト",
+        "official": {
+          "en": "Descartes"
+        },
+        "translated": {
+          "ko": "데카르트"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "ruzu-rusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルーズ・ルース",
+        "official": {
+          "en": "Loose Ruth"
+        },
+        "translated": {
+          "ko": "루즈 루스"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "kuroneko-sama",
+      "name": {
+        "original_lang": "en",
+        "original": "Kuroneko-sama",
+        "translated": {
+          "ja": "クロネコさま",
+          "ko": "쿠로네코 님"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "sheiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "シェイル",
+        "official": {
+          "en": "Sheryl"
+        },
+        "translated": {
+          "ko": "셰일"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "kurea",
+      "name": {
+        "original_lang": "ja",
+        "original": "クレア",
+        "official": {
+          "en": "Claire"
+        },
+        "translated": {
+          "ko": "클레어"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "nagi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナギ",
+        "official": {
+          "en": "Nagi"
+        },
+        "translated": {
+          "ko": "나기"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "tonisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "トニス",
+        "official": {
+          "en": "Tonis"
+        },
+        "translated": {
+          "ko": "토니스"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "petori",
+      "name": {
+        "original_lang": "ja",
+        "original": "ペトリ",
+        "official": {
+          "en": "Petri"
+        },
+        "translated": {
+          "ko": "페트리"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "maku",
+      "name": {
+        "original_lang": "ja",
+        "original": "マーク",
+        "official": {
+          "en": "Mark"
+        },
+        "translated": {
+          "ko": "마크"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "mavin",
+      "name": {
+        "original_lang": "ja",
+        "original": "マーヴィン",
+        "official": {
+          "en": "Marvin"
+        },
+        "translated": {
+          "ko": "마빈"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジーン",
+        "official": {
+          "en": "Gene"
+        },
+        "translated": {
+          "ko": "진"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "sureta",
+      "name": {
+        "original_lang": "ja",
+        "original": "スレーター",
+        "official": {
+          "en": "Slater"
+        },
+        "translated": {
+          "ko": "슬레이터"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "joi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョイ",
+        "official": {
+          "en": "Joey"
+        },
+        "translated": {
+          "ko": "조이"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "sodomu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ソドム",
+        "official": {
+          "en": "Sodum"
+        },
+        "translated": {
+          "ko": "소돔"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "benson",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベンソン",
+        "official": {
+          "en": "Benson"
+        },
+        "translated": {
+          "ko": "벤슨"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "erikku",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリック",
+        "official": {
+          "en": "Erik"
+        },
+        "translated": {
+          "ko": "에릭"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "neburasuka",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネブラスカ",
+        "official": {
+          "en": "Nebraska"
+        },
+        "translated": {
+          "ko": "네브래스카"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "neburasuka-patorishia",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネブラスカ・パトリシア",
+        "official": {
+          "en": "Patricia"
+        },
+        "translated": {
+          "ko": "네브래스카 퍼트리샤"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "ritchi",
+      "name": {
+        "original_lang": "ja",
+        "original": "リッチー",
+        "official": {
+          "en": "Richie"
+        },
+        "translated": {
+          "ko": "리치"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "tirusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ティルス",
+        "official": {
+          "en": "Tills"
+        },
+        "translated": {
+          "ko": "틸스"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "makkusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "マックス",
+        "official": {
+          "en": "Max"
+        },
+        "translated": {
+          "ko": "맥스"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "badouikku",
+      "name": {
+        "original_lang": "ja",
+        "original": "バドウィック",
+        "official": {
+          "en": "Badwick"
+        },
+        "translated": {
+          "ko": "배드윅"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "dikku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディック",
+        "official": {
+          "en": "Dick"
+        },
+        "translated": {
+          "ko": "딕"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "sutefani",
+      "name": {
+        "original_lang": "ja",
+        "original": "ステファニー",
+        "official": {
+          "en": "Stefany"
+        },
+        "translated": {
+          "ko": "스테파니"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "berami",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベラミィ",
+        "official": {
+          "en": "Beremy"
+        },
+        "translated": {
+          "ko": "베라미"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "sutivu",
+      "name": {
+        "original_lang": "ja",
+        "original": "スティーヴ",
+        "official": {
+          "en": "Steve"
+        },
+        "translated": {
+          "ko": "스티브"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "kurifu",
+      "name": {
+        "original_lang": "ja",
+        "original": "クリフ",
+        "official": {
+          "en": "Cliff Schezar"
+        },
+        "translated": {
+          "ko": "클리프"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "inguuei",
+      "name": {
+        "original_lang": "ja",
+        "original": "イングウェイ",
+        "official": {
+          "en": "Ingway"
+        },
+        "translated": {
+          "ko": "잉웨이"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "meari",
+      "name": {
+        "original_lang": "ja",
+        "original": "メアリー",
+        "official": {
+          "en": "Mearii"
+        },
+        "translated": {
+          "ko": "메리"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "niru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニール",
+        "official": {
+          "en": "Neil"
+        },
+        "translated": {
+          "ko": "닐"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "maririn",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリリン",
+        "official": {
+          "en": "Maririn"
+        },
+        "translated": {
+          "ko": "마릴린"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "misheru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミシェル",
+        "official": {
+          "en": "Michelle"
+        },
+        "translated": {
+          "ko": "미셸"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "tania",
+      "name": {
+        "original_lang": "ja",
+        "original": "タニア",
+        "official": {
+          "en": "Tania"
+        },
+        "translated": {
+          "ko": "타니아"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "henri",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヘンリー",
+        "official": {
+          "en": "Henry"
+        },
+        "translated": {
+          "ko": "헨리"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "gofusefu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴフセフ",
+        "official": {
+          "en": "Gofsef"
+        },
+        "translated": {
+          "ko": "고프세프"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "mariannu-orerukaizen",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリアンヌ・オーレルカイゼン",
+        "official": {
+          "en": "Marianne"
+        },
+        "translated": {
+          "ko": "마리안 오렐카이젠"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "denimu",
+      "name": {
+        "original_lang": "ja",
+        "original": "デニム",
+        "official": {
+          "en": "Denim"
+        },
+        "translated": {
+          "ko": "데님"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "bosutoku-haku-shaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ボストーク伯爵",
+        "aliases": {
+          "en": [
+            "Bastalk"
+          ]
+        },
+        "translated": {
+          "en": "Count Bastalk",
+          "ko": "보스톡 백작"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "roan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロアン",
+        "official": {
+          "en": "Rowan"
+        },
+        "translated": {
+          "ko": "로안"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "chinpe",
+      "name": {
+        "original_lang": "ja",
+        "original": "チンペー",
+        "official": {
+          "en": "Chinpee"
+        },
+        "translated": {
+          "ko": "친페"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "tonchiki",
+      "name": {
+        "original_lang": "ja",
+        "original": "トンチキ",
+        "official": {
+          "en": "Tonchiki"
+        },
+        "translated": {
+          "ko": "톤치키"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "kesukasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケスカス",
+        "official": {
+          "en": "Kesskass"
+        },
+        "translated": {
+          "ko": "케스카스"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "monika",
+      "name": {
+        "original_lang": "ja",
+        "original": "モニカ",
+        "official": {
+          "en": "Monica"
+        },
+        "translated": {
+          "ko": "모니카"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "ruraudo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルラウド",
+        "official": {
+          "en": "Lurald"
+        },
+        "translated": {
+          "ko": "루라우드"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "sandi",
+      "name": {
+        "original_lang": "ja",
+        "original": "サンディ",
+        "official": {
+          "en": "Sandy"
+        },
+        "translated": {
+          "ko": "샌디"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "heren",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヘレン",
+        "official": {
+          "en": "Helen"
+        },
+        "translated": {
+          "ko": "헬렌"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "mua",
+      "name": {
+        "original_lang": "ja",
+        "original": "ムーア",
+        "official": {
+          "en": "Moore"
+        },
+        "translated": {
+          "ko": "무어"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "karen",
+      "name": {
+        "original_lang": "ja",
+        "original": "カレン",
+        "official": {
+          "en": "Karen"
+        },
+        "translated": {
+          "ko": "캐런"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "kyaroru",
+      "name": {
+        "original_lang": "ja",
+        "original": "キャロル",
+        "official": {
+          "en": "Carol"
+        },
+        "translated": {
+          "ko": "캐럴"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "erizabesu",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリザベス",
+        "official": {
+          "en": "Elizabeth"
+        },
+        "translated": {
+          "ko": "엘리자베스"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "mogan",
+      "name": {
+        "original_lang": "ja",
+        "original": "モーガン",
+        "official": {
+          "en": "Morgan"
+        },
+        "translated": {
+          "ko": "모건"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "kanta",
+      "name": {
+        "original_lang": "ja",
+        "original": "カンタ",
+        "official": {
+          "en": "Kanta"
+        },
+        "translated": {
+          "ko": "칸타"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "juriasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジュリアス",
+        "official": {
+          "en": "Julius"
+        },
+        "translated": {
+          "ko": "줄리어스"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "sutan",
+      "name": {
+        "original_lang": "ja",
+        "original": "スタン",
+        "official": {
+          "en": "Stan"
+        },
+        "translated": {
+          "ko": "스탠"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "saimon",
+      "name": {
+        "original_lang": "ja",
+        "original": "サイモン",
+        "official": {
+          "en": "Simon"
+        },
+        "translated": {
+          "ko": "사이먼"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "rubberneck",
+      "name": {
+        "original_lang": "en",
+        "original": "Rubberneck",
+        "translated": {
+          "ja": "野次馬",
+          "ko": "구경꾼"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "joshua",
+      "name": {
+        "original_lang": "en",
+        "original": "Joshua",
+        "translated": {
+          "ja": "ジョシュア",
+          "ko": "조슈아"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "mike",
+      "name": {
+        "original_lang": "en",
+        "original": "Mike",
+        "translated": {
+          "ja": "マイク",
+          "ko": "마이크"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      }
+    },
+    {
+      "id": "gasubakku-garon-gettauei",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガスバック・ガロン・ゲッタウェイ",
+        "official": {
+          "en": "Gasback Gallon Getaway"
+        },
+        "translated": {
+          "ko": "개스백 갤런 게터웨이"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      }
+    },
+    {
+      "id": "ameria-an-makufurai",
+      "name": {
+        "original_lang": "ja",
+        "original": "アメリア・アン・マクフライ",
+        "official": {
+          "en": "Amelia Ann McFly"
+        },
+        "translated": {
+          "ko": "아멜리아 앤 맥플라이"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      }
+    },
+    {
+      "id": "kebura",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケブラー",
+        "official": {
+          "en": "Kepler"
+        },
+        "aliases": {
+          "ja": [
+            "ケイン・フラッカーノ"
+          ],
+          "en": [
+            "Caine Flaccano",
+            "Cain Flaccano"
+          ]
+        },
+        "translated": {
+          "ko": "케플러"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      }
+    },
+    {
+      "id": "shein-b-guddoman",
+      "name": {
+        "original_lang": "ja",
+        "original": "シェイン・B・グッドマン",
+        "official": {
+          "en": "Shane B. Goodman"
+        },
+        "translated": {
+          "ko": "셰인 B. 굿맨"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      }
+    },
+    {
+      "id": "dorino-ore-tadisuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドリーノ・オーレ・タディスキー",
+        "official": {
+          "en": "Dorino Ohre Tadiski"
+        },
+        "translated": {
+          "ko": "도리노 오레 타디스키"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      }
+    },
+    {
+      "id": "mechio-tanto-ogorare",
+      "name": {
+        "original_lang": "ja",
+        "original": "メチーオ・タント・オゴラーレ",
+        "official": {
+          "en": "Mechio Tante Ogorare"
+        },
+        "translated": {
+          "ko": "메치오 탄토 오고라레"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      }
+    },
+    {
+      "id": "ameriano-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "アメリアの母",
+        "translated": {
+          "en": "Amelia's mother",
+          "ko": "아멜리아의 어머니"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "女将",
+        "translated": {
+          "en": "Bar owner",
+          "ko": "여주인"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shu-ka-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "手下A",
+        "translated": {
+          "en": "Henchman A",
+          "ko": "부하 A"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "子",
+        "translated": {
+          "en": "Son",
+          "ko": "아들"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyou-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供A",
+        "translated": {
+          "en": "Child A",
+          "ko": "아이 A"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-nen",
+      "name": {
+        "original_lang": "ja",
+        "original": "少年",
+        "translated": {
+          "en": "Boy",
+          "ko": "소년"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "老人",
+        "translated": {
+          "en": "Old man",
+          "ko": "노인"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ten-jou-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "添乗員",
+        "translated": {
+          "en": "Tour conductor",
+          "ko": "여행 인솔자"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "aku-tou-no-shu-ka-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "悪党の手下A",
+        "translated": {
+          "en": "Villain henchman A",
+          "ko": "악당 부하 A"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sen-in-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "船員B",
+        "translated": {
+          "en": "Sailor B",
+          "ko": "선원 B"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rodorekku-fuku-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロードレック副長",
+        "translated": {
+          "en": "Roadwreck vice leader",
+          "ko": "로드렉 부장"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mohikan",
+      "name": {
+        "original_lang": "ja",
+        "original": "モヒカン",
+        "translated": {
+          "en": "Mohican",
+          "ko": "모히칸"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bu-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "部長",
+        "translated": {
+          "en": "Manager",
+          "ko": "부장"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "男A",
+        "translated": {
+          "en": "Man A",
+          "ko": "남자 A"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "男C",
+        "translated": {
+          "en": "Man C",
+          "ko": "남자 C"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "saku-gyou-in-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "作業員C",
+        "translated": {
+          "en": "Worker C",
+          "ko": "작업원 C"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shu-ka-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "手下B",
+        "translated": {
+          "en": "Henchman B",
+          "ko": "부하 B"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sen-in-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "船員D",
+        "translated": {
+          "en": "Sailor D",
+          "ko": "선원 D"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-min-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "市民A",
+        "translated": {
+          "en": "Citizen A",
+          "ko": "시민 A"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "juu-min",
+      "name": {
+        "original_lang": "ja",
+        "original": "住民",
+        "translated": {
+          "en": "Resident",
+          "ko": "주민"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jou-hou-oku",
+      "name": {
+        "original_lang": "ja",
+        "original": "情報屋",
+        "translated": {
+          "en": "Information dealer",
+          "ko": "정보상"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "basuno-un-ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "バスの運転手",
+        "translated": {
+          "en": "Bus driver",
+          "ko": "버스 운전사"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-a-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "男A",
+        "translated": {
+          "en": "Man A",
+          "ko": "남자 A"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ganman-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガンマンC",
+        "translated": {
+          "en": "Gunman C",
+          "ko": "건맨 C"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "aku-tou-norida",
+      "name": {
+        "original_lang": "ja",
+        "original": "悪党のリーダー",
+        "translated": {
+          "en": "Villain leader",
+          "ko": "악당 두목"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dj",
+      "name": {
+        "original_lang": "ja",
+        "original": "DJ",
+        "translated": {
+          "en": "DJ",
+          "ko": "DJ"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "aku-tou-no-shu-ka-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "悪党の手下C",
+        "translated": {
+          "en": "Villain henchman C",
+          "ko": "악당 부하 C"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "aku-tou-no-shu-ka-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "悪党の手下D",
+        "translated": {
+          "en": "Villain henchman D",
+          "ko": "악당 부하 D"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kou-kure-sha-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "荒くれ者A",
+        "translated": {
+          "en": "Ruffian A",
+          "ko": "무법자 A"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-a-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "男A",
+        "translated": {
+          "en": "Man A",
+          "ko": "남자 A"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-e",
+      "name": {
+        "original_lang": "ja",
+        "original": "男E",
+        "translated": {
+          "en": "Man E",
+          "ko": "남자 E"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ganman-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガンマンA",
+        "translated": {
+          "en": "Gunman A",
+          "ko": "건맨 A"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-min",
+      "name": {
+        "original_lang": "ja",
+        "original": "市民",
+        "translated": {
+          "en": "Citizen",
+          "ko": "시민"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sha-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "車掌",
+        "translated": {
+          "en": "Conductor",
+          "ko": "차장"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shu-ka-a-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "手下A",
+        "translated": {
+          "en": "Henchman A",
+          "ko": "부하 A"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "furisu-ka-no-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "フリス家の男",
+        "translated": {
+          "en": "Man of the Fris family",
+          "ko": "프리스 가의 남자"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "店主",
+        "translated": {
+          "en": "Shop owner",
+          "ko": "가게 주인"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ho-an-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "保安官",
+        "translated": {
+          "en": "Sheriff",
+          "ko": "보안관"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "i-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "医者",
+        "translated": {
+          "en": "Doctor",
+          "ko": "의사"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kou-kure-sha-e",
+      "name": {
+        "original_lang": "ja",
+        "original": "荒くれ者E",
+        "translated": {
+          "en": "Ruffian E",
+          "ko": "무법자 E"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "saku-gyou-in-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "作業員A",
+        "translated": {
+          "en": "Worker A",
+          "ko": "작업원 A"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shitsu-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "執事",
+        "translated": {
+          "en": "Butler",
+          "ko": "집사"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "男D",
+        "translated": {
+          "en": "Man D",
+          "ko": "남자 D"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-dai-kai-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "町内会長",
+        "translated": {
+          "en": "Neighborhood association chairman",
+          "ko": "마을회장"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-jo-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "少女A",
+        "translated": {
+          "en": "Girl A",
+          "ko": "소녀 A"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyou-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供B",
+        "translated": {
+          "en": "Child B",
+          "ko": "아이 B"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-min-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "市民",
+        "translated": {
+          "en": "Citizen",
+          "ko": "시민"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "女",
+        "translated": {
+          "en": "Woman",
+          "ko": "여자"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "en": "Child",
+          "ko": "아이"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "meido-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイドA",
+        "translated": {
+          "en": "Maid A",
+          "ko": "메이드 A"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "meido-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイドB",
+        "translated": {
+          "en": "Maid B",
+          "ko": "메이드 B"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "den-shi-nou",
+      "name": {
+        "original_lang": "ja",
+        "original": "電子脳",
+        "translated": {
+          "en": "Electronic brain",
+          "ko": "전자두뇌"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gyanbura",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギャンブラー",
+        "translated": {
+          "en": "Gambler",
+          "ko": "도박꾼"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "母親",
+        "translated": {
+          "en": "Mother",
+          "ko": "어머니"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "女",
+        "translated": {
+          "en": "Woman",
+          "ko": "여자"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-go-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "看護婦",
+        "translated": {
+          "en": "Nurse",
+          "ko": "간호사"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ka-oku-nookamisan",
+      "name": {
+        "original_lang": "ja",
+        "original": "靴屋のおかみさん",
+        "translated": {
+          "en": "Shoemaker's wife",
+          "ko": "구둣방 안주인"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "o-ba-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "お婆さん",
+        "translated": {
+          "en": "Old woman",
+          "ko": "할머니"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "親",
+        "translated": {
+          "en": "Father",
+          "ko": "아버지"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-jo-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "少女B",
+        "translated": {
+          "en": "Girl B",
+          "ko": "소녀 B"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "otchan-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "おっちゃんA",
+        "translated": {
+          "en": "Old man A",
+          "ko": "아저씨 A"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "den-ha-shin-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "電波親父",
+        "translated": {
+          "en": "Radio man",
+          "ko": "전파 아저씨"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sen-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "船長",
+        "translated": {
+          "en": "Captain",
+          "ko": "선장"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ya-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "爺さん",
+        "translated": {
+          "en": "Old man",
+          "ko": "할아버지"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "助手",
+        "translated": {
+          "en": "Assistant",
+          "ko": "조수"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "係員",
+        "translated": {
+          "en": "Official",
+          "ko": "담당자"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hoterunoona",
+      "name": {
+        "original_lang": "ja",
+        "original": "ホテルのオーナー",
+        "translated": {
+          "en": "Hotel owner",
+          "ko": "호텔 주인"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kaitono-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "カイトの父",
+        "translated": {
+          "en": "Kaite's father",
+          "ko": "카이토의 아버지"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "aku-tou-no-shu-ka-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "悪党の手下B",
+        "translated": {
+          "en": "Villain henchman B",
+          "ko": "악당 부하 B"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ho-an-kan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "保安官",
+        "translated": {
+          "en": "Sheriff",
+          "ko": "보안관"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rodorekku-sou-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロードレック総長",
+        "translated": {
+          "en": "Roadwreck leader",
+          "ko": "로드렉 총장"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "男B",
+        "translated": {
+          "en": "Man B",
+          "ko": "남자 B"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ho-an-kan-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "保安官",
+        "translated": {
+          "en": "Sheriff",
+          "ko": "보안관"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ueita",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウェイター",
+        "translated": {
+          "en": "Waiter",
+          "ko": "웨이터"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "男",
+        "translated": {
+          "en": "Man",
+          "ko": "남자"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shitsu-ji-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "執事",
+        "translated": {
+          "en": "Butler",
+          "ko": "집사"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "baten",
+      "name": {
+        "original_lang": "ja",
+        "original": "バーテン",
+        "translated": {
+          "en": "Bartender",
+          "ko": "바텐더"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "baten-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "バーテン",
+        "translated": {
+          "en": "Bartender",
+          "ko": "바텐더"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-a-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "男A",
+        "translated": {
+          "en": "Man A",
+          "ko": "남자 A"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tonisuno-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "トニスの母",
+        "translated": {
+          "en": "Tonis's mother",
+          "ko": "토니스의 어머니"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "donatsu-oku-noobachan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドーナツ屋のおばちゃん",
+        "translated": {
+          "en": "Donut seller",
+          "ko": "도넛 가게 아주머니"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyou-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "en": "Child",
+          "ko": "아이"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "町長",
+        "translated": {
+          "en": "Mayor",
+          "ko": "읍장"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ona",
+      "name": {
+        "original_lang": "ja",
+        "original": "オーナー",
+        "translated": {
+          "en": "Owner",
+          "ko": "주인"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "organizer",
+      "name": {
+        "original_lang": "en",
+        "original": "Organizer",
+        "translated": {
+          "ja": "主催者",
+          "ko": "주최자"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "subordinate-a",
+      "name": {
+        "original_lang": "en",
+        "original": "Subordinate A",
+        "translated": {
+          "ja": "部下A",
+          "ko": "부하 A"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "man",
+      "name": {
+        "original_lang": "en",
+        "original": "Man",
+        "translated": {
+          "ja": "男",
+          "ko": "남자"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "citizen",
+      "name": {
+        "original_lang": "en",
+        "original": "Citizen",
+        "translated": {
+          "ja": "市民",
+          "ko": "시민"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ship-dweller",
+      "name": {
+        "original_lang": "en",
+        "original": "Ship dweller",
+        "translated": {
+          "ja": "船の住人",
+          "ko": "배 주민"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bounty-hunter-d",
+      "name": {
+        "original_lang": "en",
+        "original": "Bounty Hunter D",
+        "translated": {
+          "ja": "賞金稼ぎD",
+          "ko": "현상금 사냥꾼 D"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "man-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Man",
+        "translated": {
+          "ja": "男",
+          "ko": "남자"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "man-b",
+      "name": {
+        "original_lang": "en",
+        "original": "Man B",
+        "translated": {
+          "ja": "男B",
+          "ko": "남자 B"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "man-c",
+      "name": {
+        "original_lang": "en",
+        "original": "Man C",
+        "translated": {
+          "ja": "男C",
+          "ko": "남자 C"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sailor-c",
+      "name": {
+        "original_lang": "en",
+        "original": "Sailor C",
+        "translated": {
+          "ja": "船員C",
+          "ko": "선원 C"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ship-dweller-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Ship dweller",
+        "translated": {
+          "ja": "船の住人",
+          "ko": "배 주민"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "subordinate-c",
+      "name": {
+        "original_lang": "en",
+        "original": "Subordinate C",
+        "translated": {
+          "ja": "部下C",
+          "ko": "부하 C"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "worker",
+      "name": {
+        "original_lang": "en",
+        "original": "Worker",
+        "translated": {
+          "ja": "作業員",
+          "ko": "작업원"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "doctor",
+      "name": {
+        "original_lang": "en",
+        "original": "Doctor",
+        "translated": {
+          "ja": "医者",
+          "ko": "의사"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "man-3",
+      "name": {
+        "original_lang": "en",
+        "original": "Man",
+        "translated": {
+          "ja": "男",
+          "ko": "남자"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "broadcaster",
+      "name": {
+        "original_lang": "en",
+        "original": "Broadcaster",
+        "translated": {
+          "ja": "放送者",
+          "ko": "방송인"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ship-dweller-3",
+      "name": {
+        "original_lang": "en",
+        "original": "Ship dweller",
+        "translated": {
+          "ja": "船の住人",
+          "ko": "배 주민"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ship-dweller-4",
+      "name": {
+        "original_lang": "en",
+        "original": "Ship dweller",
+        "translated": {
+          "ja": "船の住人",
+          "ko": "배 주민"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bartender",
+      "name": {
+        "original_lang": "en",
+        "original": "Bartender",
+        "translated": {
+          "ja": "バーテンダー",
+          "ko": "바텐더"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "child",
+      "name": {
+        "original_lang": "en",
+        "original": "Child",
+        "translated": {
+          "ja": "子供",
+          "ko": "아이"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "old-lady",
+      "name": {
+        "original_lang": "en",
+        "original": "Old Lady",
+        "translated": {
+          "ja": "老婦人",
+          "ko": "노부인"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mother",
+      "name": {
+        "original_lang": "en",
+        "original": "Mother",
+        "translated": {
+          "ja": "母親",
+          "ko": "어머니"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "housewife-b",
+      "name": {
+        "original_lang": "en",
+        "original": "Housewife B",
+        "translated": {
+          "ja": "主婦B",
+          "ko": "주부 B"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bartender-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Bartender",
+        "translated": {
+          "ja": "バーテンダー",
+          "ko": "바텐더"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "citizen-b",
+      "name": {
+        "original_lang": "en",
+        "original": "Citizen B",
+        "translated": {
+          "ja": "市民B",
+          "ko": "시민 B"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "man-4",
+      "name": {
+        "original_lang": "en",
+        "original": "Man",
+        "translated": {
+          "ja": "男",
+          "ko": "남자"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "man-a",
+      "name": {
+        "original_lang": "en",
+        "original": "Man A",
+        "translated": {
+          "ja": "男A",
+          "ko": "남자 A"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "man-b-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Man B",
+        "translated": {
+          "ja": "男B",
+          "ko": "남자 B"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "barkeeper",
+      "name": {
+        "original_lang": "en",
+        "original": "Barkeeper",
+        "translated": {
+          "ja": "酒場の主人",
+          "ko": "바텐더"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bounty-hunter-b",
+      "name": {
+        "original_lang": "en",
+        "original": "Bounty Hunter B",
+        "translated": {
+          "ja": "賞金稼ぎB",
+          "ko": "현상금 사냥꾼 B"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "inn-host",
+      "name": {
+        "original_lang": "en",
+        "original": "Inn Host",
+        "translated": {
+          "ja": "宿の主人",
+          "ko": "여관 주인"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "lookout",
+      "name": {
+        "original_lang": "en",
+        "original": "Lookout",
+        "translated": {
+          "ja": "見張り",
+          "ko": "망보는 사람"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "man-5",
+      "name": {
+        "original_lang": "en",
+        "original": "Man",
+        "translated": {
+          "ja": "男",
+          "ko": "남자"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "man-b-3",
+      "name": {
+        "original_lang": "en",
+        "original": "Man B",
+        "translated": {
+          "ja": "男B",
+          "ko": "남자 B"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "man-c-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Man C",
+        "translated": {
+          "ja": "男C",
+          "ko": "남자 C"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "polo-man",
+      "name": {
+        "original_lang": "en",
+        "original": "Polo man",
+        "translated": {
+          "ja": "ポロの男",
+          "ko": "폴로 남자"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shoemaker",
+      "name": {
+        "original_lang": "en",
+        "original": "Shoemaker",
+        "translated": {
+          "ja": "靴屋",
+          "ko": "구두장이"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "subordinate-d",
+      "name": {
+        "original_lang": "en",
+        "original": "Subordinate D",
+        "translated": {
+          "ja": "部下D",
+          "ko": "부하 D"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "man-a-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Man A",
+        "translated": {
+          "ja": "男A",
+          "ko": "남자 A"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "child-b",
+      "name": {
+        "original_lang": "en",
+        "original": "Child B",
+        "translated": {
+          "ja": "子供B",
+          "ko": "아이 B"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "subordinate-b",
+      "name": {
+        "original_lang": "en",
+        "original": "Subordinate B",
+        "translated": {
+          "ja": "部下B",
+          "ko": "부하 B"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "official": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 3",
+        "official": {
+          "ko": "이름 없는 캐릭터 3",
+          "en": "Unnamed character 3"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 4",
+        "official": {
+          "ko": "이름 없는 캐릭터 4",
+          "en": "Unnamed character 4"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 5",
+        "official": {
+          "ko": "이름 없는 캐릭터 5",
+          "en": "Unnamed character 5"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 6",
+        "official": {
+          "ko": "이름 없는 캐릭터 6",
+          "en": "Unnamed character 6"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 7",
+        "official": {
+          "ko": "이름 없는 캐릭터 7",
+          "en": "Unnamed character 7"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-8",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 8",
+        "official": {
+          "ko": "이름 없는 캐릭터 8",
+          "en": "Unnamed character 8"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-9",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 9",
+        "official": {
+          "ko": "이름 없는 캐릭터 9",
+          "en": "Unnamed character 9"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-10",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 10",
+        "official": {
+          "ko": "이름 없는 캐릭터 10",
+          "en": "Unnamed character 10"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-11",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 11",
+        "official": {
+          "ko": "이름 없는 캐릭터 11",
+          "en": "Unnamed character 11"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-12",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 12",
+        "official": {
+          "ko": "이름 없는 캐릭터 12",
+          "en": "Unnamed character 12"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-13",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 13",
+        "official": {
+          "ko": "이름 없는 캐릭터 13",
+          "en": "Unnamed character 13"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-14",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 14",
+        "official": {
+          "ko": "이름 없는 캐릭터 14",
+          "en": "Unnamed character 14"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-15",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 15",
+        "official": {
+          "ko": "이름 없는 캐릭터 15",
+          "en": "Unnamed character 15"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-16",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 16",
+        "official": {
+          "ko": "이름 없는 캐릭터 16",
+          "en": "Unnamed character 16"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-badlands-rumble"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-1-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-2-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "official": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-3-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 3",
+        "official": {
+          "ko": "이름 없는 캐릭터 3",
+          "en": "Unnamed character 3"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-4-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 4",
+        "official": {
+          "ko": "이름 없는 캐릭터 4",
+          "en": "Unnamed character 4"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-5-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 5",
+        "official": {
+          "ko": "이름 없는 캐릭터 5",
+          "en": "Unnamed character 5"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-6-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 6",
+        "official": {
+          "ko": "이름 없는 캐릭터 6",
+          "en": "Unnamed character 6"
+        }
+      },
+      "first_appearance": {
+        "work": "trigun-tv"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A9%E3%82%A4%E3%82%AC%E3%83%B3",
+      "title": "トライガン",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=88",
+      "title": "Trigun (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s3",
+      "url": "https://ko.wikipedia.org/wiki/%ED%8A%B8%EB%9D%BC%EC%9D%B4%EA%B1%B4",
+      "title": "트라이건",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/Trigun",
+      "title": "Trigun",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

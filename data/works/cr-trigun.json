@@ -1,0 +1,92 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "cr-trigun",
+  "franchise_id": "trigun",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "CRトライガン",
+    "aliases": {
+      "ja": [
+        "CRトライガン M‐T",
+        "CRトライガン L‐K",
+        "CRトライガン N‐K",
+        "CR TRIGUN"
+      ]
+    },
+    "translated": {
+      "ko": "CR 트라이건",
+      "en": "CR Trigun"
+    }
+  },
+  "order": 3,
+  "status": "released",
+  "start_date": "2011-10",
+  "platforms": [
+    "other"
+  ],
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "ニューギン",
+      "official": {
+        "en": "Newgin"
+      },
+      "translated": {
+        "ko": "뉴긴"
+      }
+    }
+  ],
+  "cast_follows_anime": true,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2011-10",
+      "credits": [],
+      "source_refs": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.p-world.co.jp/machine/database/6487",
+      "title": "CRトライガン M‐T",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E5%9D%82%E6%98%8C%E4%B9%9F",
+      "title": "小野坂昌也",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "tou-shin-shuu",
+  "slug": "shinshu-fuji",
+  "name": {
+    "original_lang": "ja",
+    "original": "藤真秀",
+    "latin": "Shinshu Fuji",
+    "aliases": {
+      "ja": [
+        "ふじしんしゅう"
+      ]
+    },
+    "translated": {
+      "ko": "후지 신슈",
+      "en": "Shinshu Fuji"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1965-08-01",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%97%A4%E7%9C%9F%E7%A7%80"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E7%9C%9F%E7%A7%80",
+      "title": "藤真秀",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=86878",
+      "title": "Shinshū Fuji - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

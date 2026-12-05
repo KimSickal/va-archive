@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kou-hon-ma-mi",
+  "slug": "maya-okamoto",
+  "name": {
+    "original_lang": "ja",
+    "original": "岡本麻弥",
+    "latin": "Maya Okamoto",
+    "aliases": {
+      "ja": [
+        "おかもとまや"
+      ]
+    },
+    "translated": {
+      "ko": "오카모토 마야",
+      "en": "Maya Okamoto"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1967-02-03",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E6%9C%AC%E9%BA%BB%E5%BC%A5"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E6%9C%AC%E9%BA%BB%E5%BC%A5",
+      "title": "岡本麻弥",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=302",
+      "title": "Maya Okamoto - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

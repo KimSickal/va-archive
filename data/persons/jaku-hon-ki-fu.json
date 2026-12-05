@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "jaku-hon-ki-fu",
+  "slug": "norio-wakamoto",
+  "name": {
+    "original_lang": "ja",
+    "original": "若本規夫",
+    "latin": "Norio Wakamoto",
+    "aliases": {
+      "ja": [
+        "わかもとのりお"
+      ]
+    },
+    "translated": {
+      "ko": "와카모토 노리오",
+      "en": "Norio Wakamoto"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1945-10-18",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%9C%AC%E8%A6%8F%E5%A4%AB"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%9C%AC%E8%A6%8F%E5%A4%AB",
+      "title": "若本規夫",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=954",
+      "title": "Norio Wakamoto - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

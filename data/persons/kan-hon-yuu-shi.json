@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kan-hon-yuu-shi",
+  "slug": "yuji-mikimoto",
+  "name": {
+    "original_lang": "ja",
+    "original": "幹本雄之",
+    "latin": "Yuji Mikimoto",
+    "aliases": {
+      "ja": [
+        "みきもとゆうじ"
+      ]
+    },
+    "translated": {
+      "ko": "미키모토 유지",
+      "en": "Yuji Mikimoto"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1948-03-15",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B9%B9%E6%9C%AC%E9%9B%84%E4%B9%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B9%B9%E6%9C%AC%E9%9B%84%E4%B9%8B",
+      "title": "幹本雄之",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=7159",
+      "title": "Yūji Mikimoto - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}
