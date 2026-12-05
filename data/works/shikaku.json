@@ -1,0 +1,189 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "shikaku",
+  "franchise_id": "fujimoto-tatsuki-17-26",
+  "type": "anime_ona",
+  "title": {
+    "original_lang": "ja",
+    "original": "シカク",
+    "latin": "Shikaku",
+    "official": {
+      "en": "Shikaku"
+    },
+    "aliases": {
+      "ko": [
+        "시카쿠"
+      ]
+    }
+  },
+  "order": 4,
+  "status": "finished",
+  "start_date": "2025-10-17",
+  "studios": [
+    {
+      "original_lang": "en",
+      "original": "GRAPH77",
+      "translated": {
+        "ja": "GRAPH77",
+        "ko": "GRAPH77"
+      }
+    }
+  ],
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2025-10-17",
+      "credits": [
+        {
+          "character": "shikaku",
+          "person": "ka-taku-kou-sai",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "yugeru",
+          "person": "san-den-chi-wa",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "caster",
+          "person": "tai-sei-ma-ri-i",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "sp",
+          "person": "kobatakemasafumi",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "announcer",
+          "person": "shin-tou-minami",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "shikaku-s-father",
+          "person": "sen-ya-ryou-kai",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "police-2",
+          "person": "tai-ya-chi-kei",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "shikaku-s-mother",
+          "person": "nichi-ryuu-you-shi",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "police-1",
+          "person": "zen-den-yuu",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "police-3",
+          "person": "cho-ko-kei-shi",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        }
+      ],
+      "source_refs": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://fujimototatsuki17-26.com/story/shikaku/",
+      "title": "シカク｜【アニメ公式サイト】藤本タツキ 17-26 / Blu-ray 2026年9月30日(水)発売",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://anime.eiga.com/news/124607/",
+      "title": "「チェンソーマン」「ルックバック」の藤本タツキの短編8作品がアニメ化　11月8日からPrime Video独占配信 : ニュース - アニメハック",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=37753",
+      "title": "Tatsuki Fujimoto 17-26 (ONA) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s4",
+      "url": "https://pedia.watcha.com/ko/contents/mObV34X",
+      "title": "후지모토 타츠키 17-26 파트 1",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

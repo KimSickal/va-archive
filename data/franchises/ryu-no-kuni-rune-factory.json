@@ -1,0 +1,522 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "ryu-no-kuni-rune-factory",
+  "title": {
+    "original_lang": "ja",
+    "original": "龍の国 ルーンファクトリー",
+    "official": {
+      "en": "Rune Factory: Guardians of Azuma",
+      "ko": "용의 나라 룬 팩토리"
+    },
+    "aliases": {
+      "ja": [
+        "りゅうのくにるーんふぁくとりー"
+      ],
+      "ko": [
+        "룬 팩토리: 가디언즈 오브 아즈마"
+      ]
+    }
+  },
+  "original_media": "game",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E3%81%AE%E5%9B%BD_%E3%83%AB%E3%83%BC%E3%83%B3%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%AA%E3%83%BC",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%A3%AC_%ED%8C%A9%ED%86%A0%EB%A6%AC%3A_%EA%B0%80%EB%94%94%EC%96%B8%EC%A6%88_%EC%98%A4%EB%B8%8C_%EC%95%84%EC%A6%88%EB%A7%88",
+    "en": "https://en.wikipedia.org/wiki/Rune_Factory%3A_Guardians_of_Azuma"
+  },
+  "characters": [
+    {
+      "id": "subaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "スバル",
+        "official": {
+          "en": "Subaru"
+        },
+        "translated": {
+          "ko": "스바루"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "kaguya",
+      "name": {
+        "original_lang": "ja",
+        "original": "カグヤ",
+        "official": {
+          "en": "Kaguya"
+        },
+        "translated": {
+          "ko": "가구야"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "mokoron",
+      "name": {
+        "original_lang": "ja",
+        "original": "モコロン",
+        "official": {
+          "en": "Woolby"
+        },
+        "translated": {
+          "ko": "모코론"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "iroha",
+      "name": {
+        "original_lang": "ja",
+        "original": "いろは",
+        "official": {
+          "en": "Iroha"
+        },
+        "translated": {
+          "ko": "이로하"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "hina",
+      "name": {
+        "original_lang": "ja",
+        "original": "ひな",
+        "official": {
+          "en": "Hina"
+        },
+        "translated": {
+          "ko": "히나"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "uraraka",
+      "name": {
+        "original_lang": "ja",
+        "original": "うららか",
+        "official": {
+          "en": "Ulalaka"
+        },
+        "translated": {
+          "ko": "우라라카"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "matsuri",
+      "name": {
+        "original_lang": "ja",
+        "original": "マツリ",
+        "official": {
+          "en": "Matsuri"
+        },
+        "translated": {
+          "ko": "마츠리"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "kanata",
+      "name": {
+        "original_lang": "ja",
+        "original": "カナタ",
+        "official": {
+          "en": "Kanata"
+        },
+        "translated": {
+          "ko": "가나타"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "kurarisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "クラリス",
+        "official": {
+          "en": "Clarice"
+        },
+        "translated": {
+          "ko": "구라리스"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "pirika",
+      "name": {
+        "original_lang": "ja",
+        "original": "ピリカ",
+        "official": {
+          "en": "Pilika"
+        },
+        "translated": {
+          "ko": "피리카"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "murasame",
+      "name": {
+        "original_lang": "ja",
+        "original": "ムラサメ",
+        "official": {
+          "en": "Murasame"
+        },
+        "translated": {
+          "ko": "무라사메"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "mauro",
+      "name": {
+        "original_lang": "ja",
+        "original": "マウロ",
+        "official": {
+          "en": "Mauro"
+        },
+        "translated": {
+          "ko": "마우로"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "kurama",
+      "name": {
+        "original_lang": "ja",
+        "original": "クラマ",
+        "official": {
+          "en": "Kurama"
+        },
+        "translated": {
+          "ko": "구라마"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "fubuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "フブキ",
+        "official": {
+          "en": "Fubuki"
+        },
+        "translated": {
+          "ko": "후부키"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "カイ",
+        "official": {
+          "en": "Kai"
+        },
+        "translated": {
+          "ko": "가이"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "ikaruga",
+      "name": {
+        "original_lang": "ja",
+        "original": "イカルガ",
+        "official": {
+          "en": "Ikaruga"
+        },
+        "translated": {
+          "ko": "이카루가"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "tsuiran",
+      "name": {
+        "original_lang": "ja",
+        "original": "ツイラン",
+        "official": {
+          "en": "Cuilang"
+        },
+        "translated": {
+          "ko": "츠이란"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "suzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "すず",
+        "translated": {
+          "ko": "스즈",
+          "en": "Suzu"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "sakaki",
+      "name": {
+        "original_lang": "ja",
+        "original": "サカキ",
+        "translated": {
+          "ko": "사카키",
+          "en": "Sakaki"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "takumi",
+      "name": {
+        "original_lang": "ja",
+        "original": "タクミ",
+        "translated": {
+          "ko": "다쿠미",
+          "en": "Takumi"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "hisui",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒスイ",
+        "translated": {
+          "ko": "히스이",
+          "en": "Hisui"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "tsubame",
+      "name": {
+        "original_lang": "ja",
+        "original": "ツバメ",
+        "translated": {
+          "ko": "츠바메",
+          "en": "Tsubame"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "kusatsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "クサツ",
+        "translated": {
+          "ko": "구사츠",
+          "en": "Kusatsu"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "yachiyo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤチヨ",
+        "translated": {
+          "ko": "야치요",
+          "en": "Yachiyo"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "kotarou",
+      "name": {
+        "original_lang": "ja",
+        "original": "コタロウ",
+        "translated": {
+          "ko": "고타로",
+          "en": "Kotaro"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "zaza",
+      "name": {
+        "original_lang": "ja",
+        "original": "ザザ",
+        "translated": {
+          "ko": "자자",
+          "en": "Zaza"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "watarase",
+      "name": {
+        "original_lang": "ja",
+        "original": "ワタラセ",
+        "translated": {
+          "ko": "와타라세",
+          "en": "Watarase"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "beiron",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベイロン",
+        "translated": {
+          "ko": "베이론",
+          "en": "Beiron"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "ura-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウラ王",
+        "translated": {
+          "ko": "우라 왕",
+          "en": "Ura King"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "rin",
+      "name": {
+        "original_lang": "ja",
+        "original": "りん",
+        "translated": {
+          "ko": "린",
+          "en": "Rin"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    },
+    {
+      "id": "koku-ryuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒竜",
+        "translated": {
+          "ko": "흑룡",
+          "en": "Black Dragon"
+        }
+      },
+      "first_appearance": {
+        "work": "ryu-no-kuni-rune-factory"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E3%81%AE%E5%9B%BD_%E3%83%AB%E3%83%BC%E3%83%B3%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%AA%E3%83%BC",
+      "title": "龍の国 ルーンファクトリー - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://marvelousgames.com/games/rune-factory-guardians-of-azuma",
+      "title": "Rune Factory: Guardians of Azuma - Marvelous Games",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}
