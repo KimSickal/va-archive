@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-ya-sei-jin",
+  "slug": "jin-yamanoi",
+  "name": {
+    "original_lang": "ja",
+    "original": "山野井仁",
+    "latin": "Jin Yamanoi",
+    "aliases": {
+      "ja": [
+        "やまのいじん"
+      ]
+    },
+    "translated": {
+      "ko": "야마노이 진",
+      "en": "Jin Yamanoi"
+    }
+  },
+  "gender": "male",
+  "birth": "1962-11-16",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E9%87%8E%E4%BA%95%E4%BB%81"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=2377",
+      "title": "Jin Yamanoi - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E9%87%8E%E4%BA%95%E4%BB%81",
+      "title": "山野井仁",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

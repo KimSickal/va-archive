@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sou-sen-sa-ki",
+  "slug": "saki-hayakawa",
+  "name": {
+    "original_lang": "ja",
+    "original": "早川沙希",
+    "latin": "Saki Hayakawa",
+    "translated": {
+      "ko": "하야카와 사키",
+      "en": "Saki Hayakawa"
+    }
+  },
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%97%A9%E5%B7%9D%E6%B2%99%E5%B8%8C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=116921",
+      "title": "Saki Hayakawa - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A9%E5%B7%9D%E6%B2%99%E5%B8%8C",
+      "title": "早川沙希",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

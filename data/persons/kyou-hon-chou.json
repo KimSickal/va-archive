@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kyou-hon-chou",
+  "slug": "ushio-hashimoto",
+  "name": {
+    "original_lang": "ja",
+    "original": "橋本潮",
+    "latin": "Ushio Hashimoto",
+    "aliases": {
+      "ja": [
+        "はしもとうしお"
+      ]
+    },
+    "translated": {
+      "ko": "하시모토 우시오",
+      "en": "Ushio Hashimoto"
+    }
+  },
+  "birth": "1965-09-22",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A9%8B%E6%9C%AC%E6%BD%AE"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=12319",
+      "title": "Ushio Hashimoto - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A9%8B%E6%9C%AC%E6%BD%AE",
+      "title": "橋本潮",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

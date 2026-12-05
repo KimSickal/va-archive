@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "boku-son-a-ki-shi",
+  "slug": "akiko-kimura",
+  "name": {
+    "original_lang": "ja",
+    "original": "木村亜希子",
+    "latin": "Akiko Kimura",
+    "aliases": {
+      "ja": [
+        "きむらあきこ"
+      ]
+    },
+    "translated": {
+      "ko": "기무라 아키코",
+      "en": "Akiko Kimura"
+    }
+  },
+  "gender": "female",
+  "birth": "1971-06-28",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9D%91%E4%BA%9C%E5%B8%8C%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=7349",
+      "title": "Akiko Kimura - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9D%91%E4%BA%9C%E5%B8%8C%E5%AD%90",
+      "title": "木村亜希子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

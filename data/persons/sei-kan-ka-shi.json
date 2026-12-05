@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sei-kan-ka-shi",
+  "slug": "yoshiko-iseki",
+  "name": {
+    "original_lang": "ja",
+    "original": "井関佳子",
+    "latin": "Yoshiko Iseki",
+    "aliases": {
+      "ja": [
+        "いせきよしこ"
+      ]
+    },
+    "translated": {
+      "ko": "이세키 요시코",
+      "en": "Yoshiko Iseki"
+    }
+  },
+  "birth": "1970-01-19",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BA%95%E9%96%A2%E4%BD%B3%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=12425",
+      "title": "Yoshiko Iseki - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E9%96%A2%E4%BD%B3%E5%AD%90",
+      "title": "井関佳子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}

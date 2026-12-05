@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "hunter-x-hunter-game-minna-tomodachi-daisakusen",
+  "franchise_id": "hunter-x-hunter",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "HUNTER×HUNTER みんな友だち大作戦!!",
+    "translated": {
+      "ko": "헌터X헌터 모두 친구 대작전!!",
+      "en": "Hunter x Hunter: Everyone Is Friends Operation!!"
+    }
+  },
+  "order": 7,
+  "status": "released",
+  "start_date": "2003-04-24",
+  "platforms": [
+    "other"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "コナミ",
+      "latin": "Konami",
+      "official": {
+        "en": "Konami",
+        "ko": "코나미"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/HUNTER%C3%97HUNTER#ゲーム"
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "en",
+          "ko"
+        ]
+      },
+      "release_date": "2003-04-24",
+      "credits": [],
+      "source_refs": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/HUNTER%C3%97HUNTER",
+      "title": "HUNTER×HUNTER",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ne.jp/asahi/krk/kct/misc/hxhgame.htm",
+      "title": "HUNTER×HUNTERゲーム 具現化まとめ",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E9%87%8E%E5%96%84%E4%B8%80",
+      "title": "永野善一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  },
+  "cast_follows_anime": true
+}
