@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-05-role-unknown-credits-as-nameless",
+  "date": "2026-12-05",
+  "kind": "other",
+  "subjects": [
+    {
+      "kind": "work",
+      "id": "jujutsu-kaisen-s3-shimetsu-kaiyu-1"
+    },
+    {
+      "kind": "work",
+      "id": "jujutsu-kaisen-game-senka-souran"
+    },
+    {
+      "kind": "work",
+      "id": "jujutsu-kaisen-game-phantom-parade"
+    },
+    {
+      "kind": "work",
+      "id": "pan-dorobo-tv"
+    }
+  ],
+  "decision": "출연 사실만 있고 배역이 비었거나 \"?\"인 크레딧은 役名なし n으로 유지·추가, note \"배역 미상\", verification unverified. 呪術廻戦 S3 5건, 게임 12건(戦華双乱 10·ファントムパレード 2), パンどろぼう 豊崎愛生 1건(役名なし 1 신규)",
+  "rationale": "사용자 결정(2026-12-05, docs/03 §5 배역 기록). 중재 추천(B 삭제)보다 사용자 규칙이 우선",
+  "evidence": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B4%8E%E6%84%9B%E7%94%9F",
+      "tier": 2
+    }
+  ],
+  "decided_by": "user"
+}
