@@ -1,0 +1,834 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "hunter-x-hunter-2011-election",
+  "franchise_id": "hunter-x-hunter",
+  "type": "anime_tv",
+  "title": {
+    "original_lang": "ja",
+    "original": "HUNTER×HUNTER 選挙編",
+    "aliases": {
+      "ja": [
+        "会長選挙・アルカ編"
+      ],
+      "en": [
+        "13th Hunter Chairman Election Arc"
+      ]
+    },
+    "translated": {
+      "ko": "헌터X헌터 회장 선거 편",
+      "en": "Hunter x Hunter: Election Arc"
+    }
+  },
+  "status": "finished",
+  "start_date": "2014-07-09",
+  "end_date": "2014-09-24",
+  "episodes": 12,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "マッドハウス",
+      "latin": "Madhouse",
+      "official": {
+        "en": "Madhouse",
+        "ko": "매드하우스"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/HUNTER%C3%97HUNTER_(2011%E5%B9%B4%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1)",
+    "ko": "https://ko.wikipedia.org/wiki/%ED%97%8C%ED%84%B0_%C3%97_%ED%97%8C%ED%84%B0_(2011%EB%85%84_%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98)",
+    "en": "https://en.wikipedia.org/wiki/Hunter_%C3%97_Hunter_(2011_TV_series)"
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "en",
+          "ko"
+        ]
+      },
+      "distributor": {
+        "original_lang": "ja",
+        "original": "日本テレビ",
+        "latin": "Nippon TV",
+        "official": {
+          "en": "Nippon TV",
+          "ko": "닛폰 TV"
+        }
+      },
+      "release_date": "2014-07-09",
+      "last_release_date": "2014-09-24",
+      "source_refs": [
+        "s1",
+        "s2"
+      ],
+      "credits": [
+        {
+          "character": "gon-furikusu",
+          "person": "han-megumi",
+          "role": "main",
+          "source_refs": [
+            "s3",
+            "s2",
+            "s7",
+            "s18"
+          ]
+        },
+        {
+          "character": "kirua-zorudikku",
+          "person": "i-rai-matsu-chi-ya",
+          "role": "main",
+          "source_refs": [
+            "s4",
+            "s2",
+            "s7",
+            "s18"
+          ]
+        },
+        {
+          "character": "reorio-paradinaito",
+          "person": "tou-gen-kei-ji",
+          "role": "main",
+          "source_refs": [
+            "s3",
+            "s2",
+            "s7",
+            "s18"
+          ]
+        },
+        {
+          "character": "hisoka",
+          "person": "rou-sen-tai-fu",
+          "role": "main",
+          "source_refs": [
+            "s3",
+            "s2",
+            "s7",
+            "s18"
+          ]
+        },
+        {
+          "character": "jin-furikusu",
+          "person": "shou-san-ryoku-ya",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s18"
+          ]
+        },
+        {
+          "character": "hanzo",
+          "person": "gan-bi-daisuke",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s7",
+            "s70"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "masuta",
+          "person": "ka-shou-chi-sai",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "kara",
+          "person": "hou-tou-shin-sen-shi",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "parisuton-hiru",
+          "person": "kou-kyou-kou-ju",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s7",
+            "s18"
+          ]
+        },
+        {
+          "character": "mizaisutomu-nana",
+          "person": "tai-chou-mei-fu",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s7",
+            "s18"
+          ]
+        },
+        {
+          "character": "kanzai",
+          "person": "hou-han-ryou-ta",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7",
+            "s18"
+          ]
+        },
+        {
+          "character": "piyon",
+          "person": "dou-san-chi-ka",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7",
+            "s18"
+          ]
+        },
+        {
+          "character": "botobai-gigante",
+          "person": "ni-yuu-ichi-sei",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7",
+            "s18"
+          ]
+        },
+        {
+          "character": "geru",
+          "person": "haku-to-seki-ki",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s18"
+          ]
+        },
+        {
+          "character": "satchou-kobayakawa",
+          "person": "rei-boku-taku-ma",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s18"
+          ]
+        },
+        {
+          "character": "ginta",
+          "person": "rei-boku-taku-ma",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s18"
+          ]
+        },
+        {
+          "character": "saiyuu",
+          "person": "velo-bu-den",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s18"
+          ]
+        },
+        {
+          "character": "kurukku",
+          "person": "han-megumi",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s18"
+          ]
+        },
+        {
+          "character": "chidoru-yokusha",
+          "person": "tai-koku-iku-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "mamen-binzu",
+          "person": "kai-ichi-ta-rou",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s72"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "uingu",
+          "person": "kan-shun-gen",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s7",
+            "s70"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "irumi-zorudikku",
+          "person": "shou-fuu-ga-ya",
+          "role": "supporting",
+          "source_refs": [
+            "s4",
+            "s7",
+            "s72"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "aruka-zorudikku",
+          "person": "dai-den-shin-rei",
+          "role": "supporting",
+          "source_refs": [
+            "s4",
+            "s7"
+          ]
+        },
+        {
+          "character": "shiruba-zorudikku",
+          "person": "san-ji-kou-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s4",
+            "s78"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "kikyou-zorudikku",
+          "person": "gan-dan-jun-shi",
+          "role": "minor",
+          "source_refs": [
+            "s4",
+            "s72"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "goto",
+          "person": "kutsu-dai-ken-yuu",
+          "role": "minor",
+          "source_refs": [
+            "s4",
+            "s70"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "kanaria",
+          "person": "kumaimotoko",
+          "role": "minor",
+          "source_refs": [
+            "s4",
+            "s7",
+            "s70"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "tsubone",
+          "person": "koku-iku-shi",
+          "role": "minor",
+          "source_refs": [
+            "s4",
+            "s7"
+          ]
+        },
+        {
+          "character": "amane",
+          "person": "sei-jou-ma-ri-na",
+          "role": "minor",
+          "source_refs": [
+            "s4",
+            "s7"
+          ]
+        },
+        {
+          "character": "hishita",
+          "person": "rei-boku-taku-ma",
+          "role": "minor",
+          "source_refs": [
+            "s4"
+          ]
+        },
+        {
+          "character": "mitsuba",
+          "person": "seki-ki-sen-ka",
+          "role": "minor",
+          "source_refs": [
+            "s4",
+            "s7"
+          ]
+        },
+        {
+          "character": "yasuha",
+          "person": "han-megumi",
+          "role": "minor",
+          "source_refs": [
+            "s4",
+            "s7"
+          ]
+        },
+        {
+          "character": "kasuga",
+          "person": "yuu-ki-chi-go",
+          "role": "minor",
+          "credited_as": "優希",
+          "source_refs": [
+            "s4",
+            "s7"
+          ]
+        },
+        {
+          "character": "senritsu",
+          "person": "fu-ei-mina",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s7",
+            "s70"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "risuto",
+          "person": "an-sai-chi-ka",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "zetsuku-beramu",
+          "person": "han-yuu-kou-gen",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "sutikku-dina",
+          "person": "san-chuu-shin-jin",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "banana-kavao",
+          "person": "an-ya-ki-se-dai",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "rin-koushi",
+          "person": "hin-ten-shin-ya",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "supina-kurou",
+          "person": "shou-gen-kei",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "monta-yurasu",
+          "person": "kin-kou-sen-mei",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "podongo-rapoi",
+          "person": "sa-bu-u-ki",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "morau-makkanashi",
+          "person": "nan-tai-ten",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s7",
+            "s70"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "novu",
+          "person": "san-boku-shin-ichi-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s7",
+            "s82"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "kaito-reina",
+          "person": "sa-bu-u-ki",
+          "role": "minor",
+          "source_refs": [
+            "s6",
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "sanbika-noton",
+          "person": "dai-den-shin-rei",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "kyuti-byuti",
+          "person": "sei-tou-ki-bi-shi",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "teradein-nyutoraru",
+          "person": "shou-san-you-shi",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "rupe-hairando",
+          "person": "ni-yuu-ichi-sei",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "bushidora-anbishasu",
+          "person": "shou-taku-masaki",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "dun",
+          "person": "rei-boku-taku-ma",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "koara-kei",
+          "person": "kutsu-dai-ken-yuu",
+          "role": "minor",
+          "source_refs": [
+            "s6",
+            "s7",
+            "s61"
+          ]
+        },
+        {
+          "character": "miruki-zorudikku",
+          "person": "sei-tou-ki-bi-shi",
+          "role": "minor",
+          "source_refs": [
+            "s4",
+            "s74",
+            "s72",
+            "s84"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "karuto-zorudikku",
+          "person": "nou-tou-ma-bi-shi",
+          "role": "minor",
+          "source_refs": [
+            "s4",
+            "s7",
+            "s5",
+            "s62",
+            "s63",
+            "s64",
+            "s65",
+            "s72",
+            "s84"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "bisuketto-kuruga",
+          "person": "ou-san-chi-sa",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7",
+            "s81",
+            "s70",
+            "s85"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "tsezugera",
+          "person": "ryou-den-sei-shi",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s70",
+            "s85"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "goreinu",
+          "person": "ten-shin-ei-ki",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s70",
+            "s85"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "nakkuru-bain",
+          "person": "kou-boku-shou",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s7",
+            "s70",
+            "s85"
+          ],
+          "verification": "unverified"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/HUNTER%C3%97HUNTER_(2011%E5%B9%B4%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1)",
+      "title": "HUNTER×HUNTER (2011年のアニメ)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-13"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ntv.co.jp/hunterhunter/caststaff/index.html",
+      "title": "キャスト・スタッフ｜HUNTER×HUNTER｜日本テレビ",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-11-13"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/HUNTER%C3%97HUNTER%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9",
+      "title": "HUNTER×HUNTERの登場人物",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-13"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BE%E3%83%AB%E3%83%87%E3%82%A3%E3%83%83%E3%82%AF%E5%AE%B6",
+      "title": "ゾルディック家",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-13"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B9%BB%E5%BD%B1%E6%97%85%E5%9B%A3",
+      "title": "幻影旅団",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-13"
+    },
+    {
+      "id": "s6",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A1%E3%83%A9%EF%BC%9D%E3%82%A2%E3%83%B3%E3%83%88",
+      "title": "キメラ＝アント",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-11-13"
+    },
+    {
+      "id": "s7",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13262",
+      "title": "Hunter × Hunter (TV 2011) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-11-13"
+    },
+    {
+      "id": "s18",
+      "url": "https://thetv.jp/program/0000006474/137/",
+      "title": "HUNTER×HUNTER（2011年版） 第137話 HUNTER×HUNTER「ジュウニシン×デ×ギロン」",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-11-13"
+    },
+    {
+      "id": "s61",
+      "url": "https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011/episode/147",
+      "title": "Hunter x Hunter (2011) Episode 147 - MyAnimeList (characters)",
+      "publisher": "mal",
+      "tier": 3,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s62",
+      "url": "https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011/episode/96",
+      "title": "Hunter x Hunter (2011) Episode 96 - MyAnimeList (characters)",
+      "publisher": "mal",
+      "tier": 3,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s63",
+      "url": "https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011/episode/97",
+      "title": "Hunter x Hunter (2011) Episode 97 - MyAnimeList (characters)",
+      "publisher": "mal",
+      "tier": 3,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s64",
+      "url": "https://lostinanime.com/?p=1841",
+      "title": "Hunter X Hunter 2011 – 96 - Lost in Anime",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s65",
+      "url": "https://dengekionline.com/articles/62811/",
+      "title": "HUNTER×HUNTER 第97話「ゲキトウ×デ×ゲキメツ」 - 電撃オンライン",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s70",
+      "url": "https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011/episode/140",
+      "title": "Hunter x Hunter (2011) Episode 140 - MyAnimeList (characters)",
+      "publisher": "mal",
+      "tier": 3,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s72",
+      "url": "https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011/episode/137",
+      "title": "Hunter x Hunter (2011) Episode 137 - MyAnimeList (characters)",
+      "publisher": "mal",
+      "tier": 3,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s74",
+      "url": "https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011/episode/40",
+      "title": "Hunter x Hunter (2011) Episode 40 - MyAnimeList (characters)",
+      "publisher": "mal",
+      "tier": 3,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s78",
+      "url": "https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011/episode/138",
+      "title": "Hunter x Hunter (2011) Episode 138 - MyAnimeList (characters)",
+      "publisher": "mal",
+      "tier": 3,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s81",
+      "url": "https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011/episode/85",
+      "title": "Hunter x Hunter (2011) Episode 85 - MyAnimeList (characters)",
+      "publisher": "mal",
+      "tier": 3,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s82",
+      "url": "https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011/episode/145",
+      "title": "Hunter x Hunter (2011) Episode 145 - MyAnimeList (characters)",
+      "publisher": "mal",
+      "tier": 3,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s84",
+      "url": "https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011/episode/139",
+      "title": "Hunter x Hunter (2011) Episode 139 - MyAnimeList (characters)",
+      "publisher": "mal",
+      "tier": 3,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s85",
+      "url": "https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011/episode/144",
+      "title": "Hunter x Hunter (2011) Episode 144 - MyAnimeList (characters)",
+      "publisher": "mal",
+      "tier": 3,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  },
+  "order": 9
+}
