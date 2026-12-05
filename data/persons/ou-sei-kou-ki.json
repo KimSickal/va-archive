@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ou-sei-kou-ki",
+  "slug": "koki-sakurai",
+  "name": {
+    "original_lang": "ja",
+    "original": "櫻井皓基",
+    "latin": "Koki Sakurai",
+    "aliases": {
+      "ja": [
+        "さくらいこうき"
+      ]
+    },
+    "translated": {
+      "en": "Koki Sakurai",
+      "ko": "사쿠라이 코키"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%AB%BB%E4%BA%95%E7%9A%93%E5%9F%BA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=228531",
+      "title": "Kouki Sakurai - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E6%AB%BB%E4%BA%95%E7%9A%93%E5%9F%BA",
+      "title": "櫻井皓基",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05"
+    },
+    "skill_version": "0.10.0"
+  }
+}
