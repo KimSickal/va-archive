@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "takuya-iwahana",
+  "slug": "takuya-iwahana",
+  "name": {
+    "original_lang": "en",
+    "original": "Takuya Iwahana",
+    "translated": {
+      "ja": "イワハナタクヤ",
+      "ko": "이와하나 다쿠야"
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=135062",
+      "title": "Takuya IWAHANA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "url": "https://naruto.fandom.com/wiki/The_Night_Before_the_Second_Exam",
+      "title": "The Night Before the Second Exam | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

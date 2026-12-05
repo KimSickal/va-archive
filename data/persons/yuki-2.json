@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "yuki-2",
+  "slug": "yuki-2",
+  "name": {
+    "original_lang": "en",
+    "original": "Yuki",
+    "translated": {
+      "ja": "ユキ",
+      "ko": "유키"
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://naruto.fandom.com/wiki/The_Secret_Origin_of_the_Ultimate_Tag_Team!!",
+      "title": "The Secret Origin of the Ultimate Tag Team!! | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

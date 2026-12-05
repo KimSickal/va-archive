@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "yusuke",
+  "slug": "yusuke",
+  "name": {
+    "original_lang": "en",
+    "original": "Yusuke",
+    "translated": {
+      "ja": "ユウスケ",
+      "ko": "유스케"
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://naruto.fandom.com/wiki/The_Young_Man_and_the_Sea",
+      "title": "The Young Man and the Sea | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

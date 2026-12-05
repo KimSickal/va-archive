@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "suguru-inoue",
+  "slug": "suguru-inoue",
+  "name": {
+    "original_lang": "en",
+    "original": "Suguru Inoue",
+    "translated": {
+      "ja": "イノウエスグル",
+      "ko": "이노우에 스구루"
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://naruto.fandom.com/wiki/Naruto%27s_Vow",
+      "title": "Naruto's Vow | Narutopedia | Fandom",
+      "publisher": "fandom",
+      "tier": 3,
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-05",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
