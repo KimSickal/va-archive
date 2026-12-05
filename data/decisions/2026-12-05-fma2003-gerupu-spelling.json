@@ -1,0 +1,17 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-05-fma2003-gerupu-spelling",
+  "date": "2026-12-05",
+  "kind": "naming",
+  "subjects": [
+    { "kind": "character", "id": "gerupu" },
+    { "kind": "work", "id": "fullmetal-alchemist-2003-tobenai-tenshi" }
+  ],
+  "decision": "원어 표기는 ゲルプ 유지, ゲルブ는 aliases.ja에 추가. ID gerupu 유지",
+  "rationale": "두 출처 모두 2등급, 1등급 출처 없음. 게임 문서의 캐스트 목록은 작품 자체를 다룬 직접 출처이고, ゲルプ는 독일어 Gelb(어말 b 무성음화)·형제 ロート/ブラウ의 색 이름 작명과 일치. 성우 문서의 ゲルブ는 탁점 오기 또는 이표기로 보고 검색용 별칭으로 남김. 중재자 추천안을 2026-12-05 사용자 일괄 승인(docs/03 §5)에 따라 반영",
+  "evidence": [
+    { "url": "https://ja.wikipedia.org/wiki/%E9%8B%BC%E3%81%AE%E9%8C%AC%E9%87%91%E8%A1%93%E5%B8%AB_%E7%BF%94%E3%81%B9%E3%81%AA%E3%81%84%E5%A4%A9%E4%BD%BF", "tier": 2 },
+    { "url": "https://ja.wikipedia.org/wiki/%E9%BA%BB%E7%94%9F%E6%99%BA%E4%B9%85", "tier": 2 }
+  ],
+  "decided_by": "user"
+}
