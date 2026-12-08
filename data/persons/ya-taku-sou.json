@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ya-taku-sou",
+  "slug": "so-nozawa",
+  "name": {
+    "original_lang": "ja",
+    "original": "野沢聡",
+    "latin": "So Nozawa",
+    "aliases": {
+      "ja": [
+        "のざわそう"
+      ]
+    },
+    "translated": {
+      "ko": "노자와 소",
+      "en": "So Nozawa"
+    }
+  },
+  "gender": "male",
+  "birth": "1973-04-03",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%B2%A2%E8%81%A1"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%B2%A2%E8%81%A1",
+      "title": "野沢聡",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=69574",
+      "title": "So Nozawa - Anime News Network:W",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kan-yuu",
+  "slug": "yu-seki",
+  "name": {
+    "original_lang": "ja",
+    "original": "関雄",
+    "latin": "Yu Seki",
+    "aliases": {
+      "ja": [
+        "せきゆう"
+      ]
+    },
+    "translated": {
+      "ko": "세키 유",
+      "en": "Yu Seki"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%96%A2%E9%9B%84"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E9%9B%84",
+      "title": "関雄",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=131519",
+      "title": "Yu Seki - Anime News Network:W",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

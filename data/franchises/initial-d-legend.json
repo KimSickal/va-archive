@@ -1,0 +1,589 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "initial-d-legend",
+  "title": {
+    "original_lang": "ja",
+    "original": "新劇場版 頭文字D",
+    "official": {
+      "ko": "신극장판 이니셜 D",
+      "en": "New Initial D the Movie"
+    },
+    "aliases": {
+      "ja": [
+        "しんげきじょうばんいにしゃるでぃー",
+        "新劇場版「頭文字D」"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%A0%AD%E6%96%87%E5%AD%97D",
+    "en": "https://en.wikipedia.org/wiki/New_Initial_D_the_Movie"
+  },
+  "characters": [
+    {
+      "id": "shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "守",
+        "aliases": {
+          "ja": [
+            "まもる"
+          ]
+        },
+        "translated": {
+          "ko": "마모루",
+          "en": "Mamoru"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "新劇場版オリジナルの秋名スピードスターズのメンバー",
+        "translations": {
+          "ko": "신극장판 오리지널 아키나 스피드스타즈 멤버",
+          "en": "Akina SpeedStars member original to the New Initial D films"
+        },
+        "translated": [
+          "en",
+          "ko"
+        ]
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-1"
+      }
+    },
+    {
+      "id": "ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "滋",
+        "aliases": {
+          "ja": [
+            "しげる"
+          ]
+        },
+        "translated": {
+          "ko": "시게루",
+          "en": "Shigeru"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "新劇場版オリジナルの秋名スピードスターズのメンバー",
+        "translations": {
+          "ko": "신극장판 오리지널 아키나 스피드스타즈 멤버",
+          "en": "Akina SpeedStars member original to the New Initial D films"
+        },
+        "translated": [
+          "en",
+          "ko"
+        ]
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-1"
+      }
+    },
+    {
+      "id": "86-no-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "86の男",
+        "translated": {
+          "ko": "86의 남자",
+          "en": "Man in the 86"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "Legend3に登場するオレンジの86に乗る謎の男",
+        "translations": {
+          "ko": "레전드 3에 등장하는 주황색 86을 탄 수수께끼의 남자",
+          "en": "Mysterious driver of an orange 86 in Legend 3"
+        },
+        "translated": [
+          "en",
+          "ko"
+        ]
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-3"
+      }
+    },
+    {
+      "id": "reddosanzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "レッドサンズ",
+        "translated": {
+          "ko": "레드선즈",
+          "en": "Red Suns"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "男",
+        "translated": {
+          "ko": "남자",
+          "en": "Man"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-p",
+      "name": {
+        "original_lang": "ja",
+        "original": "男P",
+        "translated": {
+          "ko": "남자 P",
+          "en": "Man P"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "man-l",
+      "name": {
+        "original_lang": "en",
+        "original": "Man L",
+        "translated": {
+          "ko": "남자 L",
+          "ja": "男L"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "man-g",
+      "name": {
+        "original_lang": "en",
+        "original": "Man G",
+        "translated": {
+          "ko": "남자 G",
+          "ja": "男G"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "official": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 3",
+        "official": {
+          "ko": "이름 없는 캐릭터 3",
+          "en": "Unnamed character 3"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 4",
+        "official": {
+          "ko": "이름 없는 캐릭터 4",
+          "en": "Unnamed character 4"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 5",
+        "official": {
+          "ko": "이름 없는 캐릭터 5",
+          "en": "Unnamed character 5"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 6",
+        "official": {
+          "ko": "이름 없는 캐릭터 6",
+          "en": "Unnamed character 6"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 7",
+        "official": {
+          "ko": "이름 없는 캐릭터 7",
+          "en": "Unnamed character 7"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-1-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-2-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "official": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-3-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 3",
+        "official": {
+          "ko": "이름 없는 캐릭터 3",
+          "en": "Unnamed character 3"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-4-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 4",
+        "official": {
+          "ko": "이름 없는 캐릭터 4",
+          "en": "Unnamed character 4"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-5-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 5",
+        "official": {
+          "ko": "이름 없는 캐릭터 5",
+          "en": "Unnamed character 5"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-6-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 6",
+        "official": {
+          "ko": "이름 없는 캐릭터 6",
+          "en": "Unnamed character 6"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-7-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 7",
+        "official": {
+          "ko": "이름 없는 캐릭터 7",
+          "en": "Unnamed character 7"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-8",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 8",
+        "official": {
+          "ko": "이름 없는 캐릭터 8",
+          "en": "Unnamed character 8"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-9",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 9",
+        "official": {
+          "ko": "이름 없는 캐릭터 9",
+          "en": "Unnamed character 9"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-1-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-3"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-2-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "official": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-3"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-3-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 3",
+        "official": {
+          "ko": "이름 없는 캐릭터 3",
+          "en": "Unnamed character 3"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-3"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-4-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 4",
+        "official": {
+          "ko": "이름 없는 캐릭터 4",
+          "en": "Unnamed character 4"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-3"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-5-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 5",
+        "official": {
+          "ko": "이름 없는 캐릭터 5",
+          "en": "Unnamed character 5"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-3"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-6-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 6",
+        "official": {
+          "ko": "이름 없는 캐릭터 6",
+          "en": "Unnamed character 6"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-3"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-7-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 7",
+        "official": {
+          "ko": "이름 없는 캐릭터 7",
+          "en": "Unnamed character 7"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-3"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-8-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 8",
+        "official": {
+          "ko": "이름 없는 캐릭터 8",
+          "en": "Unnamed character 8"
+        }
+      },
+      "first_appearance": {
+        "work": "initial-d-legend-3"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%A0%AD%E6%96%87%E5%AD%97D",
+      "title": "頭文字D",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E9%A0%AD%E6%96%87%E5%AD%97D%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9",
+      "title": "頭文字Dの登場人物",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/New_Initial_D_the_Movie",
+      "title": "New Initial D the Movie",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.justwatch.com/kr/%EC%98%81%ED%99%94/singeugjangpan-inisyeol-d-rejeondeu-1-gagseong",
+      "title": "신극장판 이니셜 D 레전드 1: 각성 보기 - 스트리밍, 구매, 대여",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

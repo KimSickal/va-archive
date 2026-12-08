@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hamayanen",
+  "slug": "hamayanen",
+  "name": {
+    "original_lang": "ja",
+    "original": "はまやねん",
+    "aliases": {
+      "en": [
+        "Hamayanen"
+      ]
+    },
+    "translated": {
+      "ko": "하마야넨"
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=222585",
+      "title": "Hamayanen - Anime News Network:W",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/8.6%E7%A7%92%E3%83%90%E3%82%BA%E3%83%BC%E3%82%AB%E3%83%BC",
+      "title": "8.6秒バズーカー",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ]
+}
