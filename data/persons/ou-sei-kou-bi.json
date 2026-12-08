@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ou-sei-kou-bi",
+  "slug": "harumi-sakurai",
+  "name": {
+    "original_lang": "ja",
+    "original": "櫻井浩美",
+    "latin": "Harumi Sakurai",
+    "aliases": {
+      "ja": [
+        "さくらいはるみ"
+      ]
+    },
+    "translated": {
+      "ko": "사쿠라이 하루미",
+      "en": "Harumi Sakurai"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%AB%BB%E4%BA%95%E6%B5%A9%E7%BE%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%AB%BB%E4%BA%95%E6%B5%A9%E7%BE%8E",
+      "title": "櫻井浩美 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=28607",
+      "title": "Harumi SAKURAI - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

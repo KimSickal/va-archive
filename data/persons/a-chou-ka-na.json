@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "a-chou-ka-na",
+  "slug": "kana-asumi",
+  "name": {
+    "original_lang": "ja",
+    "original": "阿澄佳奈",
+    "latin": "Kana Asumi",
+    "aliases": {
+      "ja": [
+        "あすみかな"
+      ]
+    },
+    "translated": {
+      "ko": "아스미 가나",
+      "en": "Kana Asumi"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1983",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%98%BF%E6%BE%84%E4%BD%B3%E5%A5%88"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E6%BE%84%E4%BD%B3%E5%A5%88",
+      "title": "阿澄佳奈 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=60780",
+      "title": "Kana ASUMI - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

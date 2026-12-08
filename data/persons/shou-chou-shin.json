@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-chou-shin",
+  "slug": "shin-matsushige",
+  "name": {
+    "original_lang": "ja",
+    "original": "松重慎",
+    "latin": "Shin Matsushige",
+    "aliases": {
+      "ja": [
+        "まつしげしん"
+      ]
+    },
+    "translated": {
+      "ko": "마쓰시게 신",
+      "en": "Shin Matsushige"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E9%87%8D%E6%85%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E9%87%8D%E6%85%8E",
+      "title": "松重慎 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=151644",
+      "title": "Shin MATSUSHIGE - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "tou-taku-shou",
+  "slug": "sho-fujisawa",
+  "name": {
+    "original_lang": "ja",
+    "original": "藤澤奨",
+    "latin": "Sho Fujisawa",
+    "aliases": {
+      "ja": [
+        "ふじさわしょう"
+      ]
+    },
+    "translated": {
+      "ko": "후지사와 쇼",
+      "en": "Sho Fujisawa"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%97%A4%E6%BE%A4%E5%A5%A8"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E6%BE%A4%E5%A5%A8",
+      "title": "藤澤奨 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=209440",
+      "title": "Shō FUJISAWA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
