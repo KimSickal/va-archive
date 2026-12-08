@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "i-tou-ri-ka-shi",
+  "slug": "rikako-ito",
+  "name": {
+    "original_lang": "ja",
+    "original": "伊藤梨花子",
+    "latin": "Rikako Ito",
+    "aliases": {
+      "ja": [
+        "いとうりかこ"
+      ]
+    },
+    "translated": {
+      "ko": "이토 리카코",
+      "en": "Rikako Ito"
+    }
+  },
+  "gender": "female",
+  "birth": "2000-02-16",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%97%A4%E6%A2%A8%E8%8A%B1%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%97%A4%E6%A2%A8%E8%8A%B1%E5%AD%90",
+      "title": "伊藤梨花子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=289554",
+      "title": "Rikako ITO - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

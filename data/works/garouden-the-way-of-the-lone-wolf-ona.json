@@ -1,0 +1,863 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "garouden-the-way-of-the-lone-wolf-ona",
+  "franchise_id": "garouden",
+  "type": "anime_ona",
+  "title": {
+    "original_lang": "ja",
+    "original": "餓狼伝: The Way of the Lone Wolf",
+    "latin": "Garouden: The Way of the Lone Wolf",
+    "official": {
+      "ko": "아랑전: 고독한 늑대의 길",
+      "en": "Garouden: The Way of the Lone Wolf"
+    },
+    "aliases": {
+      "ja": [
+        "がろうでん ざ うぇい おぶ ざ ろーん うるふ"
+      ]
+    }
+  },
+  "order": 1,
+  "status": "finished",
+  "start_date": "2024-05-23",
+  "end_date": "2024-05-23",
+  "episodes": 8,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "NAZ",
+      "translated": {
+        "ko": "NAZ",
+        "en": "NAZ"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%A4%93%E7%8B%BC%E4%BC%9D"
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "distributor": {
+        "original_lang": "en",
+        "original": "Netflix",
+        "official": {
+          "ja": "Netflix",
+          "ko": "넷플릭스"
+        }
+      },
+      "release_date": "2024-05-23",
+      "credits": [
+        {
+          "character": "tou-kan-juu-san",
+          "person": "chiku-dai-ryou-ta",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "tan-ha-bun-shichi",
+          "person": "tou-den-tetsu",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "ki-sen-ben",
+          "person": "bu-dai-shun-fu",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "shou-bi-shou-san",
+          "person": "sei-rin-ta-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "sen-shuu-ichi-rou",
+          "person": "gen-den-tetsu-shou",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "sen-go-shi",
+          "person": "en-tou-ryou",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "kyuu-ho-ryou-ni",
+          "person": "rei-boku-ryou-ta",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "ta-bun-shi-jin",
+          "person": "boku-dai-shuu-shin",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "so-den-yuu-shi",
+          "person": "ka-boku-shun-mi",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "chou-mon-karurosu-jo-ze",
+          "person": "sei-koku-ka-sei",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "shou-ichi-rou",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "character": "oregu-zaitsefu",
+          "person": "shin-den-ken-ji-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "ran-bou",
+          "person": "sai-tou-shi-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s6"
+          ]
+        },
+        {
+          "character": "gun-sou",
+          "person": "i-taku-ma-ki",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s7"
+          ]
+        },
+        {
+          "character": "shou-chi-shou",
+          "person": "kyuu-hon-yuu-ga",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s8"
+          ]
+        },
+        {
+          "character": "shou-ki-miyuki",
+          "person": "kou-hi-den-yuu-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "ri-ken",
+          "person": "nan-ken-shou-ki",
+          "role": "minor",
+          "source_refs": [
+            "s2",
+            "s9"
+          ]
+        },
+        {
+          "character": "kou-tou",
+          "person": "tsuji-sei-ken-go",
+          "role": "minor",
+          "source_refs": [
+            "s2",
+            "s10"
+          ]
+        },
+        {
+          "character": "sei-den",
+          "person": "shou-ei-iku-ho",
+          "role": "minor",
+          "source_refs": [
+            "s2",
+            "s11"
+          ]
+        },
+        {
+          "character": "yakara-c",
+          "person": "ou-sei-kou-ki",
+          "role": "minor",
+          "source_refs": [
+            "s2",
+            "s12"
+          ]
+        },
+        {
+          "character": "kei-kan-b",
+          "person": "ou-sei-kou-ki",
+          "role": "minor",
+          "source_refs": [
+            "s2",
+            "s12"
+          ]
+        },
+        {
+          "character": "ki-sha",
+          "person": "ou-sei-kou-ki",
+          "role": "minor",
+          "source_refs": [
+            "s2",
+            "s12"
+          ]
+        },
+        {
+          "character": "chou-den-kou",
+          "person": "den-tou-shou-kan",
+          "role": "minor",
+          "source_refs": [
+            "s2",
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "yaku-mei-nashi-1",
+          "person": "sou-ya-shun-hei",
+          "role": "minor",
+          "note": {
+            "original_lang": "ko",
+            "original": "배역 미상",
+            "translations": {
+              "ja": "役名不明",
+              "en": "Role unknown"
+            },
+            "translated": [
+              "ja",
+              "en"
+            ]
+          },
+          "source_refs": [
+            "s13"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "eiji-mifune",
+          "person": "juu-ei-yuu-ta",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "announcement",
+          "person": "tai-dai-sen",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "landlady",
+          "person": "ou-kou-atsuko",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "hokushinkan-b",
+          "person": "kutsu-sei-cha-to",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "kakeru-ryuomaru",
+          "person": "shou-rin-shin-kou",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "saruta",
+          "person": "kichi-fu-ei-ji",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "trainee-a",
+          "person": "fumiya-sato",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "becker",
+          "person": "gyuu-den-yuu-shi",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "drunk-customer",
+          "person": "kin-tou-kou-toku",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "death-metal",
+          "person": "haku-yuu-kan-shi",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "diner-lady",
+          "person": "hoku-ki-hitomi",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "tourist",
+          "person": "hoku-ki-hitomi",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "mainland-police-officer-b",
+          "person": "ritsu-den-ju",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "security-guard-a",
+          "person": "kou-rai-shun",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "baba",
+          "person": "tsuji-sei-ken-go",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "mainland-police-officer-a",
+          "person": "tsuji-sei-ken-go",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "mario-lobanovskyi",
+          "person": "tsuji-sei-ken-go",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "minister",
+          "person": "tsuji-sei-ken-go",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "worker",
+          "person": "tsuji-sei-ken-go",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "mountaineer-b",
+          "person": "yuu-koku-ken-ta-rou",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "trainee-b",
+          "person": "tou-kou-kou-tai",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "kurogami",
+          "person": "shou-ba-kou-ichi",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "assassin-a",
+          "person": "gan-chuu-kou-shi",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "kuno",
+          "person": "go-tou-kou-yuu",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "patrol-officer",
+          "person": "kou-hon-kou-fu",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "spectator-b",
+          "person": "kou-hon-kou-fu",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "hokushinkan-tournament-announcer",
+          "person": "kin-shi-sei",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "security-guard-b",
+          "person": "seki-han-kyuu-shi",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "woman-a",
+          "person": "shin-ko-kou-ho",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "akiyama",
+          "person": "shou-rin-choku-jin",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "announcement-2",
+          "person": "shou-rin-choku-jin",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "hyomatsu",
+          "person": "shou-rin-choku-jin",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "spectator-a",
+          "person": "shou-rin-choku-jin",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "assassin-b",
+          "person": "robatouotaman",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "yakara-b",
+          "person": "hi-ka-ryou-kai",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "police-officer-b",
+          "person": "kou-rai-ryuu-ichi",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "police-officer-a",
+          "person": "sei-san-shin-sai",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "yakara-a",
+          "person": "kou-kyou-shin-ya",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "kato",
+          "person": "shaku-mou-shou-mi",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "neighborhood-chairman",
+          "person": "sou-ya-ta-ichi",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "police-officer-a-2",
+          "person": "san-san-ta-ichi",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "yamamoto",
+          "person": "shaku-sei-ryuu-shi",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "hokkaido-police-detective",
+          "person": "hei-rin-gou",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "hayakawa",
+          "person": "boku-dai-ta-rou",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "hokushinkan-a",
+          "person": "kyuu-den-tetsu-rou",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "fighting-explosion-announcer",
+          "person": "jaku-san-kyou",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "kaito-mifune",
+          "person": "jou-dai-yuu-ka-shi",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "mountaineer-a",
+          "person": "gen-kichi-yuu-ki-shi",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "staff",
+          "person": "jou-kou-yuu-kai",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "verification": "unverified"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://about.netflix.com/ja/news/garouden-the-way-of-the-lone-wolf-premieres-may-23",
+      "title": "夢枕獏の原作小説を元に、男の信念、悲哀、闘争を描く新作格闘アニメ。Netflixシリーズ「餓狼伝: The Way of the Lone Wolf」制作決定！",
+      "publisher": "broadcaster",
+      "tier": 1,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=32688",
+      "title": "Garouden: The Way of the Lone Wolf (ONA) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E9%A4%93%E7%8B%BC%E4%BC%9D",
+      "title": "餓狼伝",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.netflix.com/kr/title/81215625",
+      "title": "아랑전: 고독한 늑대의 길 | 넷플릭스 공식 사이트",
+      "publisher": "broadcaster",
+      "tier": 1,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E9%83%A8%E9%A0%86%E4%B8%80",
+      "title": "諏訪部順一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s6",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%8E%E8%97%A4%E5%BF%97%E9%83%8E",
+      "title": "斎藤志郎",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s7",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%B2%A2%E7%A3%A8%E7%B4%80",
+      "title": "伊沢磨紀",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s8",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E6%9C%AC%E4%BE%91%E8%8A%BD",
+      "title": "宮本侑芽",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s9",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A5%A0%E8%A6%8B%E5%B0%9A%E5%B7%B1",
+      "title": "楠見尚己",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s10",
+      "url": "https://ja.wikipedia.org/wiki/%E8%BE%BB%E4%BA%95%E5%81%A5%E5%90%BE",
+      "title": "辻井健吾",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s11",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%B0%B8%E9%83%81%E6%AD%A9",
+      "title": "松永郁歩",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s12",
+      "url": "https://ja.wikipedia.org/wiki/%E6%AB%BB%E4%BA%95%E7%9A%93%E5%9F%BA",
+      "title": "櫻井皓基",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s13",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E9%87%8E%E5%B3%BB%E5%B9%B3",
+      "title": "草野峻平",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-08"
+    },
+    "skill_version": "0.10.0"
+  }
+}

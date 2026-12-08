@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "i-sen-ri-ka",
+  "slug": "rika-kinugawa",
+  "name": {
+    "original_lang": "ja",
+    "original": "衣川里佳",
+    "latin": "Rika Kinugawa",
+    "aliases": {
+      "ja": [
+        "きぬがわりか"
+      ]
+    },
+    "translated": {
+      "ko": "기누가와 리카",
+      "en": "Rika Kinugawa"
+    }
+  },
+  "gender": "female",
+  "birth": "1993-12-17",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%A1%A3%E5%B7%9D%E9%87%8C%E4%BD%B3"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A1%A3%E5%B7%9D%E9%87%8C%E4%BD%B3",
+      "title": "衣川里佳",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=136075",
+      "title": "Rika KINUGAWA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

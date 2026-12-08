@@ -1,0 +1,25 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-08-dahliya-dari-disguise-same-character",
+  "date": "2026-12-08",
+  "kind": "other",
+  "subjects": [
+    {
+      "kind": "character",
+      "id": "madougushi-dahliya-wa-utsumukanai/dariya-rosetti"
+    },
+    {
+      "kind": "person",
+      "id": "san-ka-tai-ki"
+    }
+  ],
+  "decision": "男装「ダリ」는 ダリヤ・ロセッティ 본인의 변장이므로 별도 캐릭터를 만들지 않는다. 山下大輝 크레딧은 dariya-rosetti, part other, note 男装「ダリ」로 유지",
+  "rationale": "ja.wikipedia 작품 문서가 ダリヤ 항목 아래 '声 - 飯田里穂…、山下大輝（男装「ダリ」）'로 같은 인물의 다른 목소리로 적는다. 한 캐릭터를 여러 성우가 맡으면 part로 구분한다는 docs/03 규칙에 맞다",
+  "evidence": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%AD%94%E5%B0%8E%E5%85%B7%E5%B8%AB%E3%83%80%E3%83%AA%E3%83%A4%E3%81%AF%E3%81%86%E3%81%A4%E3%82%80%E3%81%8B%E3%81%AA%E3%81%84",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

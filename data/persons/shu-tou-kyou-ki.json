@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shu-tou-kyou-ki",
+  "slug": "kanoko-sudo",
+  "name": {
+    "original_lang": "ja",
+    "original": "須藤叶希",
+    "latin": "Kanoko Sudo",
+    "aliases": {
+      "ja": [
+        "すどうかのこ"
+      ]
+    },
+    "translated": {
+      "ko": "스도 가노코",
+      "en": "Kanoko Sudo"
+    }
+  },
+  "gender": "female",
+  "birth": "1997-01-20",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%A0%88%E8%97%A4%E5%8F%B6%E5%B8%8C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E8%97%A4%E5%8F%B6%E5%B8%8C",
+      "title": "須藤叶希",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=223645",
+      "title": "Kanoko SUDŌ - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
