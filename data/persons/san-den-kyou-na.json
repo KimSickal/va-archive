@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-den-kyou-na",
+  "slug": "keina-yamada",
+  "name": {
+    "original_lang": "ja",
+    "original": "山田京奈",
+    "latin": "Keina Yamada",
+    "aliases": {
+      "ja": [
+        "やまだけいな"
+      ]
+    },
+    "translated": {
+      "ko": "야마다 게이나",
+      "en": "Keina Yamada"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E7%94%B0%E4%BA%AC%E5%A5%88"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E7%94%B0%E4%BA%AC%E5%A5%88",
+      "title": "山田京奈 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://times.abema.tv/articles/-/10169632",
+      "title": "「YAIBA（ヤイバ）」声優・キャラクター一覧｜新作アニメの全キャスト58人を網羅＆随時更新",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
