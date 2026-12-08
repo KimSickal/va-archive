@@ -1,0 +1,1550 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "shin-samurai-den-yaiba",
+  "title": {
+    "original_lang": "ja",
+    "original": "真・侍伝 YAIBA",
+    "latin": "Shin Samurai-den YAIBA",
+    "official": {
+      "en": "YAIBA: Samurai Legend",
+      "ko": "진 사무라이전 야이바"
+    },
+    "aliases": {
+      "ja": [
+        "しんさむらいでんやいば"
+      ],
+      "ko": [
+        "진 사무라이전 YAIBA",
+        "신사무라이 전설 YAIBA"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/YAIBA",
+    "ko": "https://ko.wikipedia.org/wiki/YAIBA",
+    "en": "https://en.wikipedia.org/wiki/Yaiba:_Samurai_Legend"
+  },
+  "characters": [
+    {
+      "id": "tetsu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "鉄刃",
+        "latin": "Yaiba Kurogane",
+        "aliases": {
+          "ja": [
+            "くろがねやいば"
+          ]
+        },
+        "translated": {
+          "ko": "쿠로가네 야이바",
+          "en": "Yaiba Kurogane"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "hou-sayaka",
+      "name": {
+        "original_lang": "ja",
+        "original": "峰さやか",
+        "latin": "Sayaka Mine",
+        "aliases": {
+          "ja": [
+            "みねさやか"
+          ]
+        },
+        "translated": {
+          "ko": "미네 사야카",
+          "en": "Sayaka Mine"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "tetsu-ken-juu-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "鉄剣十郎",
+        "latin": "Kenjuro Kurogane",
+        "aliases": {
+          "ja": [
+            "くろがねけんじゅうろう"
+          ]
+        },
+        "translated": {
+          "ko": "쿠로가네 겐주로",
+          "en": "Kenjuro Kurogane"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "kagetora",
+      "name": {
+        "original_lang": "ja",
+        "original": "カゲトラ",
+        "translated": {
+          "ko": "카게토라",
+          "en": "Kagetora"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "sou-shi-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "庄之介",
+        "latin": "Shonosuke",
+        "aliases": {
+          "ja": [
+            "しょうのすけ",
+            "庄之助"
+          ]
+        },
+        "translated": {
+          "ko": "쇼노스케",
+          "en": "Shonosuke"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "hou-rai-zou",
+      "name": {
+        "original_lang": "ja",
+        "original": "峰雷蔵",
+        "latin": "Raizo Mine",
+        "aliases": {
+          "ja": [
+            "みねらいぞう"
+          ]
+        },
+        "translated": {
+          "ko": "미네 라이조",
+          "en": "Raizo Mine"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "hou-fuji",
+      "name": {
+        "original_lang": "ja",
+        "original": "峰ふじ",
+        "translated": {
+          "ko": "미네 후지",
+          "en": "Fuji Mine"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "hou-sei-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "峰静香",
+        "latin": "Shizuka Mine",
+        "aliases": {
+          "ja": [
+            "みねしずか"
+          ]
+        },
+        "translated": {
+          "ko": "미네 시즈카",
+          "en": "Shizuka Mine"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "kyuu-hon-bu-zou",
+      "name": {
+        "original_lang": "ja",
+        "original": "宮本武蔵",
+        "latin": "Musashi Miyamoto",
+        "aliases": {
+          "ja": [
+            "みやもとむさし"
+          ]
+        },
+        "translated": {
+          "ko": "미야모토 무사시",
+          "en": "Musashi Miyamoto"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "gero-den-gero-sa-ei-mon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲロ田ゲロ左衛門",
+        "aliases": {
+          "ja": [
+            "ゲロ左衛門"
+          ]
+        },
+        "translated": {
+          "ko": "게로타 게로자에몬",
+          "en": "Gerozaemon Geroda"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "namako-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナマコ男",
+        "translated": {
+          "ko": "해삼 남자",
+          "en": "Sea Cucumber Man"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "sa-boku-shou-ji-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "佐々木小次郎",
+        "latin": "Kojiro Sasaki",
+        "aliases": {
+          "ja": [
+            "ささきこじろう"
+          ]
+        },
+        "translated": {
+          "ko": "사사키 고지로",
+          "en": "Kojiro Sasaki"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "tai-wa-bu-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "大和撫子",
+        "latin": "Nadeshiko Yamato",
+        "aliases": {
+          "ja": [
+            "やまとなでしこ"
+          ]
+        },
+        "translated": {
+          "ko": "야마토 나데시코",
+          "en": "Nadeshiko Yamato"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "ryuu-sei-juu-hei-ei-san-gen",
+      "name": {
+        "original_lang": "ja",
+        "original": "柳生十兵衛三厳",
+        "latin": "Jubei Mitsuyoshi Yagyu",
+        "aliases": {
+          "ja": [
+            "やぎゅうじゅうべえみつよし",
+            "柳生十兵衛"
+          ]
+        },
+        "translated": {
+          "ko": "야규 주베 미쓰요시",
+          "en": "Jubei Mitsuyoshi Yagyu"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "ki-gan-mou",
+      "name": {
+        "original_lang": "ja",
+        "original": "鬼丸猛",
+        "latin": "Takeshi Onimaru",
+        "aliases": {
+          "ja": [
+            "おにまるたけし"
+          ]
+        },
+        "translated": {
+          "ko": "오니마루 다케시",
+          "en": "Takeshi Onimaru"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "juriasu-zupopotamasu-san-se",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジュリアス・ズポポタマス三世",
+        "aliases": {
+          "ja": [
+            "ヘビ男",
+            "ジュリアス・ズポポタマスIII世"
+          ]
+        },
+        "translated": {
+          "ko": "줄리어스 주포포타마스 3세",
+          "en": "Julius Zupopotamus III"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "namekuji-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナメクジ男",
+        "aliases": {
+          "ja": [
+            "カタツムリ男"
+          ]
+        },
+        "translated": {
+          "ko": "민달팽이 남자",
+          "en": "Slug Man"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "kumo-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "クモ男",
+        "translated": {
+          "ko": "거미 남자",
+          "en": "Spider Man"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "battogai",
+      "name": {
+        "original_lang": "ja",
+        "original": "バットガイ",
+        "translated": {
+          "ko": "배트가이",
+          "en": "Bat Guy"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "hitode-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒトデ男",
+        "translated": {
+          "ko": "불가사리 남자",
+          "en": "Starfish Man"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "kin-bou-haku-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "金棒博士",
+        "aliases": {
+          "ja": [
+            "かなぼうはかせ"
+          ]
+        },
+        "translated": {
+          "ko": "가나보 박사",
+          "en": "Dr. Kanabo"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "yakitorikun",
+      "name": {
+        "original_lang": "ja",
+        "original": "やきとりくん",
+        "translated": {
+          "ko": "야키토리 군",
+          "en": "Yakitori-kun"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "doraidorai",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドライドライ",
+        "translated": {
+          "ko": "드라이드라이",
+          "en": "Dry Dry"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "kamereon-bonaparuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "カメレオン・ボナパルト",
+        "aliases": {
+          "ja": [
+            "カメレオンボナパルト"
+          ]
+        },
+        "translated": {
+          "ko": "카멜레온 보나파르트",
+          "en": "Chameleon Bonaparte"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "san-kou-sei-kai-nyuu-dou",
+      "name": {
+        "original_lang": "ja",
+        "original": "三好清海入道",
+        "latin": "Miyoshi Seikai Nyudo",
+        "aliases": {
+          "ja": [
+            "みよしせいかいにゅうどう"
+          ]
+        },
+        "translated": {
+          "ko": "미요시 세이카이 뉴도",
+          "en": "Miyoshi Seikai Nyudo"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "fuu-ma-shou-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "風魔小太郎",
+        "latin": "Kotaro Fuma",
+        "aliases": {
+          "ja": [
+            "ふうまこたろう"
+          ]
+        },
+        "translated": {
+          "ko": "후마 고타로",
+          "en": "Kotaro Fuma"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "ten-sou-shi-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "天草四郎",
+        "latin": "Shiro Amakusa",
+        "aliases": {
+          "ja": [
+            "あまくさしろう",
+            "天草四郎時貞"
+          ]
+        },
+        "translated": {
+          "ko": "아마쿠사 시로",
+          "en": "Shiro Amakusa"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "shaku-sen-go-u-ei-mon",
+      "name": {
+        "original_lang": "ja",
+        "original": "石川五右衛門",
+        "latin": "Goemon Ishikawa",
+        "aliases": {
+          "ja": [
+            "いしかわごえもん"
+          ]
+        },
+        "translated": {
+          "ko": "이시카와 고에몬",
+          "en": "Goemon Ishikawa"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "ben-kei",
+      "name": {
+        "original_lang": "ja",
+        "original": "弁慶",
+        "latin": "Benkei",
+        "aliases": {
+          "ja": [
+            "べんけい",
+            "武蔵坊弁慶"
+          ]
+        },
+        "translated": {
+          "ko": "벤케이",
+          "en": "Benkei"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "shou-bi-ba-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "松尾芭蕉",
+        "latin": "Basho Matsuo",
+        "aliases": {
+          "ja": [
+            "まつおばしょう"
+          ]
+        },
+        "translated": {
+          "ko": "마쓰오 바쇼",
+          "en": "Basho Matsuo"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "otsuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "おつう",
+        "translated": {
+          "ko": "오쓰",
+          "en": "Otsu"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "kero-kichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケロ吉",
+        "translated": {
+          "ko": "케로키치",
+          "en": "Kerokichi"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "kero-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケロ介",
+        "translated": {
+          "ko": "케로스케",
+          "en": "Kerosuke"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "kaguya",
+      "name": {
+        "original_lang": "ja",
+        "original": "かぐや",
+        "translated": {
+          "ko": "가구야",
+          "en": "Kaguya"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "tsukikage",
+      "name": {
+        "original_lang": "ja",
+        "original": "ツキカゲ",
+        "translated": {
+          "ko": "쓰키카게",
+          "en": "Tsukikage"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "tou-sei-kei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "桃井恵子",
+        "latin": "Keiko Momoi",
+        "aliases": {
+          "ja": [
+            "ももいけいこ"
+          ]
+        },
+        "translated": {
+          "ko": "모모이 게이코",
+          "en": "Keiko Momoi"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "bu-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "武藤",
+        "latin": "Muto",
+        "aliases": {
+          "ja": [
+            "むとう"
+          ]
+        },
+        "translated": {
+          "ko": "무토",
+          "en": "Muto"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "janguruno-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャングルの主",
+        "translated": {
+          "ko": "정글의 주인",
+          "en": "Lord of the Jungle"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "shioji",
+      "name": {
+        "original_lang": "ja",
+        "original": "シオジ",
+        "translated": {
+          "ko": "시오지",
+          "en": "Shioji"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "kin-chou-danuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "金長ダヌキ",
+        "translated": {
+          "ko": "긴초 너구리",
+          "en": "Kincho Tanuki"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "miporin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミポリン",
+        "translated": {
+          "ko": "미포린",
+          "en": "Miporin"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "tou-no-gyoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "当の玉",
+        "aliases": {
+          "ja": [
+            "当"
+          ]
+        },
+        "translated": {
+          "ko": "당의 구슬",
+          "en": "Orb of Hit"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "ryuu-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "龍神",
+        "translated": {
+          "ko": "용신",
+          "en": "Dragon God"
+        }
+      },
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "saku-gyou-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "作業員",
+        "translated": {
+          "ko": "작업원",
+          "en": "Worker"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "saku-gyou-in-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "作業員 2",
+        "translated": {
+          "ko": "작업원 2",
+          "en": "Worker 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "anaunsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナウンス",
+        "translated": {
+          "ko": "안내 방송",
+          "en": "Announcement"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "kei-bi-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "警備員",
+        "translated": {
+          "ko": "경비원",
+          "en": "Security guard"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒",
+        "translated": {
+          "ko": "학생",
+          "en": "Student"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "sei-to-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 2",
+        "translated": {
+          "ko": "학생 2",
+          "en": "Student 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "bu-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "部員",
+        "translated": {
+          "ko": "부원",
+          "en": "Club member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "obaasan",
+      "name": {
+        "original_lang": "ja",
+        "original": "おばあさん",
+        "translated": {
+          "ko": "할머니",
+          "en": "Old woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "dou-kyuu-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "同級生",
+        "translated": {
+          "ko": "동급생",
+          "en": "Classmate"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "dou-kyuu-sei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "同級生 2",
+        "translated": {
+          "ko": "동급생 2",
+          "en": "Classmate 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "dou-kyuu-sei-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "同級生 3",
+        "translated": {
+          "ko": "동급생 3",
+          "en": "Classmate 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "dou-kyuu-sei-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "同級生 4",
+        "translated": {
+          "ko": "동급생 4",
+          "en": "Classmate 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "dou-kyuu-sei-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "同級生 5",
+        "translated": {
+          "ko": "동급생 5",
+          "en": "Classmate 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "dou-kyuu-sei-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "同級生 6",
+        "translated": {
+          "ko": "동급생 6",
+          "en": "Classmate 6"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "kyasuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "キャスター",
+        "translated": {
+          "ko": "캐스터",
+          "en": "Newscaster"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "kyasuta-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "キャスター 2",
+        "translated": {
+          "ko": "캐스터 2",
+          "en": "Newscaster 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "chuu-kyo",
+      "name": {
+        "original_lang": "ja",
+        "original": "仲居",
+        "translated": {
+          "ko": "여관 종업원",
+          "en": "Inn attendant"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "ichi-han-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "一般人",
+        "translated": {
+          "ko": "일반인",
+          "en": "Civilian"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "ichi-han-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "一般人 2",
+        "translated": {
+          "ko": "일반인 2",
+          "en": "Civilian 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "ichi-han-jin-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "一般人 3",
+        "translated": {
+          "ko": "일반인 3",
+          "en": "Civilian 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "ichi-han-jin-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "一般人 4",
+        "translated": {
+          "ko": "일반인 4",
+          "en": "Civilian 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "ichi-han-jin-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "一般人 5",
+        "translated": {
+          "ko": "일반인 5",
+          "en": "Civilian 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "ichi-han-jin-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "一般人 6",
+        "translated": {
+          "ko": "일반인 6",
+          "en": "Civilian 6"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "ichi-han-jin-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "一般人 7",
+        "translated": {
+          "ko": "일반인 7",
+          "en": "Civilian 7"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "jo-no-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "女の子",
+        "translated": {
+          "ko": "여자아이",
+          "en": "Girl"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "jo-no-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "女の子 2",
+        "translated": {
+          "ko": "여자아이 2",
+          "en": "Girl 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "侍",
+        "translated": {
+          "ko": "사무라이",
+          "en": "Samurai"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "ji-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "侍 2",
+        "translated": {
+          "ko": "사무라이 2",
+          "en": "Samurai 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "ji-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "侍 3",
+        "translated": {
+          "ko": "사무라이 3",
+          "en": "Samurai 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "juu-min",
+      "name": {
+        "original_lang": "ja",
+        "original": "住民",
+        "translated": {
+          "ko": "주민",
+          "en": "Resident"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "anaunsa",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナウンサー",
+        "translated": {
+          "ko": "아나운서",
+          "en": "Announcer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "mon-ka-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "門下生",
+        "translated": {
+          "ko": "문하생",
+          "en": "Disciple"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "mon-ka-sei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "門下生 2",
+        "translated": {
+          "ko": "문하생 2",
+          "en": "Disciple 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "mon-ka-sei-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "門下生 3",
+        "translated": {
+          "ko": "문하생 3",
+          "en": "Disciple 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "kin-chou-danukitachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "金長ダヌキたち",
+        "translated": {
+          "ko": "긴초 너구리들",
+          "en": "Kincho tanuki"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "kin-chou-danukitachi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "金長ダヌキたち 2",
+        "translated": {
+          "ko": "긴초 너구리들 2",
+          "en": "Kincho tanuki 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "kin-chou-danukitachi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "金長ダヌキたち 3",
+        "translated": {
+          "ko": "긴초 너구리들 3",
+          "en": "Kincho tanuki 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "kin-chou-danukitachi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "金長ダヌキたち 4",
+        "translated": {
+          "ko": "긴초 너구리들 4",
+          "en": "Kincho tanuki 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "pairotto",
+      "name": {
+        "original_lang": "ja",
+        "original": "パイロット",
+        "translated": {
+          "ko": "파일럿",
+          "en": "Pilot"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "o-ya-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "お爺さん",
+        "translated": {
+          "ko": "할아버지",
+          "en": "Old man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "jo-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性",
+        "translated": {
+          "ko": "여성",
+          "en": "Woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "jo-sei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性 2",
+        "translated": {
+          "ko": "여성 2",
+          "en": "Woman 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "getsu-sei-jin-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "月星人兵",
+        "translated": {
+          "ko": "월성인 병사",
+          "en": "Moon soldier"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "getsu-sei-jin-hei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "月星人兵 2",
+        "translated": {
+          "ko": "월성인 병사 2",
+          "en": "Moon soldier 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "getsu-sei-jin-hei-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "月星人兵 3",
+        "translated": {
+          "ko": "월성인 병사 3",
+          "en": "Moon soldier 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "getsu-sei-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "月星人",
+        "translated": {
+          "ko": "월성인",
+          "en": "Moonling"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    },
+    {
+      "id": "sen-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "船員",
+        "translated": {
+          "ko": "선원",
+          "en": "Sailor"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shin-samurai-den-yaiba"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://times.abema.tv/articles/-/10169632",
+      "title": "「YAIBA（ヤイバ）」声優・キャラクター一覧｜新作アニメの全キャスト58人を網羅＆随時更新",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.yaiba-pr.com/",
+      "title": "TVアニメ『真・侍伝 YAIBA』公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/YAIBA",
+      "title": "YAIBA - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s4",
+      "url": "https://ko.wikipedia.org/wiki/YAIBA",
+      "title": "YAIBA - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.netflix.com/title/82030192",
+      "title": "YAIBA: Samurai Legend | Netflix",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
