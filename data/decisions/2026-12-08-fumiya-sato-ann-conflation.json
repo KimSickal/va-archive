@@ -1,0 +1,21 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-08-fumiya-sato-ann-conflation",
+  "date": "2026-12-08",
+  "kind": "other",
+  "subjects": [
+    {
+      "kind": "person",
+      "id": "fumiya-sato"
+    }
+  ],
+  "decision": "fumiya-sato는 영어 원어(en) 인물로 유지하고, ANN 인물 페이지의 이름 읽기(さとう ふみや)·본명·생년(1965-12-22)·출신지는 옮기지 않는다",
+  "rationale": "ANN 42902는 만화가 さとうふみや(金田一少年の事件簿·探偵学園Q 작화, 본명 佐藤文子)의 정보에 성우 배역(餓狼伝 Trainee A, Hello World, SAO 등)을 한 페이지로 합쳐 두었다. 성우 쪽이 그 만화가와 같은 사람이라는 근거가 없고, 성우 Fumiya Sato의 한자 표기는 찾지 못했다. 섞인 프로필 값을 옮기지 않은 현재 레코드가 맞다",
+  "evidence": [
+    {
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=42902",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-08-garouden-kusano-shunpei-taichi-credits",
+  "date": "2026-12-08",
+  "kind": "field_value",
+  "subjects": [
+    {
+      "kind": "work",
+      "id": "garouden-the-way-of-the-lone-wolf-ona"
+    },
+    {
+      "kind": "person",
+      "id": "sou-ya-shun-hei"
+    },
+    {
+      "kind": "person",
+      "id": "sou-ya-ta-ichi"
+    },
+    {
+      "kind": "character",
+      "id": "garouden/neighborhood-chairman"
+    },
+    {
+      "kind": "character",
+      "id": "garouden/yaku-mei-nashi-1"
+    }
+  ],
+  "decision": "두 크레딧을 그대로 둔다. 町内会長(Neighborhood Chairman) = 草野太一(sou-ya-ta-ichi), 草野峻平(sou-ya-shun-hei) = 役名なし 1(배역 미상). 둘 다 unverified 유지",
+  "rationale": "ANN 인물 페이지 179845는 일본어 이름을 草野太一로 명시하고 餓狼伝 ONA의 Neighborhood Chairman(ep 2)을 그 사람의 배역으로 올린다. 草野峻平의 ja.wikipedia는 같은 작품을 배역 없이 올리고, 그의 ANN 페이지 209465에는 이 작품이 없다. 두 출처는 서로 다른 사람을 각자 출연자로 적을 뿐 모순되지 않으며, 어느 한쪽이 잘못 연결됐다는 근거는 찾지 못했다(검색에서 草野峻平=町内会長 근거 없음). 서로 다른 생년·소속의 다른 사람이므로 병합하지 않는다",
+  "evidence": [
+    {
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=179845",
+      "tier": 2
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=32688",
+      "tier": 2
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E9%87%8E%E5%B3%BB%E5%B9%B3",
+      "tier": 2
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=209465",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}
