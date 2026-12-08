@@ -1,0 +1,954 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "astro-note",
+  "title": {
+    "original_lang": "ja",
+    "original": "アストロノオト",
+    "official": {
+      "en": "Astro Note",
+      "ko": "아스트로 노트"
+    }
+  },
+  "original_media": "anime_original",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B9%E3%83%88%E3%83%AD%E3%83%8E%E3%82%AA%E3%83%88",
+    "ko": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%8A%A4%ED%8A%B8%EB%A1%9C_%EB%85%B8%ED%8A%B8",
+    "en": "https://en.wikipedia.org/wiki/Astro_Note"
+  },
+  "characters": [
+    {
+      "id": "gou-toku-ji-mira",
+      "name": {
+        "original_lang": "ja",
+        "original": "豪徳寺ミラ",
+        "latin": "Mira Gotokuji",
+        "aliases": {
+          "ja": [
+            "ごうとくじみら"
+          ],
+          "en": [
+            "Mira Gotokuji"
+          ]
+        },
+        "translated": {
+          "ko": "고토쿠지 미라"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "image": {
+        "url": "https://sh-anime.shochiku.co.jp/astro-note/assets/img/chara/c_stand_mira.png",
+        "page_url": "https://sh-anime.shochiku.co.jp/astro-note/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "ＴＶアニメ「アストロノオト」公式サイト"
+      }
+    },
+    {
+      "id": "kyuu-han-taku-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "宮坂拓己",
+        "latin": "Takumi Miyasaka",
+        "aliases": {
+          "ja": [
+            "みやさかたくみ"
+          ],
+          "en": [
+            "Takumi Miyasaka"
+          ]
+        },
+        "translated": {
+          "ko": "미야사카 다쿠미"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "image": {
+        "url": "https://sh-anime.shochiku.co.jp/astro-note/assets/img/chara/c_stand_takumi.png",
+        "page_url": "https://sh-anime.shochiku.co.jp/astro-note/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "ＴＶアニメ「アストロノオト」公式サイト"
+      }
+    },
+    {
+      "id": "jaku-rin-ren",
+      "name": {
+        "original_lang": "ja",
+        "original": "若林蓮",
+        "latin": "Ren Wakabayashi",
+        "aliases": {
+          "ja": [
+            "わかばやしれん"
+          ],
+          "en": [
+            "Ren Wakabayashi"
+          ]
+        },
+        "translated": {
+          "ko": "와카바야시 렌"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "image": {
+        "url": "https://sh-anime.shochiku.co.jp/astro-note/assets/img/chara/c_stand_ren.png",
+        "page_url": "https://sh-anime.shochiku.co.jp/astro-note/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "ＴＶアニメ「アストロノオト」公式サイト"
+      }
+    },
+    {
+      "id": "jaku-rin-fu-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "若林富裕",
+        "latin": "Tomihiro Wakabayashi",
+        "aliases": {
+          "ja": [
+            "わかばやしとみひろ"
+          ],
+          "en": [
+            "Tomihiro Wakabayashi"
+          ]
+        },
+        "translated": {
+          "ko": "와카바야시 도미히로"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "image": {
+        "url": "https://sh-anime.shochiku.co.jp/astro-note/assets/img/chara/c_stand_tomihiro.png",
+        "page_url": "https://sh-anime.shochiku.co.jp/astro-note/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "ＴＶアニメ「アストロノオト」公式サイト"
+      }
+    },
+    {
+      "id": "san-ka-sei-kichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "山下正吉",
+        "latin": "Shokichi Yamashita",
+        "aliases": {
+          "ja": [
+            "やましたしょうきち"
+          ],
+          "en": [
+            "Shokichi Yamashita"
+          ]
+        },
+        "translated": {
+          "ko": "야마시타 쇼키치"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "image": {
+        "url": "https://sh-anime.shochiku.co.jp/astro-note/assets/img/chara/c_stand_shokichi.png",
+        "page_url": "https://sh-anime.shochiku.co.jp/astro-note/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "ＴＶアニメ「アストロノオト」公式サイト"
+      }
+    },
+    {
+      "id": "shou-gen-shou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "松原照子",
+        "latin": "Teruko Matsubara",
+        "aliases": {
+          "ja": [
+            "まつばらてるこ"
+          ],
+          "en": [
+            "Teruko Matsubara"
+          ]
+        },
+        "translated": {
+          "ko": "마쓰바라 데루코"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "image": {
+        "url": "https://sh-anime.shochiku.co.jp/astro-note/assets/img/chara/c_stand_teruko.png",
+        "page_url": "https://sh-anime.shochiku.co.jp/astro-note/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "ＴＶアニメ「アストロノオト」公式サイト"
+      }
+    },
+    {
+      "id": "jou-chou-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "上町葵",
+        "latin": "Aoi Kamimachi",
+        "aliases": {
+          "ja": [
+            "かみまちあおい"
+          ],
+          "en": [
+            "Aoi Kamimachi"
+          ]
+        },
+        "translated": {
+          "ko": "가미마치 아오이"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "image": {
+        "url": "https://sh-anime.shochiku.co.jp/astro-note/assets/img/chara/c_stand_aoi.png",
+        "page_url": "https://sh-anime.shochiku.co.jp/astro-note/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "ＴＶアニメ「アストロノオト」公式サイト"
+      }
+    },
+    {
+      "id": "naosuke",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナオスケ",
+        "latin": "Naosuke",
+        "aliases": {
+          "en": [
+            "Naosuke"
+          ]
+        },
+        "translated": {
+          "ko": "나오스케"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "image": {
+        "url": "https://sh-anime.shochiku.co.jp/astro-note/assets/img/chara/c_stand_naosuke.png",
+        "page_url": "https://sh-anime.shochiku.co.jp/astro-note/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "ＴＶアニメ「アストロノオト」公式サイト"
+      }
+    },
+    {
+      "id": "shoin-jinja",
+      "name": {
+        "original_lang": "ja",
+        "original": "ショーイン・ジンジャー",
+        "latin": "Shoin Ginger",
+        "aliases": {
+          "en": [
+            "Shoin Ginger"
+          ]
+        },
+        "translated": {
+          "ko": "쇼인 진저"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "image": {
+        "url": "https://sh-anime.shochiku.co.jp/astro-note/assets/img/chara/c_stand_shoin.png",
+        "page_url": "https://sh-anime.shochiku.co.jp/astro-note/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "ＴＶアニメ「アストロノオト」公式サイト"
+      }
+    },
+    {
+      "id": "obachan",
+      "name": {
+        "original_lang": "ja",
+        "original": "おばちゃん",
+        "translated": {
+          "ko": "아줌마",
+          "en": "Auntie"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ka-kou-sei-ko-ta-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "下高井戸太助",
+        "latin": "Tasuke Shimotakaido",
+        "aliases": {
+          "ja": [
+            "しもたかいどたすけ"
+          ],
+          "en": [
+            "Tasuke Shimotakaido"
+          ]
+        },
+        "translated": {
+          "ko": "시모타카이도 다스케"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      }
+    },
+    {
+      "id": "haruto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハルト",
+        "aliases": {
+          "en": [
+            "Haruto"
+          ]
+        },
+        "translated": {
+          "ko": "하루토"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      }
+    },
+    {
+      "id": "adara",
+      "name": {
+        "original_lang": "ja",
+        "original": "アダラ",
+        "aliases": {
+          "en": [
+            "Adara"
+          ]
+        },
+        "translated": {
+          "ko": "아다라"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      }
+    },
+    {
+      "id": "kou-tei",
+      "name": {
+        "original_lang": "ja",
+        "original": "皇帝",
+        "translated": {
+          "ko": "황제",
+          "en": "Emperor"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-ta-shi-dou-kun-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "西太子堂薫子",
+        "aliases": {
+          "en": [
+            "Kaoruko Nishitaishido"
+          ]
+        },
+        "translated": {
+          "ko": "니시타이시도 가오루코"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      }
+    },
+    {
+      "id": "ei-ga-no-shu-jin-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "映画の主人公",
+        "translated": {
+          "ko": "영화 주인공",
+          "en": "Main Character of the Movie"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ai",
+      "name": {
+        "original_lang": "ja",
+        "original": "AI",
+        "translated": {
+          "ko": "AI",
+          "en": "AI"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "on-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "音声",
+        "translated": {
+          "ko": "음성",
+          "en": "Voice"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dj",
+      "name": {
+        "original_lang": "ja",
+        "original": "DJ",
+        "translated": {
+          "ko": "DJ",
+          "en": "DJ"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子",
+        "translated": {
+          "ko": "여자",
+          "en": "Girl"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子 2",
+        "translated": {
+          "ko": "여자 2",
+          "en": "Girl 2"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-shi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子 3",
+        "translated": {
+          "ko": "여자 3",
+          "en": "Girl 3"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-no-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "女の子",
+        "translated": {
+          "ko": "여자아이",
+          "en": "Little Girl"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-shi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子 4",
+        "translated": {
+          "ko": "여자 4",
+          "en": "Girl 4"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-shi-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子 5",
+        "translated": {
+          "ko": "여자 5",
+          "en": "Girl 5"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-shi-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子 6",
+        "translated": {
+          "ko": "여자 6",
+          "en": "Girl 6"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-no-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "女の子 2",
+        "translated": {
+          "ko": "여자아이 2",
+          "en": "Little Girl 2"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "in-ritsu-no-sen-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "引率の先生",
+        "translated": {
+          "ko": "인솔 교사",
+          "en": "Teacher in Charge"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sai-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "祭客",
+        "translated": {
+          "ko": "축제 손님",
+          "en": "Festivalgoer"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mama",
+      "name": {
+        "original_lang": "ja",
+        "original": "ママ",
+        "translated": {
+          "ko": "엄마",
+          "en": "Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sai-kyaku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "祭客 2",
+        "translated": {
+          "ko": "축제 손님 2",
+          "en": "Festivalgoer 2"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sai-kyaku-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "祭客 3",
+        "translated": {
+          "ko": "축제 손님 3",
+          "en": "Festivalgoer 3"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sai-kyaku-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "祭客 4",
+        "translated": {
+          "ko": "축제 손님 4",
+          "en": "Festivalgoer 4"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sai-kyaku-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "祭客 5",
+        "translated": {
+          "ko": "축제 손님 5",
+          "en": "Festivalgoer 5"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sai-kyaku-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "祭客 6",
+        "translated": {
+          "ko": "축제 손님 6",
+          "en": "Festivalgoer 6"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hachi-hyaku-oku",
+      "name": {
+        "original_lang": "ja",
+        "original": "八百屋",
+        "translated": {
+          "ko": "채소 가게 주인",
+          "en": "Greengrocer"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "in-etsu-shisutaffu",
+      "name": {
+        "original_lang": "ja",
+        "original": "引っ越しスタッフ",
+        "translated": {
+          "ko": "이삿짐 직원",
+          "en": "Moving Staff"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gyo-oku",
+      "name": {
+        "original_lang": "ja",
+        "original": "魚屋",
+        "translated": {
+          "ko": "생선 가게 주인",
+          "en": "Fishmonger"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kameraman",
+      "name": {
+        "original_lang": "ja",
+        "original": "カメラマン",
+        "translated": {
+          "ko": "카메라맨",
+          "en": "Cameraman"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "saku-gyou-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "作業員",
+        "translated": {
+          "ko": "작업원",
+          "en": "Worker"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "resutoranona",
+      "name": {
+        "original_lang": "ja",
+        "original": "レストランオーナー",
+        "translated": {
+          "ko": "레스토랑 주인",
+          "en": "Restaurant Owner"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "eki-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "駅員",
+        "translated": {
+          "ko": "역무원",
+          "en": "Station Staff"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hai-tatsu-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "配達員",
+        "translated": {
+          "ko": "배달원",
+          "en": "Deliveryman"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "taku-hai-gyou-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "宅配業者",
+        "translated": {
+          "ko": "택배 기사",
+          "en": "Delivery Worker"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ka-oku",
+      "name": {
+        "original_lang": "ja",
+        "original": "花屋",
+        "translated": {
+          "ko": "꽃집 주인",
+          "en": "Florist"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "festivalgoer",
+      "name": {
+        "original_lang": "en",
+        "original": "Festivalgoer",
+        "translated": {
+          "ja": "祭りの客",
+          "ko": "축제 손님"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "fan",
+      "name": {
+        "original_lang": "en",
+        "original": "Fan",
+        "translated": {
+          "ja": "ファン",
+          "ko": "팬"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "fan-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Fan 2",
+        "translated": {
+          "ja": "ファン 2",
+          "ko": "팬 2"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "fan-3",
+      "name": {
+        "original_lang": "en",
+        "original": "Fan 3",
+        "translated": {
+          "ja": "ファン 3",
+          "ko": "팬 3"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "fan-4",
+      "name": {
+        "original_lang": "en",
+        "original": "Fan 4",
+        "translated": {
+          "ja": "ファン 4",
+          "ko": "팬 4"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "fan-5",
+      "name": {
+        "original_lang": "en",
+        "original": "Fan 5",
+        "translated": {
+          "ja": "ファン 5",
+          "ko": "팬 5"
+        }
+      },
+      "first_appearance": {
+        "work": "astro-note-tv"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B9%E3%83%88%E3%83%AD%E3%83%8E%E3%82%AA%E3%83%88",
+      "title": "アストロノオト - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://sh-anime.shochiku.co.jp/astro-note/",
+      "title": "ＴＶアニメ「アストロノオト」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=30911",
+      "title": "Astro Note (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

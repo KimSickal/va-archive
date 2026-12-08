@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "i-rai-ketsu-riku",
+  "slug": "yuri-ise",
+  "name": {
+    "original_lang": "ja",
+    "original": "伊瀬結陸",
+    "latin": "Yuri Ise",
+    "aliases": {
+      "ja": [
+        "いせゆうり"
+      ]
+    },
+    "translated": {
+      "ko": "이세 유리",
+      "en": "Yuri Ise"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "2002",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E7%80%AC%E7%B5%90%E9%99%B8"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E7%80%AC%E7%B5%90%E9%99%B8",
+      "title": "伊瀬結陸 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=208697",
+      "title": "Yuri ISE - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

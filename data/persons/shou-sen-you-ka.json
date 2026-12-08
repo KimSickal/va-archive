@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-sen-you-ka",
+  "slug": "haruka-aikawa",
+  "name": {
+    "original_lang": "ja",
+    "original": "相川遥花",
+    "latin": "Haruka Aikawa",
+    "aliases": {
+      "ja": [
+        "あいかわはるか"
+      ]
+    },
+    "translated": {
+      "ko": "아이카와 하루카",
+      "en": "Haruka Aikawa"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E5%B7%9D%E9%81%A5%E8%8A%B1"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E5%B7%9D%E9%81%A5%E8%8A%B1",
+      "title": "相川遥花 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=209491",
+      "title": "Haruka AIKAWA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

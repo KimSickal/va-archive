@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "dj-taro",
+  "slug": "dj-taro",
+  "name": {
+    "original_lang": "ja",
+    "original": "DJ TARO",
+    "latin": "DJ TARO",
+    "aliases": {
+      "ja": [
+        "でぃーじぇいたろー"
+      ]
+    },
+    "translated": {
+      "ko": "DJ 타로",
+      "en": "DJ TARO"
+    }
+  },
+  "birth": "1972",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/DJ_TARO"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/DJ_TARO",
+      "title": "DJ TARO - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=24445",
+      "title": "DJ TARO - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hachi-boku-shou-ryou",
+  "slug": "ryo-yaginuma",
+  "name": {
+    "original_lang": "ja",
+    "original": "八木沼凌",
+    "latin": "Ryo Yaginuma",
+    "aliases": {
+      "ja": [
+        "やぎぬまりょう"
+      ]
+    },
+    "translated": {
+      "ko": "야기누마 료",
+      "en": "Ryo Yaginuma"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%9C%A8%E6%B2%BC%E5%87%8C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%9C%A8%E6%B2%BC%E5%87%8C",
+      "title": "八木沼凌 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=196387",
+      "title": "Ryō YAGINUMA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

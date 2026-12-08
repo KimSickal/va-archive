@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shun-son-na",
+  "slug": "nana-harumura",
+  "name": {
+    "original_lang": "ja",
+    "original": "春村奈々",
+    "latin": "Nana Harumura",
+    "aliases": {
+      "ja": [
+        "はるむらなな"
+      ]
+    },
+    "translated": {
+      "ko": "하루무라 나나",
+      "en": "Nana Harumura"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%98%A5%E6%9D%91%E5%A5%88%E3%80%85"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E6%9D%91%E5%A5%88%E3%80%85",
+      "title": "春村奈々 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=149776",
+      "title": "Nana HARUMURA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

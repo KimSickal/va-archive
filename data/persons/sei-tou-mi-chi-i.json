@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sei-tou-mi-chi-i",
+  "slug": "mirii-saito",
+  "name": {
+    "original_lang": "ja",
+    "original": "齊藤未莉依",
+    "latin": "Mirii Saito",
+    "aliases": {
+      "ja": [
+        "さいとうみりい"
+      ]
+    },
+    "translated": {
+      "ko": "사이토 미리이",
+      "en": "Mirii Saito"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%BD%8A%E8%97%A4%E6%9C%AA%E8%8E%89%E4%BE%9D"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%BD%8A%E8%97%A4%E6%9C%AA%E8%8E%89%E4%BE%9D",
+      "title": "齊藤未莉依 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=245549",
+      "title": "Mirie SAITŌ - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
