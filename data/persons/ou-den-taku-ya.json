@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ou-den-taku-ya",
+  "slug": "takuya-yokota",
+  "name": {
+    "original_lang": "ja",
+    "original": "横田拓也",
+    "latin": "Takuya Yokota",
+    "translated": {
+      "ko": "요코타 타쿠야",
+      "en": "Takuya Yokota"
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.atomicmonkey.jp/talent/yokotatakuya",
+      "title": "横田拓也 | 株式会社アトミックモンキー",
+      "publisher": "agency",
+      "tier": 1,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=71635",
+      "title": "Takuya YOKOTA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

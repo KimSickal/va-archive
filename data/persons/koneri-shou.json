@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "koneri-shou",
+  "slug": "sho-koneri",
+  "name": {
+    "original_lang": "ja",
+    "original": "こねり翔",
+    "latin": "Sho Koneri",
+    "aliases": {
+      "ja": [
+        "こねりしょう"
+      ]
+    },
+    "translated": {
+      "ko": "코네리 쇼",
+      "en": "Sho Koneri"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1959-09-30",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%81%93%E3%81%AD%E3%82%8A%E7%BF%94"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%93%E3%81%AD%E3%82%8A%E7%BF%94",
+      "title": "こねり翔",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

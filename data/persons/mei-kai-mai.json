@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "mei-kai-mai",
+  "slug": "mai-narumi",
+  "name": {
+    "original_lang": "ja",
+    "original": "鳴海まい",
+    "latin": "Mai Narumi",
+    "aliases": {
+      "ja": [
+        "なるみまい"
+      ]
+    },
+    "translated": {
+      "ko": "나루미 마이",
+      "en": "Mai Narumi"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E6%B5%B7%E3%81%BE%E3%81%84"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E6%B5%B7%E3%81%BE%E3%81%84",
+      "title": "鳴海まい",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

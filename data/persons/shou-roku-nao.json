@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-roku-nao",
+  "slug": "nao-ojika",
+  "name": {
+    "original_lang": "ja",
+    "original": "小鹿なお",
+    "latin": "Nao Ojika",
+    "aliases": {
+      "ja": [
+        "おじかなお"
+      ]
+    },
+    "translated": {
+      "ko": "오지카 나오",
+      "en": "Nao Ojika"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%B9%BF%E3%81%AA%E3%81%8A"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%B9%BF%E3%81%AA%E3%81%8A",
+      "title": "小鹿なお",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "http://www.imenterprise.jp/profile.php?id=149",
+      "title": "小鹿なお | アイムエンタープライズ",
+      "publisher": "agency",
+      "tier": 1,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

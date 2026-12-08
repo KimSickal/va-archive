@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sa-tou-mi-na-shi",
+  "slug": "minako-sato",
+  "name": {
+    "original_lang": "ja",
+    "original": "佐藤未奈子",
+    "latin": "Minako Sato",
+    "aliases": {
+      "ja": [
+        "さとうみなこ"
+      ]
+    },
+    "translated": {
+      "ko": "사토 미나코",
+      "en": "Minako Sato"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E6%9C%AA%E5%A5%88%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E6%9C%AA%E5%A5%88%E5%AD%90",
+      "title": "佐藤未奈子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

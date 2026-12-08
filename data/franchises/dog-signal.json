@@ -1,0 +1,1287 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "dog-signal",
+  "title": {
+    "original_lang": "ja",
+    "original": "DOG SIGNAL",
+    "official": {
+      "ko": "도그 시그널",
+      "en": "DOG SIGNAL"
+    },
+    "aliases": {
+      "ja": [
+        "ドッグシグナル"
+      ],
+      "en": [
+        "Dog Signal"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/DOG_SIGNAL",
+    "en": "https://en.wikipedia.org/wiki/Dog_Signal"
+  },
+  "characters": [
+    {
+      "id": "sa-son-mi-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "佐村未祐",
+        "latin": "Miyu Samura",
+        "aliases": {
+          "ja": [
+            "さむらみゆ"
+          ]
+        },
+        "translated": {
+          "ko": "사무라 미유",
+          "en": "Miyu Samura"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "tan-u-shin-ichi-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "丹羽眞一郎",
+        "latin": "Shinichiro Niwa",
+        "aliases": {
+          "ja": [
+            "にわしんいちろう"
+          ]
+        },
+        "translated": {
+          "ko": "니와 신이치로",
+          "en": "Shinichiro Niwa"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "sen-ritsu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "泉律佳",
+        "latin": "Ritsuka Izumi",
+        "aliases": {
+          "ja": [
+            "いずみりつか"
+          ]
+        },
+        "translated": {
+          "ko": "이즈미 리츠카",
+          "en": "Ritsuka Izumi"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "kyuu-hou-rei-shi-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "久宝鈴之介",
+        "latin": "Suzunosuke Kubo",
+        "aliases": {
+          "ja": [
+            "くぼうすずのすけ"
+          ]
+        },
+        "translated": {
+          "ko": "쿠보 스즈노스케",
+          "en": "Suzunosuke Kubo"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "sanju",
+      "name": {
+        "original_lang": "ja",
+        "original": "サンジュ",
+        "latin": "Sanju",
+        "translated": {
+          "ko": "산주",
+          "en": "Sanju"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "uruson",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウルソン",
+        "latin": "Uruson",
+        "aliases": {
+          "en": [
+            "Woolson"
+          ]
+        },
+        "translated": {
+          "ko": "울슨"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "sa-son-sou-rai",
+      "name": {
+        "original_lang": "ja",
+        "original": "佐村早来",
+        "latin": "Saki Samura",
+        "aliases": {
+          "ja": [
+            "さむらさき"
+          ]
+        },
+        "translated": {
+          "ko": "사무라 사키",
+          "en": "Saki Samura"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "mi-yuu-no-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "未祐の母",
+        "translated": {
+          "ko": "미유의 어머니",
+          "en": "Miyu's Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mi-yuu-no-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "未祐の父",
+        "translated": {
+          "ko": "미유의 아버지",
+          "en": "Miyu's Father"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "koku-den-bu-yuu-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "谷田部優子",
+        "latin": "Yuko Yatabe",
+        "aliases": {
+          "ja": [
+            "やたべゆうこ"
+          ]
+        },
+        "translated": {
+          "ko": "야타베 유코",
+          "en": "Yuko Yatabe"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "tiara",
+      "name": {
+        "original_lang": "ja",
+        "original": "ティアラ",
+        "translated": {
+          "ko": "티아라",
+          "en": "Tiara"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "tou-gen-sei-ni",
+      "name": {
+        "original_lang": "ja",
+        "original": "藤原誠二",
+        "latin": "Seiji Fujiwara",
+        "aliases": {
+          "ja": [
+            "ふじわらせいじ"
+          ]
+        },
+        "translated": {
+          "ko": "후지와라 세이지",
+          "en": "Seiji Fujiwara"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "risara",
+      "name": {
+        "original_lang": "ja",
+        "original": "リサラ",
+        "translated": {
+          "ko": "리사라",
+          "en": "Risara"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "kou-kou-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "江口さん",
+        "translated": {
+          "ko": "에구치 씨",
+          "en": "Ms. Eguchi"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "reo",
+      "name": {
+        "original_lang": "ja",
+        "original": "レオ",
+        "translated": {
+          "ko": "레오",
+          "en": "Leo"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "san-taku-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "三宅さん",
+        "translated": {
+          "ko": "미야케 씨",
+          "en": "Ms. Miyake"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "san-taku-sanno-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "三宅さんの夫",
+        "translated": {
+          "ko": "미야케 씨의 남편",
+          "en": "Ms. Miyake's Husband"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "san-taku-sou-on",
+      "name": {
+        "original_lang": "ja",
+        "original": "三宅奏音",
+        "latin": "Kanade Miyake",
+        "translated": {
+          "ko": "미야케 카나데",
+          "en": "Kanade Miyake"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "rikoshe",
+      "name": {
+        "original_lang": "ja",
+        "original": "リコシェ",
+        "translated": {
+          "ko": "리코셰",
+          "en": "Ricochet"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "shou-chou-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "小塚さん",
+        "translated": {
+          "ko": "코즈카 씨",
+          "en": "Ms. Kozuka"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "koko",
+      "name": {
+        "original_lang": "ja",
+        "original": "ココ",
+        "translated": {
+          "ko": "코코",
+          "en": "Coco"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "tan-u-no-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "丹羽の父",
+        "translated": {
+          "ko": "니와의 아버지",
+          "en": "Niwa's Father"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tan-u-no-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "丹羽の母",
+        "translated": {
+          "ko": "니와의 어머니",
+          "en": "Niwa's Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sen-no-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "泉の母",
+        "translated": {
+          "ko": "이즈미의 어머니",
+          "en": "Izumi's Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sen-no-so-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "泉の祖母",
+        "translated": {
+          "ko": "이즈미의 할머니",
+          "en": "Izumi's Grandmother"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kuma",
+      "name": {
+        "original_lang": "ja",
+        "original": "クマ",
+        "translated": {
+          "ko": "쿠마",
+          "en": "Kuma"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "ryuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "リュウ",
+        "translated": {
+          "ko": "류",
+          "en": "Ryu"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "maro",
+      "name": {
+        "original_lang": "ja",
+        "original": "マロ",
+        "translated": {
+          "ko": "마로",
+          "en": "Maro"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "kaku-den-chou-dai",
+      "name": {
+        "original_lang": "ja",
+        "original": "角田澄代",
+        "translated": {
+          "ko": "츠노다 스미요",
+          "en": "Sumiyo Tsunoda"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "kaku-den-sanno-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "角田さんの夫",
+        "translated": {
+          "ko": "츠노다 씨의 남편",
+          "en": "Ms. Tsunoda's Husband"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyuu-bi",
+      "name": {
+        "original_lang": "ja",
+        "original": "久美",
+        "translated": {
+          "ko": "쿠미",
+          "en": "Kumi"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "jini",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジーニー",
+        "translated": {
+          "ko": "지니",
+          "en": "Genie"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "sen-shou-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "浅沼さん",
+        "translated": {
+          "ko": "아사누마 씨",
+          "en": "Ms. Asanuma"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "sen-shou-shin-ga",
+      "name": {
+        "original_lang": "ja",
+        "original": "浅沼真芽",
+        "latin": "Mame Asanuma",
+        "translated": {
+          "ko": "아사누마 마메",
+          "en": "Mame Asanuma"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "sen-shou-mu-rai",
+      "name": {
+        "original_lang": "ja",
+        "original": "浅沼夢徠",
+        "latin": "Yurai Asanuma",
+        "translated": {
+          "ko": "아사누마 유라이",
+          "en": "Yurai Asanuma"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "sen-shou-sanno-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "浅沼さんの夫",
+        "translated": {
+          "ko": "아사누마 씨의 남편",
+          "en": "Ms. Asanuma's Husband"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hana",
+      "name": {
+        "original_lang": "ja",
+        "original": "はな",
+        "translated": {
+          "ko": "하나",
+          "en": "Hana"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "donto",
+      "name": {
+        "original_lang": "ja",
+        "original": "どんと",
+        "translated": {
+          "ko": "돈토",
+          "en": "Donto"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "fu-tou-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "敷島さん",
+        "translated": {
+          "ko": "시키시마 씨",
+          "en": "Ms. Shikishima"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "shizu",
+      "name": {
+        "original_lang": "ja",
+        "original": "しず",
+        "translated": {
+          "ko": "시즈",
+          "en": "Shizu"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "ka-tou-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "加藤さん",
+        "translated": {
+          "ko": "카토 씨",
+          "en": "Mr. Kato"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "ka-tou-sanno-sai",
+      "name": {
+        "original_lang": "ja",
+        "original": "加藤さんの妻",
+        "translated": {
+          "ko": "카토 씨의 아내",
+          "en": "Mr. Kato's Wife"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rokki",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロッキー",
+        "translated": {
+          "ko": "로키",
+          "en": "Rocky"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "shou-san-den-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "小山田さん",
+        "translated": {
+          "ko": "오야마다 씨",
+          "en": "Mr. Oyamada"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "shou-san-den-sanno-gen-sai",
+      "name": {
+        "original_lang": "ja",
+        "original": "小山田さんの元妻",
+        "translated": {
+          "ko": "오야마다 씨의 전처",
+          "en": "Mr. Oyamada's Ex-wife"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ribon",
+      "name": {
+        "original_lang": "ja",
+        "original": "リボン",
+        "translated": {
+          "ko": "리본",
+          "en": "Ribbon"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "tou-san-kai-ma",
+      "name": {
+        "original_lang": "ja",
+        "original": "東山絵麻",
+        "latin": "Ema Higashiyama",
+        "translated": {
+          "ko": "히가시야마 에마",
+          "en": "Ema Higashiyama"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "ryuuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "リュウタ",
+        "translated": {
+          "ko": "류타",
+          "en": "Ryuta"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "bi-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "美咲",
+        "translated": {
+          "ko": "미사키",
+          "en": "Misaki"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "rin-on-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "林温之",
+        "latin": "Atsushi Hayashi",
+        "translated": {
+          "ko": "하야시 아츠시",
+          "en": "Atsushi Hayashi"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "cha-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "茶太郎",
+        "translated": {
+          "ko": "차타로",
+          "en": "Chataro"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "kon-gan-shuu-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "根岸修斗",
+        "latin": "Shuto Negishi",
+        "translated": {
+          "ko": "네기시 슈토",
+          "en": "Shuto Negishi"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      }
+    },
+    {
+      "id": "rin-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "隣人",
+        "translated": {
+          "ko": "이웃",
+          "en": "Neighbor"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gen-kare",
+      "name": {
+        "original_lang": "ja",
+        "original": "元カレ",
+        "translated": {
+          "ko": "전 남자친구",
+          "en": "Ex-boyfriend"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "ko": "아이",
+          "en": "Child"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-motsu-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "見物客",
+        "translated": {
+          "ko": "구경꾼",
+          "en": "Spectator"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kurinikkunosutaffu",
+      "name": {
+        "original_lang": "ja",
+        "original": "クリニックのスタッフ",
+        "translated": {
+          "ko": "클리닉 직원",
+          "en": "Clinic staff"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kou-kou-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "高校生",
+        "translated": {
+          "ko": "고등학생",
+          "en": "High school student"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "torima",
+      "name": {
+        "original_lang": "ja",
+        "original": "トリマー",
+        "translated": {
+          "ko": "트리머",
+          "en": "Trimmer"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒",
+        "translated": {
+          "ko": "학생",
+          "en": "Student"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒たち",
+        "translated": {
+          "ko": "학생들",
+          "en": "Students"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sai-ken",
+      "name": {
+        "original_lang": "ja",
+        "original": "柴犬",
+        "translated": {
+          "ko": "시바견",
+          "en": "Shiba Inu"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to-tachi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒たち",
+        "translated": {
+          "ko": "학생들",
+          "en": "Students"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-i-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "飼い主",
+        "translated": {
+          "ko": "견주",
+          "en": "Owner"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-i-shu-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "飼い主",
+        "translated": {
+          "ko": "견주",
+          "en": "Owner"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tai-ka-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "大家さん",
+        "translated": {
+          "ko": "집주인",
+          "en": "Landlord"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性",
+        "translated": {
+          "ko": "여성",
+          "en": "Woman"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒",
+        "translated": {
+          "ko": "학생",
+          "en": "Student"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "company-employee",
+      "name": {
+        "original_lang": "en",
+        "original": "Company Employee",
+        "translated": {
+          "ko": "회사원",
+          "ja": "会社員"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "event-host",
+      "name": {
+        "original_lang": "en",
+        "original": "Event Host",
+        "translated": {
+          "ko": "이벤트 사회자",
+          "ja": "イベント司会"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ryu-s-owner",
+      "name": {
+        "original_lang": "en",
+        "original": "Ryu's Owner",
+        "translated": {
+          "ko": "류의 견주",
+          "ja": "リュウの飼い主"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "student",
+      "name": {
+        "original_lang": "en",
+        "original": "Student",
+        "translated": {
+          "ko": "학생",
+          "ja": "生徒"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ryu-s-owner-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Ryu's Owner",
+        "translated": {
+          "ko": "류의 견주",
+          "ja": "リュウの飼い主"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "student-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Student",
+        "translated": {
+          "ko": "학생",
+          "ja": "生徒"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "spectator",
+      "name": {
+        "original_lang": "en",
+        "original": "Spectator",
+        "translated": {
+          "ko": "구경꾼",
+          "ja": "見物客"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "children",
+      "name": {
+        "original_lang": "en",
+        "original": "Children",
+        "translated": {
+          "ko": "아이들",
+          "ja": "子供たち"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "owner",
+      "name": {
+        "original_lang": "en",
+        "original": "Owner",
+        "translated": {
+          "ko": "견주",
+          "ja": "飼い主"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rika-s-mother",
+      "name": {
+        "original_lang": "en",
+        "original": "Rika's Mother",
+        "translated": {
+          "ko": "리카의 어머니",
+          "ja": "リカの母"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "landlord",
+      "name": {
+        "original_lang": "en",
+        "original": "Landlord",
+        "translated": {
+          "ko": "집주인",
+          "ja": "大家"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "student-3",
+      "name": {
+        "original_lang": "en",
+        "original": "Student",
+        "translated": {
+          "ko": "학생",
+          "ja": "生徒"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "trimmer",
+      "name": {
+        "original_lang": "en",
+        "original": "Trimmer",
+        "translated": {
+          "ko": "트리머",
+          "ja": "トリマー"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "editor",
+      "name": {
+        "original_lang": "en",
+        "original": "Editor",
+        "translated": {
+          "ko": "편집자",
+          "ja": "編集者"
+        }
+      },
+      "first_appearance": {
+        "work": "dog-signal-tv"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/DOG_SIGNAL",
+      "title": "DOG SIGNAL",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

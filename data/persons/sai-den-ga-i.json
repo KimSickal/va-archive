@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sai-den-ga-i",
+  "slug": "mei-shibata",
+  "name": {
+    "original_lang": "ja",
+    "original": "柴田芽衣",
+    "latin": "Mei Shibata",
+    "aliases": {
+      "ja": [
+        "しばためい"
+      ]
+    },
+    "translated": {
+      "ko": "시바타 메이",
+      "en": "Mei Shibata"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1997-10-09",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9F%B4%E7%94%B0%E8%8A%BD%E8%A1%A3"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9F%B4%E7%94%B0%E8%8A%BD%E8%A1%A3",
+      "title": "柴田芽衣 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=169114",
+      "title": "Mei SHIBATA - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
