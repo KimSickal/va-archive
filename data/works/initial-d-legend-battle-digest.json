@@ -1,0 +1,194 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "initial-d-legend-battle-digest",
+  "franchise_id": "initial-d-legend",
+  "type": "anime_ova",
+  "title": {
+    "original_lang": "ja",
+    "original": "新劇場版 頭文字D BATTLE DIGEST",
+    "aliases": {
+      "ja": [
+        "新劇場版 頭文字D Battle Digest"
+      ]
+    },
+    "translated": {
+      "ko": "신극장판 이니셜 D BATTLE DIGEST",
+      "en": "New Initial D the Movie: Battle Digest"
+    }
+  },
+  "order": 4,
+  "status": "finished",
+  "start_date": "2022-01-07",
+  "runtime_min": 47,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "サンジゲン",
+      "official": {
+        "en": "Sanzigen"
+      },
+      "translated": {
+        "ko": "산지겐"
+      }
+    },
+    {
+      "original_lang": "ja",
+      "original": "ライデンフィルム",
+      "official": {
+        "en": "Liden Films"
+      },
+      "translated": {
+        "ko": "라이덴 필름"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%A0%AD%E6%96%87%E5%AD%97D",
+    "en": "https://en.wikipedia.org/wiki/New_Initial_D_the_Movie"
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "en",
+          "ko"
+        ]
+      },
+      "release_date": "2022-01-07",
+      "credits": [
+        {
+          "character": "initial-d/tou-gen-taku-kai",
+          "person": "kyuu-ya-shin-shu",
+          "role": "main",
+          "source_refs": [
+            "s4"
+          ]
+        },
+        {
+          "character": "initial-d/kou-kyou-ryou-kai",
+          "person": "shou-ya-tai-fu",
+          "role": "main",
+          "source_refs": [
+            "s4"
+          ]
+        },
+        {
+          "character": "initial-d/kou-kyou-kei-kai",
+          "person": "chuu-son-yuu-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s4"
+          ]
+        },
+        {
+          "character": "initial-d/tou-gen-bun-ta",
+          "person": "hei-den-kou-mei",
+          "role": "supporting",
+          "source_refs": [
+            "s4"
+          ]
+        },
+        {
+          "character": "initial-d/chi-koku-kou-ichi-rou",
+          "person": "do-den-tai",
+          "role": "supporting",
+          "source_refs": [
+            "s4"
+          ]
+        },
+        {
+          "character": "initial-d/chuu-ri-ki",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s4"
+          ]
+        },
+        {
+          "character": "initial-d/mo-boku-natsuki",
+          "person": "dai-den-shin-rei",
+          "role": "supporting",
+          "source_refs": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "character": "initial-d/bu-dai-ju",
+          "person": "haku-shaku-jin",
+          "role": "supporting",
+          "source_refs": [
+            "s4"
+          ]
+        },
+        {
+          "character": "initial-d/sou-shi-shin-go",
+          "person": "han-kou-shuu-hei",
+          "role": "supporting",
+          "source_refs": [
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%A0%AD%E6%96%87%E5%AD%97D",
+      "title": "頭文字D",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E9%A0%AD%E6%96%87%E5%AD%97D%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9",
+      "title": "頭文字Dの登場人物",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/New_Initial_D_the_Movie",
+      "title": "New Initial D the Movie",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25314",
+      "title": "New Initial D the Movie: Battle Digest (OAV) - Anime News Network:W",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E7%94%B0%E7%9C%9F%E7%A4%BC",
+      "title": "内田真礼",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-08"
+    },
+    "skill_version": "0.10.0"
+  }
+}

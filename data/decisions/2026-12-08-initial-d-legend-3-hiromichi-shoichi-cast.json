@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-08-initial-d-legend-3-hiromichi-shoichi-cast",
+  "date": "2026-12-08",
+  "kind": "field_value",
+  "subjects": [
+    { "kind": "work", "id": "initial-d-legend-3" },
+    { "kind": "character", "id": "initial-d/kou-dou" },
+    { "kind": "character", "id": "initial-d/sei-ichi" },
+    { "kind": "person", "id": "tou-kan-tai-go" },
+    { "kind": "person", "id": "nyuu-sou-kei-kai" }
+  ],
+  "decision": "Legend3 -夢現- 弘道 = 藤巻大悟(tou-kan-tai-go), 正一 = 入倉敬介(nyuu-sou-kei-kai). ja.wikipedia 배정을 따른 스테이징 값을 맞바꾸고 출처를 ANN + U-NEXT로 교체",
+  "rationale": "U-NEXT 작품 페이지 성우 목록이 '正一：入倉敬介 / 弘道：藤巻大悟'로, ANN 17511(Hiromichi=Fujimaki, Shoichi=Irikura)과 ANN 인물 페이지 125676(Legend 3: Hiromichi)과 같다. 팬 DB mau2(Tier 3)도 같은 배정. 반대 배정은 ja.wikipedia「頭文字Dの登場人物」뿐이며 그 줄에는 각주가 없다. 서로 독립된 Tier 2 출처 둘(일본어 배급 페이지 포함)이 일치하므로 이 배정을 따른다",
+  "evidence": [
+    { "url": "https://www.video.unext.jp/title/SID0025657", "tier": 2 },
+    { "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17511", "tier": 2 },
+    { "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=125676", "tier": 2 },
+    { "url": "https://www.mau2.com/anime/initiald-movie-2", "tier": 3 },
+    { "url": "https://ja.wikipedia.org/wiki/%E9%A0%AD%E6%96%87%E5%AD%97D%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9", "tier": 2 }
+  ],
+  "decided_by": "mediator"
+}
