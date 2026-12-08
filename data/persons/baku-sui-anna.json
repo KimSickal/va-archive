@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "baku-sui-anna",
+  "slug": "anna-mugiho",
+  "name": {
+    "original_lang": "ja",
+    "original": "麦穂あんな",
+    "latin": "Anna Mugiho",
+    "aliases": {
+      "ja": [
+        "むぎほあんな"
+      ]
+    },
+    "translated": {
+      "ko": "무기호 안나",
+      "en": "Anna Mugiho"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%BA%A6%E7%A9%82%E3%81%82%E3%82%93%E3%81%AA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%BA%A6%E7%A9%82%E3%81%82%E3%82%93%E3%81%AA",
+      "title": "麦穂あんな",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

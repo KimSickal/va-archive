@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sen-jou-hiromi",
+  "slug": "hiromi-kawakami",
+  "name": {
+    "original_lang": "ja",
+    "original": "川上ひろみ",
+    "latin": "Hiromi Kawakami",
+    "aliases": {
+      "ja": [
+        "かわかみひろみ"
+      ]
+    },
+    "translated": {
+      "ko": "카와카미 히로미",
+      "en": "Hiromi Kawakami"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E4%B8%8A%E3%81%B2%E3%82%8D%E3%81%BF"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E4%B8%8A%E3%81%B2%E3%82%8D%E3%81%BF",
+      "title": "川上ひろみ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-08"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.81produce.co.jp/dcms_plusdb/index.php/item?id=183&label=1",
+      "title": "株式会社81プロデュース‐声優プロダクション",
+      "publisher": "agency",
+      "tier": 1,
+      "accessed_at": "2026-12-08"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-08",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
