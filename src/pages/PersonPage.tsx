@@ -143,7 +143,7 @@ export function PersonPage() {
                     <li key={`${c.ref.vi}-${c.ref.ci}`}>
                       <Spoiler active={c.credit.spoiler}>
                         <span className={`role role-${c.credit.role}`}>{t.role[c.credit.role]}</span>{' '}
-                        <CharacterRef rc={c} /> <CreditMeta credit={c.credit} />
+                        <CharacterRef rc={c} /> <CreditMeta credit={c.credit} spoiler={c.character?.spoiler} />
                       </Spoiler>
                     </li>
                   ))}

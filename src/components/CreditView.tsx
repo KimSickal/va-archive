@@ -6,8 +6,16 @@ import { t } from '../i18n/ko';
 import type { Credit } from '../types/data';
 import { Spoiler, TextView, VerificationBadge } from './common';
 
-/** part · 비고를 한 줄로 */
-export function CreditMeta({ credit, showRole = false }: { credit: Credit; showRole?: boolean }) {
+/** part · 비고를 한 줄로. spoiler: 스포일러 캐릭터의 배역이면 비고를 캐릭터 이름처럼 가린다 */
+export function CreditMeta({
+  credit,
+  showRole = false,
+  spoiler = false,
+}: {
+  credit: Credit;
+  showRole?: boolean;
+  spoiler?: boolean;
+}) {
   const bits = [showRole ? t.role[credit.role] : '', credit.part ? t.part[credit.part] : ''].filter(Boolean);
   return (
     <span className="credit-meta">
@@ -16,7 +24,10 @@ export function CreditMeta({ credit, showRole = false }: { credit: Credit; showR
       {credit.note && (
         <span className="note">
           {' '}
-          — <TextView text={credit.note} />
+          —{' '}
+          <Spoiler active={spoiler}>
+            <TextView text={credit.note} />
+          </Spoiler>
         </span>
       )}
       <VerificationBadge status={credit.verification} />

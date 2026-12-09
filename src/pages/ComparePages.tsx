@@ -31,7 +31,7 @@ function CreditList({ list, showWork = false }: { list: ResolvedCredit[]; showWo
                 {' › '}
               </>
             )}
-            <CharacterRef rc={c} /> <CreditMeta credit={c.credit} />
+            <CharacterRef rc={c} /> <CreditMeta credit={c.credit} spoiler={c.character?.spoiler} />
           </Spoiler>
         </li>
       ))}

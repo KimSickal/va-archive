@@ -118,7 +118,7 @@ export function CharacterPage() {
                         <Link to={personPath(db, c.credit.person)}>
                           {displayName(db.persons[c.credit.person].name)}
                         </Link>{' '}
-                        <CreditMeta credit={c.credit} showRole />
+                        <CreditMeta credit={c.credit} showRole spoiler={c.character?.spoiler} />
                       </Spoiler>
                     </td>
                   </tr>
