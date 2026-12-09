@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "giji-harem-cv-bu",
+  "franchise_id": "giji-harem",
+  "type": "anime_ona",
+  "title": {
+    "original_lang": "ja",
+    "original": "疑似ハーレム第一話",
+    "aliases": {
+      "ja": [
+        "#15 疑似ハーレム"
+      ]
+    },
+    "translated": {
+      "ko": "유사 하렘 제1화",
+      "en": "Pseudo Harem Episode 1"
+    }
+  },
+  "order": 0,
+  "status": "finished",
+  "start_date": "2020-02-21",
+  "episodes": 1,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "distributor": {
+        "original_lang": "ja",
+        "original": "CV部",
+        "translated": {
+          "ko": "CV부",
+          "en": "CV-bu"
+        }
+      },
+      "release_date": "2020-02-21",
+      "source_refs": [
+        "s1"
+      ],
+      "credits": [
+        {
+          "character": "shichi-sou-rin",
+          "person": "sou-ken-sa-shoku",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "character": "hoku-hin-ei-ni",
+          "person": "kou-hon-shin-gen",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.youtube.com/watch?v=9ge3Zv-a_8o",
+      "title": "#15　疑似ハーレム第一話（CV:早見沙織、岡本信彦）",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E6%9C%AC%E4%BF%A1%E5%BD%A6",
+      "title": "岡本信彦",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A9%E8%A6%8B%E6%B2%99%E7%B9%94",
+      "title": "早見沙織",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}
