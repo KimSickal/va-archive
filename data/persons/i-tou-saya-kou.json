@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "i-tou-saya-kou",
+  "slug": "sayaka-ito",
+  "name": {
+    "original_lang": "ja",
+    "original": "伊藤さや香",
+    "latin": "Sayaka Ito",
+    "aliases": {
+      "ja": [
+        "いとうさやか"
+      ]
+    },
+    "translated": {
+      "ko": "이토 사야카",
+      "en": "Sayaka Ito"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%97%A4%E3%81%95%E3%82%84%E9%A6%99"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%97%A4%E3%81%95%E3%82%84%E9%A6%99",
+      "title": "伊藤さや香",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}

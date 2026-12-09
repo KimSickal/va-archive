@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "se-kai",
+  "slug": "sekai",
+  "name": {
+    "original_lang": "ja",
+    "original": "世界",
+    "latin": "Sekai",
+    "aliases": {
+      "ja": [
+        "せかい"
+      ]
+    },
+    "translated": {
+      "ko": "세카이",
+      "en": "Sekai"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1991-02-21",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%95%8C_%28%E3%83%91%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%BC%29"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%95%8C_%28%E3%83%91%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%BC%29",
+      "title": "世界 (パフォーマー)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,942 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "toaru-ossan-no-vrmmo-katsudoki",
+  "title": {
+    "original_lang": "ja",
+    "original": "とあるおっさんのVRMMO活動記",
+    "latin": "Toaru Ossan no VRMMO Katsudoki",
+    "official": {
+      "ko": "어떤 아재의 VRMMO 활동기",
+      "en": "A Playthrough of a Certain Dude's VRMMO Life"
+    },
+    "aliases": {
+      "ko": [
+        "어떤 아저씨의 VRMMO 활동기"
+      ]
+    }
+  },
+  "original_media": "web_novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%81%82%E3%82%8B%E3%81%8A%E3%81%A3%E3%81%95%E3%82%93%E3%81%AEVRMMO%E6%B4%BB%E5%8B%95%E8%A8%98",
+    "ko": "https://ko.wikipedia.org/wiki/%EC%96%B4%EB%96%A4_%EC%95%84%EC%9E%AC%EC%9D%98_VRMMO_%ED%99%9C%EB%8F%99%EA%B8%B0",
+    "en": "https://en.wikipedia.org/wiki/A_Playthrough_of_a_Certain_Dude%27s_VRMMO_Life"
+  },
+  "characters": [
+    {
+      "id": "asu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アース",
+        "aliases": {
+          "en": [
+            "Earth"
+          ]
+        },
+        "translated": {
+          "ko": "어스"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_01.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "den-chuu-tai-chi",
+      "name": {
+        "original_lang": "ja",
+        "original": "田中大地",
+        "aliases": {
+          "en": [
+            "Daichi Tanaka"
+          ]
+        },
+        "translated": {
+          "ko": "다나카 다이치"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_02.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "fearikin",
+      "name": {
+        "original_lang": "ja",
+        "original": "フェアリークィーン",
+        "aliases": {
+          "ja": [
+            "フェアリークイーン"
+          ],
+          "en": [
+            "Fairy Queen"
+          ]
+        },
+        "translated": {
+          "ko": "페어리 퀸"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_03.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "tsuvai",
+      "name": {
+        "original_lang": "ja",
+        "original": "ツヴァイ",
+        "aliases": {
+          "en": [
+            "Zwei"
+          ]
+        },
+        "translated": {
+          "ko": "츠바이"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_04.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "miri",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミリー",
+        "aliases": {
+          "en": [
+            "Milly"
+          ]
+        },
+        "translated": {
+          "ko": "밀리"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_05.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "ryuu-chan",
+      "name": {
+        "original_lang": "ja",
+        "original": "龍ちゃん",
+        "aliases": {
+          "ja": [
+            "龍姫"
+          ],
+          "en": [
+            "Ryu-chan"
+          ]
+        },
+        "translated": {
+          "ko": "용짱"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_06.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "nora",
+      "name": {
+        "original_lang": "ja",
+        "original": "ノーラ",
+        "aliases": {
+          "en": [
+            "Nora"
+          ]
+        },
+        "translated": {
+          "ko": "노라"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_07.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "reiji",
+      "name": {
+        "original_lang": "ja",
+        "original": "レイジ",
+        "aliases": {
+          "en": [
+            "Reiji"
+          ]
+        },
+        "translated": {
+          "ko": "레이지"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_08.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "kazamine",
+      "name": {
+        "original_lang": "ja",
+        "original": "カザミネ",
+        "aliases": {
+          "en": [
+            "Kazamine"
+          ]
+        },
+        "translated": {
+          "ko": "카자미네"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_09.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "rona",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロナ",
+        "aliases": {
+          "en": [
+            "Rona"
+          ]
+        },
+        "translated": {
+          "ko": "로나"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_10.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "pikasha",
+      "name": {
+        "original_lang": "ja",
+        "original": "ピカーシャ",
+        "aliases": {
+          "ja": [
+            "アクア"
+          ],
+          "en": [
+            "Pikasha"
+          ]
+        },
+        "translated": {
+          "ko": "피카샤"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_11.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "myun",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミュン",
+        "aliases": {
+          "en": [
+            "Myun"
+          ]
+        },
+        "translated": {
+          "ko": "뮨"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_12.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "uodo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウォード",
+        "aliases": {
+          "en": [
+            "Ward"
+          ]
+        },
+        "translated": {
+          "ko": "워드"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_13.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "burakkusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブラックス",
+        "translated": {
+          "ko": "블랙스",
+          "en": "Blacks"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_14.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "shiruba",
+      "name": {
+        "original_lang": "ja",
+        "original": "シルバー",
+        "translated": {
+          "ko": "실버",
+          "en": "Silver"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_15.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "guraddo",
+      "name": {
+        "original_lang": "ja",
+        "original": "グラッド",
+        "aliases": {
+          "en": [
+            "Grad"
+          ]
+        },
+        "translated": {
+          "ko": "글래드"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_16.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "ayame",
+      "name": {
+        "original_lang": "ja",
+        "original": "アヤメ",
+        "translated": {
+          "ko": "아야메",
+          "en": "Ayame"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_17.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "neiza",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネイザー",
+        "translated": {
+          "ko": "네이저",
+          "en": "Neizer"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_18.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "reddo",
+      "name": {
+        "original_lang": "ja",
+        "original": "レッド",
+        "translated": {
+          "ko": "레드",
+          "en": "Red"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_19.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "buru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブルー",
+        "translated": {
+          "ko": "블루",
+          "en": "Blue"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_20.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "pinku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ピンク",
+        "translated": {
+          "ko": "핑크",
+          "en": "Pink"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_21.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "iero",
+      "name": {
+        "original_lang": "ja",
+        "original": "イエロー",
+        "translated": {
+          "ko": "옐로",
+          "en": "Yellow"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_22.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "gurin",
+      "name": {
+        "original_lang": "ja",
+        "original": "グリーン",
+        "translated": {
+          "ko": "그린",
+          "en": "Green"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_23.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "burakku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブラック",
+        "aliases": {
+          "en": [
+            "Black"
+          ]
+        },
+        "translated": {
+          "ko": "블랙"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_24.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "andore",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンドレ",
+        "aliases": {
+          "ja": [
+            "スケルトンナイト"
+          ]
+        },
+        "translated": {
+          "ko": "앙드레",
+          "en": "Andre"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_25-2.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "erizaveto",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリザヴェート",
+        "aliases": {
+          "en": [
+            "Elizabeth"
+          ]
+        },
+        "translated": {
+          "ko": "엘리자베트"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_26.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "zefana",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゼファーナ",
+        "aliases": {
+          "en": [
+            "Zephana"
+          ]
+        },
+        "translated": {
+          "ko": "제파나"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_27.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "zetan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゼタン",
+        "aliases": {
+          "en": [
+            "Zetan"
+          ]
+        },
+        "translated": {
+          "ko": "제탄"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_28.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "uruna",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウールナ",
+        "aliases": {
+          "en": [
+            "Ulna"
+          ]
+        },
+        "translated": {
+          "ko": "울나"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_29.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "mina-fenriru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミーナ・フェンリル",
+        "aliases": {
+          "ja": [
+            "ミーナ"
+          ]
+        },
+        "translated": {
+          "ko": "미나 펜릴",
+          "en": "Mina Fenrir"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_30.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "karen-fenriru",
+      "name": {
+        "original_lang": "ja",
+        "original": "カレン・フェンリル",
+        "aliases": {
+          "ja": [
+            "カレン"
+          ]
+        },
+        "translated": {
+          "ko": "카렌 펜릴",
+          "en": "Karen Fenrir"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_31.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "natarunia",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナタルニア",
+        "aliases": {
+          "en": [
+            "Natalnia"
+          ]
+        },
+        "translated": {
+          "ko": "나타르니아"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_32.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "iguraon",
+      "name": {
+        "original_lang": "ja",
+        "original": "イグラオン",
+        "aliases": {
+          "en": [
+            "Igraon"
+          ]
+        },
+        "translated": {
+          "ko": "이그라온"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_33.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "emeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "エメル",
+        "translated": {
+          "ko": "에멜",
+          "en": "Emel"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "image": {
+        "url": "https://toaru-ossan.com/assets/images/character/img_34.png",
+        "page_url": "https://toaru-ossan.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト"
+      }
+    },
+    {
+      "id": "hoku-no-sai-no-seki-nin-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "北の砦の責任者",
+        "translated": {
+          "ko": "북쪽 요새의 책임자",
+          "en": "Commander of the Northern Fort"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "nan-no-sai-no-seki-nin-sha-no-jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "南の砦の責任者の娘",
+        "translated": {
+          "ko": "남쪽 요새 책임자의 딸",
+          "en": "Daughter of the Southern Fort's Commander"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rutonaruin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルトナルイン",
+        "translated": {
+          "ko": "루토나루인",
+          "en": "Rutonaruin"
+        }
+      },
+      "first_appearance": {
+        "work": "toaru-ossan-no-vrmmo-katsudoki-tv"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://toaru-ossan.com/character/",
+      "title": "CHARACTER｜TVアニメ「とあるおっさんのＶＲＭＭＯ活動記」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%81%82%E3%82%8B%E3%81%8A%E3%81%A3%E3%81%95%E3%82%93%E3%81%AEVRMMO%E6%B4%BB%E5%8B%95%E8%A8%98",
+      "title": "とあるおっさんのVRMMO活動記",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/A_Playthrough_of_a_Certain_Dude%27s_VRMMO_Life",
+      "title": "A Playthrough of a Certain Dude's VRMMO Life",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.justwatch.com/kr/TV-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8/eoddeon-ajaeyi-vrmmo-hwaldonggi",
+      "title": "어떤 아재의 VRMMO 활동기 스트리밍 보기",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s5",
+      "url": "https://ko.wikipedia.org/wiki/%EC%96%B4%EB%96%A4_%EC%95%84%EC%9E%AC%EC%9D%98_VRMMO_%ED%99%9C%EB%8F%99%EA%B8%B0",
+      "title": "어떤 아재의 VRMMO 활동기",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}
