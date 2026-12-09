@@ -1,7 +1,7 @@
 ---
 name: research-work
 description: va-archive 데이터 수집 지침. 지정된 작품의 기본 정보·캐릭터·버전별 배역·성우를 신뢰할 수 있는 출처에서 조사해 스키마에 맞는 JSON으로 스테이징 디렉토리에 작성한다. researcher 에이전트가 사용.
-schema_version: 0.5.0
+schema_version: 0.6.0
 skill_version: 0.10.0
 ---
 
@@ -106,6 +106,8 @@ skill_version: 0.10.0
 - data/ 파일을 고칠 때는 **현재** data/ 파일을 복사해 추가분만 넣는다 (오래된 사본은 병합 때 main을 되돌린다).
 - 한국어 더빙 배역은 기수·회차 범위가 그 작품(편·章)과 맞을 때만 그 작품에 넣는다.
 - `credited_as`는 성우 명의만. 캐릭터 크레딧 표기는 `note`.
+- 작품 전체에 대한 보충 사실(예: 극장 선행 공개)은 `Work.note`(스키마 0.6.0)에 출처 표현대로 짧게 적는다.
+- 파치슬롯·파친코 유기기도 아케이드·어뮤즈먼트 기기다: 성우 음성이 확인되면 type `game`, platforms `["other"]`로 수록, 확인 안 되면 `voice_unconfirmed_games` (2026-12-09 결정).
 
 ## 5. 보고서 `<root>/research.json`
 ```json

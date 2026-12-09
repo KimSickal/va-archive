@@ -207,6 +207,7 @@ export function checkIntegrity(ds: Dataset, issues: Issue[]): void {
       checkName(f, `company[${i}]`, n),
     );
     checkWiki(f, 'work', w.wikipedia);
+    checkText(f, 'note', w.note);
     const fr = ds.franchises.get(w.franchise_id);
     if (!fr) err(f, `존재하지 않는 프랜차이즈 ${w.franchise_id}`);
     if (w.start_date && w.end_date && partialDateStart(w.start_date) > partialDateEnd(w.end_date))

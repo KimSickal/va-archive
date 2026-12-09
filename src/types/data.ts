@@ -160,6 +160,8 @@ export interface Work {
   publishers?: Name[];
   wikipedia?: Wikipedia;
   platforms?: string[];
+  /** 작품 전체 보충 설명 (예: 극장 선행 공개) */
+  note?: Text;
   /** 애니 원작 게임: 애니와 다른 배역만 기록 */
   cast_follows_anime?: boolean;
   versions: Version[];

@@ -7,6 +7,7 @@ import {
   SourceList,
   Spoiler,
   StalenessBanner,
+  TextView,
   Toggle,
   VerificationBadge,
   WikiLinks,
@@ -104,6 +105,11 @@ export function WorkPage() {
           <WikiLinks wiki={w.wikipedia} />
           <VerificationBadge status={w.meta.verification.status} />
         </div>
+        {w.note && (
+          <p className="work-note">
+            <TextView text={w.note} />
+          </p>
+        )}
         {siblings.length > 0 && (
           <p className="siblings">
             같은 시리즈:{' '}
@@ -194,7 +200,7 @@ export function WorkPage() {
                         <div key={i} className="cast-cell">
                           <Spoiler active={c.spoiler}>
                             <Link to={personPath(db, c.person)}>{displayName(db.persons[c.person].name)}</Link>{' '}
-                            <CreditMeta credit={c} />
+                            <CreditMeta credit={c} spoiler={r.character.spoiler} />
                           </Spoiler>
                         </div>
                       ))}
