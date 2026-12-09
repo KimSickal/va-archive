@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "mei-han-sou-bi",
+  "slug": "satomi-akesaka",
+  "name": {
+    "original_lang": "ja",
+    "original": "明坂聡美",
+    "latin": "Satomi Akesaka",
+    "aliases": {
+      "ja": [
+        "あけさかさとみ"
+      ]
+    },
+    "translated": {
+      "en": "Satomi Akesaka",
+      "ko": "아케사카 사토미"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1988-01-02",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%98%8E%E5%9D%82%E8%81%A1%E7%BE%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E5%9D%82%E8%81%A1%E7%BE%8E",
+      "title": "明坂聡美",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-09-kamonohashi-milo-teddy-bear-same-character",
+  "date": "2026-12-09",
+  "kind": "other",
+  "subjects": [
+    { "kind": "character", "id": "kamonohashi-ron-no-kindan-suiri/mairo-moriati" },
+    { "kind": "character", "id": "kamonohashi-ron-no-kindan-suiri/mairo-tedibea" },
+    { "kind": "person", "id": "niko" }
+  ],
+  "decision": "マイロ〈テディベア〉(ニーコ, 2nd Season 최종화)는 マイロ・モリアーティ가 테디베어 인형을 통해 말하는 목소리이므로 별도 캐릭터를 만들지 않는다. 크레딧을 mairo-moriati, part other, note 'テディベア'로 옮기고 mairo-tedibea 캐릭터를 삭제",
+  "rationale": "ニーコ ja.wikipedia 출연 목록이 'マイロ〈テディベア〉'로 マイロ 아래의 다른 목소리로 적고, 2nd Season 최종화(#26) 줄거리 소개는 '인형에서 목소리가 나와 マイロ・モリアーティ라고 이름을 댄다'고 적는다(원작 해설도 マイロ가 변성 장치를 쓴다고 설명). 같은 인물의 다른 목소리는 part로 구분한다는 docs/03 규칙과 2026-12-08 dahliya 변장 결정과 같은 처리",
+  "evidence": [
+    { "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%BC%E3%82%B3", "quote": "鴨乃橋ロンの禁断推理（マイロ〈テディベア〉）", "tier": 2 },
+    { "url": "https://ameblo.jp/mari41077/entry-12881214808.html", "quote": "ぬいぐるみから声がする。マイロ・モリアーティと名乗る。", "tier": 3 },
+    { "url": "https://manga108.hatenablog.com/entry/kamonobasiron_12", "tier": 3 }
+  ],
+  "decided_by": "mediator"
+}

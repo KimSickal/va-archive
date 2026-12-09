@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "rei-boku-ma-ri-shi",
+  "slug": "mariko-suzuki",
+  "name": {
+    "original_lang": "ja",
+    "original": "鈴木麻里子",
+    "latin": "Mariko Suzuki",
+    "aliases": {
+      "ja": [
+        "すずきまりこ"
+      ]
+    },
+    "translated": {
+      "en": "Mariko Suzuki",
+      "ko": "스즈키 마리코"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1970-01-30",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E9%BA%BB%E9%87%8C%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E9%BA%BB%E9%87%8C%E5%AD%90",
+      "title": "鈴木麻里子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}

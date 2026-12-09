@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kyuu-ka-sou-ki",
+  "slug": "saki-miyashita",
+  "name": {
+    "original_lang": "ja",
+    "original": "宮下早紀",
+    "latin": "Saki Miyashita",
+    "aliases": {
+      "ja": [
+        "みやしたさき"
+      ]
+    },
+    "translated": {
+      "en": "Saki Miyashita",
+      "ko": "미야시타 사키"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E4%B8%8B%E6%97%A9%E7%B4%80"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E4%B8%8B%E6%97%A9%E7%B4%80",
+      "title": "宮下早紀",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}

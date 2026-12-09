@@ -1,0 +1,18 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-09-kamonohashi-elliot-moriarty-spoiler",
+  "date": "2026-12-09",
+  "kind": "field_value",
+  "subjects": [
+    { "kind": "character", "id": "kamonohashi-ron-no-kindan-suiri/eriotto-moriati", "field": "/spoiler" },
+    { "kind": "person", "id": "shu-hou-bu-jun-ichi" }
+  ],
+  "decision": "三日月アザの男(#23)와 エリオット・モリアーティ(#24)는 같은 인물(정체 판명). 1캐릭터 + note '三日月アザの男', Character.spoiler true 유지. Credit.spoiler는 붙이지 않는다(성우 비공개 근거 없음)",
+  "rationale": "三日月のアザの男은 ロン이 잃었던 기억 속 인물로, 그가 M가의 エリオット・モリアーティ이자 ロン의 아버지라는 정체가 2nd Season 후반(원작 6권 41화 '진실 판명')에 반전으로 밝혀진다. 이름 자체가 주인공 혈통의 반전을 드러내므로 docs/03 §5 '후반 반전 정체' 기준에 해당. 諏訪部順一 ja.wikipedia가 두 표기를 #23/#24에 나눠 적은 것도 정체 판명 전후 크레딧 차이와 맞다",
+  "evidence": [
+    { "url": "https://ciatr.jp/topics/325415", "quote": "左目の下に三日月のような形をしたアザがある男性です。", "tier": 3 },
+    { "url": "https://myanimelist.net/character/207716", "quote": "the father of Ron Kamonohashi", "tier": 3 },
+    { "url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E9%83%A8%E9%A0%86%E4%B8%80", "tier": 2 }
+  ],
+  "decided_by": "mediator"
+}
