@@ -1,0 +1,151 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "gundam-00-revealed-chronicle-gn-arms",
+  "franchise_id": "gundam-00",
+  "type": "anime_ona",
+  "title": {
+    "original_lang": "ja",
+    "original": "機動戦士ガンダム00 Revealed Chronicle EPISODE GN ARMS",
+    "official": {
+      "en": "Mobile Suit Gundam 00 Revealed Chronicle EPISODE GN ARMS"
+    },
+    "translated": {
+      "ko": "기동전사 건담 더블오 Revealed Chronicle EPISODE GN ARMS"
+    }
+  },
+  "order": 4.1,
+  "status": "finished",
+  "start_date": "2022-11-18",
+  "episodes": 1,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "サンライズ",
+      "latin": "Sunrise",
+      "official": {
+        "en": "Sunrise"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A9%9F%E5%8B%95%E6%88%A6%E5%A3%AB%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A000"
+  },
+  "note": {
+    "original_lang": "ja",
+    "original": "YouTubeで公開されたWeb短編。メカはCG、キャラクターは高河ゆんのイラストで描かれる",
+    "translations": {
+      "ko": "YouTube로 공개된 웹 단편. 메카는 CG, 캐릭터는 고우가 윤의 일러스트로 그려진다",
+      "en": "Web short released on YouTube, with CG mecha and characters drawn as Yun Kouga illustrations"
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2022-11-18",
+      "credits": [
+        {
+          "character": "satsu-da-f-seiei",
+          "person": "kyuu-ya-shin-shu",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "niru-dirandi",
+          "person": "san-boku-shin-ichi-rou",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "rasse-aion",
+          "person": "tou-chi-kou-ju",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "ribonzu-arumaku",
+          "person": "ko-koku-tetsu",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ],
+          "credited_as": "蒼月昇",
+          "verification": "unverified"
+        },
+        {
+          "character": "nareshon",
+          "person": "ko-koku-tetsu",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "verification": "unverified"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gundamnews.org/mobile-suit-gundam-00-revealed-chronicle-episode-gn-arms-released",
+      "title": "Mobile Suit Gundam 00: Revealed Chronicle ‘Episode GN Arms’ Released",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A9%9F%E5%8B%95%E6%88%A6%E5%A3%AB%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A000",
+      "title": "機動戦士ガンダム00 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s3",
+      "url": "https://tamashiiweb.com/item_character/gundam_oo_rc/",
+      "title": "機動戦士ガンダム00 Revealed Chronicle",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}
