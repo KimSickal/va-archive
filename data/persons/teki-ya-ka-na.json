@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "teki-ya-ka-na",
+  "slug": "kana-ogino",
+  "name": {
+    "original_lang": "ja",
+    "original": "荻野佳奈",
+    "latin": "Kana Ogino",
+    "aliases": {
+      "ja": [
+        "おぎのかな"
+      ]
+    },
+    "translated": {
+      "ko": "오기노 가나",
+      "en": "Kana Ogino"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%8D%BB%E9%87%8E%E4%BD%B3%E5%A5%88"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8D%BB%E9%87%8E%E4%BD%B3%E5%A5%88",
+      "title": "荻野佳奈",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}

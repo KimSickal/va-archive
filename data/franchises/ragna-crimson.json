@@ -1,0 +1,1755 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "ragna-crimson",
+  "title": {
+    "original_lang": "ja",
+    "original": "ラグナクリムゾン",
+    "latin": "Ragna Crimson",
+    "official": {
+      "ko": "라그나 크림슨",
+      "en": "Ragna Crimson"
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B0%E3%83%8A%E3%82%AF%E3%83%AA%E3%83%A0%E3%82%BE%E3%83%B3",
+    "en": "https://en.wikipedia.org/wiki/Ragna_Crimson",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EA%B7%B8%EB%82%98_%ED%81%AC%EB%A6%BC%EC%8A%A8"
+  },
+  "characters": [
+    {
+      "id": "raguna",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラグナ",
+        "translated": {
+          "ko": "라그나",
+          "en": "Ragna"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      },
+      "image": {
+        "url": "https://ragna-crimson.com/assets/images/character/img_01.png",
+        "page_url": "https://ragna-crimson.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©小林大樹／SQUARE ENIX・「ラグナクリムゾン」製作委員会"
+      }
+    },
+    {
+      "id": "kurimuzon",
+      "name": {
+        "original_lang": "ja",
+        "original": "クリムゾン",
+        "translated": {
+          "ko": "크림슨",
+          "en": "Crimson"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      },
+      "image": {
+        "url": "https://ragna-crimson.com/assets/images/character/img_02.png",
+        "page_url": "https://ragna-crimson.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©小林大樹／SQUARE ENIX・「ラグナクリムゾン」製作委員会"
+      }
+    },
+    {
+      "id": "reonika",
+      "name": {
+        "original_lang": "ja",
+        "original": "レオニカ",
+        "translated": {
+          "ko": "레오니카",
+          "en": "Leonica"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      },
+      "image": {
+        "url": "https://ragna-crimson.com/assets/images/character/img_03.png",
+        "page_url": "https://ragna-crimson.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©小林大樹／SQUARE ENIX・「ラグナクリムゾン」製作委員会"
+      }
+    },
+    {
+      "id": "suraimu",
+      "name": {
+        "original_lang": "ja",
+        "original": "スライム",
+        "translated": {
+          "ko": "슬라임",
+          "en": "Slime"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      },
+      "image": {
+        "url": "https://ragna-crimson.com/assets/images/character/img_04.png",
+        "page_url": "https://ragna-crimson.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©小林大樹／SQUARE ENIX・「ラグナクリムゾン」製作委員会"
+      }
+    },
+    {
+      "id": "goremu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴーレム",
+        "translated": {
+          "ko": "골렘",
+          "en": "Golem"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "kimera",
+      "name": {
+        "original_lang": "ja",
+        "original": "キメラ",
+        "translated": {
+          "ko": "키메라",
+          "en": "Chimera"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "ferubigoto",
+      "name": {
+        "original_lang": "ja",
+        "original": "フェルビゴート",
+        "translated": {
+          "ko": "펠비고트",
+          "en": "Felbigote"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "sutaria-reze",
+      "name": {
+        "original_lang": "ja",
+        "original": "スターリア・レーゼ",
+        "translated": {
+          "ko": "스타리아 레제",
+          "en": "Starlia Lese"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      },
+      "image": {
+        "url": "https://ragna-crimson.com/assets/images/character/img_12.png",
+        "page_url": "https://ragna-crimson.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©小林大樹／SQUARE ENIX・「ラグナクリムゾン」製作委員会"
+      }
+    },
+    {
+      "id": "aizakku-sutan",
+      "name": {
+        "original_lang": "ja",
+        "original": "アイザック・スターン",
+        "translated": {
+          "ko": "아이작 스턴",
+          "en": "Isaac Stern"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      },
+      "image": {
+        "url": "https://ragna-crimson.com/assets/images/character/img_13.png",
+        "page_url": "https://ragna-crimson.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©小林大樹／SQUARE ENIX・「ラグナクリムゾン」製作委員会"
+      }
+    },
+    {
+      "id": "garumu-uruban",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガルム・ウルバン",
+        "translated": {
+          "ko": "가름 울반",
+          "en": "Garm Urban"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "kurisutofa-oruguren",
+      "name": {
+        "original_lang": "ja",
+        "original": "クリストファー・オルグレン",
+        "translated": {
+          "ko": "크리스토퍼 올그렌",
+          "en": "Christopher Allgren"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "shin-katorasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シン・カトラス",
+        "translated": {
+          "ko": "신 커틀러스",
+          "en": "Shin Cutlass"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "hezera",
+      "name": {
+        "original_lang": "ja",
+        "original": "へゼラ",
+        "translated": {
+          "ko": "헤젤라",
+          "en": "Hezera"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gurea",
+      "name": {
+        "original_lang": "ja",
+        "original": "グレア",
+        "translated": {
+          "ko": "그레아",
+          "en": "Grea"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "フー",
+        "translated": {
+          "ko": "후",
+          "en": "Fu"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "majoruka",
+      "name": {
+        "original_lang": "ja",
+        "original": "マジョルカ",
+        "translated": {
+          "ko": "마요르카",
+          "en": "Majorca"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "nasarena-terujian",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナサレナ・テルジアン",
+        "translated": {
+          "ko": "나사레나 테르지안",
+          "en": "Nasarena Terzian"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "karura",
+      "name": {
+        "original_lang": "ja",
+        "original": "カルラ",
+        "translated": {
+          "ko": "카를라",
+          "en": "Karla"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "arutematia",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルテマティア",
+        "translated": {
+          "ko": "알테마티아",
+          "en": "Ultimatia"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      },
+      "image": {
+        "url": "https://ragna-crimson.com/assets/images/character/img_05.png",
+        "page_url": "https://ragna-crimson.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©小林大樹／SQUARE ENIX・「ラグナクリムゾン」製作委員会"
+      }
+    },
+    {
+      "id": "uorutekamui",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウォルテカムイ",
+        "translated": {
+          "ko": "월테카무이",
+          "en": "Woltekamui"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      },
+      "image": {
+        "url": "https://ragna-crimson.com/assets/images/character/img_06.png",
+        "page_url": "https://ragna-crimson.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©小林大樹／SQUARE ENIX・「ラグナクリムゾン」製作委員会"
+      }
+    },
+    {
+      "id": "dizasu-torowa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディザス・トロワ",
+        "translated": {
+          "ko": "디자스 트루아",
+          "en": "Disas Trois"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "borugiusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ボルギウス",
+        "translated": {
+          "ko": "볼기우스",
+          "en": "Borgius"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      },
+      "image": {
+        "url": "https://ragna-crimson.com/assets/images/character/img_11.png",
+        "page_url": "https://ragna-crimson.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©小林大樹／SQUARE ENIX・「ラグナクリムゾン」製作委員会"
+      }
+    },
+    {
+      "id": "taratekutora",
+      "name": {
+        "original_lang": "ja",
+        "original": "タラテクトラ",
+        "translated": {
+          "ko": "타라텍트라",
+          "en": "Taratectra"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      },
+      "image": {
+        "url": "https://ragna-crimson.com/assets/images/character/img_09.png",
+        "page_url": "https://ragna-crimson.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©小林大樹／SQUARE ENIX・「ラグナクリムゾン」製作委員会"
+      }
+    },
+    {
+      "id": "oruto-zora",
+      "name": {
+        "original_lang": "ja",
+        "original": "オルト・ゾラ",
+        "translated": {
+          "ko": "오르트 조라",
+          "en": "Orto Zora"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      },
+      "image": {
+        "url": "https://ragna-crimson.com/assets/images/character/img_10.png",
+        "page_url": "https://ragna-crimson.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©小林大樹／SQUARE ENIX・「ラグナクリムゾン」製作委員会"
+      }
+    },
+    {
+      "id": "nebyurimu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネビュリム",
+        "translated": {
+          "ko": "네뷸림",
+          "en": "Nebulim"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      },
+      "image": {
+        "url": "https://ragna-crimson.com/assets/images/character/img_08.png",
+        "page_url": "https://ragna-crimson.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©小林大樹／SQUARE ENIX・「ラグナクリムゾン」製作委員会"
+      }
+    },
+    {
+      "id": "merugubude",
+      "name": {
+        "original_lang": "ja",
+        "original": "メルグブデ",
+        "translated": {
+          "ko": "멜그부데",
+          "en": "Melgbude"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "dorunia",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドルニーア",
+        "translated": {
+          "ko": "도르니아",
+          "en": "Dornia"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "guryumuuerute",
+      "name": {
+        "original_lang": "ja",
+        "original": "グリュムウェルテ",
+        "translated": {
+          "ko": "그륌벨테",
+          "en": "Grymwelte"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      },
+      "image": {
+        "url": "https://ragna-crimson.com/assets/images/character/img_07.png",
+        "page_url": "https://ragna-crimson.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©小林大樹／SQUARE ENIX・「ラグナクリムゾン」製作委員会"
+      }
+    },
+    {
+      "id": "baromu-shuera",
+      "name": {
+        "original_lang": "ja",
+        "original": "バロム・シュエラ",
+        "translated": {
+          "ko": "바롬 슈엘라",
+          "en": "Barom Shuela"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "urushugaurun",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウルシュガウルン",
+        "translated": {
+          "ko": "우르슈가운",
+          "en": "Urshugaurn"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "shantiorasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャンティオラス",
+        "translated": {
+          "ko": "샨티올라스",
+          "en": "Shantiolas"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "purachinatiara-gou",
+      "name": {
+        "original_lang": "ja",
+        "original": "プラチナティアラ号",
+        "translated": {
+          "ko": "플래티나 티아라호",
+          "en": "Platinum Tiara"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "giruzea",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギルゼア",
+        "translated": {
+          "ko": "길제아",
+          "en": "Gilzea"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "mi-rai-raguna",
+      "name": {
+        "original_lang": "ja",
+        "original": "未来ラグナ",
+        "translated": {
+          "ko": "미래 라그나",
+          "en": "Future Ragna"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "saikusu-sharuruku",
+      "name": {
+        "original_lang": "ja",
+        "original": "サイクス・シャルルーク",
+        "translated": {
+          "ko": "사이크스 샤를루크",
+          "en": "Sykes Charlouk"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "mihaeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミハエル",
+        "translated": {
+          "ko": "미하엘",
+          "en": "Michael"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "femudo-reze",
+      "name": {
+        "original_lang": "ja",
+        "original": "フェムド・レーゼ",
+        "translated": {
+          "ko": "펨드 레제",
+          "en": "Femd Lese"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "pereiro",
+      "name": {
+        "original_lang": "ja",
+        "original": "ペレイロ",
+        "translated": {
+          "ko": "페레이로",
+          "en": "Pereiro"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "rakusha-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラクーシャ姫",
+        "translated": {
+          "ko": "라쿠샤 공주",
+          "en": "Princess Rakusha"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "ta-you-no-sei-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "太陽の聖者",
+        "translated": {
+          "ko": "태양의 성자",
+          "en": "Saint of the Sun"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "shou-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "少女",
+        "translated": {
+          "ko": "소녀",
+          "en": "Girl"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "reze-ou-koku-no-tai-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "レーゼ王国の大臣",
+        "translated": {
+          "ko": "레제 왕국의 대신",
+          "en": "Minister of the Kingdom of Lese"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "kurisutofano-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "クリストファーの母",
+        "translated": {
+          "ko": "크리스토퍼의 어머니",
+          "en": "Christopher's Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "meido",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイド",
+        "translated": {
+          "ko": "메이드",
+          "en": "Maid"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "meido-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイド 2",
+        "translated": {
+          "ko": "메이드 2",
+          "en": "Maid 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "kokku",
+      "name": {
+        "original_lang": "ja",
+        "original": "コック",
+        "translated": {
+          "ko": "요리사",
+          "en": "Cook"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "dariusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダリウス",
+        "translated": {
+          "ko": "다리우스",
+          "en": "Darius"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "yuriusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユリウス",
+        "translated": {
+          "ko": "율리우스",
+          "en": "Julius"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "yugo-roburesu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユゴ・ロブレス",
+        "translated": {
+          "ko": "위고 로블레스",
+          "en": "Hugo Robles"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "mittoran-go-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミットラン伍長",
+        "translated": {
+          "ko": "미트란 오장",
+          "en": "Corporal Mittlan"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "maruta-gun-sou",
+      "name": {
+        "original_lang": "ja",
+        "original": "マルタ軍曹",
+        "translated": {
+          "ko": "마르타 군조",
+          "en": "Sergeant Marta"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "mei-shi-no-shou-nen",
+      "name": {
+        "original_lang": "ja",
+        "original": "迷子の少年",
+        "translated": {
+          "ko": "미아 소년",
+          "en": "Lost Boy"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "rowanno-bu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロワンの部下",
+        "translated": {
+          "ko": "로완의 부하",
+          "en": "Rowan's Subordinate"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "dizasu-torowa-sei-ryuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディザス・トロワ成竜",
+        "translated": {
+          "ko": "디자스 트루아 성룡",
+          "en": "Disas Trois (Adult Dragon)"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "nebyurimu-sei-ryuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネビュリム成竜",
+        "translated": {
+          "ko": "네뷸림 성룡",
+          "en": "Nebulim (Adult Dragon)"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "guryumuuerute-sei-ryuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "グリュムウェルテ成竜",
+        "translated": {
+          "ko": "그륌벨테 성룡",
+          "en": "Grymwelte (Adult Dragon)"
+        }
+      },
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "ma-hou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔法士",
+        "translated": {
+          "ko": "마법사",
+          "en": "Mage"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "jo-sei-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性たち",
+        "translated": {
+          "ko": "여성들",
+          "en": "Women"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "jo-sei-tachi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性たち 2",
+        "translated": {
+          "ko": "여성들 2",
+          "en": "Women 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "jo-sei-tachi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性たち 3",
+        "translated": {
+          "ko": "여성들 3",
+          "en": "Women 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "jo-sei-tachi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性たち 4",
+        "translated": {
+          "ko": "여성들 4",
+          "en": "Women 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "kou-kyuu-kurabuno-jo-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "高級クラブの女性",
+        "translated": {
+          "ko": "고급 클럽의 여성",
+          "en": "High-Class Club Woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "kou-kyuu-kurabuno-jo-sei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "高級クラブの女性 2",
+        "translated": {
+          "ko": "고급 클럽의 여성 2",
+          "en": "High-Class Club Woman 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gai-no-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人々",
+        "translated": {
+          "ko": "마을 사람들",
+          "en": "Townspeople"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gai-no-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人々 2",
+        "translated": {
+          "ko": "마을 사람들 2",
+          "en": "Townspeople 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gai-no-jin-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人々 3",
+        "translated": {
+          "ko": "마을 사람들 3",
+          "en": "Townspeople 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gai-no-jin-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人々 4",
+        "translated": {
+          "ko": "마을 사람들 4",
+          "en": "Townspeople 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gai-no-jin-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人々 5",
+        "translated": {
+          "ko": "마을 사람들 5",
+          "en": "Townspeople 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gai-no-jin-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人々 6",
+        "translated": {
+          "ko": "마을 사람들 6",
+          "en": "Townspeople 6"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gai-no-jin-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人々 7",
+        "translated": {
+          "ko": "마을 사람들 7",
+          "en": "Townspeople 7"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gai-no-jin-8",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人々 8",
+        "translated": {
+          "ko": "마을 사람들 8",
+          "en": "Townspeople 8"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gai-no-jin-9",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人々 9",
+        "translated": {
+          "ko": "마을 사람들 9",
+          "en": "Townspeople 9"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gai-no-jin-10",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人々 10",
+        "translated": {
+          "ko": "마을 사람들 10",
+          "en": "Townspeople 10"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gai-no-jin-11",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人々 11",
+        "translated": {
+          "ko": "마을 사람들 11",
+          "en": "Townspeople 11"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gai-no-jin-12",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人々 12",
+        "translated": {
+          "ko": "마을 사람들 12",
+          "en": "Townspeople 12"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gai-no-jin-13",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人々 13",
+        "translated": {
+          "ko": "마을 사람들 13",
+          "en": "Townspeople 13"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gai-no-jin-14",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人々 14",
+        "translated": {
+          "ko": "마을 사람들 14",
+          "en": "Townspeople 14"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gai-no-jin-15",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人々 15",
+        "translated": {
+          "ko": "마을 사람들 15",
+          "en": "Townspeople 15"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gai-no-jin-16",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人々 16",
+        "translated": {
+          "ko": "마을 사람들 16",
+          "en": "Townspeople 16"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "shu-ryuu-jin-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "狩竜人たち",
+        "translated": {
+          "ko": "카류도들",
+          "en": "Dragon Hunters"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "shu-ryuu-jin-tachi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "狩竜人たち 2",
+        "translated": {
+          "ko": "카류도들 2",
+          "en": "Dragon Hunters 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "shu-ryuu-jin-tachi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "狩竜人たち 3",
+        "translated": {
+          "ko": "카류도들 3",
+          "en": "Dragon Hunters 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "shu-ryuu-jin-tachi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "狩竜人たち 4",
+        "translated": {
+          "ko": "카류도들 4",
+          "en": "Dragon Hunters 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "shu-ryuu-jin-tachi-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "狩竜人たち 5",
+        "translated": {
+          "ko": "카류도들 5",
+          "en": "Dragon Hunters 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "shu-ryuu-jin-tachi-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "狩竜人たち 6",
+        "translated": {
+          "ko": "카류도들 6",
+          "en": "Dragon Hunters 6"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "shu-ryuu-jin-tachi-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "狩竜人たち 7",
+        "translated": {
+          "ko": "카류도들 7",
+          "en": "Dragon Hunters 7"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gun-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "軍人",
+        "translated": {
+          "ko": "군인",
+          "en": "Soldier"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gun-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "軍人 2",
+        "translated": {
+          "ko": "군인 2",
+          "en": "Soldier 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gin-ki-hei-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "銀器兵たち",
+        "translated": {
+          "ko": "은기병들",
+          "en": "Silverware Soldiers"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gin-ki-hei-tachi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "銀器兵たち 2",
+        "translated": {
+          "ko": "은기병들 2",
+          "en": "Silverware Soldiers 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gin-ki-hei-tachi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "銀器兵たち 3",
+        "translated": {
+          "ko": "은기병들 3",
+          "en": "Silverware Soldiers 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gin-sou-hei-dan-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "銀装兵団員",
+        "translated": {
+          "ko": "은장병단원",
+          "en": "Silver Corps Member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gin-sou-hei-dan-in-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "銀装兵団員 2",
+        "translated": {
+          "ko": "은장병단원 2",
+          "en": "Silver Corps Member 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gin-sou-hei-dan-in-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "銀装兵団員たち",
+        "translated": {
+          "ko": "은장병단원들",
+          "en": "Silver Corps Members"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "gin-sou-hei-dan-in-tachi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "銀装兵団員たち 2",
+        "translated": {
+          "ko": "은장병단원들 2",
+          "en": "Silver Corps Members 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "ma-hou-shi-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔法士たち",
+        "translated": {
+          "ko": "마법사들",
+          "en": "Mages"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "ma-hou-shi-tachi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔法士たち 2",
+        "translated": {
+          "ko": "마법사들 2",
+          "en": "Mages 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "ma-hou-shi-tachi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔法士たち 3",
+        "translated": {
+          "ko": "마법사들 3",
+          "en": "Mages 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "ma-hou-shi-tachi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔法士たち 4",
+        "translated": {
+          "ko": "마법사들 4",
+          "en": "Mages 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "shin-min-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "神民たち",
+        "translated": {
+          "ko": "신민들",
+          "en": "Divine Citizens"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "shin-min-tachi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "神民たち 2",
+        "translated": {
+          "ko": "신민들 2",
+          "en": "Divine Citizens 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "min-kan-jin-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "民間人たち",
+        "translated": {
+          "ko": "민간인들",
+          "en": "Civilians"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "min-kan-jin-tachi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "民間人たち 2",
+        "translated": {
+          "ko": "민간인들 2",
+          "en": "Civilians 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "min-kan-jin-tachi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "民間人たち 3",
+        "translated": {
+          "ko": "민간인들 3",
+          "en": "Civilians 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "min-kan-jin-tachi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "民間人たち 4",
+        "translated": {
+          "ko": "민간인들 4",
+          "en": "Civilians 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "min-kan-jin-tachi-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "民間人たち 5",
+        "translated": {
+          "ko": "민간인들 5",
+          "en": "Civilians 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "min-kan-jin-tachi-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "民間人たち 6",
+        "translated": {
+          "ko": "민간인들 6",
+          "en": "Civilians 6"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "min-kan-jin-tachi-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "民間人たち 7",
+        "translated": {
+          "ko": "민간인들 7",
+          "en": "Civilians 7"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "min-kan-jin-tachi-8",
+      "name": {
+        "original_lang": "ja",
+        "original": "民間人たち 8",
+        "translated": {
+          "ko": "민간인들 8",
+          "en": "Civilians 8"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "ragna-crimson"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ragna-crimson.com/",
+      "title": "TVアニメ「ラグナクリムゾン」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s2",
+      "url": "https://ragna-crimson.com/character/",
+      "title": "Character｜TVアニメ「ラグナクリムゾン」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B0%E3%83%8A%E3%82%AF%E3%83%AA%E3%83%A0%E3%82%BE%E3%83%B3",
+      "title": "ラグナクリムゾン",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.justwatch.com/kr/TV-프로그램/rageuna-keurimseun",
+      "title": "라그나 크림슨 보기 - 스트리밍, 구매, 대여",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}

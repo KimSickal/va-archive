@@ -1,0 +1,1468 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "revenger",
+  "title": {
+    "original_lang": "ja",
+    "original": "REVENGER",
+    "latin": "REVENGER",
+    "official": {
+      "ko": "리벤저",
+      "en": "REVENGER"
+    },
+    "aliases": {
+      "ja": [
+        "リベンジャー"
+      ]
+    }
+  },
+  "original_media": "anime_original",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/REVENGER",
+    "en": "https://en.wikipedia.org/wiki/Revenger_(TV_series)",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EB%B2%A4%EC%A0%80_%28%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98%29"
+  },
+  "characters": [
+    {
+      "id": "sou-ba-rai-zou",
+      "name": {
+        "original_lang": "ja",
+        "original": "繰馬雷蔵",
+        "aliases": {
+          "ja": [
+            "くりまらいぞう"
+          ]
+        },
+        "translated": {
+          "ko": "구리마 라이조",
+          "en": "Raizo Kurima"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "tai-sui-yuu-en",
+      "name": {
+        "original_lang": "ja",
+        "original": "碓水幽烟",
+        "aliases": {
+          "ja": [
+            "うすいゆうえん"
+          ]
+        },
+        "translated": {
+          "ko": "우스이 유엔",
+          "en": "Yuen Usui"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "sou-jou-tetsu-ha",
+      "name": {
+        "original_lang": "ja",
+        "original": "叢上徹破",
+        "aliases": {
+          "ja": [
+            "むらかみてっぱ"
+          ]
+        },
+        "translated": {
+          "ko": "무라카미 텟파",
+          "en": "Teppa Murakami"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "nio",
+      "name": {
+        "original_lang": "ja",
+        "original": "鳰",
+        "aliases": {
+          "ja": [
+            "にお"
+          ]
+        },
+        "translated": {
+          "ko": "니오",
+          "en": "Nio"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "sou-ni",
+      "name": {
+        "original_lang": "ja",
+        "original": "惣二",
+        "aliases": {
+          "ja": [
+            "そうじ"
+          ]
+        },
+        "translated": {
+          "ko": "소지",
+          "en": "Soji"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "jerarudo-ka-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジェラルド嘉納",
+        "aliases": {
+          "ja": [
+            "じぇらるどかのう"
+          ]
+        },
+        "translated": {
+          "ko": "제럴드 가노",
+          "en": "Gerald Kano"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "ryou-taku-jin-kyuu-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "漁澤陣九郎",
+        "aliases": {
+          "ja": [
+            "いさりざわじんくろう"
+          ]
+        },
+        "translated": {
+          "ko": "이사리자와 진쿠로",
+          "en": "Jinkuro Isarizawa"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "niku-ko-sai-mon",
+      "name": {
+        "original_lang": "ja",
+        "original": "宍戸斎門",
+        "aliases": {
+          "ja": [
+            "ししどさいもん"
+          ]
+        },
+        "translated": {
+          "ko": "시시도 사이몬",
+          "en": "Saimon Shishido"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "ru-tai-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "劉大人",
+        "aliases": {
+          "ja": [
+            "りゅうたいじん"
+          ]
+        },
+        "translated": {
+          "ko": "류 대인",
+          "en": "Master Liu"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "hen-ro-no-tei",
+      "name": {
+        "original_lang": "ja",
+        "original": "遍路の貞",
+        "aliases": {
+          "ja": [
+            "へんろのさだ"
+          ]
+        },
+        "translated": {
+          "ko": "순례자 사다",
+          "en": "Sada the Pilgrim"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "shuu-dou-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "修道女",
+        "translated": {
+          "ko": "수녀",
+          "en": "Nun"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "you-moku-no-ichi-hachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "鷹目の一八",
+        "aliases": {
+          "ja": [
+            "たかのめのいっぱち"
+          ]
+        },
+        "translated": {
+          "ko": "매눈의 잇파치",
+          "en": "Ippachi the Hawk-Eye"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "shu-ri-ken-no-yo-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "手裏剣の与太郎",
+        "aliases": {
+          "ja": [
+            "しゅりけんのよたろう"
+          ]
+        },
+        "translated": {
+          "ko": "수리검의 요타로",
+          "en": "Yotaro the Shuriken"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "sen-kon-no-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "旋棍の捨",
+        "aliases": {
+          "ja": [
+            "せんこんのすて"
+          ]
+        },
+        "translated": {
+          "ko": "톤파의 스테",
+          "en": "Sute the Tonfa"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "shou-hou-shou-shi-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "松峰丞之進",
+        "aliases": {
+          "ja": [
+            "まつみねじょうのしん"
+          ]
+        },
+        "translated": {
+          "ko": "마쓰미네 조노신",
+          "en": "Jonoshin Matsumine"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "ten-moku-oku",
+      "name": {
+        "original_lang": "ja",
+        "original": "天目屋",
+        "aliases": {
+          "ja": [
+            "てんもくや"
+          ]
+        },
+        "translated": {
+          "ko": "덴모쿠야",
+          "en": "Tenmokuya"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "han-den-shuu-sui",
+      "name": {
+        "original_lang": "ja",
+        "original": "坂田秋水",
+        "aliases": {
+          "ja": [
+            "さかたときみ"
+          ]
+        },
+        "translated": {
+          "ko": "사카타 도키미",
+          "en": "Tokimi Sakata"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "an-don-oku-no-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "安曇屋の妾",
+        "translated": {
+          "ko": "아즈미야의 첩",
+          "en": "Azumiya's Mistress"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "dou-an",
+      "name": {
+        "original_lang": "ja",
+        "original": "堂庵",
+        "aliases": {
+          "ja": [
+            "どうあん"
+          ]
+        },
+        "translated": {
+          "ko": "도안",
+          "en": "Doan"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "ja-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "蛇女",
+        "aliases": {
+          "ja": [
+            "へびおんな"
+          ]
+        },
+        "translated": {
+          "ko": "뱀 여인",
+          "en": "Snake Woman"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "naifu-shi-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナイフ使い",
+        "aliases": {
+          "ja": [
+            "ないふつかい"
+          ]
+        },
+        "translated": {
+          "ko": "나이프 사용자",
+          "en": "Knife Wielder"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "ka-sui-kidaruma",
+      "name": {
+        "original_lang": "ja",
+        "original": "火吹きダルマ",
+        "aliases": {
+          "ja": [
+            "ひふきだるま"
+          ]
+        },
+        "translated": {
+          "ko": "불 뿜는 다루마",
+          "en": "Fire-Breathing Daruma"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "kai-ryoku-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "怪力男",
+        "aliases": {
+          "ja": [
+            "かいりきおとこ"
+          ]
+        },
+        "translated": {
+          "ko": "괴력남",
+          "en": "Strongman"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "hi-ryou-den",
+      "name": {
+        "original_lang": "ja",
+        "original": "比良田",
+        "aliases": {
+          "ja": [
+            "ひらた"
+          ]
+        },
+        "translated": {
+          "ko": "히라타",
+          "en": "Hirata"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "yui",
+      "name": {
+        "original_lang": "ja",
+        "original": "唯",
+        "aliases": {
+          "ja": [
+            "ゆい"
+          ]
+        },
+        "translated": {
+          "ko": "유이",
+          "en": "Yui"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "hana",
+      "name": {
+        "original_lang": "ja",
+        "original": "はな",
+        "translated": {
+          "ko": "하나",
+          "en": "Hana"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "shi-shi-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "市之丞",
+        "aliases": {
+          "ja": [
+            "いちのじょう"
+          ]
+        },
+        "translated": {
+          "ko": "이치노조",
+          "en": "Ichinojo"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "mana",
+      "name": {
+        "original_lang": "ja",
+        "original": "まな",
+        "translated": {
+          "ko": "마나",
+          "en": "Mana"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "cho-hachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "猪八",
+        "translated": {
+          "ko": "이하치",
+          "en": "Ihachi"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "ka-sei-oku",
+      "name": {
+        "original_lang": "ja",
+        "original": "華生屋",
+        "translated": {
+          "ko": "하나오야",
+          "en": "Hanaoya"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "ka-sei-oku-no-jo-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "華生屋の女将",
+        "translated": {
+          "ko": "하나오야의 안주인",
+          "en": "Hanaoya's Proprietress"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "an-don-oku",
+      "name": {
+        "original_lang": "ja",
+        "original": "安曇屋",
+        "translated": {
+          "ko": "아즈미야",
+          "en": "Azumiya"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "sei-kuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "清空",
+        "translated": {
+          "ko": "세이쿠",
+          "en": "Seiku"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "chou-ki-hou-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "長崎奉行",
+        "translated": {
+          "ko": "나가사키 부교",
+          "en": "Nagasaki Magistrate"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "itachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "いたち",
+        "translated": {
+          "ko": "이타치",
+          "en": "Itachi"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "nou-ka-no-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "農家の女",
+        "translated": {
+          "ko": "농가의 여자",
+          "en": "Farm Woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "mujina",
+      "name": {
+        "original_lang": "ja",
+        "original": "むじな",
+        "translated": {
+          "ko": "무지나",
+          "en": "Mujina"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "kyou-bou-sha-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "共謀者A",
+        "translated": {
+          "ko": "공모자 A",
+          "en": "Conspirator A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "kan-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "患者",
+        "translated": {
+          "ko": "환자",
+          "en": "Patient"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "dou-gen-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "胴元A",
+        "translated": {
+          "ko": "도박장 주인 A",
+          "en": "Bookmaker A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "kyou-bou-sha-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "共謀者B",
+        "translated": {
+          "ko": "공모자 B",
+          "en": "Conspirator B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "kyou-bou-sha-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "共謀者C",
+        "translated": {
+          "ko": "공모자 C",
+          "en": "Conspirator C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "tou-jin-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "唐人店員",
+        "translated": {
+          "ko": "당인 점원",
+          "en": "Chinese Shop Clerk"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "tou-jin-jo-sei-kyaku-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "唐人女性客A",
+        "translated": {
+          "ko": "당인 여성 손님 A",
+          "en": "Chinese Female Customer A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "setsu-bai",
+      "name": {
+        "original_lang": "ja",
+        "original": "雪梅",
+        "translated": {
+          "ko": "쉐메이",
+          "en": "Xuemei"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "bu-ka-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "部下A",
+        "translated": {
+          "ko": "부하 A",
+          "en": "Subordinate A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "dou-shin-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "同心A",
+        "translated": {
+          "ko": "도신 A",
+          "en": "Doshin A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "haku-to-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "博徒A",
+        "translated": {
+          "ko": "노름꾼 A",
+          "en": "Gambler A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "tou-jin-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "唐人A",
+        "translated": {
+          "ko": "당인 A",
+          "en": "Chinese Man A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "bu-ka-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "部下B",
+        "translated": {
+          "ko": "부하 B",
+          "en": "Subordinate B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "dou-shin-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "同心C",
+        "translated": {
+          "ko": "도신 C",
+          "en": "Doshin C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "haku-to-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "博徒B",
+        "translated": {
+          "ko": "노름꾼 B",
+          "en": "Gambler B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "sui-futsu-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "酔っ払い",
+        "translated": {
+          "ko": "취객",
+          "en": "Drunkard"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "ji-rou-hei-ei",
+      "name": {
+        "original_lang": "ja",
+        "original": "次郎兵衛",
+        "translated": {
+          "ko": "지로베",
+          "en": "Jirobe"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "dou-gen-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "胴元B",
+        "translated": {
+          "ko": "도박장 주인 B",
+          "en": "Bookmaker B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "chou-jin-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "町人C",
+        "translated": {
+          "ko": "조닌 C",
+          "en": "Townsperson C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "dou-an-no-ken-se-motsu-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "堂庵の見世物C",
+        "translated": {
+          "ko": "도안의 구경거리 C",
+          "en": "Doan's Sideshow Performer C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "yuu-jo-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "遊女B",
+        "translated": {
+          "ko": "유녀 B",
+          "en": "Courtesan B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "dou-an-no-ken-se-motsu-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "堂庵の見世物B",
+        "translated": {
+          "ko": "도안의 구경거리 B",
+          "en": "Doan's Sideshow Performer B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "jo-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "女将",
+        "translated": {
+          "ko": "안주인",
+          "en": "Proprietress"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "kei-gyoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "慧玉",
+        "translated": {
+          "ko": "후이위",
+          "en": "Huiyu"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "ta-rou-kichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "太郎吉",
+        "translated": {
+          "ko": "다로키치",
+          "en": "Tarokichi"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "kyaku-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "客人",
+        "translated": {
+          "ko": "손님",
+          "en": "Guest"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "hai-ka-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "配下A",
+        "translated": {
+          "ko": "부하 A",
+          "en": "Underling A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "fuku-kan-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "副官B",
+        "translated": {
+          "ko": "부관 B",
+          "en": "Adjutant B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "tou-jin-dan-sei-ten-in-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "唐人男性店員C",
+        "translated": {
+          "ko": "당인 남성 점원 C",
+          "en": "Chinese Male Clerk C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "kai-sou-shi-oku-no-shu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "絵双紙屋の主人",
+        "translated": {
+          "ko": "그림책방 주인",
+          "en": "Picture Book Shop Owner"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "ni-sou-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "尼僧A",
+        "translated": {
+          "ko": "비구니 A",
+          "en": "Nun A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "ni-sou-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "尼僧B",
+        "translated": {
+          "ko": "비구니 B",
+          "en": "Nun B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "ni-sou-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "尼僧C",
+        "translated": {
+          "ko": "비구니 C",
+          "en": "Nun C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "ni-sou-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "尼僧D",
+        "translated": {
+          "ko": "비구니 D",
+          "en": "Nun D"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "kin-sho-no-jin-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "近所の人A",
+        "translated": {
+          "ko": "이웃 사람 A",
+          "en": "Neighbor A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "dou-an-no-ken-se-motsu-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "堂庵の見世物A",
+        "translated": {
+          "ko": "도안의 구경거리 A",
+          "en": "Doan's Sideshow Performer A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "yuu-jo-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "遊女A",
+        "translated": {
+          "ko": "유녀 A",
+          "en": "Courtesan A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "kan-hou-oku",
+      "name": {
+        "original_lang": "ja",
+        "original": "漢方屋",
+        "translated": {
+          "ko": "한약방 주인",
+          "en": "Herbalist"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "tou-jin-dan-sei-kyaku-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "唐人男性客A",
+        "translated": {
+          "ko": "당인 남성 손님 A",
+          "en": "Chinese Male Customer A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "ba-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "馬尻",
+        "translated": {
+          "ko": "바지리",
+          "en": "Bajiri"
+        }
+      },
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "dou-shin-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "同心B",
+        "translated": {
+          "ko": "도신 B",
+          "en": "Doshin B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "sou-ryo-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "僧侶A",
+        "translated": {
+          "ko": "승려 A",
+          "en": "Monk A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "shu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "主人",
+        "translated": {
+          "ko": "주인",
+          "en": "Master"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "shou-jin-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "商人B",
+        "translated": {
+          "ko": "상인 B",
+          "en": "Merchant B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "tou-jin-jo-sei-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "唐人女性店員",
+        "translated": {
+          "ko": "당인 여성 점원",
+          "en": "Chinese Female Clerk"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "tou-jin-e",
+      "name": {
+        "original_lang": "ja",
+        "original": "唐人E",
+        "translated": {
+          "ko": "당인 E",
+          "en": "Chinese Man E"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "kin-sho-no-jin-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "近所の人B",
+        "translated": {
+          "ko": "이웃 사람 B",
+          "en": "Neighbor B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "chou-jin-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "町人B",
+        "translated": {
+          "ko": "조닌 B",
+          "en": "Townsperson B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "fuku-kan-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "副官A",
+        "translated": {
+          "ko": "부관 A",
+          "en": "Adjutant A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "tou-jin-dan-sei-kyaku-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "唐人男性客B",
+        "translated": {
+          "ko": "당인 남성 손님 B",
+          "en": "Chinese Male Customer B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    },
+    {
+      "id": "tou-jin-jo-sei-kyaku-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "唐人女性客B",
+        "translated": {
+          "ko": "당인 여성 손님 B",
+          "en": "Chinese Female Customer B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "revenger"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sh-anime.shochiku.co.jp/revenger/",
+      "title": "オリジナルアニメ「リベンジャー」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s3",
+      "url": "https://sh-anime.shochiku.co.jp/revenger/chara/index.html",
+      "title": "Character -オリジナルアニメ「リベンジャー」公式サイト-",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/REVENGER",
+      "title": "REVENGER",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.justwatch.com/kr/TV-프로그램/ribenjeo",
+      "title": "리벤저 스트리밍, 구매, 대여",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}
