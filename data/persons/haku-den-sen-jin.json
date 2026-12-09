@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "haku-den-sen-jin",
+  "slug": "chihiro-shirata",
+  "name": {
+    "original_lang": "ja",
+    "original": "白田千尋",
+    "latin": "Chihiro Shirata",
+    "aliases": {
+      "ja": [
+        "しらたちひろ"
+      ]
+    },
+    "translated": {
+      "en": "Chihiro Shirata",
+      "ko": "시라타 지히로"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1996-09-24",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%94%B0%E5%8D%83%E5%B0%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%94%B0%E5%8D%83%E5%B0%8B",
+      "title": "白田千尋",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}
