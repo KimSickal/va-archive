@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "da-den-masashi",
+  "slug": "da-den-masashi",
+  "name": {
+    "original_lang": "ja",
+    "original": "打田マサシ",
+    "aliases": {
+      "ja": [
+        "うちだまさし"
+      ]
+    },
+    "translated": {
+      "ko": "우치다 마사시",
+      "en": "Masashi Uchida"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%89%93%E7%94%B0%E3%83%9E%E3%82%B5%E3%82%B7"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%89%93%E7%94%B0%E3%83%9E%E3%82%B5%E3%82%B7",
+      "title": "打田マサシ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}
