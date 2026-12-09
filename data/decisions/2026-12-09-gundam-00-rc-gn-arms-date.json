@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-09-gundam-00-rc-gn-arms-date",
+  "date": "2026-12-09",
+  "kind": "field_value",
+  "subjects": [
+    {
+      "kind": "work",
+      "id": "gundam-00-revealed-chronicle-gn-arms",
+      "field": "/start_date"
+    }
+  ],
+  "decision": "2022-11-18 유지 (ANN DB 2022-12-01 채택 안 함). 데이터 변경 없음",
+  "rationale": "ja.wikipedia 표가 EPISODE GN ARMS를 '11月18日'로 기재(2022-04-04 DEVISE와 2023-05-26 ASTRAEAII 사이 행이라 연도는 2022). ANN 뉴스 기사도 GN ARMS가 11월에 공개됐다고 적어 같은 ANN의 DB 값(12-01)과 어긋남. 각 에피소드는 해당 METAL BUILD 1차 예약 개시일에 맞춰 공개되는 패턴(ASTRAEAII 영상 2023-05-26 = 아스트레아II 1차 예약일, tamashiiweb 뉴스)이고 GN아암즈 TYPE-E 1차 예약 개시가 2022-11-18. ANN DB는 ASTRAEAII도 2차 예약일(05-30)로 적어 체계적으로 늦은 날짜를 쓰는 것으로 보임. 공개일을 직접 적은 1차 출처는 찾지 못함(YouTube 페이지 미확인)",
+  "evidence": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E6%A9%9F%E5%8B%95%E6%88%A6%E5%A3%AB%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A000",
+      "tier": 2
+    },
+    {
+      "url": "https://tamashiiweb.com/item_character/gundam_oo_rc/",
+      "tier": 1
+    },
+    {
+      "url": "https://dengekionline.com/articles/159492/",
+      "tier": 2
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/cms/.198688",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

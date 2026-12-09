@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-09-gundam-00-rc-astraea-ii-date",
+  "date": "2026-12-09",
+  "kind": "field_value",
+  "subjects": [
+    {
+      "kind": "work",
+      "id": "gundam-00-revealed-chronicle-astraea-ii",
+      "field": "/start_date"
+    }
+  ],
+  "decision": "2023-05-26 유지 (ANN DB 05-30, MAL 05-28 채택 안 함). 데이터 변경 없음",
+  "rationale": "tamashiiweb 공식 뉴스 2023-05-26 항목이 아스트레아II 1차 예약 개시와 함께 'EPISODE ASTRAEA II' 신규 PV 공개를 알림. 05-30은 2차 예약 개시·감독 코멘트 PV 날짜이고 그 공지(gundam-official 01_11542)는 이미 '公開中'이라 적음. ja.wikipedia도 2023年5月26日",
+  "evidence": [
+    {
+      "url": "https://tamashiiweb.com/item_character/gundam_oo_rc/",
+      "tier": 1
+    },
+    {
+      "url": "https://gundam-official.com/news/i/news/goods/01_11542.html",
+      "tier": 1
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E6%A9%9F%E5%8B%95%E6%88%A6%E5%A3%AB%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A000",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

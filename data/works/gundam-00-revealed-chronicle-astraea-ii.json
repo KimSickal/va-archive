@@ -1,0 +1,134 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "gundam-00-revealed-chronicle-astraea-ii",
+  "franchise_id": "gundam-00",
+  "type": "anime_ona",
+  "title": {
+    "original_lang": "ja",
+    "original": "機動戦士ガンダム00 Revealed Chronicle EPISODE ASTRAEAII",
+    "official": {
+      "en": "Mobile Suit Gundam 00 Revealed Chronicle EPISODE ASTRAEA II"
+    },
+    "translated": {
+      "ko": "기동전사 건담 더블오 Revealed Chronicle EPISODE ASTRAEA II"
+    },
+    "aliases": {
+      "ja": [
+        "機動戦士ガンダム00 Revealed Chronicle EPISODE ASTRAEA II"
+      ]
+    }
+  },
+  "order": 4.2,
+  "status": "finished",
+  "start_date": "2023-05-26",
+  "episodes": 1,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "サンライズ",
+      "latin": "Sunrise",
+      "official": {
+        "en": "Sunrise"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A9%9F%E5%8B%95%E6%88%A6%E5%A3%AB%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A000"
+  },
+  "note": {
+    "original_lang": "ja",
+    "original": "YouTubeで公開されたWeb短編。メカはCG、キャラクターは高河ゆんのイラストで描かれる",
+    "translations": {
+      "ko": "YouTube로 공개된 웹 단편. 메카는 CG, 캐릭터는 고우가 윤의 일러스트로 그려진다",
+      "en": "Web short released on YouTube, with CG mecha and characters drawn as Yun Kouga illustrations"
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2023-05-26",
+      "credits": [
+        {
+          "character": "tieria-ade",
+          "person": "shin-koku-kou-shi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "character": "ian-vasuti",
+          "person": "bai-shin-shuu-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "character": "nareshon",
+          "person": "ko-koku-tetsu",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gundam-official.com/news/i/news/goods/01_11542.html",
+      "title": "METAL BUILD「ガンダムアストレアII」＆「プロトザンユニット」本日16時より2次予約開始！「機動戦士ガンダム00 Revealed Chronicle」EPISODE ASTRAEA II公開中！ | GUNDAM Official Website",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A9%9F%E5%8B%95%E6%88%A6%E5%A3%AB%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A000",
+      "title": "機動戦士ガンダム00 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s3",
+      "url": "https://tamashiiweb.com/item_character/gundam_oo_rc/",
+      "title": "機動戦士ガンダム00 Revealed Chronicle",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}
