@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kou-han-toku-shi",
+  "slug": "atsushi-kosaka",
+  "name": {
+    "original_lang": "ja",
+    "original": "髙坂篤志",
+    "latin": "Atsushi Kosaka",
+    "aliases": {
+      "ja": [
+        "こうさかあつし"
+      ]
+    },
+    "translated": {
+      "ko": "고사카 아쓰시",
+      "en": "Atsushi Kosaka"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1985-02-22",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%AB%99%E5%9D%82%E7%AF%A4%E5%BF%97"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%99%E5%9D%82%E7%AF%A4%E5%BF%97",
+      "title": "髙坂篤志",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}

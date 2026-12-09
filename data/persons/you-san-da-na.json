@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "you-san-da-na",
+  "slug": "nana-hayama",
+  "name": {
+    "original_lang": "ja",
+    "original": "葉山那奈",
+    "latin": "Nana Hayama",
+    "aliases": {
+      "ja": [
+        "はやまなな"
+      ]
+    },
+    "translated": {
+      "ko": "하야마 나나",
+      "en": "Nana Hayama"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%91%89%E5%B1%B1%E9%82%A3%E5%A5%88"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%91%89%E5%B1%B1%E9%82%A3%E5%A5%88",
+      "title": "葉山那奈",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}
