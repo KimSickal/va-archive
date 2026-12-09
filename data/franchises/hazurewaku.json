@@ -1,0 +1,1182 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "hazurewaku",
+  "title": {
+    "original_lang": "ja",
+    "original": "ハズレ枠の【状態異常スキル】で最強になった俺がすべてを蹂躙するまで",
+    "official": {
+      "ko": "폐급 【상태 이상 스킬】로 최강이 된 내가 모든 것을 유린하기까지",
+      "en": "Failure Frame: I Became the Strongest and Annihilated Everything With Low-Level Spells"
+    },
+    "aliases": {
+      "ja": [
+        "ハズレ枠"
+      ],
+      "en": [
+        "Failure Frame"
+      ]
+    }
+  },
+  "original_media": "light_novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%BA%E3%83%AC%E6%9E%A0%E3%81%AE%E3%80%90%E7%8A%B6%E6%85%8B%E7%95%B0%E5%B8%B8%E3%82%B9%E3%82%AD%E3%83%AB%E3%80%91%E3%81%A7%E6%9C%80%E5%BC%B7%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E4%BF%BA%E3%81%8C%E3%81%99%E3%81%B9%E3%81%A6%E3%82%92%E8%B9%82%E8%BA%99%E3%81%99%E3%82%8B%E3%81%BE%E3%81%A7",
+    "ko": "https://ko.wikipedia.org/wiki/%ED%8F%90%EA%B8%89_%E3%80%90%EC%83%81%ED%83%9C_%EC%9D%B4%EC%83%81_%EC%8A%A4%ED%82%AC%E3%80%91%EB%A1%9C_%EC%B5%9C%EA%B0%95%EC%9D%B4_%EB%90%9C_%EB%82%B4%EA%B0%80_%EB%AA%A8%EB%93%A0_%EA%B2%83%EC%9D%84_%EC%9C%A0%EB%A6%B0%ED%95%98%EA%B8%B0%EA%B9%8C%EC%A7%80",
+    "en": "https://en.wikipedia.org/wiki/Failure_Frame"
+  },
+  "characters": [
+    {
+      "id": "san-shin-tou-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "三森灯河",
+        "aliases": {
+          "ja": [
+            "みもりとうか"
+          ]
+        },
+        "translated": {
+          "ko": "미모리 토카"
+        },
+        "official": {
+          "en": "Touka Mimori"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "serasu-ashurein",
+      "name": {
+        "original_lang": "ja",
+        "original": "セラス・アシュレイン",
+        "translated": {
+          "ko": "세라스 애슐레인"
+        },
+        "official": {
+          "en": "Seras Ashrain"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "juu-ka-ryou-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "十河綾香",
+        "aliases": {
+          "ja": [
+            "そごうあやか"
+          ]
+        },
+        "translated": {
+          "ko": "소고 아야카"
+        },
+        "official": {
+          "en": "Ayaka Sogou"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "pigi-gan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ピギ丸",
+        "translated": {
+          "ko": "피기마루"
+        },
+        "official": {
+          "en": "Piggymaru"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "ivu-supido",
+      "name": {
+        "original_lang": "ja",
+        "original": "イヴ・スピード",
+        "translated": {
+          "ko": "이브 스피드"
+        },
+        "official": {
+          "en": "Eve Speed"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "rizubetto",
+      "name": {
+        "original_lang": "ja",
+        "original": "リズベット",
+        "translated": {
+          "ko": "리즈베트"
+        },
+        "official": {
+          "en": "Lisbeth"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "dou-gen-taku-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "桐原拓斗",
+        "aliases": {
+          "ja": [
+            "きりはらたくと"
+          ]
+        },
+        "translated": {
+          "ko": "키리하라 타쿠토"
+        },
+        "official": {
+          "en": "Takuto Kirihara"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "shou-san-den-shou-go",
+      "name": {
+        "original_lang": "ja",
+        "original": "小山田翔吾",
+        "aliases": {
+          "ja": [
+            "おやまだしょうご"
+          ]
+        },
+        "translated": {
+          "ko": "오야마다 쇼고"
+        },
+        "official": {
+          "en": "Shougo Oyamada"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "roku-tou-shou-kyuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "鹿島小鳩",
+        "aliases": {
+          "ja": [
+            "かしまこばと"
+          ]
+        },
+        "translated": {
+          "ko": "카시마 코바토"
+        },
+        "official": {
+          "en": "Kobato Kashima"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "sen-jou-sen-sou",
+      "name": {
+        "original_lang": "ja",
+        "original": "戦場浅葱",
+        "aliases": {
+          "ja": [
+            "いくさばあさぎ"
+          ]
+        },
+        "translated": {
+          "ko": "이쿠사바 아사기"
+        },
+        "official": {
+          "en": "Asagi Ikusaba"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "an-chi-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "安智弘",
+        "aliases": {
+          "ja": [
+            "やすともひろ"
+          ]
+        },
+        "translated": {
+          "ko": "야스 토모히로"
+        },
+        "official": {
+          "en": "Tomohiro Yasu"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "kou-yuu-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "高雄聖",
+        "aliases": {
+          "ja": [
+            "たかおひじり"
+          ]
+        },
+        "translated": {
+          "ko": "타카오 히지리"
+        },
+        "official": {
+          "en": "Hijiri Takao"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "kou-yuu-ju",
+      "name": {
+        "original_lang": "ja",
+        "original": "高雄樹",
+        "aliases": {
+          "ja": [
+            "たかおいつき"
+          ]
+        },
+        "translated": {
+          "ko": "타카오 이츠키"
+        },
+        "official": {
+          "en": "Itsuki Takao"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "vishisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴィシス",
+        "translated": {
+          "ko": "비시스"
+        },
+        "official": {
+          "en": "Vicius"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "shibito-gatorando",
+      "name": {
+        "original_lang": "ja",
+        "original": "シビト・ガートランド",
+        "translated": {
+          "ko": "시비토 가틀랜드"
+        },
+        "official": {
+          "en": "Civit Garland"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "nyantan-kikipatto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニャンタン・キキーパット",
+        "translated": {
+          "ko": "냥탄 키키팟"
+        },
+        "official": {
+          "en": "Nyantan Kikeepat"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "sha-ryuu-boku-ho",
+      "name": {
+        "original_lang": "ja",
+        "original": "柘榴木保",
+        "aliases": {
+          "ja": [
+            "ざくろぎたもつ"
+          ]
+        },
+        "translated": {
+          "ko": "자쿠로기 타모츠",
+          "en": "Tamotsu Zakurogi"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "gai-koku-ki-bi",
+      "name": {
+        "original_lang": "ja",
+        "original": "苅谷幾美",
+        "translated": {
+          "ko": "카리야 이쿠미",
+          "en": "Ikumi Kariya"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "shitsu-den-kai-ri-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "室田絵里衣",
+        "translated": {
+          "ko": "무로타 에리이",
+          "en": "Erii Murota"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "mon-ki-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "門崎新",
+        "translated": {
+          "ko": "카도사키 아라타",
+          "en": "Arata Kadosaki"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "shi-ha-ryou-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "志波遼太郎",
+        "translated": {
+          "ko": "시바 료타로",
+          "en": "Ryotaro Shiba"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "ta-ji-ken-rei-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "多治見怜雄",
+        "translated": {
+          "ko": "타지미 레오",
+          "en": "Reo Tajimi"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "shuu-bou-kaya-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "周防カヤ子",
+        "translated": {
+          "ko": "스오 카야코",
+          "en": "Kayako Suo"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "oban",
+      "name": {
+        "original_lang": "ja",
+        "original": "オーバン",
+        "translated": {
+          "ko": "오반",
+          "en": "Oban"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "shuvaitsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シュヴァイツ",
+        "translated": {
+          "ko": "슈바이츠",
+          "en": "Schweitz"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "mitama",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミタマ",
+        "translated": {
+          "ko": "미타마",
+          "en": "Mitama"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "gizun",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギズン",
+        "translated": {
+          "ko": "기즌",
+          "en": "Gizun"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "zuan-kou-shaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ズアン公爵",
+        "translated": {
+          "ko": "주안 공작",
+          "en": "Duke Zuan"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "kosutero",
+      "name": {
+        "original_lang": "ja",
+        "original": "コステロ",
+        "translated": {
+          "ko": "코스텔로",
+          "en": "Costello"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "muaji",
+      "name": {
+        "original_lang": "ja",
+        "original": "ムアジ",
+        "translated": {
+          "ko": "무아지",
+          "en": "Muaji"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "jiobein-sengai",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジオベイン・センガイ",
+        "translated": {
+          "ko": "지오베인 센가이",
+          "en": "Giovane Sengai"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "ashura",
+      "name": {
+        "original_lang": "ja",
+        "original": "アシュラ",
+        "translated": {
+          "ko": "아슈라",
+          "en": "Ashura"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "magatsu-bureidinusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "マガツ・ブレイディヌス",
+        "translated": {
+          "ko": "마가츠 브레이디누스",
+          "en": "Magatsu Braidinus"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "zarashu-fainbado",
+      "name": {
+        "original_lang": "ja",
+        "original": "ザラシュ・ファインバード",
+        "translated": {
+          "ko": "자라슈 파인버드",
+          "en": "Zarash Finebird"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "monku-dorogetti",
+      "name": {
+        "original_lang": "ja",
+        "original": "モンク・ドロゲッティ",
+        "translated": {
+          "ko": "몽크 드로게티",
+          "en": "Monk Droghetti"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "erika-anaorobaeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリカ・アナオロバエル",
+        "translated": {
+          "ko": "에리카 아나오로바엘",
+          "en": "Erika Anaorobael"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "farukendottotsine-miradiasuorudoshito",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファルケンドットツィーネ・ミラディアスオルドシート",
+        "translated": {
+          "ko": "팔켄도트치네 미라디아스오르드시트",
+          "en": "Falkendottzine Miradiasordsheet"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "ganozea-shigumusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガノゼア・シグムス",
+        "translated": {
+          "ko": "가노제아 시그무스",
+          "en": "Ganozea Sigmus"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "jin-rowan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジン・ローワン",
+        "translated": {
+          "ko": "진 로완",
+          "en": "Jin Rowan"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "yuzefu-uoruetta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユーゼフ・ウォルエッタ",
+        "translated": {
+          "ko": "유제프 월에타",
+          "en": "Josef Woletta"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "aruma-sentonokia",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルマ・セントノキア",
+        "translated": {
+          "ko": "알마 센트노키아",
+          "en": "Alma Saintnokia"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "orutora",
+      "name": {
+        "original_lang": "ja",
+        "original": "オルトラ",
+        "translated": {
+          "ko": "오르토라",
+          "en": "Ortora"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "angurin-basuraddo",
+      "name": {
+        "original_lang": "ja",
+        "original": "アングリン・バースラッド",
+        "translated": {
+          "ko": "앵글린 바스래드",
+          "en": "Anglin Barslad"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "hakure-kou-shaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハークレー侯爵",
+        "translated": {
+          "ko": "하클리 후작",
+          "en": "Marquis Harkley"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "riri-adamantin",
+      "name": {
+        "original_lang": "ja",
+        "original": "リリ・アダマンティン",
+        "translated": {
+          "ko": "릴리 아다만틴",
+          "en": "Lili Adamantine"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "fosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "フォス",
+        "translated": {
+          "ko": "포스",
+          "en": "Foss"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "agito-angurin",
+      "name": {
+        "original_lang": "ja",
+        "original": "アギト・アングリーン",
+        "translated": {
+          "ko": "아기토 앵그린",
+          "en": "Agito Angreen"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "kon-kuu-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "魂喰い",
+        "translated": {
+          "ko": "영혼 포식자",
+          "en": "Soul Eater"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "nazoto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナゾート",
+        "translated": {
+          "ko": "나조토",
+          "en": "Nazoto"
+        }
+      },
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "sutetasuno-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "ステータスの声",
+        "translated": {
+          "ko": "스테이터스의 목소리",
+          "en": "Status voice"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "tou-ka-no-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "灯河の父",
+        "translated": {
+          "ko": "토카의 아버지",
+          "en": "Touka's father"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "tou-ka-no-shuku-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "灯河の叔父",
+        "translated": {
+          "ko": "토카의 숙부",
+          "en": "Touka's uncle"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "tou-ka-no-shuku-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "灯河の叔母",
+        "translated": {
+          "ko": "토카의 숙모",
+          "en": "Touka's aunt"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "hai-ki-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "廃棄者",
+        "translated": {
+          "ko": "폐기자",
+          "en": "Discarded one"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "hai-ki-sha-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "廃棄者 2",
+        "translated": {
+          "ko": "폐기자 2",
+          "en": "Discarded one 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "hai-ki-sha-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "廃棄者 3",
+        "translated": {
+          "ko": "폐기자 3",
+          "en": "Discarded one 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "hai-ki-sha-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "廃棄者 4",
+        "translated": {
+          "ko": "폐기자 4",
+          "en": "Discarded one 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "shuku-oku-no-shu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "宿屋の主人",
+        "translated": {
+          "ko": "여관 주인",
+          "en": "Innkeeper"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "shoku-dou-no-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "食堂の客",
+        "translated": {
+          "ko": "식당 손님",
+          "en": "Diner customer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "shoku-dou-no-kyaku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "食堂の客 2",
+        "translated": {
+          "ko": "식당 손님 2",
+          "en": "Diner customer 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "tan-tou-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "担当者",
+        "translated": {
+          "ko": "담당자",
+          "en": "Person in charge"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "ashinto-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "アシント兵",
+        "translated": {
+          "ko": "아신트 병사",
+          "en": "Asinto soldier"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "ashinto-hei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "アシント兵 2",
+        "translated": {
+          "ko": "아신트 병사 2",
+          "en": "Asinto soldier 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "ashinto-hei-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "アシント兵 3",
+        "translated": {
+          "ko": "아신트 병사 3",
+          "en": "Asinto soldier 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "jo-shu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "女主人",
+        "translated": {
+          "ko": "여주인",
+          "en": "Landlady"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "jaku-i-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "若い女",
+        "translated": {
+          "ko": "젊은 여자",
+          "en": "Young woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "juu-min-no-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "住民の女",
+        "translated": {
+          "ko": "주민 여자",
+          "en": "Resident woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "girudo-shi-bu-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギルド支部長",
+        "translated": {
+          "ko": "길드 지부장",
+          "en": "Guild branch master"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "hei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "兵士",
+        "translated": {
+          "ko": "병사",
+          "en": "Soldier"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "hei-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "兵士 2",
+        "translated": {
+          "ko": "병사 2",
+          "en": "Soldier 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "rizadoman-a-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "リザードマン亜種",
+        "translated": {
+          "ko": "리저드맨 아종",
+          "en": "Lizardman subspecies"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "jin-men-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "人面種",
+        "translated": {
+          "ko": "인면종",
+          "en": "Human-faced"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    },
+    {
+      "id": "jin-men-shu-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "人面種 2",
+        "translated": {
+          "ko": "인면종 2",
+          "en": "Human-faced 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hazurewaku-tv"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%BA%E3%83%AC%E6%9E%A0%E3%81%AE%E3%80%90%E7%8A%B6%E6%85%8B%E7%95%B0%E5%B8%B8%E3%82%B9%E3%82%AD%E3%83%AB%E3%80%91%E3%81%A7%E6%9C%80%E5%BC%B7%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E4%BF%BA%E3%81%8C%E3%81%99%E3%81%B9%E3%81%A6%E3%82%92%E8%B9%82%E8%BA%99%E3%81%99%E3%82%8B%E3%81%BE%E3%81%A7",
+      "title": "ハズレ枠の【状態異常スキル】で最強になった俺がすべてを蹂躙するまで",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s6",
+      "url": "https://en.wikipedia.org/wiki/Failure_Frame",
+      "title": "Failure Frame",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kichi-gen-kou",
+  "slug": "hikaru-yoshihara",
+  "name": {
+    "original_lang": "ja",
+    "original": "吉原光",
+    "latin": "Hikaru Yoshihara",
+    "aliases": {
+      "ja": [
+        "よしはらひかる"
+      ]
+    },
+    "translated": {
+      "en": "Hikaru Yoshihara",
+      "ko": "요시하라 히카루"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%8E%9F%E5%85%89"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%8E%9F%E5%85%89",
+      "title": "吉原光",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}

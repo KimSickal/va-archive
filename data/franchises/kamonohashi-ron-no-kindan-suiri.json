@@ -1,0 +1,1868 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "kamonohashi-ron-no-kindan-suiri",
+  "title": {
+    "original_lang": "ja",
+    "original": "鴨乃橋ロンの禁断推理",
+    "official": {
+      "ko": "카모노하시 론의 금단추리",
+      "en": "Ron Kamonohashi's Forbidden Deductions"
+    },
+    "aliases": {
+      "ja": [
+        "かものはしろんのきんだんすいり"
+      ],
+      "en": [
+        "Ron Kamonohashi: Deranged Detective"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%B4%A8%E4%B9%83%E6%A9%8B%E3%83%AD%E3%83%B3%E3%81%AE%E7%A6%81%E6%96%AD%E6%8E%A8%E7%90%86",
+    "ko": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EB%AA%A8%EB%85%B8%ED%95%98%EC%8B%9C_%EB%A1%A0%EC%9D%98_%EA%B8%88%EB%8B%A8%EC%B6%94%EB%A6%AC",
+    "en": "https://en.wikipedia.org/wiki/Ron_Kamonohashi"
+  },
+  "characters": [
+    {
+      "id": "ou-dai-kyou-ron",
+      "name": {
+        "original_lang": "ja",
+        "original": "鴨乃橋ロン",
+        "aliases": {
+          "ja": [
+            "かものはしろん"
+          ]
+        },
+        "translated": {
+          "ko": "카모노하시 론"
+        },
+        "official": {
+          "en": "Ron Kamonohashi"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "ichi-shoku-to-gan",
+      "name": {
+        "original_lang": "ja",
+        "original": "一色都々丸",
+        "aliases": {
+          "ja": [
+            "いっしきととまる",
+            "トト"
+          ]
+        },
+        "translated": {
+          "ko": "잇시키 토토마루"
+        },
+        "official": {
+          "en": "Totomaru Isshiki"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "u-kyuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "雨宮",
+        "aliases": {
+          "ja": [
+            "あまみや"
+          ]
+        },
+        "translated": {
+          "ko": "아마미야"
+        },
+        "official": {
+          "en": "Amamiya"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "shupittsu-faia",
+      "name": {
+        "original_lang": "ja",
+        "original": "シュピッツ・ファイア",
+        "translated": {
+          "ko": "슈피츠 파이어"
+        },
+        "official": {
+          "en": "Spitz Feier"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "hi-sui-shin-shitsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "翡翠臣疾",
+        "aliases": {
+          "ja": [
+            "かわせみおみと"
+          ]
+        },
+        "translated": {
+          "ko": "카와세미 오미토"
+        },
+        "official": {
+          "en": "Omito Kawasemi"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "bou-shou-mofu",
+      "name": {
+        "original_lang": "ja",
+        "original": "卯咲もふ",
+        "aliases": {
+          "ja": [
+            "うさきもふ"
+          ]
+        },
+        "translated": {
+          "ko": "우사키 모후"
+        },
+        "official": {
+          "en": "Mofu Usaki"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "mairo-moriati",
+      "name": {
+        "original_lang": "ja",
+        "original": "マイロ・モリアーティ",
+        "translated": {
+          "ko": "마일로 모리아티"
+        },
+        "official": {
+          "en": "Milo Moriarty"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "uinta-moriati",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウィンター・モリアーティ",
+        "translated": {
+          "ko": "윈터 모리아티"
+        },
+        "official": {
+          "en": "Winter Moriarty"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "mon-ki-chikori",
+      "name": {
+        "original_lang": "ja",
+        "original": "門季チコリ",
+        "translated": {
+          "ko": "몬키 치코리"
+        },
+        "official": {
+          "en": "Chikori Monki"
+        },
+        "aliases": {
+          "ja": [
+            "もんきちこり"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "jon-gurizuri",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョン・グリズリー",
+        "translated": {
+          "ko": "존 그리즐리"
+        },
+        "official": {
+          "en": "John Grizzly"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "dr-hirushu",
+      "name": {
+        "original_lang": "ja",
+        "original": "Dr.ヒルシュ",
+        "translated": {
+          "ko": "닥터 히르슈",
+          "en": "Dr. Hirsch"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "fin-fenekku",
+      "name": {
+        "original_lang": "ja",
+        "original": "フィン・フェネック",
+        "translated": {
+          "ko": "핀 페넥"
+        },
+        "official": {
+          "en": "Fin Fennec"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "eme-emerihhi",
+      "name": {
+        "original_lang": "ja",
+        "original": "エメ・エメリッヒ",
+        "translated": {
+          "ko": "에메 에메리히"
+        },
+        "official": {
+          "en": "Emme Emmerich"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "shepado-faia",
+      "name": {
+        "original_lang": "ja",
+        "original": "シェパード・ファイア",
+        "translated": {
+          "ko": "셰퍼드 파이어",
+          "en": "Shepherd Fire"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "teo-moriati",
+      "name": {
+        "original_lang": "ja",
+        "original": "テオ・モリアーティ",
+        "translated": {
+          "ko": "테오 모리아티",
+          "en": "Theo Moriarty"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "ko-mou-dan-kichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "虎毛団吉",
+        "translated": {
+          "ko": "토라게 단키치",
+          "en": "Dankichi Torage"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "sei-taku-ei-saku",
+      "name": {
+        "original_lang": "ja",
+        "original": "丼沢英作",
+        "translated": {
+          "ko": "돈자와 에이사쿠",
+          "en": "Eisaku Donzawa"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "juu-bun-ji-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "十文字匠",
+        "translated": {
+          "ko": "주몬지 타쿠미",
+          "en": "Takumi Jumonji"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "michiyo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミチヨ",
+        "translated": {
+          "ko": "미치요",
+          "en": "Michiyo"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "soku-sui",
+      "name": {
+        "original_lang": "ja",
+        "original": "速水",
+        "translated": {
+          "ko": "하야미",
+          "en": "Hayami"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "shou-ya-ji-kayoko",
+      "name": {
+        "original_lang": "ja",
+        "original": "小野寺カヨコ",
+        "translated": {
+          "ko": "오노데라 카요코",
+          "en": "Kayoko Onodera"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "juri",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジュリー",
+        "translated": {
+          "ko": "줄리",
+          "en": "Julie"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "kai-ya-nan",
+      "name": {
+        "original_lang": "ja",
+        "original": "海野南",
+        "translated": {
+          "ko": "우미노 미나미",
+          "en": "Minami Umino"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "kou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "幸子",
+        "translated": {
+          "ko": "사치코",
+          "en": "Sachiko"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "orihime",
+      "name": {
+        "original_lang": "ja",
+        "original": "オリヒメ",
+        "translated": {
+          "ko": "오리히메",
+          "en": "Orihime"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "shi-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "巳い",
+        "translated": {
+          "ko": "미이",
+          "en": "Mii"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "onoyako",
+      "name": {
+        "original_lang": "ja",
+        "original": "おのやこ",
+        "translated": {
+          "ko": "오노야코",
+          "en": "Onoyako"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "gyoku-den",
+      "name": {
+        "original_lang": "ja",
+        "original": "玉田",
+        "translated": {
+          "ko": "타마다",
+          "en": "Tamada"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "shitsu-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "室井",
+        "translated": {
+          "ko": "무로이",
+          "en": "Muroi"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "san-kon",
+      "name": {
+        "original_lang": "ja",
+        "original": "山根",
+        "translated": {
+          "ko": "야마네",
+          "en": "Yamane"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "boku-mei-kou-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "木明公康",
+        "translated": {
+          "ko": "키아케 키미야스",
+          "en": "Kimiyasu Kiake"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "kiku",
+      "name": {
+        "original_lang": "ja",
+        "original": "キク",
+        "translated": {
+          "ko": "키쿠",
+          "en": "Kiku"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "roku-den",
+      "name": {
+        "original_lang": "ja",
+        "original": "鹿田",
+        "translated": {
+          "ko": "시카다",
+          "en": "Shikada"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "hen-sou-gaku-kyou-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "変装学教官",
+        "translated": {
+          "ko": "변장학 교관",
+          "en": "Disguise studies instructor"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "ji-koku-hyou-gaku-kyou-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "時刻表学教官",
+        "translated": {
+          "ko": "시각표학 교관",
+          "en": "Timetable studies instructor"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "fuku-kou-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "副校長",
+        "translated": {
+          "ko": "부교장",
+          "en": "Vice principal"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "son-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "村長",
+        "translated": {
+          "ko": "촌장",
+          "en": "Village chief"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "shou-oku",
+      "name": {
+        "original_lang": "ja",
+        "original": "床屋",
+        "translated": {
+          "ko": "이발사",
+          "en": "Barber"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "fu-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "夫客",
+        "translated": {
+          "ko": "남편 손님",
+          "en": "Husband guest"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "姉",
+        "translated": {
+          "ko": "언니",
+          "en": "Older sister"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "mai",
+      "name": {
+        "original_lang": "ja",
+        "original": "妹",
+        "translated": {
+          "ko": "여동생",
+          "en": "Younger sister"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "juu-gyou-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "従業員",
+        "translated": {
+          "ko": "종업원",
+          "en": "Employee"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "hi-ken-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "被験者",
+        "translated": {
+          "ko": "피험자",
+          "en": "Test subject"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "rou-kei-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "老警官",
+        "translated": {
+          "ko": "늙은 경찰관",
+          "en": "Old police officer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "ten-in-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "店員男",
+        "translated": {
+          "ko": "남자 점원",
+          "en": "Male clerk"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "un-ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "運転手",
+        "translated": {
+          "ko": "운전사",
+          "en": "Driver"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "jo-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "女生徒",
+        "translated": {
+          "ko": "여학생",
+          "en": "Female student"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "chuu-kyo-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "仲居女",
+        "translated": {
+          "ko": "여자 객실 담당",
+          "en": "Inn maid"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "yaku-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "役人",
+        "translated": {
+          "ko": "관리",
+          "en": "Official"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "kei-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "刑事",
+        "translated": {
+          "ko": "형사",
+          "en": "Detective"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "kei-ji-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "刑事 2",
+        "translated": {
+          "ko": "형사 2",
+          "en": "Detective 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "kei-ji-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "刑事 3",
+        "translated": {
+          "ko": "형사 3",
+          "en": "Detective 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "kei-ji-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "刑事 4",
+        "translated": {
+          "ko": "형사 4",
+          "en": "Detective 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "kei-ji-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "刑事 5",
+        "translated": {
+          "ko": "형사 5",
+          "en": "Detective 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "kei-ji-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "刑事 6",
+        "translated": {
+          "ko": "형사 6",
+          "en": "Detective 6"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "kei-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官",
+        "translated": {
+          "ko": "경찰관",
+          "en": "Police officer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "kei-kan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官 2",
+        "translated": {
+          "ko": "경찰관 2",
+          "en": "Police officer 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "kei-kan-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官 3",
+        "translated": {
+          "ko": "경찰관 3",
+          "en": "Police officer 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "kei-kan-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官 4",
+        "translated": {
+          "ko": "경찰관 4",
+          "en": "Police officer 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "kei-kan-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官 5",
+        "translated": {
+          "ko": "경찰관 5",
+          "en": "Police officer 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "kan-shiki",
+      "name": {
+        "original_lang": "ja",
+        "original": "鑑識",
+        "translated": {
+          "ko": "감식반",
+          "en": "Forensics officer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "kan-shiki-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "鑑識 2",
+        "translated": {
+          "ko": "감식반 2",
+          "en": "Forensics officer 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "kan-shiki-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "鑑識 3",
+        "translated": {
+          "ko": "감식반 3",
+          "en": "Forensics officer 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "sutaffu",
+      "name": {
+        "original_lang": "ja",
+        "original": "スタッフ",
+        "translated": {
+          "ko": "스태프",
+          "en": "Staff"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "sutaffu-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "スタッフ 2",
+        "translated": {
+          "ko": "스태프 2",
+          "en": "Staff 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "sutaffu-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "スタッフ 3",
+        "translated": {
+          "ko": "스태프 3",
+          "en": "Staff 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "sutaffu-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "スタッフ 4",
+        "translated": {
+          "ko": "스태프 4",
+          "en": "Staff 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "店員",
+        "translated": {
+          "ko": "점원",
+          "en": "Clerk"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "ten-in-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "店員 2",
+        "translated": {
+          "ko": "점원 2",
+          "en": "Clerk 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "ten-in-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "店員 3",
+        "translated": {
+          "ko": "점원 3",
+          "en": "Clerk 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "ten-in-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "店員 4",
+        "translated": {
+          "ko": "점원 4",
+          "en": "Clerk 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒",
+        "translated": {
+          "ko": "학생",
+          "en": "Student"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "sei-to-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 2",
+        "translated": {
+          "ko": "학생 2",
+          "en": "Student 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "sei-to-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 3",
+        "translated": {
+          "ko": "학생 3",
+          "en": "Student 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "son-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人",
+        "translated": {
+          "ko": "마을 사람",
+          "en": "Villager"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "son-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 2",
+        "translated": {
+          "ko": "마을 사람 2",
+          "en": "Villager 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "son-jin-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 3",
+        "translated": {
+          "ko": "마을 사람 3",
+          "en": "Villager 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "son-jin-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 4",
+        "translated": {
+          "ko": "마을 사람 4",
+          "en": "Villager 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "tsuu-kou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "通行人",
+        "translated": {
+          "ko": "행인",
+          "en": "Passerby"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "tsuu-kou-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "通行人 2",
+        "translated": {
+          "ko": "행인 2",
+          "en": "Passerby 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "tsuu-kou-jin-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "通行人 3",
+        "translated": {
+          "ko": "행인 3",
+          "en": "Passerby 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "kan-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客",
+        "translated": {
+          "ko": "관객",
+          "en": "Audience member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "kan-kyaku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客 2",
+        "translated": {
+          "ko": "관객 2",
+          "en": "Audience member 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "男",
+        "translated": {
+          "ko": "남자",
+          "en": "Man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s1"
+      }
+    },
+    {
+      "id": "dan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "男 2",
+        "translated": {
+          "ko": "남자 2",
+          "en": "Man 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "taiga-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "タイガ・ダン",
+        "translated": {
+          "ko": "타이가 댄"
+        },
+        "official": {
+          "en": "Tiger Dan"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "eriotto-moriati",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリオット・モリアーティ",
+        "translated": {
+          "ko": "엘리엇 모리아티",
+          "en": "Elliot Moriarty"
+        }
+      },
+      "spoiler": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "sei-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "生須",
+        "translated": {
+          "ko": "나마스",
+          "en": "Namasu"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "sei-kou-son-toku",
+      "name": {
+        "original_lang": "ja",
+        "original": "青江尊徳",
+        "translated": {
+          "ko": "아오에 타카노리",
+          "en": "Takanori Aoe"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "tomu-sasaoka",
+      "name": {
+        "original_lang": "ja",
+        "original": "トム・ササオカ",
+        "translated": {
+          "ko": "톰 사사오카",
+          "en": "Tom Sasaoka"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "karen-riri",
+      "name": {
+        "original_lang": "ja",
+        "original": "カレン・リリー",
+        "translated": {
+          "ko": "캐런 릴리",
+          "en": "Karen Lily"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "biru-kuraku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ビル・クラーク",
+        "translated": {
+          "ko": "빌 클라크",
+          "en": "Bill Clark"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "reni-gadona",
+      "name": {
+        "original_lang": "ja",
+        "original": "レニ・ガードナー",
+        "translated": {
+          "ko": "레니 가드너",
+          "en": "Reni Gardner"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "mia-kosuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミア・コスタ",
+        "translated": {
+          "ko": "미아 코스타",
+          "en": "Mia Costa"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "shu-sei-shuu-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "酒井秋助",
+        "translated": {
+          "ko": "사카이 슈스케",
+          "en": "Shusuke Sakai"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "nyonyon",
+      "name": {
+        "original_lang": "ja",
+        "original": "にょにょん",
+        "translated": {
+          "ko": "뇨뇽",
+          "en": "Nyonyon"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "san-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "三橋",
+        "translated": {
+          "ko": "미츠하시",
+          "en": "Mitsuhashi"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "tou-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "樋口",
+        "translated": {
+          "ko": "히구치",
+          "en": "Higuchi"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "san-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "山王",
+        "translated": {
+          "ko": "산노",
+          "en": "Sanno"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "hamingubado",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハミングバード",
+        "translated": {
+          "ko": "허밍버드",
+          "en": "Hummingbird"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "ki-ya-kanae",
+      "name": {
+        "original_lang": "ja",
+        "original": "姫野かなえ",
+        "translated": {
+          "ko": "히메노 카나에",
+          "en": "Kanae Himeno"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "ni-boku-ri-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "二木理子",
+        "translated": {
+          "ko": "후타키 리코",
+          "en": "Riko Futaki"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "tai-sei-sen-jun",
+      "name": {
+        "original_lang": "ja",
+        "original": "大井川旬",
+        "translated": {
+          "ko": "오이가와 슌",
+          "en": "Shun Oigawa"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "kon-sei-ren-ji-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "今井蓮次郎",
+        "translated": {
+          "ko": "이마이 렌지로",
+          "en": "Renjiro Imai"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "kou-ri-ki-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "高梨紀三",
+        "translated": {
+          "ko": "타카나시 키조",
+          "en": "Kizo Takanashi"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "rin",
+      "name": {
+        "original_lang": "ja",
+        "original": "林",
+        "translated": {
+          "ko": "하야시",
+          "en": "Hayashi"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "mori",
+      "name": {
+        "original_lang": "ja",
+        "original": "モリー",
+        "translated": {
+          "ko": "몰리",
+          "en": "Molly"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "makkusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "マックス",
+        "translated": {
+          "ko": "맥스",
+          "en": "Max"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "man-jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "万場",
+        "translated": {
+          "ko": "만바",
+          "en": "Manba"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "nichi-hi-ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "日比野",
+        "translated": {
+          "ko": "히비노",
+          "en": "Hibino"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "tai-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "大山",
+        "translated": {
+          "ko": "오야마",
+          "en": "Oyama"
+        }
+      },
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "ten-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "店長",
+        "translated": {
+          "ko": "점장",
+          "en": "Store manager"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "客",
+        "translated": {
+          "ko": "손님",
+          "en": "Customer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "女",
+        "translated": {
+          "ko": "여자",
+          "en": "Woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "kei-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "係員",
+        "translated": {
+          "ko": "담당 직원",
+          "en": "Attendant"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "shitsu-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "執事",
+        "translated": {
+          "ko": "집사",
+          "en": "Butler"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "fan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファン",
+        "translated": {
+          "ko": "팬",
+          "en": "Fan"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "fan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファン 2",
+        "translated": {
+          "ko": "팬 2",
+          "en": "Fan 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "safa",
+      "name": {
+        "original_lang": "ja",
+        "original": "サーファー",
+        "translated": {
+          "ko": "서퍼",
+          "en": "Surfer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "safa-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "サーファー 2",
+        "translated": {
+          "ko": "서퍼 2",
+          "en": "Surfer 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kamonohashi-ron-no-kindan-suiri-s2"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%B4%A8%E4%B9%83%E6%A9%8B%E3%83%AD%E3%83%B3%E3%81%AE%E7%A6%81%E6%96%AD%E6%8E%A8%E7%90%86",
+      "title": "鴨乃橋ロンの禁断推理",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/Ron_Kamonohashi",
+      "title": "Ron Kamonohashi",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}

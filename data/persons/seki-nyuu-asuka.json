@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "seki-nyuu-asuka",
+  "slug": "asuka-shioiri",
+  "name": {
+    "original_lang": "ja",
+    "original": "汐入あすか",
+    "latin": "Asuka Shioiri",
+    "aliases": {
+      "ja": [
+        "しおいりあすか"
+      ]
+    },
+    "translated": {
+      "en": "Asuka Shioiri",
+      "ko": "시오이리 아스카"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1997-09-27",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B1%90%E5%85%A5%E3%81%82%E3%81%99%E3%81%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B1%90%E5%85%A5%E3%81%82%E3%81%99%E3%81%8B",
+      "title": "汐入あすか",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}
