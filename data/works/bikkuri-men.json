@@ -1,0 +1,383 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "bikkuri-men",
+  "franchise_id": "bikkuri-men",
+  "type": "anime_tv",
+  "title": {
+    "original_lang": "ja",
+    "original": "ビックリメン",
+    "latin": "BIKKURI-MEN",
+    "official": {
+      "en": "BIKKURI-MEN"
+    },
+    "translated": {
+      "ko": "빅쿠리멘"
+    }
+  },
+  "order": 1,
+  "status": "finished",
+  "start_date": "2023-10-05",
+  "end_date": "2023-12-21",
+  "episodes": 12,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "シンエイ動画",
+      "official": {
+        "en": "Shin-Ei Animation"
+      },
+      "translated": {
+        "ko": "신에이 동화"
+      }
+    },
+    {
+      "original_lang": "ja",
+      "original": "レスプリ",
+      "official": {
+        "en": "Lesprit"
+      },
+      "translated": {
+        "ko": "레스프리"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%83%E3%82%AF%E3%83%AA%E3%83%A1%E3%83%B3"
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2023-10-05",
+      "credits": [
+        {
+          "character": "yamato",
+          "person": "bi-den-tai-shi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "gyuu-jaku",
+          "person": "shin-tou-shuu-ta",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "jakku",
+          "person": "kitsu-ryuu-gan",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "jakku",
+          "person": "shu-shi-tou-shi",
+          "role": "main",
+          "source_refs": [
+            "s2"
+          ],
+          "part": "young",
+          "note": {
+            "original_lang": "ja",
+            "original": "幼少期",
+            "translations": {
+              "ko": "어린 시절",
+              "en": "Childhood"
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          }
+        },
+        {
+          "character": "fenikkusu",
+          "person": "sei-tou-sou-ba",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "oashisu",
+          "person": "shou-rin-yuu",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "marisu",
+          "person": "shou-sei-koku-kou",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "marisu",
+          "person": "nichi-ryuu-you-shi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ],
+          "part": "other",
+          "note": {
+            "original_lang": "ja",
+            "original": "変身後（マリア）。公式キャスト表記は「マリア」",
+            "translations": {
+              "ko": "변신 후(마리아). 공식 캐스트 표기는 '마리아'",
+              "en": "After transformation (Maria). Credited as \"マリア\" in the official cast list"
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          }
+        },
+        {
+          "character": "fuddo",
+          "person": "a-za-jou-you-hei",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "fuddo",
+          "person": "shou-shi-shin-kin",
+          "role": "main",
+          "source_refs": [
+            "s2"
+          ],
+          "part": "young",
+          "note": {
+            "original_lang": "ja",
+            "original": "幼少期",
+            "translations": {
+              "ko": "어린 시절",
+              "en": "Childhood"
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          }
+        },
+        {
+          "character": "pita",
+          "person": "sakaki-gen-yuu-ki",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "aribaba",
+          "person": "den-gan-toku-shi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "debiru-ten-chou",
+          "person": "ho-son-shin",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "ichi-hon-chou",
+          "person": "bai-gen-yuu-ichi-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "shou-kou-shi",
+          "person": "shi-rai-kou-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "kuro",
+          "person": "sei-tou-sou-ba",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "juu-ji-ka",
+          "person": "shou-sou-yui",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "kan",
+          "person": "hou-ki-koku-ju",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "takayan",
+          "person": "toku-ryuu-shin-dai-yuu",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "manse-ra-taipu-ii",
+          "person": "ka-ya-kou",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "satoyan",
+          "person": "ri-ki-chi-ya",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "nanaka",
+          "person": "sho-sei-sumire",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "supazeusu",
+          "person": "baku-jin",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "supadebiru",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "character": "burakkuzeusu",
+          "person": "hin-ya-tai-ki",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://anime-bikkuri-men.jp/staff-cast/",
+      "title": "STAFF&CAST｜アニメ「ビックリメン」",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%83%E3%82%AF%E3%83%AA%E3%83%A1%E3%83%B3",
+      "title": "ビックリメン",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s3",
+      "url": "https://anime.eiga.com/news/119099/",
+      "title": "「ビックリメン」梶田大嗣、森嶋秀太、斉藤壮馬、小西克幸らキャスト10人発表、ボイス付きPV公開 : ニュース - アニメハック",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E9%83%A8%E9%A0%86%E4%B8%80",
+      "title": "諏訪部順一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    "skill_version": "0.10.0"
+  }
+}
