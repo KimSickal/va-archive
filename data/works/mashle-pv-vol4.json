@@ -1,0 +1,125 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "mashle-pv-vol4",
+  "franchise_id": "mashle",
+  "type": "anime_ona",
+  "title": {
+    "original_lang": "ja",
+    "original": "マッシュル-MASHLE- 4巻発売記念PV",
+    "translated": {
+      "ko": "마슐 4권 발매 기념 PV",
+      "en": "Mashle Volume 4 Release PV"
+    }
+  },
+  "order": 1,
+  "status": "finished",
+  "start_date": "2021-01-04",
+  "note": {
+    "original_lang": "ja",
+    "original": "原作コミックス4巻発売記念PV。全キャラクターの声を花江夏樹が担当",
+    "translations": {
+      "ko": "원작 코믹스 4권 발매 기념 PV. 모든 캐릭터 목소리를 하나에 나쓰키가 담당",
+      "en": "PV for the release of manga volume 4; all characters voiced by Natsuki Hanae"
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2021-01-04",
+      "credits": [
+        {
+          "character": "masshu-bandeddo",
+          "person": "ka-kou-ka-ju",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "fin-eimuzu",
+          "person": "ka-kou-ka-ju",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "ransu-kuraun",
+          "person": "ka-kou-ka-ju",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "dotto-baretto",
+          "person": "ka-kou-ka-ju",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E6%B1%9F%E5%A4%8F%E6%A8%B9",
+      "title": "花江夏樹",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.famitsu.com/news/202112/19245202.html",
+      "title": "『マッシュル』新PVが期間限定公開。マッシュは引き続き花江夏樹さん。アビスは新たに甲斐田ゆきさんが声を担当。BGMはまさかのテニプリオールスターズの『世界を敵に回しても』",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s3",
+      "url": "https://natalie.mu/comic/news/411242",
+      "title": "「マッシュル」4巻発売で、全キャラCV花江夏樹のPVを公開",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

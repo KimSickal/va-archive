@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "nichi-kou-saku-kou",
+  "slug": "saku-hyuga",
+  "name": {
+    "original_lang": "ja",
+    "original": "日向朔公",
+    "latin": "Saku Hyuga",
+    "aliases": {
+      "ja": [
+        "ひゅうがさく"
+      ]
+    },
+    "translated": {
+      "ko": "휴가 사쿠",
+      "en": "Saku Hyuga"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%90%91%E6%9C%94%E5%85%AC"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%90%91%E6%9C%94%E5%85%AC",
+      "title": "日向朔公",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

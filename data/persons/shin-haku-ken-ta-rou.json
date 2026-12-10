@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shin-haku-ken-ta-rou",
+  "slug": "kentaro-mashiro",
+  "name": {
+    "original_lang": "ja",
+    "original": "真白健太朗",
+    "latin": "Kentaro Mashiro",
+    "aliases": {
+      "ja": [
+        "ましろけんたろう"
+      ]
+    },
+    "translated": {
+      "ko": "마시로 켄타로",
+      "en": "Kentaro Mashiro"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "2001-07-12",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E7%99%BD%E5%81%A5%E5%A4%AA%E6%9C%97"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E7%99%BD%E5%81%A5%E5%A4%AA%E6%9C%97",
+      "title": "真白健太朗",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

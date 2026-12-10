@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ikki",
+  "slug": "ikki",
+  "name": {
+    "original_lang": "ja",
+    "original": "イッキ",
+    "translated": {
+      "ko": "잇키",
+      "en": "Ikki"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1972-01-07",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%83%E3%82%AD_%28%E5%A3%B0%E5%84%AA%29"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%83%E3%82%AD_%28%E5%A3%B0%E5%84%AA%29",
+      "title": "イッキ (声優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}
