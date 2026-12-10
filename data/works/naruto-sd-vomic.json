@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "naruto-sd-vomic",
+  "franchise_id": "naruto-sd",
+  "type": "anime_special",
+  "title": {
+    "original_lang": "ja",
+    "original": "VOMIC ロック・リーの青春フルパワー忍伝",
+    "aliases": {
+      "ja": [
+        "ロック・リーの青春フルパワー忍伝 VOMIC"
+      ]
+    },
+    "translated": {
+      "ko": "VOMIC 록 리의 청춘 풀파워 닌자전",
+      "en": "VOMIC Rock Lee & His Ninja Pals"
+    }
+  },
+  "order": 0,
+  "status": "finished",
+  "start_date": "2011-08",
+  "note": {
+    "original_lang": "ja",
+    "original": "テレビ東京『サキよみ ジャンBANG!』のVOMICコーナーで放送（原作第1話、第3話）。",
+    "translations": {
+      "ko": "TV 도쿄 『サキよみ ジャンBANG!』의 VOMIC 코너에서 방송 (원작 1화·3화).",
+      "en": "Aired in the VOMIC segment of TV Tokyo's Sakiyomi Jan Bang! (adapting manga chapters 1 and 3)."
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2011-08",
+      "source_refs": [
+        "s1",
+        "s2"
+      ],
+      "credits": [
+        {
+          "character": "naruto/rokku-ri",
+          "person": "zou-sen-you-ichi",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "naruto/nichi-kou-neji",
+          "person": "en-kin-kou-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "naruto/tenten",
+          "person": "den-son-yukari",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "naruto/maito-gai",
+          "person": "kou-gen-sei-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "naruto/uzumakinaruto",
+          "person": "chiku-dai-jun-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "naruto/shun-ya-sakura",
+          "person": "chuu-son-sen-kai",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "naruto/en-hi-boku-no-you-gan",
+          "person": "tai-koku-iku-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%AD%E3%82%88%E3%81%BF_%E3%82%B8%E3%83%A3%E3%83%B3BANG!",
+      "title": "サキよみ ジャンBANG!",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/Sakiyomi_Jan_Bang!",
+      "title": "Sakiyomi Jan Bang!",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}
