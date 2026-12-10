@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "mashle-muscle-puzzle",
+  "franchise_id": "mashle",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "マッシュル-MASHLE- マッスルパズル",
+    "official": {
+      "en": "Mashle: Muscle Puzzle"
+    },
+    "aliases": {
+      "ja": [
+        "マシュパズ"
+      ]
+    },
+    "translated": {
+      "ko": "마슐 머슬 퍼즐"
+    }
+  },
+  "order": 6,
+  "status": "live_service",
+  "start_date": "2025-04-09",
+  "platforms": [
+    "ios",
+    "android"
+  ],
+  "developers": [
+    {
+      "original_lang": "en",
+      "original": "Poppin Games Japan",
+      "translated": {
+        "ko": "포핀 게임즈 재팬"
+      }
+    }
+  ],
+  "publishers": [
+    {
+      "original_lang": "en",
+      "original": "MUSCLEMAGIC GAMES",
+      "aliases": {
+        "ja": [
+          "MUSCLEMAGIC GAMES,LLC"
+        ]
+      },
+      "translated": {
+        "ko": "머슬매직 게임즈"
+      }
+    }
+  ],
+  "cast_follows_anime": true,
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AB-MASHLE-",
+    "en": "https://en.wikipedia.org/wiki/Mashle"
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2025-04-09",
+      "credits": [],
+      "source_refs": [
+        "s1",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AB-MASHLE-",
+      "title": "マッシュル-MASHLE-",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/Mashle",
+      "title": "Mashle",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.4gamer.net/games/899/G089999/20250409053/",
+      "title": "マッシュル初のゲーム「マッシュル-MASHLE- マッスルパズル」，スマホ向けにリリース。好みのキャラクターでチームを作れる3マッチパズル",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E5%8D%83%E6%99%83",
+      "title": "小林千晃",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B7%9D%E7%95%8C%E4%BA%BA",
+      "title": "石川界人",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s6",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%9D%B1%E5%81%A5%E4%BA%BA",
+      "title": "伊東健人",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

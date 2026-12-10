@@ -1,0 +1,820 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "mashle-s2",
+  "franchise_id": "mashle",
+  "type": "anime_tv",
+  "title": {
+    "original_lang": "ja",
+    "original": "マッシュル-MASHLE- 神覚者候補選抜試験編",
+    "official": {
+      "ko": "마슐 신각자 후보 선발 시험 편",
+      "en": "Mashle: Magic and Muscles – The Divine Visionary Candidate Exam Arc"
+    },
+    "aliases": {
+      "ja": [
+        "しんかくしゃこうほせんばつしけんへん"
+      ]
+    }
+  },
+  "order": 5,
+  "status": "finished",
+  "start_date": "2024-01-06",
+  "end_date": "2024-03-30",
+  "episodes": 12,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "A-1 Pictures",
+      "official": {
+        "en": "A-1 Pictures"
+      },
+      "translated": {
+        "ko": "A-1 Pictures"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AB-MASHLE-_%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%8A%90",
+    "en": "https://en.wikipedia.org/wiki/Mashle"
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "distributor": {
+        "original_lang": "ja",
+        "original": "TOKYO MX",
+        "official": {
+          "en": "Tokyo MX"
+        },
+        "translated": {
+          "ko": "TOKYO MX"
+        }
+      },
+      "release_date": "2024-01-06",
+      "last_release_date": "2024-03-30",
+      "credits": [
+        {
+          "character": "masshu-bandeddo",
+          "person": "shou-rin-sen-kou",
+          "role": "main",
+          "part": "regular",
+          "source_refs": [
+            "s3",
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "fin-eimuzu",
+          "person": "sen-tou-rei-shi",
+          "role": "main",
+          "source_refs": [
+            "s3",
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "remon-avin",
+          "person": "jou-den-rei-na",
+          "role": "main",
+          "source_refs": [
+            "s3",
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "ransu-kuraun",
+          "person": "shaku-sen-kai-jin",
+          "role": "main",
+          "source_refs": [
+            "s3",
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "dotto-baretto",
+          "person": "kou-kou-taku-ya",
+          "role": "main",
+          "part": "regular",
+          "source_refs": [
+            "s3",
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "abisu-reiza",
+          "person": "shichi-kai-hiroki",
+          "role": "supporting",
+          "part": "regular",
+          "source_refs": [
+            "s3",
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "abisu-reiza",
+          "person": "shou-san-dai-rei-ou",
+          "role": "supporting",
+          "part": "young",
+          "note": {
+            "original_lang": "ja",
+            "original": "少年期",
+            "translations": {
+              "ko": "소년 시절",
+              "en": "Boyhood"
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          },
+          "source_refs": [
+            "s3",
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "character": "rein-eimuzu",
+          "person": "bi-yuu-ki",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "tomu-noeruzu",
+          "person": "ku-den-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "aberu-uoka",
+          "person": "bai-gen-yuu-ichi-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "rabu-kyuto",
+          "person": "ko-ga-ki",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "buresu-minisuta",
+          "person": "chuu-haku-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "buraddo-koruman",
+          "person": "shou-sei-koku-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "inosento-zero",
+          "person": "san-boku-shin-ichi-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "seru-uo",
+          "person": "ka-kou-ka-ju",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "anna-kuraun",
+          "person": "kon-sen-riona",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "nareshon",
+          "person": "hei-den-kou-mei",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s1"
+          ]
+        },
+        {
+          "character": "uorubagu-baigan",
+          "person": "baku-jin",
+          "role": "supporting",
+          "part": "regular",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "uorubagu-baigan",
+          "person": "u-ta-ya-shou",
+          "role": "supporting",
+          "part": "young",
+          "note": {
+            "original_lang": "ja",
+            "original": "青年期",
+            "translations": {
+              "ko": "청년 시절",
+              "en": "Young adulthood"
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          },
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "uorubagu-baigan",
+          "person": "sen-shun",
+          "role": "supporting",
+          "part": "young",
+          "note": {
+            "original_lang": "ja",
+            "original": "少年",
+            "translations": {
+              "ko": "소년 시절",
+              "en": "Boyhood"
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          },
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "reguro-bandeddo",
+          "person": "cho",
+          "role": "supporting",
+          "part": "regular",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "makkusu-rando",
+          "person": "ko-sen-shin",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "aorio-moresu",
+          "person": "den-hen-kou-fu",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "ruburan-rasseru",
+          "person": "sa-boku-taku-shin",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "moa-tomato",
+          "person": "kaku-den-yuu-ni-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "magaretto-makaron",
+          "person": "shi-an-bu-jin",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "karupatcho-royan",
+          "person": "dai-san-kou-ki",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "pon-torusu",
+          "person": "san-ka-taiki",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "cheroro-moruso",
+          "person": "nichi-kou-saku-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "toron-moruso",
+          "person": "sou-ya-ta-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "raio-gurantsu",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "ota-madoru",
+          "person": "shou-ya-yuu-ju",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "karudo-gehena",
+          "person": "tou-ki-shin-chou",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "renatosu-riboru",
+          "person": "koku-san-ki-shou",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "tsurara-heirusuton",
+          "person": "nan-boku-tomori",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "sofina-buribia",
+          "person": "sou-ken-sa-shoku",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "kaise-tsukkomi",
+          "person": "ka-shu-yumiri",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "shitta-beibi",
+          "person": "kitsu-ryuu-gan",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "geiru-gyaretto",
+          "person": "shaku-koku-shun-ki",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "nekurosu-mansu",
+          "person": "sui-chuu-ga-shou",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "adamu-jobuzu",
+          "person": "kan-shun-gen",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "character": "maruvina-mebidaburu",
+          "person": "soku-ritsu-yuu-ka",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "jitsu-kyou",
+          "person": "an-shitsu-shi-sui",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-to-11",
+          "person": "sen-ya-ryou-kai",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-to-14",
+          "person": "kyuu-ko-fuu-ka",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-to-9",
+          "person": "shi-taku-ren",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-to-3",
+          "person": "kichi-den-wa-sei",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-to-15",
+          "person": "ryou-han-sei-mei",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-to-16",
+          "person": "shaku-koku-shun-ki",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-to-17",
+          "person": "gan-chuu-kou-shi",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-to-18",
+          "person": "shin-haku-ken-ta-rou",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-to-19",
+          "person": "kyuu-ki-ga-ya",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-to-20",
+          "person": "juu-ei-yuu-ta",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-to-21",
+          "person": "chuu-rin-shin-ka",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-to-22",
+          "person": "rin-zui-ki",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-to-23",
+          "person": "sui-jou-ho-mu",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-to-12",
+          "person": "bi-kou-kei-an",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-to-24",
+          "person": "hou-den-tai-mu",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-to-25",
+          "person": "kyuu-haku-tou-shi",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-to-26",
+          "person": "kutsu-kin-sou-hei",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-to-27",
+          "person": "zen-dai-kou-bun",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-to-28",
+          "person": "wa-kyuu-ya-ai-ka",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "dan-shi-sei-to",
+          "person": "den-hen-kou-fu",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "dan-shi-sei-to-2",
+          "person": "itousatoru",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "yuu-mei-na-jou-no-ten-no-ten-shu",
+          "person": "borukeno-ta-den",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "shi-rei",
+          "person": "juu-ei-yuu-ta",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "kyo-tai-bou-sha",
+          "person": "juu-ei-yuu-ta",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "chuu-nen-dan-sei",
+          "person": "hou-den-tai-mu",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "shi-min",
+          "person": "sen-ya-ryou-kai",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "shi-min-2",
+          "person": "ryou-han-sei-mei",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "shi-min-3",
+          "person": "itousatoru",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "shi-min-4",
+          "person": "gan-chuu-kou-shi",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "shi-min-5",
+          "person": "shi-taku-ren",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AB-MASHLE-_%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
+      "title": "マッシュル-MASHLE- (アニメ)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AB-MASHLE-",
+      "title": "マッシュル-MASHLE-",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s3",
+      "url": "https://times.abema.tv/articles/-/10074641",
+      "title": "アニメ『マッシュル』声優・キャラクター一覧｜1・2期の全キャスト95人を網羅",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B1%B1%E5%86%85%E6%80%9C%E5%A4%AE",
+      "title": "小山内怜央",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s5",
+      "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%8A%90",
+      "title": "마슐",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s6",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mashle_episodes",
+      "title": "List of Mashle episodes",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s7",
+      "url": "https://www.animatetimes.com/news/details.php?id=1699681807",
+      "title": "『マッシュル-MASHLE-』第2期「神覚者候補選抜試験編」ティザーPV解禁、追加声優に諏訪部順一さん・小野友樹さん・島﨑信長さん・谷山紀章さん・楠木ともりさん・早見沙織さん！ OPテーマはCreepy Nutsが担当",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

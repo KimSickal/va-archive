@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kyuu-ki-ga-ya",
+  "slug": "masaya-miyazaki",
+  "name": {
+    "original_lang": "ja",
+    "original": "宮﨑雅也",
+    "latin": "Masaya Miyazaki",
+    "aliases": {
+      "ja": [
+        "みやざきまさや"
+      ]
+    },
+    "translated": {
+      "ko": "미야자키 마사야",
+      "en": "Masaya Miyazaki"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1999-03-20",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%AE%AE%EF%A8%91%E9%9B%85%E4%B9%9F"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%EF%A8%91%E9%9B%85%E4%B9%9F",
+      "title": "宮﨑雅也",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "den-chuu-shin-ta-rou",
+  "slug": "shintaro-tanaka",
+  "name": {
+    "original_lang": "ja",
+    "original": "田中進太郎",
+    "latin": "Shintaro Tanaka",
+    "aliases": {
+      "ja": [
+        "たなかしんたろう"
+      ]
+    },
+    "translated": {
+      "ko": "타나카 신타로",
+      "en": "Shintaro Tanaka"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1992-05-12",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E9%80%B2%E5%A4%AA%E9%83%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E9%80%B2%E5%A4%AA%E9%83%8E",
+      "title": "田中進太郎",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

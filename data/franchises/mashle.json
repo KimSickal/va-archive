@@ -1,0 +1,1983 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "mashle",
+  "title": {
+    "original_lang": "ja",
+    "original": "マッシュル-MASHLE-",
+    "official": {
+      "ko": "마슐",
+      "en": "Mashle: Magic and Muscles"
+    },
+    "aliases": {
+      "en": [
+        "Mashle"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AB-MASHLE-",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%8A%90",
+    "en": "https://en.wikipedia.org/wiki/Mashle"
+  },
+  "characters": [
+    {
+      "id": "masshu-bandeddo",
+      "name": {
+        "original_lang": "ja",
+        "original": "マッシュ・バーンデッド",
+        "latin": "Mash Burnedead",
+        "official": {
+          "en": "Mash Burnedead"
+        },
+        "aliases": {
+          "ko": [
+            "마슈 반데드"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-pv-vol4"
+      }
+    },
+    {
+      "id": "fin-eimuzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "フィン・エイムズ",
+        "latin": "Finn Ames",
+        "official": {
+          "en": "Finn Ames"
+        },
+        "aliases": {
+          "ko": [
+            "핀 에임즈"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-pv-vol4"
+      }
+    },
+    {
+      "id": "ransu-kuraun",
+      "name": {
+        "original_lang": "ja",
+        "original": "ランス・クラウン",
+        "latin": "Lance Crown",
+        "official": {
+          "en": "Lance Crown"
+        },
+        "aliases": {
+          "ko": [
+            "란스 크라운"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-pv-vol4"
+      }
+    },
+    {
+      "id": "dotto-baretto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドット・バレット",
+        "latin": "Dot Barrett",
+        "official": {
+          "en": "Dot Barrett"
+        },
+        "aliases": {
+          "ko": [
+            "도트 배럿"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-pv-vol4"
+      }
+    },
+    {
+      "id": "remon-avin",
+      "name": {
+        "original_lang": "ja",
+        "original": "レモン・アーヴィン",
+        "latin": "Lemon Irvine",
+        "official": {
+          "en": "Lemon Irvine"
+        },
+        "aliases": {
+          "ko": [
+            "레몬 어빈"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "abisu-reiza",
+      "name": {
+        "original_lang": "ja",
+        "original": "アビス・レイザー",
+        "latin": "Abyss Razor",
+        "official": {
+          "en": "Abyss Razor"
+        },
+        "translated": {
+          "ko": "어비스 레이저"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-pv-vol9"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-pv-vol16"
+      }
+    },
+    {
+      "id": "rein-eimuzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "レイン・エイムズ",
+        "latin": "Rayne Ames",
+        "official": {
+          "en": "Rayne Ames"
+        },
+        "translated": {
+          "ko": "레인 에임즈"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "tomu-noeruzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "トム・ノエルズ",
+        "latin": "Tom Noels",
+        "official": {
+          "en": "Tom Knowles"
+        },
+        "translated": {
+          "ko": "톰 노엘즈"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "makkusu-rando",
+      "name": {
+        "original_lang": "ja",
+        "original": "マックス・ランド",
+        "latin": "Max Land",
+        "official": {
+          "en": "Max Land"
+        },
+        "translated": {
+          "ko": "맥스 랜드"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "aorio-moresu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アオリオ・モレス",
+        "translated": {
+          "ko": "아오리오 모레스",
+          "en": "Aorio Mores"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "roido-kyaberu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロイド・キャベル",
+        "latin": "Lloyd Cabell",
+        "translated": {
+          "ko": "로이드 캐벌",
+          "en": "Lloyd Cabell"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "aberu-uoka",
+      "name": {
+        "original_lang": "ja",
+        "original": "アベル・ウォーカー",
+        "latin": "Abel Walker",
+        "official": {
+          "en": "Abel Walker"
+        },
+        "translated": {
+          "ko": "아벨 워커"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "wasu-madoru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ワース・マドル",
+        "latin": "Worth Maddle",
+        "official": {
+          "en": "Wirth Mádl"
+        },
+        "translated": {
+          "ko": "워스 마들"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "mairo-jeniasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "マイロ・ジェーニアス",
+        "official": {
+          "en": "Milo Genius"
+        },
+        "translated": {
+          "ko": "마일로 지니어스"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "rabu-kyuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラブ・キュート",
+        "latin": "Love Cute",
+        "official": {
+          "en": "Love Cute"
+        },
+        "translated": {
+          "ko": "러브 큐트"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "ororu-andoryu",
+      "name": {
+        "original_lang": "ja",
+        "original": "オロル・アンドリュー",
+        "latin": "Orol Andrew",
+        "official": {
+          "en": "Olore Andrew"
+        },
+        "translated": {
+          "ko": "오롤 앤드루"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "ansa-shinri",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンサー・シンリ",
+        "latin": "Ansa Shinri",
+        "official": {
+          "en": "Anser Shinri"
+        },
+        "translated": {
+          "ko": "앤서 신리"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "shuen-getsuku",
+      "name": {
+        "original_lang": "ja",
+        "original": "シュエン・ゲツク",
+        "latin": "Shuen Getsuku",
+        "translated": {
+          "ko": "슈엔 게츠쿠",
+          "en": "Shuen Getsuku"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "shiruba-aian",
+      "name": {
+        "original_lang": "ja",
+        "original": "シルバ・アイアン",
+        "latin": "Silva Iron",
+        "translated": {
+          "ko": "실바 아이언",
+          "en": "Silva Iron"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "roren-kyabasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ローレン・キャバス",
+        "latin": "Lauren Cabas",
+        "translated": {
+          "ko": "로렌 캐버스",
+          "en": "Lauren Cabas"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "ruburan-rasseru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルブラン・ラッセル",
+        "translated": {
+          "ko": "르블랑 러셀",
+          "en": "Leblanc Russell"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "moa-tomato",
+      "name": {
+        "original_lang": "ja",
+        "original": "モア・トマト",
+        "translated": {
+          "ko": "모아 토마토",
+          "en": "More Tomato"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "magaretto-makaron",
+      "name": {
+        "original_lang": "ja",
+        "original": "マーガレット・マカロン",
+        "latin": "Margarett Macaron",
+        "official": {
+          "en": "Margarette Macaron"
+        },
+        "translated": {
+          "ko": "마거릿 마카롱"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "karupatcho-royan",
+      "name": {
+        "original_lang": "ja",
+        "original": "カルパッチョ・ローヤン",
+        "latin": "Carpaccio Luo-Yang",
+        "official": {
+          "en": "Carpaccio Luo-Yang"
+        },
+        "translated": {
+          "ko": "카르파초 로얀"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "pon-torusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ポン・トルス",
+        "translated": {
+          "ko": "폰 토르스",
+          "en": "Pon Torus"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "rodesu-eimusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ローデス・エイムス",
+        "latin": "Rhodes Amez",
+        "translated": {
+          "ko": "로즈 에임스",
+          "en": "Rhodes Amez"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "cheroro-moruso",
+      "name": {
+        "original_lang": "ja",
+        "original": "チェロロ・モルソー",
+        "latin": "Cello Morceau",
+        "translated": {
+          "ko": "첼로로 모르소",
+          "en": "Cello Morceau"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "toron-moruso",
+      "name": {
+        "original_lang": "ja",
+        "original": "トロン・モルソー",
+        "latin": "Trom Morceau",
+        "translated": {
+          "ko": "트론 모르소",
+          "en": "Trom Morceau"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "uorubagu-baigan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウォールバーグ・バイガン",
+        "latin": "Wahlberg Baigan",
+        "official": {
+          "en": "Wahlberg Baigan"
+        },
+        "aliases": {
+          "ja": [
+            "ウォールバーグ校長"
+          ]
+        },
+        "translated": {
+          "ko": "월버그 바이건"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "faruman-kuregosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファルマン・クレゴス",
+        "latin": "Farman Cregos",
+        "aliases": {
+          "ja": [
+            "ファルマン・グレゴス"
+          ]
+        },
+        "translated": {
+          "ko": "팔만 크레고스",
+          "en": "Farman Cregos"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "kurodo-rutchi",
+      "name": {
+        "original_lang": "ja",
+        "original": "クロード・ルッチ",
+        "latin": "Claude Lucci",
+        "translated": {
+          "ko": "클로드 루치",
+          "en": "Claude Lucci"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "buresu-minisuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブレス・ミニスター",
+        "latin": "Bless Minister",
+        "translated": {
+          "ko": "블레스 미니스터",
+          "en": "Bless Minister"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "raio-gurantsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ライオ・グランツ",
+        "latin": "Rio Grants",
+        "official": {
+          "en": "Ryoh Grantz"
+        },
+        "translated": {
+          "ko": "라이오 그란츠"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "ota-madoru",
+      "name": {
+        "original_lang": "ja",
+        "original": "オーター・マドル",
+        "latin": "Orter Maddle",
+        "official": {
+          "en": "Orter Mádl"
+        },
+        "translated": {
+          "ko": "오터 마들"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "karudo-gehena",
+      "name": {
+        "original_lang": "ja",
+        "original": "カルド・ゲヘナ",
+        "latin": "Kaldo Gehena",
+        "official": {
+          "en": "Kaldo Gehenna"
+        },
+        "translated": {
+          "ko": "칼도 게헤나"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "renatosu-riboru",
+      "name": {
+        "original_lang": "ja",
+        "original": "レナトス・リボル",
+        "latin": "Renatus Revol",
+        "official": {
+          "en": "Renatus Revol"
+        },
+        "translated": {
+          "ko": "레나토스 리볼"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "tsurara-heirusuton",
+      "name": {
+        "original_lang": "ja",
+        "original": "ツララ・ヘイルストーン",
+        "latin": "Tsurara Halestone",
+        "official": {
+          "en": "Tsurara Halestone"
+        },
+        "translated": {
+          "ko": "츠라라 헤일스톤"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "sofina-buribia",
+      "name": {
+        "original_lang": "ja",
+        "original": "ソフィナ・ブリビア",
+        "latin": "Sofina Biblia",
+        "official": {
+          "en": "Sophina Biblia"
+        },
+        "translated": {
+          "ko": "소피나 브리비아"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "kaise-tsukkomi",
+      "name": {
+        "original_lang": "ja",
+        "original": "カイセ・ツッコミー",
+        "latin": "Kaise Tsukkomi",
+        "translated": {
+          "ko": "카이세 츳코미",
+          "en": "Kaise Tsukkomi"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "buraddo-koruman",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブラッド・コールマン",
+        "latin": "Brad Coleman",
+        "official": {
+          "en": "Brad Coleman"
+        },
+        "translated": {
+          "ko": "브래드 콜먼"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "teri",
+      "name": {
+        "original_lang": "ja",
+        "original": "テリー",
+        "latin": "Terry",
+        "translated": {
+          "ko": "테리",
+          "en": "Terry"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "inosento-zero",
+      "name": {
+        "original_lang": "ja",
+        "original": "イノセント・ゼロ",
+        "latin": "Innocent Zero",
+        "official": {
+          "en": "Innocent Zero"
+        },
+        "aliases": {
+          "ja": [
+            "無邪気な淵源",
+            "むじゃきなしんえん"
+          ]
+        },
+        "translated": {
+          "ko": "이노센트 제로"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "seru-uo",
+      "name": {
+        "original_lang": "ja",
+        "original": "セル・ウォー",
+        "latin": "Cell War",
+        "official": {
+          "en": "Cell War"
+        },
+        "translated": {
+          "ko": "셀 워"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "jon-pieru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョン・ピエール",
+        "latin": "John Pierre",
+        "official": {
+          "en": "Jon Pierre"
+        },
+        "translated": {
+          "ko": "존 피에르"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "shitta-beibi",
+      "name": {
+        "original_lang": "ja",
+        "original": "シッター・ベイビー",
+        "latin": "Sitter Baby",
+        "official": {
+          "en": "Sitter Baby"
+        },
+        "translated": {
+          "ko": "시터 베이비"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "geiru-gyaretto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲイル・ギャレット",
+        "official": {
+          "en": "Gail Garrett"
+        },
+        "translated": {
+          "ko": "게일 개릿"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "nekurosu-mansu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネクロス・マンス",
+        "latin": "Necros Mance",
+        "official": {
+          "en": "Necross Mance"
+        },
+        "translated": {
+          "ko": "네크로스 맨스"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "reguro-bandeddo",
+      "name": {
+        "original_lang": "ja",
+        "original": "レグロ・バーンデッド",
+        "latin": "Regro Burnedead",
+        "official": {
+          "en": "Regro Burnedead"
+        },
+        "translated": {
+          "ko": "레그로 반데드"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "anna-kuraun",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンナ・クラウン",
+        "latin": "Anna Crown",
+        "official": {
+          "en": "Anna Crown"
+        },
+        "translated": {
+          "ko": "안나 크라운"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "adamu-jobuzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アダム・ジョブズ",
+        "latin": "Adam Jobs",
+        "official": {
+          "en": "Adam Jobs"
+        },
+        "translated": {
+          "ko": "아담 잡스"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "maruvina-mebidaburu",
+      "name": {
+        "original_lang": "ja",
+        "original": "マルヴィナ・メビダブル",
+        "translated": {
+          "ko": "말비나 메비더블",
+          "en": "Malvina Mebidouble"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "keisokumo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケイソクモ",
+        "translated": {
+          "ko": "케이소쿠모",
+          "en": "Keisokumo"
+        }
+      },
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "shukurimu-oku-no-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "シュークリーム屋の店員",
+        "translated": {
+          "ko": "슈크림 가게 점원",
+          "en": "Cream Puff Shop Clerk"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "shin-bun-ki-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "新聞記者",
+        "translated": {
+          "ko": "신문기자",
+          "en": "Newspaper Reporter"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "han-zai-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "犯罪者",
+        "translated": {
+          "ko": "범죄자",
+          "en": "Criminal"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "kei-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官",
+        "translated": {
+          "ko": "경관",
+          "en": "Police Officer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "reguro-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "レグロ母",
+        "translated": {
+          "ko": "레그로의 어머니",
+          "en": "Regro's Mother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "sufinkusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "スフィンクス",
+        "translated": {
+          "ko": "스핑크스",
+          "en": "Sphinx"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "shi-ken-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "試験官",
+        "translated": {
+          "ko": "시험관",
+          "en": "Examiner"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "shi-ken-kan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "試験官 2",
+        "translated": {
+          "ko": "시험관 2",
+          "en": "Examiner 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "bu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "部下",
+        "translated": {
+          "ko": "부하",
+          "en": "Subordinate"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "bu-ka-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "部下 2",
+        "translated": {
+          "ko": "부하 2",
+          "en": "Subordinate 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "jitsu-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "実況",
+        "translated": {
+          "ko": "실황 중계",
+          "en": "Commentator"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "ransu-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ランス父",
+        "translated": {
+          "ko": "란스의 아버지",
+          "en": "Lance's Father"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "ransu-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ランス母",
+        "translated": {
+          "ko": "란스의 어머니",
+          "en": "Lance's Mother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "mandoragora",
+      "name": {
+        "original_lang": "ja",
+        "original": "マンドラゴラ",
+        "translated": {
+          "ko": "만드라고라",
+          "en": "Mandragora"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "mandoragora-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "マンドラゴラ 2",
+        "translated": {
+          "ko": "만드라고라 2",
+          "en": "Mandragora 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "sen-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "先生",
+        "translated": {
+          "ko": "선생님",
+          "en": "Teacher"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "kotsu-kaku-ba",
+      "name": {
+        "original_lang": "ja",
+        "original": "骨角馬",
+        "translated": {
+          "ko": "골각마",
+          "en": "Bone-Horned Horse"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "wasuno-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ワースの父",
+        "translated": {
+          "ko": "워스의 아버지",
+          "en": "Worth's Father"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "dottono-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドットの姉",
+        "translated": {
+          "ko": "도트의 누나",
+          "en": "Dot's Older Sister"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "aberuno-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "アベルの母",
+        "translated": {
+          "ko": "아벨의 어머니",
+          "en": "Abel's Mother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "abisuno-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アビスの父",
+        "translated": {
+          "ko": "어비스의 아버지",
+          "en": "Abyss's Father"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "abisuno-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "アビスの母",
+        "translated": {
+          "ko": "어비스의 어머니",
+          "en": "Abyss's Mother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "dan-shi-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子生徒",
+        "translated": {
+          "ko": "남학생",
+          "en": "Male Student"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "dan-shi-sei-to-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子生徒 2",
+        "translated": {
+          "ko": "남학생 2",
+          "en": "Male Student 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "yuu-mei-na-jou-no-ten-no-ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "有名な杖の店の店主",
+        "translated": {
+          "ko": "유명한 지팡이 가게 주인",
+          "en": "Owner of a Famous Wand Shop"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "shi-rei",
+      "name": {
+        "original_lang": "ja",
+        "original": "死霊",
+        "translated": {
+          "ko": "사령",
+          "en": "Specter"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "kyo-tai-bou-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "巨大亡者",
+        "translated": {
+          "ko": "거대 망자",
+          "en": "Giant Undead"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "chuu-nen-dan-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "中年男性",
+        "translated": {
+          "ko": "중년 남성",
+          "en": "Middle-aged Man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "ju-ken-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "受験生",
+        "translated": {
+          "ko": "수험생",
+          "en": "Examinee"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "ju-ken-sei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "受験生 2",
+        "translated": {
+          "ko": "수험생 2",
+          "en": "Examinee 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "ju-ken-sei-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "受験生 3",
+        "translated": {
+          "ko": "수험생 3",
+          "en": "Examinee 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "ju-ken-sei-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "受験生 4",
+        "translated": {
+          "ko": "수험생 4",
+          "en": "Examinee 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "ju-ken-sei-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "受験生 5",
+        "translated": {
+          "ko": "수험생 5",
+          "en": "Examinee 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "ju-ken-sei-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "受験生 6",
+        "translated": {
+          "ko": "수험생 6",
+          "en": "Examinee 6"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "ju-ken-sei-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "受験生 7",
+        "translated": {
+          "ko": "수험생 7",
+          "en": "Examinee 7"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "ju-ken-sei-8",
+      "name": {
+        "original_lang": "ja",
+        "original": "受験生 8",
+        "translated": {
+          "ko": "수험생 8",
+          "en": "Examinee 8"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒",
+        "translated": {
+          "ko": "학생",
+          "en": "Student"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "sei-to-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 2",
+        "translated": {
+          "ko": "학생 2",
+          "en": "Student 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "sei-to-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 3",
+        "translated": {
+          "ko": "학생 3",
+          "en": "Student 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "sei-to-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 4",
+        "translated": {
+          "ko": "학생 4",
+          "en": "Student 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "sei-to-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 5",
+        "translated": {
+          "ko": "학생 5",
+          "en": "Student 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "sei-to-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 6",
+        "translated": {
+          "ko": "학생 6",
+          "en": "Student 6"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "sei-to-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 7",
+        "translated": {
+          "ko": "학생 7",
+          "en": "Student 7"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "sei-to-8",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 8",
+        "translated": {
+          "ko": "학생 8",
+          "en": "Student 8"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "sei-to-9",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 9",
+        "translated": {
+          "ko": "학생 9",
+          "en": "Student 9"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "sei-to-10",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 10",
+        "translated": {
+          "ko": "학생 10",
+          "en": "Student 10"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "sei-to-11",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 11",
+        "translated": {
+          "ko": "학생 11",
+          "en": "Student 11"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "sei-to-12",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 12",
+        "translated": {
+          "ko": "학생 12",
+          "en": "Student 12"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "sei-to-13",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 13",
+        "translated": {
+          "ko": "학생 13",
+          "en": "Student 13"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s1"
+      }
+    },
+    {
+      "id": "sei-to-14",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 14",
+        "translated": {
+          "ko": "학생 14",
+          "en": "Student 14"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "sei-to-15",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 15",
+        "translated": {
+          "ko": "학생 15",
+          "en": "Student 15"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "sei-to-16",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 16",
+        "translated": {
+          "ko": "학생 16",
+          "en": "Student 16"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "sei-to-17",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 17",
+        "translated": {
+          "ko": "학생 17",
+          "en": "Student 17"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "sei-to-18",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 18",
+        "translated": {
+          "ko": "학생 18",
+          "en": "Student 18"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "sei-to-19",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 19",
+        "translated": {
+          "ko": "학생 19",
+          "en": "Student 19"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "sei-to-20",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 20",
+        "translated": {
+          "ko": "학생 20",
+          "en": "Student 20"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "sei-to-21",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 21",
+        "translated": {
+          "ko": "학생 21",
+          "en": "Student 21"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "sei-to-22",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 22",
+        "translated": {
+          "ko": "학생 22",
+          "en": "Student 22"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "sei-to-23",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 23",
+        "translated": {
+          "ko": "학생 23",
+          "en": "Student 23"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "sei-to-24",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 24",
+        "translated": {
+          "ko": "학생 24",
+          "en": "Student 24"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "sei-to-25",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 25",
+        "translated": {
+          "ko": "학생 25",
+          "en": "Student 25"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "sei-to-26",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 26",
+        "translated": {
+          "ko": "학생 26",
+          "en": "Student 26"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "sei-to-27",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 27",
+        "translated": {
+          "ko": "학생 27",
+          "en": "Student 27"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "sei-to-28",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 28",
+        "translated": {
+          "ko": "학생 28",
+          "en": "Student 28"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "shi-min",
+      "name": {
+        "original_lang": "ja",
+        "original": "市民",
+        "translated": {
+          "ko": "시민",
+          "en": "Citizen"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "shi-min-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "市民 2",
+        "translated": {
+          "ko": "시민 2",
+          "en": "Citizen 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "shi-min-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "市民 3",
+        "translated": {
+          "ko": "시민 3",
+          "en": "Citizen 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "shi-min-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "市民 4",
+        "translated": {
+          "ko": "시민 4",
+          "en": "Citizen 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    },
+    {
+      "id": "shi-min-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "市民 5",
+        "translated": {
+          "ko": "시민 5",
+          "en": "Citizen 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mashle-s2"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AB-MASHLE-",
+      "title": "マッシュル-MASHLE-",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mashle_characters",
+      "title": "List of Mashle characters",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s3",
+      "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%8A%90",
+      "title": "마슐",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s4",
+      "url": "https://times.abema.tv/articles/-/10074641",
+      "title": "アニメ『マッシュル』声優・キャラクター一覧｜1・2期の全キャスト95人を網羅",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

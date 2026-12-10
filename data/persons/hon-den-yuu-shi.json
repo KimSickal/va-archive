@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hon-den-yuu-shi",
+  "slug": "hiroyuki-honda",
+  "name": {
+    "original_lang": "ja",
+    "original": "本田裕之",
+    "latin": "Hiroyuki Honda",
+    "aliases": {
+      "ja": [
+        "ほんだひろゆき"
+      ]
+    },
+    "translated": {
+      "ko": "혼다 히로유키",
+      "en": "Hiroyuki Honda"
+    }
+  },
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1975-02-15",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E7%94%B0%E8%A3%95%E4%B9%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E7%94%B0%E8%A3%95%E4%B9%8B",
+      "title": "本田裕之",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}
