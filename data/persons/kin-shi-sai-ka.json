@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kin-shi-sai-ka",
+  "slug": "sayaka-kaneko",
+  "name": {
+    "original_lang": "ja",
+    "original": "金子彩花",
+    "latin": "Sayaka Kaneko",
+    "translated": {
+      "ko": "가네코 사야카",
+      "en": "Sayaka Kaneko"
+    },
+    "aliases": {
+      "ja": [
+        "かねこさやか"
+      ]
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%AD%90%E5%BD%A9%E8%8A%B1"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%AD%90%E5%BD%A9%E8%8A%B1",
+      "title": "金子彩花 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

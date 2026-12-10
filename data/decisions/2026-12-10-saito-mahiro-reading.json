@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-10-saito-mahiro-reading",
+  "date": "2026-12-10",
+  "kind": "naming",
+  "subjects": [
+    {
+      "kind": "person",
+      "id": "sai-tou-mi-kuu"
+    }
+  ],
+  "decision": "齋藤未空의 음역을 Miku Saito/사이토 미쿠 → Mahiro Saito/사이토 마히로(translated)로 고침. data/ 파일을 suwabe-b31 스테이징에 overlay 복사해 수정하고 ANN 출처(s2) 추가. latin·slug·내부 ID는 그대로(공식 로마자 표기 없음)",
+  "rationale": "기존 Miku는 출처 없는 추정 음역. ANN 인물 항목(齋藤 未空 = Mahiro Saito)이 같은 인물(ブラッククローバー シオナ, RPG不動産 ジロー)의 읽기를 준다. 출처 있는 읽기가 추정보다 우선. 후리가나 1차 출처는 찾지 못해 aliases.ja 읽기는 넣지 않음",
+  "evidence": [
+    {
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=204932",
+      "quote": "齋藤 未空 (Mahiro Saito)",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}
