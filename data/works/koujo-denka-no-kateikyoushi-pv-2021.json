@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "koujo-denka-no-kateikyoushi-pv-2021",
+  "franchise_id": "koujo-denka-no-kateikyoushi",
+  "type": "anime_ona",
+  "title": {
+    "original_lang": "ja",
+    "original": "公女殿下の家庭教師 PV (2021)",
+    "translated": {
+      "ko": "공녀 전하의 가정교사 PV (2021)",
+      "en": "Private Tutor to the Duke's Daughter PV (2021)"
+    },
+    "aliases": {
+      "ja": [
+        "内田雄馬×日高里菜×戸松遥『公女殿下の家庭教師』PV【ファンタジア文庫】"
+      ]
+    }
+  },
+  "order": -1,
+  "status": "finished",
+  "start_date": "2021-03-13",
+  "note": {
+    "original_lang": "ja",
+    "original": "ファンタジア文庫の原作小説第8巻発売に合わせたPV（KADOKAWAanime YouTube）",
+    "translations": {
+      "ko": "판타지아 문고 원작 소설 8권 발매에 맞춘 PV (KADOKAWAanime YouTube)",
+      "en": "PV for the release of light novel volume 8 (Fantasia Bunko; KADOKAWAanime YouTube)"
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2021-03-13",
+      "source_refs": [
+        "s1",
+        "s2"
+      ],
+      "credits": [
+        {
+          "character": "aren",
+          "person": "dai-den-yuu-ba",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "tina-hawado",
+          "person": "nichi-kou-ri-sai",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "ridiya-rinsuta",
+          "person": "ko-shou-you",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.youtube.com/watch?v=y_cc9JmlQDY",
+      "title": "内田雄馬×日高里菜×戸松遥『公女殿下の家庭教師』PV【ファンタジア文庫】",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%AC%E5%A5%B3%E6%AE%BF%E4%B8%8B%E3%81%AE%E5%AE%B6%E5%BA%AD%E6%95%99%E5%B8%AB",
+      "title": "公女殿下の家庭教師",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}
