@@ -1,0 +1,886 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "shachiku-san-wa-yojo-yurei-ni-iyasaretai",
+  "title": {
+    "original_lang": "ja",
+    "original": "社畜さんは幼女幽霊に癒されたい。",
+    "official": {
+      "en": "Miss Shachiku and the Little Baby Ghost",
+      "ko": "사축 씨는 꼬마 유령에게 치유받고 싶어."
+    },
+    "aliases": {
+      "ja": [
+        "しゃちくさんはようじょゆうれいにいやされたい"
+      ],
+      "en": [
+        "Shachiku-san wa Yōjo Yūrei ni Iyasaretai."
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%A4%BE%E7%95%9C%E3%81%95%E3%82%93%E3%81%AF%E5%B9%BC%E5%A5%B3%E5%B9%BD%E9%9C%8A%E3%81%AB%E7%99%92%E3%81%95%E3%82%8C%E3%81%9F%E3%81%84%E3%80%82",
+    "ko": "https://ko.wikipedia.org/wiki/%EC%82%AC%EC%B6%95_%EC%94%A8%EB%8A%94_%EA%BC%AC%EB%A7%88_%EC%9C%A0%EB%A0%B9%EC%97%90%EA%B2%8C_%EC%B9%98%EC%9C%A0%EB%B0%9B%EA%B3%A0_%EC%8B%B6%EC%96%B4.",
+    "en": "https://en.wikipedia.org/wiki/Miss_Shachiku_and_the_Little_Baby_Ghost"
+  },
+  "characters": [
+    {
+      "id": "fuku-gen-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "伏原さん",
+        "translated": {
+          "ko": "후시하라 씨",
+          "en": "Fushihara-san"
+        },
+        "aliases": {
+          "ja": [
+            "ふしはらさん"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "image": {
+        "url": "https://shachikusan.com/img/character/img_fushihara_1.png",
+        "page_url": "https://shachikusan.com/character/",
+        "source_ref": "s54",
+        "license": "official_promotional",
+        "credit": "©有田イマリ／SQUARE ENIX・製作委員会も癒されたい。"
+      }
+    },
+    {
+      "id": "yuu-rei-chan",
+      "name": {
+        "original_lang": "ja",
+        "original": "幽霊ちゃん",
+        "translated": {
+          "ko": "유령 짱",
+          "en": "Yurei-chan"
+        },
+        "aliases": {
+          "ja": [
+            "ゆうれいちゃん"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "image": {
+        "url": "https://shachikusan.com/img/character/img_yureichan_1.png",
+        "page_url": "https://shachikusan.com/character/",
+        "source_ref": "s54",
+        "license": "official_promotional",
+        "credit": "©有田イマリ／SQUARE ENIX・製作委員会も癒されたい。"
+      }
+    },
+    {
+      "id": "myako",
+      "name": {
+        "original_lang": "ja",
+        "original": "みゃーこ",
+        "translated": {
+          "ko": "먀코",
+          "en": "Myako"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "image": {
+        "url": "https://shachikusan.com/img/character/img_myako_1.png",
+        "page_url": "https://shachikusan.com/character/",
+        "source_ref": "s54",
+        "license": "official_promotional",
+        "credit": "©有田イマリ／SQUARE ENIX・製作委員会も癒されたい。"
+      }
+    },
+    {
+      "id": "sou-kyou-satsuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "倉橋サツキ",
+        "translated": {
+          "ko": "구라하시 사쓰키",
+          "en": "Satsuki Kurahashi"
+        },
+        "aliases": {
+          "ja": [
+            "くらはしさつき"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "image": {
+        "url": "https://shachikusan.com/img/character/img_kurahashi_1.png",
+        "page_url": "https://shachikusan.com/character/",
+        "source_ref": "s54",
+        "license": "official_promotional",
+        "credit": "©有田イマリ／SQUARE ENIX・製作委員会も癒されたい。"
+      }
+    },
+    {
+      "id": "riri",
+      "name": {
+        "original_lang": "ja",
+        "original": "リリィ",
+        "translated": {
+          "ko": "릴리",
+          "en": "Lily"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "image": {
+        "url": "https://shachikusan.com/img/character/img_lily_1.png",
+        "page_url": "https://shachikusan.com/character/",
+        "source_ref": "s54",
+        "license": "official_promotional",
+        "credit": "©有田イマリ／SQUARE ENIX・製作委員会も癒されたい。"
+      }
+    },
+    {
+      "id": "miko",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミコ",
+        "translated": {
+          "ko": "미코",
+          "en": "Miko"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      }
+    },
+    {
+      "id": "kon",
+      "name": {
+        "original_lang": "ja",
+        "original": "こん",
+        "translated": {
+          "ko": "콘",
+          "en": "Kon"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      }
+    },
+    {
+      "id": "kon-ta",
+      "name": {
+        "original_lang": "ja",
+        "original": "こん太",
+        "translated": {
+          "ko": "콘타",
+          "en": "Konta"
+        },
+        "aliases": {
+          "ja": [
+            "こんた"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      }
+    },
+    {
+      "id": "ten-rai-kou-shoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "天ヶ瀬香織",
+        "translated": {
+          "ko": "아마가세 가오리",
+          "en": "Kaori Amagase"
+        },
+        "aliases": {
+          "ja": [
+            "あまがせかおり"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      }
+    },
+    {
+      "id": "ryou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "涼子",
+        "translated": {
+          "ko": "료코",
+          "en": "Ryoko"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      }
+    },
+    {
+      "id": "shi-dai",
+      "name": {
+        "original_lang": "ja",
+        "original": "志乃",
+        "translated": {
+          "ko": "시노",
+          "en": "Shino"
+        },
+        "aliases": {
+          "ja": [
+            "しの"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      }
+    },
+    {
+      "id": "koharu",
+      "name": {
+        "original_lang": "ja",
+        "original": "コハル",
+        "translated": {
+          "ko": "코하루",
+          "en": "Koharu"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      }
+    },
+    {
+      "id": "kakasama",
+      "name": {
+        "original_lang": "ja",
+        "original": "かかさま",
+        "translated": {
+          "ko": "가카사마",
+          "en": "Kakasama"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      }
+    },
+    {
+      "id": "ka-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "課長",
+        "translated": {
+          "ko": "과장",
+          "en": "Section Chief"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      }
+    },
+    {
+      "id": "kon-shuu-no-ka-ai-i-tan-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "今週の「可愛い。」担当",
+        "translated": {
+          "ko": "이번 주 「귀여워.」 담당",
+          "en": "This Week's \"Cute.\" Narrator"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kon-shuu-no-ka-ai-i-tan-tou-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "今週の「可愛い。」担当 2",
+        "translated": {
+          "ko": "이번 주 「귀여워.」 담당 2",
+          "en": "This Week's \"Cute.\" Narrator 2"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kon-shuu-no-ka-ai-i-tan-tou-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "今週の「可愛い。」担当 3",
+        "translated": {
+          "ko": "이번 주 「귀여워.」 담당 3",
+          "en": "This Week's \"Cute.\" Narrator 3"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kon-shuu-no-ka-ai-i-tan-tou-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "今週の「可愛い。」担当 4",
+        "translated": {
+          "ko": "이번 주 「귀여워.」 담당 4",
+          "en": "This Week's \"Cute.\" Narrator 4"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kon-shuu-no-ka-ai-i-tan-tou-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "今週の「可愛い。」担当 5",
+        "translated": {
+          "ko": "이번 주 「귀여워.」 담당 5",
+          "en": "This Week's \"Cute.\" Narrator 5"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kon-shuu-no-ka-ai-i-tan-tou-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "今週の「可愛い。」担当 6",
+        "translated": {
+          "ko": "이번 주 「귀여워.」 담당 6",
+          "en": "This Week's \"Cute.\" Narrator 6"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kon-shuu-no-ka-ai-i-tan-tou-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "今週の「可愛い。」担当 7",
+        "translated": {
+          "ko": "이번 주 「귀여워.」 담당 7",
+          "en": "This Week's \"Cute.\" Narrator 7"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kon-shuu-no-ka-ai-i-tan-tou-8",
+      "name": {
+        "original_lang": "ja",
+        "original": "今週の「可愛い。」担当 8",
+        "translated": {
+          "ko": "이번 주 「귀여워.」 담당 8",
+          "en": "This Week's \"Cute.\" Narrator 8"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kon-shuu-no-ka-ai-i-tan-tou-9",
+      "name": {
+        "original_lang": "ja",
+        "original": "今週の「可愛い。」担当 9",
+        "translated": {
+          "ko": "이번 주 「귀여워.」 담당 9",
+          "en": "This Week's \"Cute.\" Narrator 9"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kon-shuu-no-ka-ai-i-tan-tou-10",
+      "name": {
+        "original_lang": "ja",
+        "original": "今週の「可愛い。」担当 10",
+        "translated": {
+          "ko": "이번 주 「귀여워.」 담당 10",
+          "en": "This Week's \"Cute.\" Narrator 10"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kon-shuu-no-ka-ai-i-tan-tou-11",
+      "name": {
+        "original_lang": "ja",
+        "original": "今週の「可愛い。」担当 11",
+        "translated": {
+          "ko": "이번 주 「귀여워.」 담당 11",
+          "en": "This Week's \"Cute.\" Narrator 11"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kon-shuu-no-ka-ai-i-tan-tou-12",
+      "name": {
+        "original_lang": "ja",
+        "original": "今週の「可愛い。」担当 12",
+        "translated": {
+          "ko": "이번 주 「귀여워.」 담당 12",
+          "en": "This Week's \"Cute.\" Narrator 12"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mobu-sha-chiku-san-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "モブ社畜さんA",
+        "translated": {
+          "ko": "모브 사축 씨 A",
+          "en": "Corporate Slave A"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mobu-sha-chiku-san-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "モブ社畜さんB",
+        "translated": {
+          "ko": "모브 사축 씨 B",
+          "en": "Corporate Slave B"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mobu-sha-chiku-san-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "モブ社畜さんC",
+        "translated": {
+          "ko": "모브 사축 씨 C",
+          "en": "Corporate Slave C"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ojiichan",
+      "name": {
+        "original_lang": "ja",
+        "original": "おじいちゃん",
+        "translated": {
+          "ko": "할아버지",
+          "en": "Grandpa"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "obaachan",
+      "name": {
+        "original_lang": "ja",
+        "original": "おばあちゃん",
+        "translated": {
+          "ko": "할머니",
+          "en": "Grandma"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-i-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "飼い主",
+        "translated": {
+          "ko": "주인",
+          "en": "Dog Owner"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei-sha-in-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性社員A",
+        "translated": {
+          "ko": "남성 사원 A",
+          "en": "Male Employee A"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei-sha-in-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性社員B",
+        "translated": {
+          "ko": "남성 사원 B",
+          "en": "Male Employee B"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei-sha-in-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性社員C",
+        "translated": {
+          "ko": "남성 사원 C",
+          "en": "Male Employee C"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei-sha-in-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性社員A",
+        "translated": {
+          "ko": "여성 사원 A",
+          "en": "Female Employee A"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei-sha-in-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性社員B",
+        "translated": {
+          "ko": "여성 사원 B",
+          "en": "Female Employee B"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yakuzano-jaku-tou-ho-sa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤクザの若頭補佐",
+        "translated": {
+          "ko": "야쿠자 와카가시라 보좌",
+          "en": "Yakuza Deputy"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ta-no-so-in-no-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "他の組員の男",
+        "translated": {
+          "ko": "다른 조직원 남자",
+          "en": "Rival Syndicate Man"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yuurei",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゆうれい",
+        "translated": {
+          "ko": "유령",
+          "en": "Ghost"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sen-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "先生",
+        "translated": {
+          "ko": "선생님",
+          "en": "Teacher"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ma-bou",
+      "name": {
+        "original_lang": "ja",
+        "original": "マー坊",
+        "translated": {
+          "ko": "마보",
+          "en": "Maa-bou"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      }
+    },
+    {
+      "id": "en-den-chiyo",
+      "name": {
+        "original_lang": "ja",
+        "original": "園田チヨ",
+        "translated": {
+          "ko": "소노다 지요",
+          "en": "Chiyo Sonoda"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      }
+    },
+    {
+      "id": "ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "店員",
+        "translated": {
+          "ko": "점원",
+          "en": "Store Clerk"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gaya",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガヤ",
+        "translated": {
+          "ko": "군중",
+          "en": "Background Chatter"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gaya-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガヤA",
+        "translated": {
+          "ko": "군중 A",
+          "en": "Background Chatter A"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gaya-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガヤB",
+        "translated": {
+          "ko": "군중 B",
+          "en": "Background Chatter B"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "female-employee-c",
+      "name": {
+        "original_lang": "en",
+        "original": "Female Employee C",
+        "translated": {
+          "ja": "女性社員C",
+          "ko": "여성 사원 C"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "male-employee-d",
+      "name": {
+        "original_lang": "en",
+        "original": "Male Employee D",
+        "translated": {
+          "ja": "男性社員D",
+          "ko": "남성 사원 D"
+        }
+      },
+      "first_appearance": {
+        "work": "shachiku-san-wa-yojo-yurei-ni-iyasaretai-tv"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A4%BE%E7%95%9C%E3%81%95%E3%82%93%E3%81%AF%E5%B9%BC%E5%A5%B3%E5%B9%BD%E9%9C%8A%E3%81%AB%E7%99%92%E3%81%95%E3%82%8C%E3%81%9F%E3%81%84%E3%80%82",
+      "title": "社畜さんは幼女幽霊に癒されたい。 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24447",
+      "title": "Miss Shachiku and the Little Baby Ghost (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s3",
+      "url": "https://shachikusan.com/staffcast/",
+      "title": "TVアニメ「社畜さんは幼女幽霊に癒されたい。」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s4",
+      "url": "https://ko.wikipedia.org/wiki/%EC%82%AC%EC%B6%95_%EC%94%A8%EB%8A%94_%EA%BC%AC%EB%A7%88_%EC%9C%A0%EB%A0%B9%EC%97%90%EA%B2%8C_%EC%B9%98%EC%9C%A0%EB%B0%9B%EA%B3%A0_%EC%8B%B6%EC%96%B4.",
+      "title": "사축 씨는 꼬마 유령에게 치유받고 싶어. - 위키백과",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s5",
+      "url": "https://en.wikipedia.org/wiki/Miss_Shachiku_and_the_Little_Baby_Ghost",
+      "title": "Miss Shachiku and the Little Baby Ghost - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s6",
+      "url": "https://shachikusan.com/news/103/",
+      "title": "小倉唯さん、金子彩花さん、那谷柊優さんら追加キャスト解禁！",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s7",
+      "url": "https://shachikusan.com/news/77/",
+      "title": "阿澄佳奈、長谷川育美、井上麻里奈 ら追加キャスト解禁！",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s54",
+      "url": "https://shachikusan.com/character/",
+      "title": "TVアニメ「社畜さんは幼女幽霊に癒されたい。」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sui-tou-tai-chuu",
+  "slug": "daichu-mizushima",
+  "name": {
+    "original_lang": "ja",
+    "original": "水島大宙",
+    "latin": "Daichu Mizushima",
+    "translated": {
+      "ko": "미즈시마 다이추",
+      "en": "Daichu Mizushima"
+    },
+    "aliases": {
+      "ja": [
+        "みずしまだいちゅう"
+      ]
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1976-06-14",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E5%B3%B6%E5%A4%A7%E5%AE%99"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E5%B3%B6%E5%A4%A7%E5%AE%99",
+      "title": "水島大宙 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

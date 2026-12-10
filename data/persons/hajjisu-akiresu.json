@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hajjisu-akiresu",
+  "slug": "hajjisu-akiresu",
+  "name": {
+    "original_lang": "ja",
+    "original": "ハッジス・アキレス",
+    "translated": {
+      "ko": "하지스 아킬레스",
+      "en": "Aquiles Hadjis"
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AD%E3%83%90%E5%86%A5%E9%80%94%E6%88%A6%E4%BA%89",
+      "title": "アキバ冥途戦争 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25911",
+      "title": "Akiba Maid War (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

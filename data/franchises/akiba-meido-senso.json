@@ -1,0 +1,1376 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "akiba-meido-senso",
+  "title": {
+    "original_lang": "ja",
+    "original": "アキバ冥途戦争",
+    "latin": "Akiba Meido Senso",
+    "official": {
+      "en": "Akiba Maid War",
+      "ko": "아키바 메이드 전쟁"
+    },
+    "aliases": {
+      "ja": [
+        "あきばめいどせんそう"
+      ]
+    }
+  },
+  "original_media": "anime_original",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AD%E3%83%90%E5%86%A5%E9%80%94%E6%88%A6%E4%BA%89",
+    "ko": "https://ko.wikipedia.org/wiki/%EC%95%84%ED%82%A4%EB%B0%94_%EB%A9%94%EC%9D%B4%EB%93%9C_%EC%A0%84%EC%9F%81",
+    "en": "https://en.wikipedia.org/wiki/Akiba_Maid_War"
+  },
+  "characters": [
+    {
+      "id": "wa-hei-nagomi",
+      "name": {
+        "original_lang": "ja",
+        "original": "和平なごみ",
+        "latin": "Nagomi Wahira",
+        "translated": {
+          "ko": "와히라 나고미",
+          "en": "Nagomi Wahira"
+        },
+        "aliases": {
+          "ja": [
+            "わひらなごみ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "man-nen-ran-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "万年嵐子",
+        "latin": "Ranko Mannen",
+        "translated": {
+          "ko": "만넨 란코",
+          "en": "Ranko Mannen"
+        },
+        "aliases": {
+          "ja": [
+            "まんねんらんこ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "yumechi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゆめち",
+        "translated": {
+          "ko": "유메치",
+          "en": "Yumechi"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "shipon",
+      "name": {
+        "original_lang": "ja",
+        "original": "しぃぽん",
+        "translated": {
+          "ko": "시폰",
+          "en": "Shiipon"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "zoya",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゾーヤ",
+        "translated": {
+          "ko": "조야",
+          "en": "Zoya"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "ten-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "店長",
+        "translated": {
+          "ko": "점장",
+          "en": "Manager"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "gyo-to-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "御徒町",
+        "latin": "Okachimachi",
+        "translated": {
+          "ko": "오카치마치",
+          "en": "Okachimachi"
+        },
+        "aliases": {
+          "ja": [
+            "おかちまち"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "nagu",
+      "name": {
+        "original_lang": "ja",
+        "original": "凪",
+        "latin": "Nagi",
+        "translated": {
+          "ko": "나기",
+          "en": "Nagi"
+        },
+        "aliases": {
+          "ja": [
+            "なぎ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "shu-ri-ritsu-te-oku",
+      "name": {
+        "original_lang": "ja",
+        "original": "取り立て屋",
+        "translated": {
+          "ko": "수금업자",
+          "en": "Debt Collector"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "sa-ya-minori",
+      "name": {
+        "original_lang": "ja",
+        "original": "佐野みのり",
+        "latin": "Minori Sano",
+        "translated": {
+          "ko": "사노 미노리",
+          "en": "Minori Sano"
+        },
+        "aliases": {
+          "ja": [
+            "さのみのり"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "konkonkafe-ten-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "コンコンカフェ店長",
+        "translated": {
+          "ko": "콘콘 카페 점장",
+          "en": "Konkon Cafe Manager"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "chuu-ken-meidoggu-ten-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "忠犬メイドッグ店長",
+        "translated": {
+          "ko": "충견 메이도그 점장",
+          "en": "Faithful Maidog Manager"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "kun-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "薫子",
+        "latin": "Kaoruko",
+        "translated": {
+          "ko": "카오루코",
+          "en": "Kaoruko"
+        },
+        "aliases": {
+          "ja": [
+            "かおるこ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "shi-shi-esumeido",
+      "name": {
+        "original_lang": "ja",
+        "original": "獅子エースメイド",
+        "translated": {
+          "ko": "사자 에이스 메이드",
+          "en": "Lion Ace Maid"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "gyuu-esumeido",
+      "name": {
+        "original_lang": "ja",
+        "original": "牛エースメイド",
+        "translated": {
+          "ko": "소 에이스 메이드",
+          "en": "Cow Ace Maid"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "byou-esumeido",
+      "name": {
+        "original_lang": "ja",
+        "original": "猫エースメイド",
+        "translated": {
+          "ko": "고양이 에이스 메이드",
+          "en": "Cat Ace Maid"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "yuu-esumeido",
+      "name": {
+        "original_lang": "ja",
+        "original": "熊エースメイド",
+        "translated": {
+          "ko": "곰 에이스 메이드",
+          "en": "Bear Ace Maid"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "tai-so-yaku-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "袋鼠役員",
+        "translated": {
+          "ko": "캥거루 임원",
+          "en": "Kangaroo Executive"
+        },
+        "aliases": {
+          "en": [
+            "Opossum Executive"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "gyuu-yaku-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "牛役員",
+        "translated": {
+          "ko": "소 임원",
+          "en": "Cow Executive"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "yuu-yaku-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "熊役員",
+        "translated": {
+          "ko": "곰 임원",
+          "en": "Bear Executive"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "byou-yaku-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "猫役員",
+        "translated": {
+          "ko": "고양이 임원",
+          "en": "Cat Executive"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "ai-bi-supanova-san-gan",
+      "name": {
+        "original_lang": "ja",
+        "original": "愛美・スーパーノヴァ・山岸",
+        "translated": {
+          "ko": "마나미 슈퍼노바 야마기시",
+          "en": "Manami Supernova Yamagishi"
+        },
+        "aliases": {
+          "ja": [
+            "まなみすーぱーのゔぁやまぎし"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "miyabi",
+      "name": {
+        "original_lang": "ja",
+        "original": "みやび",
+        "translated": {
+          "ko": "미야비",
+          "en": "Miyabi"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "nerura",
+      "name": {
+        "original_lang": "ja",
+        "original": "ねるら",
+        "translated": {
+          "ko": "네루라",
+          "en": "Nerula"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "u-en-wa-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "宇垣和枝",
+        "latin": "Kazue Ugaki",
+        "translated": {
+          "ko": "우가키 가즈에",
+          "en": "Kazue Ugaki"
+        },
+        "aliases": {
+          "ja": [
+            "うがきかずえ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "chukichukitsukichan-ten-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "チュキチュキつきちゃん店長",
+        "translated": {
+          "ko": "츄키츄키 츠키짱 점장",
+          "en": "Chuki-Chuki Tsuki-chan Manager"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "shin-ryaku-kafedesutoron-ten-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "侵略カフェですとろん店長",
+        "translated": {
+          "ko": "침략 카페 데스트론 점장",
+          "en": "Invasion Cafe Destron Manager"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "kasumi",
+      "name": {
+        "original_lang": "ja",
+        "original": "カスミ",
+        "translated": {
+          "ko": "카스미",
+          "en": "Kasumi"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "mori",
+      "name": {
+        "original_lang": "ja",
+        "original": "モリィ",
+        "translated": {
+          "ko": "모리",
+          "en": "Morii"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "eru",
+      "name": {
+        "original_lang": "ja",
+        "original": "エル",
+        "translated": {
+          "ko": "엘",
+          "en": "Elle"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "chukichukitsukichanmeido",
+      "name": {
+        "original_lang": "ja",
+        "original": "チュキチュキつきちゃんメイド",
+        "translated": {
+          "ko": "츄키츄키 츠키짱 메이드",
+          "en": "Chuki-Chuki Tsuki-chan Maid"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "tai-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "大将",
+        "translated": {
+          "ko": "대장",
+          "en": "Ramen Shop Owner"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "an-kin-gyou-sha-dai-hyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "闇金業者代表",
+        "translated": {
+          "ko": "사채업자 대표",
+          "en": "Loan Shark Boss"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "dirameido",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディーラーメイド",
+        "translated": {
+          "ko": "딜러 메이드",
+          "en": "Dealer Maid"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "hei-i-tatsu-dai",
+      "name": {
+        "original_lang": "ja",
+        "original": "平伊達乃",
+        "latin": "Dateno Taira",
+        "translated": {
+          "ko": "다이라 다테노",
+          "en": "Dateno Taira"
+        },
+        "aliases": {
+          "ja": [
+            "たいらだての"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "bi-sen-dai",
+      "name": {
+        "original_lang": "ja",
+        "original": "美千代",
+        "latin": "Michiyo",
+        "translated": {
+          "ko": "미치요",
+          "en": "Michiyo"
+        },
+        "aliases": {
+          "ja": [
+            "みちよ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "kei-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "刑事",
+        "translated": {
+          "ko": "형사",
+          "en": "Detective"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "matsu-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "末広",
+        "latin": "Suehiro",
+        "translated": {
+          "ko": "스에히로",
+          "en": "Suehiro"
+        },
+        "aliases": {
+          "ja": [
+            "すえひろ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "seki-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "赤井",
+        "latin": "Akai",
+        "translated": {
+          "ko": "아카이",
+          "en": "Akai"
+        },
+        "aliases": {
+          "ja": [
+            "あかい"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "sei-den",
+      "name": {
+        "original_lang": "ja",
+        "original": "青田",
+        "latin": "Aota",
+        "translated": {
+          "ko": "아오타",
+          "en": "Aota"
+        },
+        "aliases": {
+          "ja": [
+            "あおた"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "ryoku-sen",
+      "name": {
+        "original_lang": "ja",
+        "original": "緑川",
+        "latin": "Midorikawa",
+        "translated": {
+          "ko": "미도리카와",
+          "en": "Midorikawa"
+        },
+        "aliases": {
+          "ja": [
+            "みどりかわ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "hose",
+      "name": {
+        "original_lang": "ja",
+        "original": "ホセ",
+        "translated": {
+          "ko": "호세",
+          "en": "Jose"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "ruisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルイス",
+        "translated": {
+          "ko": "루이스",
+          "en": "Luis"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "antonio",
+      "name": {
+        "original_lang": "ja",
+        "original": "アントニオ",
+        "translated": {
+          "ko": "안토니오",
+          "en": "Antonio"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "o-hou-you",
+      "name": {
+        "original_lang": "ja",
+        "original": "お萌様",
+        "latin": "Omoe-sama",
+        "translated": {
+          "ko": "오모에 님",
+          "en": "Lady Omoe"
+        },
+        "aliases": {
+          "ja": [
+            "おもえさま"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ko-esumeido",
+      "name": {
+        "original_lang": "ja",
+        "original": "狐エースメイド",
+        "translated": {
+          "ko": "여우 에이스 메이드",
+          "en": "Fox Ace Maid"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "pyuamirukimasami",
+      "name": {
+        "original_lang": "ja",
+        "original": "ピュアミルキーまさみ",
+        "translated": {
+          "ko": "퓨어 밀키 마사미",
+          "en": "Pure Milky Masami"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "faitokurabu-jou-ren-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファイトクラブ常連客",
+        "translated": {
+          "ko": "파이트 클럽 단골손님",
+          "en": "Fight Club Regular"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "meidofesu-shi-kai-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイドフェス司会者",
+        "translated": {
+          "ko": "메이드 페스 사회자",
+          "en": "Maid Festival MC"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "boku-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "木島",
+        "translated": {
+          "ko": "기지마",
+          "en": "Kijima"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "kirin-ten-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "キリン店長",
+        "translated": {
+          "ko": "기린 점장",
+          "en": "Giraffe Manager"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "ya-kyuu-chuu-kei-no-kai-setsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "野球中継の解説",
+        "translated": {
+          "ko": "야구 중계 해설",
+          "en": "Baseball Broadcast Commentator"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "nyusukyasuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニュースキャスター",
+        "translated": {
+          "ko": "뉴스캐스터",
+          "en": "Newscaster"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "esutetishan",
+      "name": {
+        "original_lang": "ja",
+        "original": "エステティシャン",
+        "translated": {
+          "ko": "에스테티션",
+          "en": "Esthetician"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "you-esumeido",
+      "name": {
+        "original_lang": "ja",
+        "original": "羊エースメイド",
+        "translated": {
+          "ko": "양 에이스 메이드",
+          "en": "Sheep Ace Maid"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "tai-so-esumeido",
+      "name": {
+        "original_lang": "ja",
+        "original": "袋鼠エースメイド",
+        "translated": {
+          "ko": "캥거루 에이스 메이드",
+          "en": "Kangaroo Ace Maid"
+        },
+        "aliases": {
+          "en": [
+            "Opossum Ace Maid"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "usagi-ten-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウサギ店長",
+        "translated": {
+          "ko": "토끼 점장",
+          "en": "Rabbit Manager"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      }
+    },
+    {
+      "id": "meidoshipunomeido",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイドシープのメイド",
+        "translated": {
+          "ko": "메이드 쉽의 메이드",
+          "en": "Maid Sheep Maid"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "meidoshipunomeido-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイドシープのメイド 2",
+        "translated": {
+          "ko": "메이드 쉽의 메이드 2",
+          "en": "Maid Sheep Maid 2"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "upazumobu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウーパーズモブ",
+        "translated": {
+          "ko": "우파즈 모브",
+          "en": "Upaz Extra"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "upazumobu-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウーパーズモブ 2",
+        "translated": {
+          "ko": "우파즈 모브 2",
+          "en": "Upaz Extra 2"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ai-bi-no-bu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "愛美の部下",
+        "translated": {
+          "ko": "마나미의 부하",
+          "en": "Manami's Subordinate"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ai-bi-no-bu-ka-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "愛美の部下 2",
+        "translated": {
+          "ko": "마나미의 부하 2",
+          "en": "Manami's Subordinate 2"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ai-bi-no-bu-ka-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "愛美の部下 3",
+        "translated": {
+          "ko": "마나미의 부하 3",
+          "en": "Manami's Subordinate 3"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ai-bi-no-bu-ka-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "愛美の部下 4",
+        "translated": {
+          "ko": "마나미의 부하 4",
+          "en": "Manami's Subordinate 4"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ai-bi-no-bu-ka-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "愛美の部下 5",
+        "translated": {
+          "ko": "마나미의 부하 5",
+          "en": "Manami's Subordinate 5"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "boku-tou-no-bu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "木島の部下",
+        "translated": {
+          "ko": "기지마의 부하",
+          "en": "Kijima's Subordinate"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "boku-tou-no-bu-ka-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "木島の部下 2",
+        "translated": {
+          "ko": "기지마의 부하 2",
+          "en": "Kijima's Subordinate 2"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "i-tatsu-dai-no-bu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "伊達乃の部下",
+        "translated": {
+          "ko": "다테노의 부하",
+          "en": "Dateno's Subordinate"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "i-tatsu-dai-no-bu-ka-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "伊達乃の部下 2",
+        "translated": {
+          "ko": "다테노의 부하 2",
+          "en": "Dateno's Subordinate 2"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "客",
+        "translated": {
+          "ko": "손님",
+          "en": "Customer"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyaku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "客 2",
+        "translated": {
+          "ko": "손님 2",
+          "en": "Customer 2"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyaku-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "客 3",
+        "translated": {
+          "ko": "손님 3",
+          "en": "Customer 3"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyaku-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "客 4",
+        "translated": {
+          "ko": "손님 4",
+          "en": "Customer 4"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客",
+        "translated": {
+          "ko": "관객",
+          "en": "Spectator"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-kyaku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客 2",
+        "translated": {
+          "ko": "관객 2",
+          "en": "Spectator 2"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-satsu-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "警察官",
+        "translated": {
+          "ko": "경찰관",
+          "en": "Police Officer"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "abekku",
+      "name": {
+        "original_lang": "ja",
+        "original": "アベック",
+        "translated": {
+          "ko": "커플",
+          "en": "Couple"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "go-hai",
+      "name": {
+        "original_lang": "ja",
+        "original": "後輩",
+        "translated": {
+          "ko": "후배",
+          "en": "Junior"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "couple",
+      "name": {
+        "original_lang": "en",
+        "original": "Couple",
+        "translated": {
+          "ja": "カップル",
+          "ko": "커플"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "maid",
+      "name": {
+        "original_lang": "en",
+        "original": "Maid",
+        "translated": {
+          "ja": "メイド",
+          "ko": "메이드"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "customer",
+      "name": {
+        "original_lang": "en",
+        "original": "Customer",
+        "translated": {
+          "ja": "客",
+          "ko": "손님"
+        }
+      },
+      "first_appearance": {
+        "work": "akiba-meido-senso-tv"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AD%E3%83%90%E5%86%A5%E9%80%94%E6%88%A6%E4%BA%89",
+      "title": "アキバ冥途戦争 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25911",
+      "title": "Akiba Maid War (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s3",
+      "url": "https://akibamaidwar.com/staff_cast",
+      "title": "STAFF & CAST | TVアニメ「アキバ冥途戦争」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s4",
+      "url": "https://ko.wikipedia.org/wiki/%EC%95%84%ED%82%A4%EB%B0%94_%EB%A9%94%EC%9D%B4%EB%93%9C_%EC%A0%84%EC%9F%81",
+      "title": "아키바 메이드 전쟁 - 위키백과",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s5",
+      "url": "https://en.wikipedia.org/wiki/Akiba_Maid_War",
+      "title": "Akiba Maid War - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s6",
+      "url": "https://akibamaidwar.com/character/detail/?character=suehiro",
+      "title": "末広 CHARACTER | TVアニメ「アキバ冥途戦争」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sai-tou-fuu-shi",
+  "slug": "fuko-saito",
+  "name": {
+    "original_lang": "ja",
+    "original": "斎藤楓子",
+    "latin": "Fuko Saito",
+    "translated": {
+      "ko": "사이토 후코",
+      "en": "Fuko Saito"
+    },
+    "aliases": {
+      "ja": [
+        "さいとうふうこ"
+      ]
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1984-08-28",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%96%8E%E8%97%A4%E6%A5%93%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%8E%E8%97%A4%E6%A5%93%E5%AD%90",
+      "title": "斎藤楓子 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}
