@@ -1,0 +1,2610 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "mao-gakuin-no-futekigosha",
+  "title": {
+    "original_lang": "ja",
+    "original": "魔王学院の不適合者 〜史上最強の魔王の始祖、転生して子孫たちの学校へ通う〜",
+    "latin": "Maoh Gakuin no Futekigousha",
+    "official": {
+      "ko": "마왕학원의 부적합자 ~사상 최강의 마왕인 시조, 전생해서 자손들의 학교에 다니다~",
+      "en": "The Misfit of Demon King Academy"
+    },
+    "aliases": {
+      "ja": [
+        "魔王学院の不適合者",
+        "魔王学院",
+        "まおうがくいんのふてきごうしゃしじょうさいきょうのまおうのしそてんせいしてしそんたちのがっこうへかよう"
+      ],
+      "ko": [
+        "마왕학원의 부적합자"
+      ],
+      "en": [
+        "The Misfit of Demon King Academy: History's Strongest Demon King Reincarnates and Goes to School with His Descendants"
+      ]
+    }
+  },
+  "original_media": "light_novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%AD%94%E7%8E%8B%E5%AD%A6%E9%99%A2%E3%81%AE%E4%B8%8D%E9%81%A9%E5%90%88%E8%80%85_%E3%80%9C%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%BC%B7%E3%81%AE%E9%AD%94%E7%8E%8B%E3%81%AE%E5%A7%8B%E7%A5%96%E3%80%81%E8%BB%A2%E7%94%9F%E3%81%97%E3%81%A6%E5%AD%90%E5%AD%AB%E3%81%9F%E3%81%A1%E3%81%AE%E5%AD%A6%E6%A0%A1%E3%81%B8%E9%80%9A%E3%81%86%E3%80%9C",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%99%95%ED%95%99%EC%9B%90%EC%9D%98_%EB%B6%80%EC%A0%81%ED%95%A9%EC%9E%90_~%EC%82%AC%EC%83%81_%EC%B5%9C%EA%B0%95%EC%9D%98_%EB%A7%88%EC%99%95%EC%9D%B8_%EC%8B%9C%EC%A1%B0%2C_%EC%A0%84%EC%83%9D%ED%95%B4%EC%84%9C_%EC%9E%90%EC%86%90%EB%93%A4%EC%9D%98_%ED%95%99%EA%B5%90%EC%97%90_%EB%8B%A4%EB%8B%88%EB%8B%A4~",
+    "en": "https://en.wikipedia.org/wiki/The_Misfit_of_Demon_King_Academy"
+  },
+  "characters": [
+    {
+      "id": "anosu-vorudigodo",
+      "name": {
+        "original_lang": "ja",
+        "original": "アノス・ヴォルディゴード",
+        "translated": {
+          "ko": "아노스 볼디고드",
+          "en": "Anos Voldigoad"
+        },
+        "aliases": {
+          "ja": [
+            "アノシュ・ポルティコーロ",
+            "アノス"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "misha-nekuron",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミーシャ・ネクロン",
+        "translated": {
+          "ko": "미샤 네크론",
+          "en": "Misha Necron"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "sasha-nekuron",
+      "name": {
+        "original_lang": "ja",
+        "original": "サーシャ・ネクロン",
+        "translated": {
+          "ko": "사샤 네크론",
+          "en": "Sasha Necron"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "rei-guranzudori",
+      "name": {
+        "original_lang": "ja",
+        "original": "レイ・グランズドリィ",
+        "translated": {
+          "ko": "레이 그란즈드리",
+          "en": "Lay Glanzudlii"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "misa-iriorogu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミサ・イリオローグ",
+        "translated": {
+          "ko": "미사 일리오로그",
+          "en": "Misa Ilioroagu"
+        },
+        "aliases": {
+          "ja": [
+            "ミサ・レグリア"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "ereonoru-bianka",
+      "name": {
+        "original_lang": "ja",
+        "original": "エレオノール・ビアンカ",
+        "translated": {
+          "ko": "엘레오노르 비앙카",
+          "en": "Eleonore Bianca"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "izabera",
+      "name": {
+        "original_lang": "ja",
+        "original": "イザベラ",
+        "translated": {
+          "ko": "이자벨라",
+          "en": "Izabella"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "gusuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "グスタ",
+        "translated": {
+          "ko": "구스타",
+          "en": "Gusta"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "emiria-rudoueru",
+      "name": {
+        "original_lang": "ja",
+        "original": "エミリア・ルードウェル",
+        "translated": {
+          "ko": "에밀리아 루드웰",
+          "en": "Emilia Ludowell"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "zeshia-kanon-ijeishika",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゼシア・カノン・イジェイシカ",
+        "translated": {
+          "ko": "제시아 카논 이제이시카",
+          "en": "Zeshia Kanon Ijaysica"
+        },
+        "aliases": {
+          "ja": [
+            "ゼシア・カノン・インジェイシカ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "zeshia-bianka",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゼシア・ビアンカ",
+        "translated": {
+          "ko": "제시아 비앙카",
+          "en": "Zeshia Bianca"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "menou-hisutoria",
+      "name": {
+        "original_lang": "ja",
+        "original": "メノウ・ヒーストリア",
+        "translated": {
+          "ko": "메노우 히스트리아",
+          "en": "Menou Historia"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "jeruga",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジェルガ",
+        "translated": {
+          "ko": "제르가",
+          "en": "Jerga"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "shira-guranzudori",
+      "name": {
+        "original_lang": "ja",
+        "original": "シーラ・グランズドリィ",
+        "translated": {
+          "ko": "실라 그란즈드리",
+          "en": "Sheila Glanzudlii"
+        },
+        "aliases": {
+          "ja": [
+            "シーラ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "erudora-zaia",
+      "name": {
+        "original_lang": "ja",
+        "original": "エルドラ・ザイア",
+        "translated": {
+          "ko": "엘도라 자이아",
+          "en": "Eldora Zaia"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "meruheisu-boran",
+      "name": {
+        "original_lang": "ja",
+        "original": "メルヘイス・ボラン",
+        "translated": {
+          "ko": "멜헤이스 보란",
+          "en": "Melheis Boran"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "medoin-gasa",
+      "name": {
+        "original_lang": "ja",
+        "original": "メドイン・ガーサ",
+        "translated": {
+          "ko": "메도인 가사",
+          "en": "Medoin Garsa"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "zoro-angato",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゾロ・アンガート",
+        "translated": {
+          "ko": "조로 안가트",
+          "en": "Zoro Angart"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "idoru-anzeo",
+      "name": {
+        "original_lang": "ja",
+        "original": "イドル・アンゼオ",
+        "translated": {
+          "ko": "이돌 안제오",
+          "en": "Ydol Anzeo"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "gaiosu-anzemu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガイオス・アンゼム",
+        "translated": {
+          "ko": "가이오스 안젬",
+          "en": "Gaios Anzem"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "aivisu-nekuron",
+      "name": {
+        "original_lang": "ja",
+        "original": "アイヴィス・ネクロン",
+        "translated": {
+          "ko": "아이비스 네크론",
+          "en": "Ivis Necron"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "eren-mihaisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "エレン・ミハイス",
+        "translated": {
+          "ko": "엘렌 미하이스",
+          "en": "Ellen Mihais"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "jeshika-aneto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジェシカ・アーネート",
+        "translated": {
+          "ko": "제시카 아네트",
+          "en": "Jessica Arnet"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "maia-zemuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "マイア・ゼムト",
+        "translated": {
+          "ko": "마이아 젬트",
+          "en": "Maia Zemut"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "nono-inota",
+      "name": {
+        "original_lang": "ja",
+        "original": "ノノ・イノータ",
+        "translated": {
+          "ko": "노노 이노타",
+          "en": "Nono Inota"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "shia-minshen",
+      "name": {
+        "original_lang": "ja",
+        "original": "シア・ミンシェン",
+        "translated": {
+          "ko": "시아 민셴",
+          "en": "Xia Minsheng"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "himuka-houra",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒムカ・ホウラ",
+        "translated": {
+          "ko": "히무카 호우라",
+          "en": "Himka Houra"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "kasa-kurunoa",
+      "name": {
+        "original_lang": "ja",
+        "original": "カーサ・クルノア",
+        "translated": {
+          "ko": "카사 쿠르노아",
+          "en": "Carsa Kurnoah"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "sheria-nijemu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シェリア・ニジェム",
+        "translated": {
+          "ko": "셰리아 니젬",
+          "en": "Shelia Nijem"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "ribesuto-eini",
+      "name": {
+        "original_lang": "ja",
+        "original": "リーベスト・エイニー",
+        "translated": {
+          "ko": "리베스트 에이니",
+          "en": "Rivest Aynie"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "erio-rudoueru",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリオ・ルードウェル",
+        "translated": {
+          "ko": "엘리오 루드웰",
+          "en": "Elio Ludowell"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "kuruto-rudoueru",
+      "name": {
+        "original_lang": "ja",
+        "original": "クルト・ルードウェル",
+        "translated": {
+          "ko": "쿠르트 루드웰",
+          "en": "Krut Ludowell"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "zepesu-indu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゼペス・インドゥ",
+        "translated": {
+          "ko": "제페스 인두",
+          "en": "Zepes Indu"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "riorugu-indu",
+      "name": {
+        "original_lang": "ja",
+        "original": "リオルグ・インドゥ",
+        "translated": {
+          "ko": "리오르그 인두",
+          "en": "Leorig Indu"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "raosu-kanon-jirufo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラオス・カノン・ジルフォー",
+        "translated": {
+          "ko": "라오스 카논 질포",
+          "en": "Laos Kanon Jilfor"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "haine-kanon-iorugu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハイネ・カノン・イオルグ",
+        "translated": {
+          "ko": "하이네 카논 이오르그",
+          "en": "Heine Kanon Iorg"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "redoriano-kanon-azesuchen",
+      "name": {
+        "original_lang": "ja",
+        "original": "レドリアーノ・カノン・アゼスチェン",
+        "translated": {
+          "ko": "레드리아노 카논 아제스첸",
+          "en": "Ledriano Kanon Azeschen"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "diego-kanon-ijeishika",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディエゴ・カノン・イジェイシカ",
+        "translated": {
+          "ko": "디에고 카논 이제이시카",
+          "en": "Diego Kanon Ijaysica"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "yuu-sha-kanon",
+      "name": {
+        "original_lang": "ja",
+        "original": "勇者カノン",
+        "translated": {
+          "ko": "용사 카논",
+          "en": "Kanon"
+        },
+        "aliases": {
+          "ja": [
+            "カノン"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "shin-reguria",
+      "name": {
+        "original_lang": "ja",
+        "original": "シン・レグリア",
+        "translated": {
+          "ko": "신 레글리아",
+          "en": "Shin Reglia"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "ji-no-ban-shin-eugo-ra-raviazu",
+      "name": {
+        "original_lang": "ja",
+        "original": "時の番神エウゴ・ラ・ラヴィアズ",
+        "translated": {
+          "ko": "에우고 라 라비아즈",
+          "en": "Eugo La Raviaz"
+        },
+        "aliases": {
+          "ja": [
+            "エウゴ・ラ・ラヴィアズ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "merissa-nomado",
+      "name": {
+        "original_lang": "ja",
+        "original": "メリッサ・ノマド",
+        "translated": {
+          "ko": "멜리사 노마드",
+          "en": "Melissa Nomad"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "mei-no-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "謎の声",
+        "translated": {
+          "ko": "수수께끼의 목소리",
+          "en": "Mysterious voice"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "avosu-diruhevia",
+      "name": {
+        "original_lang": "ja",
+        "original": "アヴォス・ディルヘヴィア",
+        "translated": {
+          "ko": "아보스 딜헤비아",
+          "en": "Avos Dilhevia"
+        }
+      },
+      "spoiler": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "aisha",
+      "name": {
+        "original_lang": "ja",
+        "original": "アイシャ",
+        "translated": {
+          "ko": "아이샤",
+          "en": "Aisha"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "fukurou",
+      "name": {
+        "original_lang": "ja",
+        "original": "フクロウ",
+        "translated": {
+          "ko": "부엉이",
+          "en": "Owl"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "fukurou-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "フクロウ 2",
+        "translated": {
+          "ko": "부엉이 2",
+          "en": "Owl 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "fukurou-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "フクロウ 3",
+        "translated": {
+          "ko": "부엉이 3",
+          "en": "Owl 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "fukurou-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "フクロウ 4",
+        "translated": {
+          "ko": "부엉이 4",
+          "en": "Owl 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "dan-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子",
+        "translated": {
+          "ko": "남자아이",
+          "en": "Boy"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "koku-fuku-dan-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒服男子",
+        "translated": {
+          "ko": "흑복 남학생",
+          "en": "Boy in black uniform"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "tou-batsu-gun",
+      "name": {
+        "original_lang": "ja",
+        "original": "討伐軍",
+        "translated": {
+          "ko": "토벌군 병사",
+          "en": "Subjugation army soldier"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "ribesuto-han-dan-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "リーベスト班男子",
+        "translated": {
+          "ko": "리베스트 반 남학생",
+          "en": "Boy in Rivest's group"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "ju-ken-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "受験生",
+        "translated": {
+          "ko": "수험생",
+          "en": "Examinee"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "koku-fuku-dan-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒服男子 2",
+        "translated": {
+          "ko": "흑복 남학생 2",
+          "en": "Boy in black uniform 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "ju-ken-sei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "受験生 2",
+        "translated": {
+          "ko": "수험생 2",
+          "en": "Examinee 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "haku-fuku-dan-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "白服男子",
+        "translated": {
+          "ko": "백복 남학생",
+          "en": "Boy in white uniform"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "koku-fuku-dan-shi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒服男子 3",
+        "translated": {
+          "ko": "흑복 남학생 3",
+          "en": "Boy in black uniform 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "kou-zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "皇族",
+        "translated": {
+          "ko": "황족",
+          "en": "Royal"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "ma-ou-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔王兵",
+        "translated": {
+          "ko": "마왕군 병사",
+          "en": "Demon King soldier"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "koku-fuku-dan-shi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒服男子 4",
+        "translated": {
+          "ko": "흑복 남학생 4",
+          "en": "Boy in black uniform 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "kou-zoku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "皇族 2",
+        "translated": {
+          "ko": "황족 2",
+          "en": "Royal 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "kan-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客",
+        "translated": {
+          "ko": "관객",
+          "en": "Spectator"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "koku-fuku-dan-shi-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒服男子 5",
+        "translated": {
+          "ko": "흑복 남학생 5",
+          "en": "Boy in black uniform 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "yuu-sha-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "勇者兵",
+        "translated": {
+          "ko": "용사군 병사",
+          "en": "Hero soldier"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "gi-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "義父",
+        "translated": {
+          "ko": "장인",
+          "en": "Father-in-law"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "koku-fuku-dan-shi-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒服男子 6",
+        "translated": {
+          "ko": "흑복 남학생 6",
+          "en": "Boy in black uniform 6"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "tou-batsu-gun-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "討伐軍 2",
+        "translated": {
+          "ko": "토벌군 병사 2",
+          "en": "Subjugation army soldier 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "ribesuto-han-dan-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "リーベスト班男子 2",
+        "translated": {
+          "ko": "리베스트 반 남학생 2",
+          "en": "Boy in Rivest's group 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "yuu-sha-hei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "勇者兵 2",
+        "translated": {
+          "ko": "용사군 병사 2",
+          "en": "Hero soldier 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "koku-fuku-jo-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒服女子",
+        "translated": {
+          "ko": "흑복 여학생",
+          "en": "Girl in black uniform"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "koku-fuku-jo-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒服女子 2",
+        "translated": {
+          "ko": "흑복 여학생 2",
+          "en": "Girl in black uniform 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "koku-fuku-jo-shi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒服女子 3",
+        "translated": {
+          "ko": "흑복 여학생 3",
+          "en": "Girl in black uniform 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "koku-fuku-jo-shi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒服女子 4",
+        "translated": {
+          "ko": "흑복 여학생 4",
+          "en": "Girl in black uniform 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "haku-fuku-dan-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "白服男子 2",
+        "translated": {
+          "ko": "백복 남학생 2",
+          "en": "Boy in white uniform 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "ribesuto-han-dan-shi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "リーベスト班男子 3",
+        "translated": {
+          "ko": "리베스트 반 남학생 3",
+          "en": "Boy in Rivest's group 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "yuu-sha-hei-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "勇者兵 3",
+        "translated": {
+          "ko": "용사군 병사 3",
+          "en": "Hero soldier 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "audience",
+      "name": {
+        "original_lang": "en",
+        "original": "Audience",
+        "translated": {
+          "ko": "관객",
+          "ja": "観客"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "brave-soldier",
+      "name": {
+        "original_lang": "en",
+        "original": "Brave Soldier",
+        "translated": {
+          "ko": "용사군 병사",
+          "ja": "勇者兵"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "demon-king-soldier",
+      "name": {
+        "original_lang": "en",
+        "original": "Demon King Soldier",
+        "translated": {
+          "ko": "마왕군 병사",
+          "ja": "魔王兵"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-1"
+      }
+    },
+    {
+      "id": "tai-sei-rei-reno",
+      "name": {
+        "original_lang": "ja",
+        "original": "大精霊レノ",
+        "translated": {
+          "ko": "대정령 레노",
+          "en": "Great Spirit Leno"
+        },
+        "aliases": {
+          "ja": [
+            "レノ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "shi-shi-ou-erudomedo-ditijon",
+      "name": {
+        "original_lang": "ja",
+        "original": "熾死王エールドメード・ディティジョン",
+        "translated": {
+          "ko": "에일드메이드 디티존",
+          "en": "Erdomaid Dittijohn"
+        },
+        "aliases": {
+          "ja": [
+            "エールドメード・ディティジョン"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "arukana",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルカナ",
+        "translated": {
+          "ko": "아르카나",
+          "en": "Arcana"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "ahide-arobo-agatse",
+      "name": {
+        "original_lang": "ja",
+        "original": "アヒデ・アロボ・アガーツェ",
+        "translated": {
+          "ko": "아히데 아로보 아가체",
+          "en": "Ahide Alobo Agatze"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "sou-zou-shin-miritia",
+      "name": {
+        "original_lang": "ja",
+        "original": "創造神ミリティア",
+        "translated": {
+          "ko": "창조신 밀리티아",
+          "en": "Militia"
+        },
+        "aliases": {
+          "ja": [
+            "ミリティア"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "ten-fu-shin-nousugaria",
+      "name": {
+        "original_lang": "ja",
+        "original": "天父神ノウスガリア",
+        "translated": {
+          "ko": "천부신 노우스갈리아",
+          "en": "Nousgalia"
+        },
+        "aliases": {
+          "ja": [
+            "ノウスガリア"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "ramon-aiba",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラモン・アイバー",
+        "translated": {
+          "ko": "라몬 아이버",
+          "en": "Ramon Iver"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "aramisu-erutimo",
+      "name": {
+        "original_lang": "ja",
+        "original": "アラミス・エルティモ",
+        "translated": {
+          "ko": "아라미스 엘티모",
+          "en": "Aramis Eltimo"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "nihido",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニヒド",
+        "translated": {
+          "ko": "니히드",
+          "en": "Nihid"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "rina",
+      "name": {
+        "original_lang": "ja",
+        "original": "リィナ",
+        "translated": {
+          "ko": "리나",
+          "en": "Lyna"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "in-rou-jennuru",
+      "name": {
+        "original_lang": "ja",
+        "original": "隠狼ジェンヌル",
+        "translated": {
+          "ko": "은랑 젠눌",
+          "en": "Jennul"
+        },
+        "aliases": {
+          "ja": [
+            "ジェンヌル"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "fuu-to-rai-no-sei-rei-gigadeasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "風と雷の精霊ギガデアス",
+        "translated": {
+          "ko": "바람과 번개의 정령 기가데아스",
+          "en": "Gigadeas"
+        },
+        "aliases": {
+          "ja": [
+            "ギガデアス"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "tai-sen-no-ju-boku-migeronofu",
+      "name": {
+        "original_lang": "ja",
+        "original": "大戦の樹木ミゲロノフ",
+        "translated": {
+          "ko": "대전의 수목 미게로노프",
+          "en": "Migeronov"
+        },
+        "aliases": {
+          "ja": [
+            "ミゲロノフ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "kyou-iku-no-tai-ju-eniyunien",
+      "name": {
+        "original_lang": "ja",
+        "original": "教育の大樹エニユニエン",
+        "translated": {
+          "ko": "교육의 대수 에니유니엔",
+          "en": "Eniyunien"
+        },
+        "aliases": {
+          "ja": [
+            "エニユニエン"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "sui-no-tai-sei-rei-riniyon",
+      "name": {
+        "original_lang": "ja",
+        "original": "水の大精霊リニヨン",
+        "translated": {
+          "ko": "물의 대정령 리니욘",
+          "en": "Lignon"
+        },
+        "aliases": {
+          "ja": [
+            "リニヨン"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "igaresu-ijeishika",
+      "name": {
+        "original_lang": "ja",
+        "original": "イガレス・イジェイシカ",
+        "translated": {
+          "ko": "이가레스 이제이시카",
+          "en": "Igales Ijaysica"
+        },
+        "aliases": {
+          "ja": [
+            "イガレス"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "debidora",
+      "name": {
+        "original_lang": "ja",
+        "original": "デビドラ",
+        "translated": {
+          "ko": "데비드라",
+          "en": "Devidra"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "jiku-ozuma",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジーク・オズマ",
+        "translated": {
+          "ko": "지크 오즈마",
+          "en": "Zeke Ozma"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "gerado-azurema",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲラド・アズレマ",
+        "translated": {
+          "ko": "게라드 아즈레마",
+          "en": "Gerard Azulema"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "zaburo-gezu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ザブロ・ゲーズ",
+        "translated": {
+          "ko": "자브로 게즈",
+          "en": "Zabro Gaze"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "rinka-seourunesu",
+      "name": {
+        "original_lang": "ja",
+        "original": "リンカ・セオウルネス",
+        "translated": {
+          "ko": "린카 세오울네스",
+          "en": "Linka Theourness"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "mei-ou-ijesu-kodo",
+      "name": {
+        "original_lang": "ja",
+        "original": "冥王イージェス・コード",
+        "translated": {
+          "ko": "명왕 이제스 코드",
+          "en": "Eges Code"
+        },
+        "aliases": {
+          "ja": [
+            "イージェス・コード"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "so-ou-kaihiramu-jisute",
+      "name": {
+        "original_lang": "ja",
+        "original": "詛王カイヒラム・ジステ",
+        "translated": {
+          "ko": "저왕 카이히람 지스테",
+          "en": "Kaihilam Jiste"
+        },
+        "aliases": {
+          "ja": [
+            "カイヒラム・ジステ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "hi-hi-ou-girishirisu-derro",
+      "name": {
+        "original_lang": "ja",
+        "original": "緋碑王ギリシリス・デッロ",
+        "translated": {
+          "ko": "비비왕 길리시리스 델로",
+          "en": "Gilysiris Dello"
+        },
+        "aliases": {
+          "ja": [
+            "ギリシリス・デッロ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "neon-ameruka",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネオン・アーメルカ",
+        "translated": {
+          "ko": "네온 아멜카",
+          "en": "Neon Armelka"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "nigitto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニギット",
+        "translated": {
+          "ko": "니깃",
+          "en": "Nigit"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "rushe",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルーシェ",
+        "translated": {
+          "ko": "루셰",
+          "en": "Louche"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "serisu-vorudigodo",
+      "name": {
+        "original_lang": "ja",
+        "original": "セリス・ヴォルディゴード",
+        "translated": {
+          "ko": "세리스 볼디고드",
+          "en": "Ceris Voldigoad"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "kon-seki-shin-ribarushuneddo",
+      "name": {
+        "original_lang": "ja",
+        "original": "痕跡神リーバルシュネッド",
+        "translated": {
+          "ko": "흔적신 리발슈네드",
+          "en": "Liebershnedd"
+        },
+        "aliases": {
+          "ja": [
+            "リーバルシュネッド"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "mi-rai-shin-nafuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "未来神ナフタ",
+        "translated": {
+          "ko": "미래신 나프타",
+          "en": "Naphta"
+        },
+        "aliases": {
+          "ja": [
+            "ナフタ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "didorihhi-kureitsen-agaha",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディードリッヒ・クレイツェン・アガハ",
+        "translated": {
+          "ko": "디드리히 크라이첸 아가하",
+          "en": "Diedrich Kreitzen Agaha"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "nutera-do-hiana",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヌテラ・ド・ヒアナ",
+        "translated": {
+          "ko": "누테라 드 히아나",
+          "en": "Nutella de Hiana"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "goruroana-dero-jiorudaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴルロアナ・デロ・ジオルダル",
+        "translated": {
+          "ko": "고를로아나 데로 지오르달",
+          "en": "Gorloana del Geordal"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "gazeru-aputo-ageira",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガゼル・アプト・アゲイラ",
+        "translated": {
+          "ko": "가젤 압트 아게이라",
+          "en": "Gazelle apt Agueira"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "zamira-engero-gairadite",
+      "name": {
+        "original_lang": "ja",
+        "original": "ザミラ・エンゲロ・ガイラディーテ",
+        "translated": {
+          "ko": "자미라 엔겔로 가이라디테",
+          "en": "Zamira Engelo Gairadite"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "rishiusu-engero-gairadite",
+      "name": {
+        "original_lang": "ja",
+        "original": "リシウス・エンゲロ・ガイラディーテ",
+        "translated": {
+          "ko": "리시우스 엔겔로 가이라디테",
+          "en": "Lisius Engelo Gairadite"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "rishiusuno-jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "リシウスの娘",
+        "translated": {
+          "ko": "리시우스의 딸",
+          "en": "Lisius's daughter"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "shi-kyou-mirano",
+      "name": {
+        "original_lang": "ja",
+        "original": "司教ミラノ",
+        "translated": {
+          "ko": "밀라노 주교",
+          "en": "Bishop Milano"
+        },
+        "aliases": {
+          "ja": [
+            "ミラノ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "naya",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナーヤ",
+        "translated": {
+          "ko": "나야",
+          "en": "Naya"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "tomogui",
+      "name": {
+        "original_lang": "ja",
+        "original": "トモグイ",
+        "translated": {
+          "ko": "토모구이",
+          "en": "Tomogui"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "irina",
+      "name": {
+        "original_lang": "ja",
+        "original": "イリーナ",
+        "translated": {
+          "ko": "이리나",
+          "en": "Irina"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "zeruseasu-angato",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゼルセアス・アンガート",
+        "translated": {
+          "ko": "젤세아스 안가트",
+          "en": "Xerceas Angert"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "agate-historia",
+      "name": {
+        "original_lang": "en",
+        "original": "Agate Historia",
+        "translated": {
+          "ko": "아게이트 히스토리아",
+          "ja": "アゲート・ヒーストリア"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "enusu-ne-mesu",
+      "name": {
+        "original_lang": "ja",
+        "original": "エヌス・ネ・メス",
+        "translated": {
+          "ko": "에누스 네 메스",
+          "en": "Enus ne Mes"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "titi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ティティ",
+        "translated": {
+          "ko": "티티",
+          "en": "Titi"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "titi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "ティティ 2",
+        "translated": {
+          "ko": "티티 2",
+          "en": "Titi 2"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "titi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "ティティ 3",
+        "translated": {
+          "ko": "티티 3",
+          "en": "Titi 3"
+        }
+      },
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "fukurou-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "フクロウ 5",
+        "translated": {
+          "ko": "부엉이 5",
+          "en": "Owl 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "ma-zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔族",
+        "translated": {
+          "ko": "마족",
+          "en": "Demon"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "koku-fuku",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒服",
+        "translated": {
+          "ko": "흑복",
+          "en": "Black uniform"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "hei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "兵士",
+        "translated": {
+          "ko": "병사",
+          "en": "Soldier"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "kou-zoku-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "皇族 3",
+        "translated": {
+          "ko": "황족 3",
+          "en": "Royal 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "demon",
+      "name": {
+        "original_lang": "en",
+        "original": "Demon",
+        "translated": {
+          "ko": "마족",
+          "ja": "魔族"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "soldier",
+      "name": {
+        "original_lang": "en",
+        "original": "Soldier",
+        "translated": {
+          "ko": "병사",
+          "ja": "兵士"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "brave-academy-student",
+      "name": {
+        "original_lang": "en",
+        "original": "Brave Academy Student",
+        "translated": {
+          "ko": "용사학원 학생",
+          "ja": "勇者学院生"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "dragon-man",
+      "name": {
+        "original_lang": "en",
+        "original": "Dragon Man",
+        "translated": {
+          "ko": "용인",
+          "ja": "竜人"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "shopkeeper",
+      "name": {
+        "original_lang": "en",
+        "original": "Shopkeeper",
+        "translated": {
+          "ko": "가게 주인",
+          "ja": "店主"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "demon-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Demon 2",
+        "translated": {
+          "ko": "마족 2",
+          "ja": "魔族 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "merchant",
+      "name": {
+        "original_lang": "en",
+        "original": "Merchant",
+        "translated": {
+          "ko": "상인",
+          "ja": "商人"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "royal-family",
+      "name": {
+        "original_lang": "en",
+        "original": "Royal Family",
+        "translated": {
+          "ko": "황족",
+          "ja": "皇族"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "soldier-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Soldier 2",
+        "translated": {
+          "ko": "병사 2",
+          "ja": "兵士 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "dragon-man-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Dragon Man 2",
+        "translated": {
+          "ko": "용인 2",
+          "ja": "竜人 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "eight-poets",
+      "name": {
+        "original_lang": "en",
+        "original": "Eight Poets",
+        "translated": {
+          "ko": "팔가현인",
+          "ja": "八歌賢人"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "pope",
+      "name": {
+        "original_lang": "en",
+        "original": "Pope",
+        "translated": {
+          "ko": "교황",
+          "ja": "教皇"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "男",
+        "translated": {
+          "ko": "남자",
+          "en": "Man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "ma-zoku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔族 2",
+        "translated": {
+          "ko": "마족 2",
+          "en": "Demon 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "hachi-ka-ken-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "八歌賢人",
+        "translated": {
+          "ko": "팔가현인",
+          "en": "Eight Poet Sages"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "dan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "男 2",
+        "translated": {
+          "ko": "남자 2",
+          "en": "Man 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "ma-zoku-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔族 3",
+        "translated": {
+          "ko": "마족 3",
+          "en": "Demon 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "hei-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "兵士 2",
+        "translated": {
+          "ko": "병사 2",
+          "en": "Soldier 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "yuu-sha-gaku-in-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "勇者学院生",
+        "translated": {
+          "ko": "용사학원 학생",
+          "en": "Hero Academy student"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "ryuu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "竜人",
+        "translated": {
+          "ko": "용인",
+          "en": "Dragonkin"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "eight-poets-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Eight Poets 2",
+        "translated": {
+          "ko": "팔가현인 2",
+          "ja": "八歌賢人 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "pope-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Pope 2",
+        "translated": {
+          "ko": "교황 2",
+          "ja": "教皇 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "ryuu-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "竜人 2",
+        "translated": {
+          "ko": "용인 2",
+          "en": "Dragonkin 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "hachi-ka-ken-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "八歌賢人 2",
+        "translated": {
+          "ko": "팔가현인 2",
+          "en": "Eight Poet Sages 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "kyou-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "教皇",
+        "translated": {
+          "ko": "교황",
+          "en": "Pope"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "ryuu-jin-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "竜人 3",
+        "translated": {
+          "ko": "용인 3",
+          "en": "Dragonkin 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "koku-fuku-dan-shi-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒服男子 7",
+        "translated": {
+          "ko": "흑복 남학생 7",
+          "en": "Boy in black uniform 7"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "hachi-ka-ken-jin-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "八歌賢人 3",
+        "translated": {
+          "ko": "팔가현인 3",
+          "en": "Eight Poet Sages 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "hachi-ka-ken-jin-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "八歌賢人 4",
+        "translated": {
+          "ko": "팔가현인 4",
+          "en": "Eight Poet Sages 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "hachi-ka-ken-jin-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "八歌賢人 5",
+        "translated": {
+          "ko": "팔가현인 5",
+          "en": "Eight Poet Sages 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "hachi-ka-ken-jin-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "八歌賢人 6",
+        "translated": {
+          "ko": "팔가현인 6",
+          "en": "Eight Poet Sages 6"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "hei-shi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "兵士 3",
+        "translated": {
+          "ko": "병사 3",
+          "en": "Soldier 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "koku-fuku-jo-shi-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒服女子 5",
+        "translated": {
+          "ko": "흑복 여학생 5",
+          "en": "Girl in black uniform 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "koku-fuku-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒服女",
+        "translated": {
+          "ko": "흑복 여자",
+          "en": "Woman in black uniform"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    },
+    {
+      "id": "koku-fuku-jo-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒服女 2",
+        "translated": {
+          "ko": "흑복 여자 2",
+          "en": "Woman in black uniform 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "mao-gakuin-no-futekigosha-season-2"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AD%94%E7%8E%8B%E5%AD%A6%E9%99%A2%E3%81%AE%E4%B8%8D%E9%81%A9%E5%90%88%E8%80%85_%E3%80%9C%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%BC%B7%E3%81%AE%E9%AD%94%E7%8E%8B%E3%81%AE%E5%A7%8B%E7%A5%96%E3%80%81%E8%BB%A2%E7%94%9F%E3%81%97%E3%81%A6%E5%AD%90%E5%AD%AB%E3%81%9F%E3%81%A1%E3%81%AE%E5%AD%A6%E6%A0%A1%E3%81%B8%E9%80%9A%E3%81%86%E3%80%9C",
+      "title": "魔王学院の不適合者 〜史上最強の魔王の始祖、転生して子孫たちの学校へ通う〜",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/The_Misfit_of_Demon_King_Academy",
+      "title": "The Misfit of Demon King Academy",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s3",
+      "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%99%95%ED%95%99%EC%9B%90%EC%9D%98_%EB%B6%80%EC%A0%81%ED%95%A9%EC%9E%90_~%EC%82%AC%EC%83%81_%EC%B5%9C%EA%B0%95%EC%9D%98_%EB%A7%88%EC%99%95%EC%9D%B8_%EC%8B%9C%EC%A1%B0%2C_%EC%A0%84%EC%83%9D%ED%95%B4%EC%84%9C_%EC%9E%90%EC%86%90%EB%93%A4%EC%9D%98_%ED%95%99%EA%B5%90%EC%97%90_%EB%8B%A4%EB%8B%88%EB%8B%A4~",
+      "title": "마왕학원의 부적합자 ~사상 최강의 마왕인 시조, 전생해서 자손들의 학교에 다니다~",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

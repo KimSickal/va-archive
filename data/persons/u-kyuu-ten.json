@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "u-kyuu-ten",
+  "slug": "u-kyuu-ten",
+  "name": {
+    "original_lang": "ja",
+    "original": "雨宮天",
+    "aliases": {
+      "ja": [
+        "あまみやそら"
+      ]
+    },
+    "translated": {
+      "ko": "아마미야 소라",
+      "en": "Sora Amamiya"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1993-08-28",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%9B%A8%E5%AE%AE%E5%A4%A9"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9B%A8%E5%AE%AE%E5%A4%A9",
+      "title": "雨宮天",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}
