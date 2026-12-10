@@ -1,0 +1,2880 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "maho-tsukai-no-yome",
+  "title": {
+    "original_lang": "ja",
+    "original": "魔法使いの嫁",
+    "latin": "Maho Tsukai no Yome",
+    "official": {
+      "ko": "마법사의 신부",
+      "en": "The Ancient Magus' Bride"
+    },
+    "aliases": {
+      "ja": [
+        "まほうつかいのよめ",
+        "まほよめ"
+      ],
+      "en": [
+        "The Ancient Magus Bride"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84%E3%81%AE%E5%AB%81",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%A7%88%EB%B2%95%EC%82%AC%EC%9D%98_%EC%8B%A0%EB%B6%80",
+    "en": "https://en.wikipedia.org/wiki/The_Ancient_Magus%27_Bride"
+  },
+  "characters": [
+    {
+      "id": "u-chou-chise",
+      "name": {
+        "original_lang": "ja",
+        "original": "羽鳥チセ",
+        "translated": {
+          "ko": "하토리 치세",
+          "en": "Chise Hatori"
+        },
+        "aliases": {
+          "ja": [
+            "羽鳥智世",
+            "はとりちせ",
+            "チセ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      }
+    },
+    {
+      "id": "eriasu-einzuwasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリアス・エインズワース",
+        "translated": {
+          "ko": "엘리어스 에인즈워스",
+          "en": "Elias Ainsworth"
+        },
+        "aliases": {
+          "ja": [
+            "エリアス"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      }
+    },
+    {
+      "id": "shiruki",
+      "name": {
+        "original_lang": "ja",
+        "original": "シルキー",
+        "translated": {
+          "ko": "실키",
+          "en": "Silky"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      }
+    },
+    {
+      "id": "rutsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルツ",
+        "translated": {
+          "ko": "루츠",
+          "en": "Ruth"
+        },
+        "aliases": {
+          "ja": [
+            "ユリシィ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      }
+    },
+    {
+      "id": "saimon-karamu",
+      "name": {
+        "original_lang": "ja",
+        "original": "サイモン・カラム",
+        "translated": {
+          "ko": "사이먼 캘럼",
+          "en": "Simon Callum"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "joeru-garando",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョエル・ガーランド",
+        "translated": {
+          "ko": "조엘 갈런드",
+          "en": "Joel Garland"
+        },
+        "aliases": {
+          "ja": [
+            "ジョエル"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "ryanan-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "リャナン・シー",
+        "translated": {
+          "ko": "리아난 시",
+          "en": "Leannan Sidhe"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "anjerika-barei",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンジェリカ・バーレイ",
+        "translated": {
+          "ko": "안젤리카 발레이",
+          "en": "Angelica Varley"
+        },
+        "aliases": {
+          "ja": [
+            "アンジェリカ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      }
+    },
+    {
+      "id": "deibitto-barei",
+      "name": {
+        "original_lang": "ja",
+        "original": "デイビット・バーレイ",
+        "translated": {
+          "ko": "데이비드 발레이",
+          "en": "David Varley"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "arushia-barei",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルシア・バーレイ",
+        "translated": {
+          "ko": "알시아 발레이",
+          "en": "Althea Varley"
+        },
+        "aliases": {
+          "ja": [
+            "アルシア"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "hyugo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒューゴ",
+        "translated": {
+          "ko": "휴고",
+          "en": "Hugo"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      }
+    },
+    {
+      "id": "rinderu",
+      "name": {
+        "original_lang": "ja",
+        "original": "リンデル",
+        "translated": {
+          "ko": "린델",
+          "en": "Lindel"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "rahabu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラハブ",
+        "translated": {
+          "ko": "라합",
+          "en": "Rahab"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "titania",
+      "name": {
+        "original_lang": "ja",
+        "original": "ティターニア",
+        "translated": {
+          "ko": "티타니아",
+          "en": "Titania"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "oberon",
+      "name": {
+        "original_lang": "ja",
+        "original": "オベロン",
+        "translated": {
+          "ko": "오베론",
+          "en": "Oberon"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "kai-no-moku",
+      "name": {
+        "original_lang": "ja",
+        "original": "灰ノ目",
+        "translated": {
+          "ko": "잿빛 눈",
+          "en": "Ashen Eye"
+        },
+        "aliases": {
+          "ja": [
+            "灰の目"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "mihairu-renfureddo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミハイル・レンフレッド",
+        "translated": {
+          "ko": "미하일 렌프레드",
+          "en": "Mikhail Renfred"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "arisu-suuen",
+      "name": {
+        "original_lang": "ja",
+        "original": "アリス・スウェーン",
+        "translated": {
+          "ko": "앨리스 스웨인",
+          "en": "Alice Swayne"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "adorufu-sutoraudo",
+      "name": {
+        "original_lang": "ja",
+        "original": "アドルフ・ストラウド",
+        "translated": {
+          "ko": "아돌프 스트라우드",
+          "en": "Adolf Stroud"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "tori-inisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "トーリー・イニス",
+        "translated": {
+          "ko": "토리 이니스",
+          "en": "Torey Innis"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "raiza-kuuirain",
+      "name": {
+        "original_lang": "ja",
+        "original": "ライザ・クウィライン",
+        "translated": {
+          "ko": "라이자 퀼린",
+          "en": "Liza Quillyn"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "guregori",
+      "name": {
+        "original_lang": "ja",
+        "original": "グレゴリー",
+        "translated": {
+          "ko": "그레고리",
+          "en": "Gregory"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "narushisu-momu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナルシス・モーム",
+        "translated": {
+          "ko": "나르시스 몸",
+          "en": "Narcisse Maugham"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "arekusandora-hisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アレクサンドラ・ヒース",
+        "translated": {
+          "ko": "알렉산드라 히스",
+          "en": "Alexandra Heath"
+        },
+        "aliases": {
+          "ja": [
+            "アレクサンドラ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "fabio-zakkeroni",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファビオ・ザッケローニ",
+        "translated": {
+          "ko": "파비오 자케로니",
+          "en": "Fabio Zaccheroni"
+        },
+        "aliases": {
+          "ja": [
+            "ザッケローニ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "shiguri-vahaman",
+      "name": {
+        "original_lang": "ja",
+        "original": "シグリ・ヴァハマン",
+        "translated": {
+          "ko": "시그리 바하만",
+          "en": "Sigri Vahaman"
+        },
+        "aliases": {
+          "ja": [
+            "ヴァハマン"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "shimeon-paradiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "シメオン・パラディール",
+        "translated": {
+          "ko": "시메온 팔라디르",
+          "en": "Simeon Paradir"
+        },
+        "aliases": {
+          "ja": [
+            "シメオン"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "upi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウーピー",
+        "translated": {
+          "ko": "우피",
+          "en": "Whoopie"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "rushi-uebusuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルーシー・ウェブスター",
+        "translated": {
+          "ko": "루시 웹스터",
+          "en": "Lucy Webster"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "rian-sukurimu-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "リアン・スクリム＝ジョー",
+        "translated": {
+          "ko": "리안 스크림조",
+          "en": "Rian Scrimgeour"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "veronika-rikkenbakka",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴェロニカ・リッケンバッカー",
+        "translated": {
+          "ko": "베로니카 리켄배커",
+          "en": "Veronica Rickenbacker"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "firomera-sajento",
+      "name": {
+        "original_lang": "ja",
+        "original": "フィロメラ・サージェント",
+        "translated": {
+          "ko": "필로멜라 서전트",
+          "en": "Philomela Sergeant"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "aizakku-faura",
+      "name": {
+        "original_lang": "ja",
+        "original": "アイザック・ファウラー",
+        "translated": {
+          "ko": "아이작 파울러",
+          "en": "Isaac Fowler"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "zoi-aibi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゾーイ・アイビー",
+        "translated": {
+          "ko": "조이 아이비",
+          "en": "Zoe Ivy"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "beatorisu-ban",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベアトリス・バーン",
+        "translated": {
+          "ko": "베아트리스 번",
+          "en": "Beatrice Byrne"
+        },
+        "aliases": {
+          "ja": [
+            "ベアトリス"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "sofia-hiri",
+      "name": {
+        "original_lang": "ja",
+        "original": "ソフィア・ヒーリー",
+        "translated": {
+          "ko": "소피아 힐리",
+          "en": "Sophia Healy"
+        },
+        "aliases": {
+          "ja": [
+            "ソフィア"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "jasumin-sento-joji",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャスミン・セント＝ジョージ",
+        "translated": {
+          "ko": "재스민 세인트조지",
+          "en": "Jasmine St. George"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "vaioretto-sento-joji",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴァイオレット・セント＝ジョージ",
+        "translated": {
+          "ko": "바이올렛 세인트조지",
+          "en": "Violet St. George"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "mei-atouddo",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイ・アトウッド",
+        "translated": {
+          "ko": "메이 앳우드",
+          "en": "May Atwood"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "eipuriru-atouddo",
+      "name": {
+        "original_lang": "ja",
+        "original": "エイプリル・アトウッド",
+        "translated": {
+          "ko": "에이프릴 앳우드",
+          "en": "April Atwood"
+        },
+        "aliases": {
+          "ja": [
+            "エイプリル"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "roi-toruman",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロイ・トールマン",
+        "translated": {
+          "ko": "로이 톨먼",
+          "en": "Roy Tallman"
+        },
+        "aliases": {
+          "ja": [
+            "ロイ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "matin-chandora",
+      "name": {
+        "original_lang": "ja",
+        "original": "マーティン・チャンドラー",
+        "translated": {
+          "ko": "마틴 챈들러",
+          "en": "Martin Chandler"
+        },
+        "aliases": {
+          "ja": [
+            "マーティン"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "kevin-fobusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケヴィン・フォーブス",
+        "translated": {
+          "ko": "케빈 포브스",
+          "en": "Kevin Forbes"
+        },
+        "aliases": {
+          "ja": [
+            "ケヴィン"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "razarasu-makugavan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラザラス・マクガヴァン",
+        "translated": {
+          "ko": "라자러스 맥거번",
+          "en": "Lazarus McGovern"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "earieru",
+      "name": {
+        "original_lang": "ja",
+        "original": "エアリエル",
+        "translated": {
+          "ko": "에어리얼",
+          "en": "Ariel"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      }
+    },
+    {
+      "id": "supurigan",
+      "name": {
+        "original_lang": "ja",
+        "original": "スプリガン",
+        "translated": {
+          "ko": "스프리건",
+          "en": "Spriggan"
+        },
+        "aliases": {
+          "ja": [
+            "丘の防人"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "uiru-o-uisupu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウィル・オー・ウィスプ",
+        "translated": {
+          "ko": "윌 오 위스프",
+          "en": "Will-o'-the-wisp"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "seruki",
+      "name": {
+        "original_lang": "ja",
+        "original": "セルキー",
+        "translated": {
+          "ko": "셀키",
+          "en": "Selkie"
+        },
+        "aliases": {
+          "ja": [
+            "海豹人"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "shanon",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャノン",
+        "translated": {
+          "ko": "섀넌",
+          "en": "Shannon"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "morigan",
+      "name": {
+        "original_lang": "ja",
+        "original": "モリガン",
+        "translated": {
+          "ko": "모리건",
+          "en": "Morrigan"
+        },
+        "aliases": {
+          "ja": [
+            "女神モリガン",
+            "冬の女神"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "burigiddo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブリギッド",
+        "translated": {
+          "ko": "브리지드",
+          "en": "Brigid"
+        },
+        "aliases": {
+          "ja": [
+            "ブリギット",
+            "春の女神"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "u-chou-chi-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "羽鳥智花",
+        "translated": {
+          "ko": "하토리 치카",
+          "en": "Chika Hatori"
+        },
+        "aliases": {
+          "ja": [
+            "はとりちか"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      }
+    },
+    {
+      "id": "u-chou-seki-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "羽鳥夕輝",
+        "translated": {
+          "ko": "하토리 유키",
+          "en": "Yuki Hatori"
+        },
+        "aliases": {
+          "ja": [
+            "はとりゆうき"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "u-chou-shi-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "羽鳥史輝",
+        "translated": {
+          "ko": "하토리 후미키",
+          "en": "Fumiki Hatori"
+        },
+        "aliases": {
+          "ja": [
+            "はとりふみき"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "sesu-noeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "セス・ノエル",
+        "translated": {
+          "ko": "세스 노엘",
+          "en": "Seth Noel"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "nevin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネヴィン",
+        "translated": {
+          "ko": "네빈",
+          "en": "Nevin"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "hezeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヘーゼル",
+        "translated": {
+          "ko": "헤이즐",
+          "en": "Hazel"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "mashu",
+      "name": {
+        "original_lang": "ja",
+        "original": "マシュー",
+        "translated": {
+          "ko": "매슈",
+          "en": "Matthew"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "mina",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミナ",
+        "translated": {
+          "ko": "미나",
+          "en": "Mina"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "timu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ティム",
+        "translated": {
+          "ko": "팀",
+          "en": "Tim"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "mori",
+      "name": {
+        "original_lang": "ja",
+        "original": "モリィ",
+        "translated": {
+          "ko": "몰리",
+          "en": "Molly"
+        },
+        "aliases": {
+          "ja": [
+            "モリイ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "ari",
+      "name": {
+        "original_lang": "ja",
+        "original": "アリー",
+        "translated": {
+          "ko": "앨리",
+          "en": "Ally"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "jasupa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャスパー",
+        "translated": {
+          "ko": "재스퍼",
+          "en": "Jasper"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "bani",
+      "name": {
+        "original_lang": "ja",
+        "original": "バーニー",
+        "translated": {
+          "ko": "버니",
+          "en": "Barney"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "izaberu",
+      "name": {
+        "original_lang": "ja",
+        "original": "イザベル",
+        "translated": {
+          "ko": "이자벨",
+          "en": "Isabel"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "karutafirusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "カルタフィルス",
+        "translated": {
+          "ko": "카르타필루스",
+          "en": "Cartaphilus"
+        },
+        "aliases": {
+          "ja": [
+            "ヨセフ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "shanahan",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャナハン",
+        "translated": {
+          "ko": "섀너핸",
+          "en": "Shanahan"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "sutera-bakuremu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ステラ・バークレム",
+        "translated": {
+          "ko": "스텔라 바클럼",
+          "en": "Stella Barklem"
+        },
+        "aliases": {
+          "ja": [
+            "ステラ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "isan-bakuremu",
+      "name": {
+        "original_lang": "ja",
+        "original": "イーサン・バークレム",
+        "translated": {
+          "ko": "이선 바클럼",
+          "en": "Ethan Barklem"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "marieru",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリエル",
+        "translated": {
+          "ko": "마리엘",
+          "en": "Mariel"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "rizubesu-sajento",
+      "name": {
+        "original_lang": "ja",
+        "original": "リズベス・サージェント",
+        "translated": {
+          "ko": "리즈베스 서전트",
+          "en": "Lizbeth Sergeant"
+        },
+        "aliases": {
+          "ja": [
+            "リズベス"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "jin-rou-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "人狼（男）",
+        "translated": {
+          "ko": "인랑 (남)",
+          "en": "Werewolf (male)"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "jin-rou-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "人狼（女）",
+        "translated": {
+          "ko": "인랑 (여)",
+          "en": "Werewolf (female)"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "adamu-sajento",
+      "name": {
+        "original_lang": "ja",
+        "original": "アダム・サージェント",
+        "translated": {
+          "ko": "애덤 서전트",
+          "en": "Adam Sergeant"
+        },
+        "aliases": {
+          "ja": [
+            "アダム"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "irisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "イリス",
+        "translated": {
+          "ko": "이리스",
+          "en": "Iris"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "arukyuone",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルキュオネ",
+        "translated": {
+          "ko": "알키오네",
+          "en": "Alcyone"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "san-ho-ri-ichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "三浦理一",
+        "translated": {
+          "ko": "미우라 리이치",
+          "en": "Riichi Miura"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      }
+    },
+    {
+      "id": "u-chou-shou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "羽鳥晶子",
+        "translated": {
+          "ko": "하토리 아키코",
+          "en": "Akiko Hatori"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      }
+    },
+    {
+      "id": "u-chou-shou-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "羽鳥昭次",
+        "translated": {
+          "ko": "하토리 쇼지",
+          "en": "Shoji Hatori"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      }
+    },
+    {
+      "id": "u-chou-tai-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "羽鳥大輝",
+        "translated": {
+          "ko": "하토리 다이키",
+          "en": "Daiki Hatori"
+        },
+        "aliases": {
+          "ja": [
+            "羽島大輝",
+            "はとりだいき"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      }
+    },
+    {
+      "id": "shin-sou-tai-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "新倉大翔",
+        "translated": {
+          "ko": "니이쿠라 히로토",
+          "en": "Hiroto Niikura"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      }
+    },
+    {
+      "id": "king",
+      "name": {
+        "original_lang": "en",
+        "original": "King",
+        "translated": {
+          "ja": "王",
+          "ko": "왕"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-nishi-no-shonen-to-seiran-no-kishi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "u-chou-kou-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "羽鳥幸輝",
+        "translated": {
+          "ko": "하토리 고키",
+          "en": "Koki Hatori"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      }
+    },
+    {
+      "id": "shin-sou-kai-bi-ryuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "新倉絵美留",
+        "translated": {
+          "ko": "니이쿠라 에미루",
+          "en": "Emiru Niikura"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      }
+    },
+    {
+      "id": "shin-sou-shin-kyuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "新倉真弓",
+        "translated": {
+          "ko": "니이쿠라 마유미",
+          "en": "Mayumi Niikura"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      }
+    },
+    {
+      "id": "shin-sou-shin-ho",
+      "name": {
+        "original_lang": "ja",
+        "original": "新倉真歩",
+        "translated": {
+          "ko": "니이쿠라 마호",
+          "en": "Maho Niikura"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      }
+    },
+    {
+      "id": "gaburieru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガブリエル",
+        "translated": {
+          "ko": "가브리엘",
+          "en": "Gabriel"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-nishi-no-shonen-to-seiran-no-kishi"
+      }
+    },
+    {
+      "id": "even",
+      "name": {
+        "original_lang": "ja",
+        "original": "エヴェン",
+        "translated": {
+          "ko": "에벤",
+          "en": "Even"
+        },
+        "aliases": {
+          "ja": [
+            "謎の少年"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-nishi-no-shonen-to-seiran-no-kishi"
+      }
+    },
+    {
+      "id": "pyurisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ピュリス",
+        "translated": {
+          "ko": "퓨리스",
+          "en": "Puris"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "tariku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ターリク",
+        "translated": {
+          "ko": "타리크",
+          "en": "Tariq"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "joshua",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョシュア",
+        "translated": {
+          "ko": "조슈아",
+          "en": "Joshua"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "nikorasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニコラス",
+        "translated": {
+          "ko": "니콜라스",
+          "en": "Nicholas"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      }
+    },
+    {
+      "id": "isaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "イサク",
+        "translated": {
+          "ko": "이삭",
+          "en": "Isak"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "orivia",
+      "name": {
+        "original_lang": "ja",
+        "original": "オリヴィア",
+        "translated": {
+          "ko": "올리비아",
+          "en": "Olivia"
+        },
+        "aliases": {
+          "ja": [
+            "カメリア",
+            "ローズリン"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "ehhe-ushuka",
+      "name": {
+        "original_lang": "ja",
+        "original": "エッヘ・ウーシュカ",
+        "translated": {
+          "ko": "에흐 우슈카",
+          "en": "Each-uisge"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      }
+    },
+    {
+      "id": "reti",
+      "name": {
+        "original_lang": "ja",
+        "original": "レティ",
+        "translated": {
+          "ko": "레티",
+          "en": "Leti"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-seika-no-maboroshi-to-yumemiru-tabiji"
+      }
+    },
+    {
+      "id": "men-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "綿蟲",
+        "translated": {
+          "ko": "솜벌레",
+          "en": "Cotton bug"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "you-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "妖怪",
+        "translated": {
+          "ko": "요괴",
+          "en": "Yokai"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒",
+        "translated": {
+          "ko": "학생",
+          "en": "Student"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 2",
+        "translated": {
+          "ko": "학생 2",
+          "en": "Student 2"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 3",
+        "translated": {
+          "ko": "학생 3",
+          "en": "Student 3"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 4",
+        "translated": {
+          "ko": "학생 4",
+          "en": "Student 4"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 5",
+        "translated": {
+          "ko": "학생 5",
+          "en": "Student 5"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 6",
+        "translated": {
+          "ko": "학생 6",
+          "en": "Student 6"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 7",
+        "translated": {
+          "ko": "학생 7",
+          "en": "Student 7"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒B",
+        "translated": {
+          "ko": "학생 B",
+          "en": "Student B"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-shi-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子生徒",
+        "translated": {
+          "ko": "여학생",
+          "en": "Female student"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "教師",
+        "translated": {
+          "ko": "교사",
+          "en": "Teacher"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyou-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "教師 2",
+        "translated": {
+          "ko": "교사 2",
+          "en": "Teacher 2"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "izaberuno-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "イザベルの父",
+        "translated": {
+          "ko": "이자벨의 아버지",
+          "en": "Isabel's father"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "係員",
+        "translated": {
+          "ko": "담당 직원",
+          "en": "Attendant"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yosefuno-son-no-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヨセフの村の人々",
+        "translated": {
+          "ko": "요제프 마을 사람들",
+          "en": "People of Joseph's village"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yosefuno-son-no-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヨセフの村の人々 2",
+        "translated": {
+          "ko": "요제프 마을 사람들 2",
+          "en": "People of Joseph's village 2"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yosefuno-son-no-jin-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヨセフの村の人々 3",
+        "translated": {
+          "ko": "요제프 마을 사람들 3",
+          "en": "People of Joseph's village 3"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yosefu-son-no-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヨセフ村の人々",
+        "translated": {
+          "ko": "요제프 마을의 사람들",
+          "en": "Joseph's villagers"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-seki",
+      "name": {
+        "original_lang": "ja",
+        "original": "親戚",
+        "translated": {
+          "ko": "친척",
+          "en": "Relative"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-seki-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "親戚 2",
+        "translated": {
+          "ko": "친척 2",
+          "en": "Relative 2"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-seki-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "親戚 3",
+        "translated": {
+          "ko": "친척 3",
+          "en": "Relative 3"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-rui",
+      "name": {
+        "original_lang": "ja",
+        "original": "親類",
+        "translated": {
+          "ko": "친족",
+          "en": "Kinsman"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sesuno-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "セスの父",
+        "translated": {
+          "ko": "세스의 아버지",
+          "en": "Seth's father"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "baiya",
+      "name": {
+        "original_lang": "ja",
+        "original": "バイヤー",
+        "translated": {
+          "ko": "바이어",
+          "en": "Buyer"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "baiya-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "バイヤー 2",
+        "translated": {
+          "ko": "바이어 2",
+          "en": "Buyer 2"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rin-jin-no-dan-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "隣人の男性",
+        "translated": {
+          "ko": "이웃 남성",
+          "en": "Neighbor man"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ten-hen-shita-ma-jutsu-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "転変した魔術師",
+        "translated": {
+          "ko": "변이된 마술사",
+          "en": "Transformed magus"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ten-hen-shita-ma-jutsu-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "転変した魔術師 2",
+        "translated": {
+          "ko": "변이된 마술사 2",
+          "en": "Transformed magus 2"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mon-ban",
+      "name": {
+        "original_lang": "ja",
+        "original": "門番",
+        "translated": {
+          "ko": "문지기",
+          "en": "Gatekeeper"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "doragonno-suu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドラゴンの雛",
+        "translated": {
+          "ko": "새끼 드래곤",
+          "en": "Dragon hatchling"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "doragonno-suu-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドラゴンの雛 2",
+        "translated": {
+          "ko": "새끼 드래곤 2",
+          "en": "Dragon hatchling 2"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "doragonno-suu-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドラゴンの雛 3",
+        "translated": {
+          "ko": "새끼 드래곤 3",
+          "en": "Dragon hatchling 3"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "doragonno-suu-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドラゴンの雛 4",
+        "translated": {
+          "ko": "새끼 드래곤 4",
+          "en": "Dragon hatchling 4"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "doragonno-suu-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドラゴンの雛 5",
+        "translated": {
+          "ko": "새끼 드래곤 5",
+          "en": "Dragon hatchling 5"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "doragon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドラゴン",
+        "translated": {
+          "ko": "드래곤",
+          "en": "Dragon"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ka-men-no-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "仮面の怪",
+        "translated": {
+          "ko": "가면 쓴 괴물",
+          "en": "Masked monster"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-no-shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "村の子供",
+        "translated": {
+          "ko": "마을 아이",
+          "en": "Village child"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "you-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "妖精",
+        "translated": {
+          "ko": "요정",
+          "en": "Fairy"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "you-sei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "妖精 2",
+        "translated": {
+          "ko": "요정 2",
+          "en": "Fairy 2"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "村娘",
+        "translated": {
+          "ko": "마을 처녀",
+          "en": "Village girl"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人",
+        "translated": {
+          "ko": "마을 사람",
+          "en": "Villager"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 2",
+        "translated": {
+          "ko": "마을 사람 2",
+          "en": "Villager 2"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 3",
+        "translated": {
+          "ko": "마을 사람 3",
+          "en": "Villager 3"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-jin-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 4",
+        "translated": {
+          "ko": "마을 사람 4",
+          "en": "Villager 4"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "ko": "아이",
+          "en": "Child"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ashisutanto",
+      "name": {
+        "original_lang": "ja",
+        "original": "アシスタント",
+        "translated": {
+          "ko": "어시스턴트",
+          "en": "Assistant"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "juu-min",
+      "name": {
+        "original_lang": "ja",
+        "original": "住民",
+        "translated": {
+          "ko": "주민",
+          "en": "Resident"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-sho",
+      "name": {
+        "original_lang": "ja",
+        "original": "司書",
+        "translated": {
+          "ko": "사서",
+          "en": "Librarian"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ryou-ken",
+      "name": {
+        "original_lang": "ja",
+        "original": "猟犬",
+        "translated": {
+          "ko": "사냥개",
+          "en": "Hound"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hai-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "配下",
+        "translated": {
+          "ko": "부하",
+          "en": "Subordinate"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sajento-ka-tsui-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "サージェント家追手",
+        "translated": {
+          "ko": "서전트가 추격자",
+          "en": "Sergeant family pursuer"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sajento-ka-tsui-shu-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "サージェント家追手 2",
+        "translated": {
+          "ko": "서전트가 추격자 2",
+          "en": "Sergeant family pursuer 2"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sajento-ka-tsui-shu-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "サージェント家追手 3",
+        "translated": {
+          "ko": "서전트가 추격자 3",
+          "en": "Sergeant family pursuer 3"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sajento-ka-tsui-shu-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "サージェント家追手 4",
+        "translated": {
+          "ko": "서전트가 추격자 4",
+          "en": "Sergeant family pursuer 4"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "fu-rou-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "浮浪者",
+        "translated": {
+          "ko": "부랑자",
+          "en": "Vagrant"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "fu-rou-sha-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "浮浪者 2",
+        "translated": {
+          "ko": "부랑자 2",
+          "en": "Vagrant 2"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ei-ga-tou-jou-jin-motsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "映画登場人物",
+        "translated": {
+          "ko": "영화 등장인물",
+          "en": "Film character"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ei-ga-tou-jou-jin-motsu-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "映画登場人物 2",
+        "translated": {
+          "ko": "영화 등장인물 2",
+          "en": "Film character 2"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ei-ga-tou-jou-jin-motsu-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "映画登場人物 3",
+        "translated": {
+          "ko": "영화 등장인물 3",
+          "en": "Film character 3"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tou-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "当主",
+        "translated": {
+          "ko": "당주",
+          "en": "Family head"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sho-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "所長",
+        "translated": {
+          "ko": "소장",
+          "en": "Director"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "zoi-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゾーイ父",
+        "translated": {
+          "ko": "조이의 아버지",
+          "en": "Zoe's father"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "arisuno-seki-najimi",
+      "name": {
+        "original_lang": "ja",
+        "original": "アリスの昔なじみ",
+        "translated": {
+          "ko": "앨리스의 옛 친구",
+          "en": "Alice's old acquaintance"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "arisuno-seki-najimi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "アリスの昔なじみ 2",
+        "translated": {
+          "ko": "앨리스의 옛 친구 2",
+          "en": "Alice's old acquaintance 2"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "patono-jo-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "パートの女性",
+        "translated": {
+          "ko": "파트타임 여성",
+          "en": "Part-time worker"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "okushon-kai-jou-no-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "オークション会場の客",
+        "translated": {
+          "ko": "경매장 손님",
+          "en": "Auction guest"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "okushon-kai-jou-no-kyaku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "オークション会場の客 2",
+        "translated": {
+          "ko": "경매장 손님 2",
+          "en": "Auction guest 2"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "okushon-kai-jou-no-kyaku-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "オークション会場の客 3",
+        "translated": {
+          "ko": "경매장 손님 3",
+          "en": "Auction guest 3"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mitsu-ryou-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "密猟者",
+        "translated": {
+          "ko": "밀렵꾼",
+          "en": "Poacher"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mitsu-ryou-sha-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "密猟者 2",
+        "translated": {
+          "ko": "밀렵꾼 2",
+          "en": "Poacher 2"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyou-bai-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "競売人",
+        "translated": {
+          "ko": "경매인",
+          "en": "Auctioneer"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyou-bai-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "競売人 2",
+        "translated": {
+          "ko": "경매인 2",
+          "en": "Auctioneer 2"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "son-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "村長",
+        "translated": {
+          "ko": "촌장",
+          "en": "Village chief"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "suterano-fu-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ステラの父親",
+        "translated": {
+          "ko": "스텔라의 아버지",
+          "en": "Stella's father"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "suterano-bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ステラの母親",
+        "translated": {
+          "ko": "스텔라의 어머니",
+          "en": "Stella's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "anjerikano-fu-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンジェリカの父親",
+        "translated": {
+          "ko": "안젤리카의 아버지",
+          "en": "Angelica's father"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sentoru",
+      "name": {
+        "original_lang": "ja",
+        "original": "セントール",
+        "translated": {
+          "ko": "켄타우로스",
+          "en": "Centaur"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "少女",
+        "translated": {
+          "ko": "소녀",
+          "en": "Girl"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-zoku-no-jo-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "親族の女性",
+        "translated": {
+          "ko": "친척 여성",
+          "en": "Female relative"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-jo-no-fu-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "少女の父親",
+        "translated": {
+          "ko": "소녀의 아버지",
+          "en": "Girl's father"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-jo-no-bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "少女の母親",
+        "translated": {
+          "ko": "소녀의 어머니",
+          "en": "Girl's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-hoshi-matsu-hito"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rajio",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラジオ",
+        "translated": {
+          "ko": "라디오",
+          "en": "Radio"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-nishi-no-shonen-to-seiran-no-kishi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gaburieru-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガブリエル父",
+        "translated": {
+          "ko": "가브리엘의 아버지",
+          "en": "Gabriel's father"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-nishi-no-shonen-to-seiran-no-kishi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gaburieru-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガブリエル母",
+        "translated": {
+          "ko": "가브리엘의 어머니",
+          "en": "Gabriel's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-nishi-no-shonen-to-seiran-no-kishi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yuruno-sou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユールの双子",
+        "translated": {
+          "ko": "율의 쌍둥이",
+          "en": "Yule twins"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "first_appearance": {
+        "work": "maho-tsukai-no-yome-season-2"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84%E3%81%AE%E5%AB%81",
+      "title": "魔法使いの嫁",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/The_Ancient_Magus%27_Bride",
+      "title": "The Ancient Magus' Bride",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s3",
+      "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EB%B2%95%EC%82%AC%EC%9D%98_%EC%8B%A0%EB%B6%80",
+      "title": "마법사의 신부",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

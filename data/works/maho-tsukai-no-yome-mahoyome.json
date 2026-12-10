@@ -1,0 +1,126 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "maho-tsukai-no-yome-mahoyome",
+  "franchise_id": "maho-tsukai-no-yome",
+  "type": "anime_ona",
+  "title": {
+    "original_lang": "ja",
+    "original": "まほよめ",
+    "aliases": {
+      "en": [
+        "Maho-Yome"
+      ],
+      "ko": [
+        "마호요메"
+      ]
+    },
+    "translated": {
+      "ko": "마호요메",
+      "en": "Mahoyome"
+    }
+  },
+  "order": 3,
+  "status": "finished",
+  "start_date": "2017-10-03",
+  "end_date": "2018-03-27",
+  "episodes": 24,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "DMM.futureworks",
+      "latin": "DMM.futureworks",
+      "translated": {
+        "ko": "DMM.futureworks",
+        "en": "DMM.futureworks"
+      }
+    },
+    {
+      "original_lang": "ja",
+      "original": "ダブトゥーンスタジオ",
+      "translated": {
+        "ko": "더블툰 스튜디오",
+        "en": "Double Toon Studio"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84%E3%81%AE%E5%AB%81",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%A7%88%EB%B2%95%EC%82%AC%EC%9D%98_%EC%8B%A0%EB%B6%80",
+    "en": "https://en.wikipedia.org/wiki/The_Ancient_Magus%27_Bride"
+  },
+  "note": {
+    "original_lang": "ja",
+    "original": "公式Twitterで1週間限定配信されたSEASON1のスピンオフショートアニメ。コミックス第9巻特装版同梱DVDに収録",
+    "translations": {
+      "ko": "공식 트위터에서 1주일 한정으로 공개된 SEASON1 스핀오프 쇼트 애니메이션. 단행본 9권 특장판 동봉 DVD에 수록",
+      "en": "Season 1 spin-off shorts streamed on the official Twitter account for one week each; collected on a DVD bundled with the special edition of manga volume 9"
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2017-10-03",
+      "credits": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84%E3%81%AE%E5%AB%81",
+      "title": "魔法使いの嫁",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/news/2017-10-03/the-ancient-magus-bride-streams-maho-yome-shorts-episode-0/.122207",
+      "title": "The Ancient Magus' Bride Streams Maho-Yome Shorts' 'Episode 0'",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/The_Ancient_Magus%27_Bride",
+      "title": "The Ancient Magus' Bride",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s4",
+      "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EB%B2%95%EC%82%AC%EC%9D%98_%EC%8B%A0%EB%B6%80",
+      "title": "마법사의 신부",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

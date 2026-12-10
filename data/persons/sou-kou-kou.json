@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sou-kou-kou",
+  "slug": "sou-kou-kou",
+  "name": {
+    "original_lang": "ja",
+    "original": "滝口巧",
+    "translated": {
+      "ko": "다키구치 다쿠미",
+      "en": "Takumi Takiguchi"
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84%E3%81%AE%E5%AB%81",
+      "title": "魔法使いの嫁",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}
