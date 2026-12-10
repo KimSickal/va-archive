@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kai-kyuu-shuri",
+  "slug": "shuri-miyumi",
+  "name": {
+    "original_lang": "ja",
+    "original": "海弓シュリ",
+    "latin": "Shuri Miyumi",
+    "aliases": {
+      "ja": [
+        "みゆみしゅり"
+      ]
+    },
+    "translated": {
+      "ko": "미유미 슈리",
+      "en": "Shuri Miyumi"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E5%BC%93%E3%82%B7%E3%83%A5%E3%83%AA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E5%BC%93%E3%82%B7%E3%83%A5%E3%83%AA",
+      "title": "海弓シュリ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

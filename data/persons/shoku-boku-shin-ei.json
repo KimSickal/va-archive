@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shoku-boku-shin-ei",
+  "slug": "shinei-ueki",
+  "name": {
+    "original_lang": "ja",
+    "original": "植木慎英",
+    "latin": "Shinei Ueki",
+    "aliases": {
+      "ja": [
+        "うえきしんえい"
+      ]
+    },
+    "translated": {
+      "ko": "우에키 신에이",
+      "en": "Shinei Ueki"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A4%8D%E6%9C%A8%E6%85%8E%E8%8B%B1"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A4%8D%E6%9C%A8%E6%85%8E%E8%8B%B1",
+      "title": "植木慎英",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

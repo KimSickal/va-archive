@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-10-megaton-kyu-musashi-degart-dixenberg-naming",
+  "date": "2026-12-10",
+  "kind": "naming",
+  "subjects": [
+    {
+      "kind": "character",
+      "id": "megaton-kyu-musashi/degato-dikusenberugu"
+    },
+    {
+      "kind": "person",
+      "id": "san-den-chi-wa"
+    }
+  ],
+  "decision": "원어 표기는 デガート・ディクセンベルグ 유지(デカート는 aliases.ja). 공식 사이트 로마자 'DECHART DIXENBERG'를 latin 'Dechart Dixenberg'로 넣고 translated.en도 같게, ANN·소속사 영문 'Degart Dixenberg/Dixenbelg'는 aliases.en. 공식 사이트·소속사 출처를 크레딧에 추가",
+  "rationale": "TV 애니 공식 사이트 캐릭터 페이지와 杉田智和 소속사(AGRS) 출연 공지가 모두 デガート로 적는다. デカート는 작품 ja.wikipedia에만 있다",
+  "evidence": [
+    {
+      "url": "https://www.megaton-musashi.jp/portal/anime/character/",
+      "quote": "デガート・ディクセンベルグ DECHART DIXENBERG 杉田 智和",
+      "tier": 1
+    },
+    {
+      "url": "https://agrs.co.jp/information/2302041/",
+      "quote": "デガート・ディクセンベルグ 役",
+      "tier": 1
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%AC%E3%83%88%E3%83%B3%E7%B4%9A%E3%83%A0%E3%82%B5%E3%82%B7",
+      "quote": "デカート・ディクセンベルグ",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

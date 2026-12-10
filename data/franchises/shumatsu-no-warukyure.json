@@ -1,0 +1,2182 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "shumatsu-no-warukyure",
+  "title": {
+    "original_lang": "ja",
+    "original": "終末のワルキューレ",
+    "latin": "Shumatsu no Walkure",
+    "official": {
+      "en": "Record of Ragnarok",
+      "ko": "종말의 발키리"
+    },
+    "aliases": {
+      "ja": [
+        "しゅうまつのわるきゅーれ"
+      ],
+      "en": [
+        "Shūmatsu no Walküre"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%B5%82%E6%9C%AB%E3%81%AE%E3%83%AF%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%AC",
+    "ko": "https://ko.wikipedia.org/wiki/%EC%A2%85%EB%A7%90%EC%9D%98_%EB%B0%9C%ED%82%A4%EB%A6%AC",
+    "en": "https://en.wikipedia.org/wiki/Record_of_Ragnarok"
+  },
+  "characters": [
+    {
+      "id": "buryunhirude",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブリュンヒルデ",
+        "official": {
+          "ko": "브륀힐드"
+        },
+        "aliases": {
+          "en": [
+            "Brunhilde"
+          ]
+        },
+        "translated": {
+          "en": "Brunhilde"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "geru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲル",
+        "official": {
+          "ko": "괼"
+        },
+        "aliases": {
+          "en": [
+            "Göll"
+          ]
+        },
+        "translated": {
+          "en": "Göll"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "toru",
+      "name": {
+        "original_lang": "ja",
+        "original": "トール",
+        "official": {
+          "ko": "토르"
+        },
+        "aliases": {
+          "en": [
+            "Thor"
+          ]
+        },
+        "translated": {
+          "en": "Thor"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "zeusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゼウス",
+        "official": {
+          "ko": "제우스"
+        },
+        "aliases": {
+          "en": [
+            "Zeus"
+          ]
+        },
+        "translated": {
+          "en": "Zeus"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "poseidon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ポセイドン",
+        "official": {
+          "ko": "포세이돈"
+        },
+        "aliases": {
+          "en": [
+            "Poseidon"
+          ]
+        },
+        "translated": {
+          "en": "Poseidon"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "herakuresu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヘラクレス",
+        "official": {
+          "ko": "헤라클레스"
+        },
+        "aliases": {
+          "en": [
+            "Heracles"
+          ]
+        },
+        "translated": {
+          "en": "Heracles"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "shiva",
+      "name": {
+        "original_lang": "ja",
+        "original": "シヴァ",
+        "official": {
+          "ko": "시바"
+        },
+        "aliases": {
+          "en": [
+            "Shiva"
+          ]
+        },
+        "translated": {
+          "en": "Shiva"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "shaku-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "釈迦",
+        "official": {
+          "ko": "석가모니"
+        },
+        "aliases": {
+          "en": [
+            "Buddha"
+          ]
+        },
+        "translated": {
+          "en": "Buddha"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "hi-sa-mon-ten",
+      "name": {
+        "original_lang": "ja",
+        "original": "毘沙門天",
+        "official": {
+          "ko": "비샤몬텐"
+        },
+        "translated": {
+          "en": "Bishamonten"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "rei-fuku",
+      "name": {
+        "original_lang": "ja",
+        "original": "零福",
+        "official": {
+          "ko": "제로후쿠"
+        },
+        "aliases": {
+          "en": [
+            "Zerofuku"
+          ]
+        },
+        "translated": {
+          "en": "Zerofuku"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "ha-jun",
+      "name": {
+        "original_lang": "ja",
+        "original": "波旬",
+        "official": {
+          "ko": "파순"
+        },
+        "aliases": {
+          "en": [
+            "Hajun"
+          ]
+        },
+        "translated": {
+          "en": "Hajun"
+        }
+      },
+      "spoiler": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "hadesu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハデス",
+        "official": {
+          "ko": "하데스"
+        },
+        "aliases": {
+          "en": [
+            "Hades"
+          ]
+        },
+        "translated": {
+          "en": "Hades"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "beruzebubu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベルゼブブ",
+        "official": {
+          "ko": "베엘제붑"
+        },
+        "aliases": {
+          "en": [
+            "Beelzebub"
+          ]
+        },
+        "translated": {
+          "en": "Beelzebub"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "aporon",
+      "name": {
+        "original_lang": "ja",
+        "original": "アポロン",
+        "aliases": {
+          "en": [
+            "Apollo"
+          ]
+        },
+        "translated": {
+          "ko": "아폴론",
+          "en": "Apollo"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    },
+    {
+      "id": "roki",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロキ",
+        "official": {
+          "ko": "로키"
+        },
+        "aliases": {
+          "en": [
+            "Loki"
+          ]
+        },
+        "translated": {
+          "en": "Loki"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "odin",
+      "name": {
+        "original_lang": "ja",
+        "original": "オーディン",
+        "aliases": {
+          "en": [
+            "Odin"
+          ]
+        },
+        "translated": {
+          "ko": "오딘",
+          "en": "Odin"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "fugin",
+      "name": {
+        "original_lang": "ja",
+        "original": "フギン",
+        "official": {
+          "ko": "후긴"
+        },
+        "aliases": {
+          "en": [
+            "Huginn"
+          ]
+        },
+        "translated": {
+          "en": "Huginn"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "munin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ムニン",
+        "official": {
+          "ko": "무닌"
+        },
+        "aliases": {
+          "en": [
+            "Muninn"
+          ]
+        },
+        "translated": {
+          "en": "Muninn"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "heimudaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヘイムダル",
+        "official": {
+          "ko": "헤임달"
+        },
+        "aliases": {
+          "en": [
+            "Heimdall"
+          ]
+        },
+        "translated": {
+          "en": "Heimdall"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "herumesu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヘルメス",
+        "official": {
+          "ko": "헤르메스"
+        },
+        "aliases": {
+          "en": [
+            "Hermes"
+          ]
+        },
+        "translated": {
+          "en": "Hermes"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "aresu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アレス",
+        "aliases": {
+          "en": [
+            "Ares"
+          ]
+        },
+        "translated": {
+          "ko": "아레스",
+          "en": "Ares"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "adamasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アダマス",
+        "aliases": {
+          "en": [
+            "Adamas"
+          ]
+        },
+        "translated": {
+          "ko": "아다마스",
+          "en": "Adamas"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "rudora",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルドラ",
+        "translated": {
+          "ko": "루드라",
+          "en": "Rudra"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "afurodite",
+      "name": {
+        "original_lang": "ja",
+        "original": "アフロディテ",
+        "official": {
+          "ko": "아프로디테"
+        },
+        "aliases": {
+          "en": [
+            "Aphrodite"
+          ]
+        },
+        "translated": {
+          "en": "Aphrodite"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "jikufurito",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジークフリート",
+        "aliases": {
+          "en": [
+            "Siegfried"
+          ]
+        },
+        "translated": {
+          "ko": "지크프리트",
+          "en": "Siegfried"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    },
+    {
+      "id": "ryo-fu-hou-sen",
+      "name": {
+        "original_lang": "ja",
+        "original": "呂布奉先",
+        "official": {
+          "ko": "여포 봉선"
+        },
+        "aliases": {
+          "en": [
+            "Lu Bu"
+          ]
+        },
+        "translated": {
+          "en": "Lu Bu"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "adamu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アダム",
+        "official": {
+          "ko": "아담"
+        },
+        "aliases": {
+          "en": [
+            "Adam"
+          ]
+        },
+        "translated": {
+          "en": "Adam"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "sa-boku-shou-ji-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "佐々木小次郎",
+        "official": {
+          "ko": "사사키 고지로"
+        },
+        "aliases": {
+          "en": [
+            "Kojiro Sasaki"
+          ],
+          "ko": [
+            "사사키 코지로"
+          ]
+        },
+        "translated": {
+          "en": "Kojiro Sasaki"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "jakku-za-rippa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャック・ザ・リッパー",
+        "official": {
+          "ko": "잭 더 리퍼"
+        },
+        "aliases": {
+          "en": [
+            "Jack the Ripper"
+          ]
+        },
+        "translated": {
+          "en": "Jack the Ripper"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "rai-den-i-u-ei-mon",
+      "name": {
+        "original_lang": "ja",
+        "original": "雷電為右衛門",
+        "official": {
+          "ko": "라이덴 다메에몬"
+        },
+        "aliases": {
+          "en": [
+            "Raiden Tameemon"
+          ]
+        },
+        "translated": {
+          "en": "Raiden Tameemon"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "shi-kou-tei",
+      "name": {
+        "original_lang": "ja",
+        "original": "始皇帝",
+        "official": {
+          "ko": "진시황"
+        },
+        "aliases": {
+          "en": [
+            "Qin Shi Huang"
+          ]
+        },
+        "translated": {
+          "en": "Qin Shi Huang"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "nikora-tesura",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニコラ・テスラ",
+        "aliases": {
+          "en": [
+            "Nikola Tesla"
+          ]
+        },
+        "translated": {
+          "ko": "니콜라 테슬라",
+          "en": "Nikola Tesla"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    },
+    {
+      "id": "reonidasu-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "レオニダス王",
+        "aliases": {
+          "en": [
+            "King Leonidas"
+          ]
+        },
+        "translated": {
+          "ko": "레오니다스 왕",
+          "en": "King Leonidas"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    },
+    {
+      "id": "chuu-den-sou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "沖田総司",
+        "official": {
+          "ko": "오키타 소지"
+        },
+        "aliases": {
+          "en": [
+            "Okita Soji"
+          ]
+        },
+        "translated": {
+          "en": "Okita Soji"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "han-den-kin-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "坂田金時",
+        "aliases": {
+          "en": [
+            "Kintoki Sakata"
+          ]
+        },
+        "translated": {
+          "ko": "사카타 긴토키",
+          "en": "Kintoki Sakata"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    },
+    {
+      "id": "misheru-nosutoradamusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミシェル・ノストラダムス",
+        "translated": {
+          "ko": "미셸 노스트라다무스",
+          "en": "Michel de Nostradame"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    },
+    {
+      "id": "furisuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "フリスト",
+        "official": {
+          "ko": "흐리스트"
+        },
+        "aliases": {
+          "en": [
+            "Hrist"
+          ]
+        },
+        "translated": {
+          "en": "Hrist"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "suruzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "スルーズ",
+        "official": {
+          "ko": "스루드"
+        },
+        "aliases": {
+          "en": [
+            "Thrud"
+          ]
+        },
+        "translated": {
+          "en": "Thrud"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "randogurizu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ランドグリーズ",
+        "official": {
+          "ko": "란드그리드"
+        },
+        "aliases": {
+          "en": [
+            "Randgrid"
+          ]
+        },
+        "translated": {
+          "en": "Randgrid"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "geireruru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲイレルル",
+        "aliases": {
+          "en": [
+            "Geirölul"
+          ]
+        },
+        "translated": {
+          "ko": "게이렐룰",
+          "en": "Geirölul"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    },
+    {
+      "id": "reginreivu",
+      "name": {
+        "original_lang": "ja",
+        "original": "レギンレイヴ",
+        "aliases": {
+          "en": [
+            "Reginleif"
+          ]
+        },
+        "translated": {
+          "ko": "레긴레이브",
+          "en": "Reginleif"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "genduru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲンドゥル",
+        "aliases": {
+          "en": [
+            "Göndul"
+          ]
+        },
+        "translated": {
+          "ko": "곤둘",
+          "en": "Göndul"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    },
+    {
+      "id": "aruvito",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルヴィト",
+        "aliases": {
+          "en": [
+            "Alvitr"
+          ]
+        },
+        "translated": {
+          "ko": "알비트",
+          "en": "Alvitr"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    },
+    {
+      "id": "furekku",
+      "name": {
+        "original_lang": "ja",
+        "original": "フレック",
+        "translated": {
+          "ko": "플레크",
+          "en": "Hlökk"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "chin-kyuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "陳宮",
+        "official": {
+          "ko": "진궁"
+        },
+        "translated": {
+          "en": "Chen Gong"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "ivu",
+      "name": {
+        "original_lang": "ja",
+        "original": "イヴ",
+        "translated": {
+          "ko": "이브",
+          "en": "Eve"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "kyuu-hon-bu-zou",
+      "name": {
+        "original_lang": "ja",
+        "original": "宮本武蔵",
+        "translated": {
+          "ko": "미야모토 무사시",
+          "en": "Miyamoto Musashi"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "sheikusupia",
+      "name": {
+        "original_lang": "ja",
+        "original": "シェイクスピア",
+        "official": {
+          "ko": "셰익스피어"
+        },
+        "translated": {
+          "en": "Shakespeare"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "kin-tou-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "近藤勇",
+        "translated": {
+          "ko": "곤도 이사미",
+          "en": "Kondo Isami"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "arukeidesu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルケイデス",
+        "translated": {
+          "ko": "알케이데스",
+          "en": "Alcides"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "ta-rou-kichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "太郎吉",
+        "official": {
+          "ko": "다로키치"
+        },
+        "translated": {
+          "en": "Tarokichi"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "den",
+      "name": {
+        "original_lang": "ja",
+        "original": "デン",
+        "translated": {
+          "ko": "덴",
+          "en": "Dane"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    },
+    {
+      "id": "tai-koku-ten",
+      "name": {
+        "original_lang": "ja",
+        "original": "大黒天",
+        "translated": {
+          "ko": "다이코쿠텐",
+          "en": "Daikokuten"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "ju-rou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "寿老人",
+        "official": {
+          "ko": "주로진"
+        },
+        "translated": {
+          "en": "Jurojin"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "fuku-roku-ju",
+      "name": {
+        "original_lang": "ja",
+        "original": "福禄寿",
+        "official": {
+          "ko": "후쿠로쿠주"
+        },
+        "translated": {
+          "en": "Fukurokuju"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "fu-tai-son",
+      "name": {
+        "original_lang": "ja",
+        "original": "布袋尊",
+        "translated": {
+          "ko": "호테이손",
+          "en": "Hoteison"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "kei-hi-ju",
+      "name": {
+        "original_lang": "ja",
+        "original": "恵比寿",
+        "official": {
+          "ko": "에비스"
+        },
+        "translated": {
+          "en": "Ebisu"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "ben-zai-ten",
+      "name": {
+        "original_lang": "ja",
+        "original": "弁財天",
+        "translated": {
+          "ko": "벤자이텐",
+          "en": "Benzaiten"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "rushifa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルシファー",
+        "translated": {
+          "ko": "루시퍼",
+          "en": "Lucifer"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    },
+    {
+      "id": "azazeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "アザゼル",
+        "translated": {
+          "ko": "아자젤",
+          "en": "Azazel"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    },
+    {
+      "id": "samaeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "サマエル",
+        "translated": {
+          "ko": "사마엘",
+          "en": "Samael"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    },
+    {
+      "id": "satan",
+      "name": {
+        "original_lang": "ja",
+        "original": "サタン",
+        "translated": {
+          "ko": "사탄",
+          "en": "Satan"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    },
+    {
+      "id": "ririsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "リリス",
+        "translated": {
+          "ko": "릴리스",
+          "en": "Lilith"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    },
+    {
+      "id": "pyuton",
+      "name": {
+        "original_lang": "ja",
+        "original": "ピュトン",
+        "translated": {
+          "ko": "퓌톤",
+          "en": "Python"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    },
+    {
+      "id": "chou-hi-eki-toku",
+      "name": {
+        "original_lang": "ja",
+        "original": "張飛益徳",
+        "translated": {
+          "ko": "장비 익덕",
+          "en": "Zhang Fei"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "kan-u-un-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "関羽雲長",
+        "translated": {
+          "ko": "관우 운장",
+          "en": "Guan Yu"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "ru-bi-gen-toku",
+      "name": {
+        "original_lang": "ja",
+        "original": "劉備玄徳",
+        "translated": {
+          "ko": "유비 현덕",
+          "en": "Liu Bei"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "fu-den-kei-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "富田景勝",
+        "official": {
+          "ko": "토다 가게카쓰"
+        },
+        "aliases": {
+          "ja": [
+            "宮田景勝"
+          ]
+        },
+        "translated": {
+          "en": "Kagekatsu Toda"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "fu-den-sei-gen",
+      "name": {
+        "original_lang": "ja",
+        "original": "富田勢源",
+        "aliases": {
+          "ja": [
+            "とだせいげん",
+            "宮田勢源"
+          ]
+        },
+        "translated": {
+          "ko": "토다 세이겐",
+          "en": "Seigen Toda"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "kain",
+      "name": {
+        "original_lang": "ja",
+        "original": "カイン",
+        "translated": {
+          "ko": "카인",
+          "en": "Cain"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "hou-zou-in-in-shun",
+      "name": {
+        "original_lang": "ja",
+        "original": "宝蔵院胤舜",
+        "translated": {
+          "ko": "호조인 인슌",
+          "en": "Hozoin Inshun"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "mikeranjero",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミケランジェロ",
+        "translated": {
+          "ko": "미켈란젤로",
+          "en": "Michelangelo"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "jou-sen-i-sei-shu-shin-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "上泉伊勢守信綱",
+        "translated": {
+          "ko": "가미이즈미 이세노카미 노부쓰나",
+          "en": "Kamiizumi Ise-no-kami Nobutsuna"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "kyuu-hon-i-shoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "宮本伊織",
+        "official": {
+          "ko": "미야모토 이오리"
+        },
+        "translated": {
+          "en": "Miyamoto Iori"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "ken",
+      "name": {
+        "original_lang": "ja",
+        "original": "けん",
+        "official": {
+          "ko": "겐"
+        },
+        "translated": {
+          "en": "Ken"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "foruseti",
+      "name": {
+        "original_lang": "ja",
+        "original": "フォルセティ",
+        "translated": {
+          "ko": "포르세티",
+          "en": "Forseti"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "vishunu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴィシュヌ",
+        "translated": {
+          "ko": "비슈누",
+          "en": "Vishnu"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "ganesha",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガネーシャ",
+        "translated": {
+          "ko": "가네샤",
+          "en": "Ganesha"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "paruvati",
+      "name": {
+        "original_lang": "ja",
+        "original": "パールヴァティ",
+        "official": {
+          "ko": "파르바티"
+        },
+        "translated": {
+          "en": "Parvati"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "kari",
+      "name": {
+        "original_lang": "ja",
+        "original": "カーリー",
+        "translated": {
+          "ko": "칼리",
+          "en": "Kali"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "duruga",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドゥルガー",
+        "translated": {
+          "ko": "두르가",
+          "en": "Durga"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "burafuma",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブラフマー",
+        "official": {
+          "ko": "브라흐마"
+        },
+        "translated": {
+          "en": "Brahma"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "varuna",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴァルナ",
+        "translated": {
+          "ko": "바루나",
+          "en": "Varuna"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "shunba",
+      "name": {
+        "original_lang": "ja",
+        "original": "シュンバ",
+        "translated": {
+          "ko": "슘바",
+          "en": "Shumbha"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "nishunba",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニシュンバ",
+        "translated": {
+          "ko": "니슘바",
+          "en": "Nishumbha"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "konan-doiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "コナン・ドイル",
+        "translated": {
+          "ko": "코난 도일",
+          "en": "Conan Doyle"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "kasutoru",
+      "name": {
+        "original_lang": "ja",
+        "original": "カストル",
+        "translated": {
+          "ko": "카스토르",
+          "en": "Castor"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "suddodana-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "スッドーダナ王",
+        "translated": {
+          "ko": "숫도다나 왕",
+          "en": "King Suddhodana"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "jataka",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャータカ",
+        "official": {
+          "ko": "자타카"
+        },
+        "translated": {
+          "en": "Jataka"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "koku-fuu-bi-shi-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "谷風梶之助",
+        "official": {
+          "ko": "다나카제 가지노스케"
+        },
+        "translated": {
+          "en": "Tanikaze Kajinosuke"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "shou-ya-sen-ki-san-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "小野川喜三郎",
+        "official": {
+          "ko": "오노가와 기사부로"
+        },
+        "translated": {
+          "en": "Onogawa Kisaburo"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "indora",
+      "name": {
+        "original_lang": "ja",
+        "original": "インドラ",
+        "official": {
+          "ko": "인드라"
+        },
+        "translated": {
+          "en": "Indra"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "rai-den-i-u-ei-mon-no-bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "雷電為右衛門の母親",
+        "translated": {
+          "ko": "라이덴 다메에몬의 어머니",
+          "en": "Raiden Tameemon's Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "shun-en",
+      "name": {
+        "original_lang": "ja",
+        "original": "春燕",
+        "translated": {
+          "ko": "춘연",
+          "en": "Chun Yan"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    },
+    {
+      "id": "me-ri",
+      "name": {
+        "original_lang": "ko",
+        "original": "메리",
+        "translated": {
+          "en": "Mary"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "han-e-mon",
+      "name": {
+        "original_lang": "ko",
+        "original": "한에몬",
+        "translated": {
+          "en": "Han-emon"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "official": {
+          "ko": "내레이션"
+        },
+        "translated": {
+          "en": "Narration"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "ten-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "天使",
+        "translated": {
+          "ko": "천사",
+          "en": "Angel"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "jo-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性",
+        "translated": {
+          "ko": "여성",
+          "en": "Woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "jo-sei-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性A",
+        "translated": {
+          "ko": "여성 A",
+          "en": "Woman A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "jo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "女神",
+        "translated": {
+          "ko": "여신",
+          "en": "Goddess"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "ken-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣士",
+        "translated": {
+          "ko": "검사",
+          "en": "Swordsman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "dan-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性",
+        "translated": {
+          "ko": "남성",
+          "en": "Man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "bou-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "坊主",
+        "translated": {
+          "ko": "중",
+          "en": "Monk"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "shu-go-ten-shi-ki-shi-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "守護天使騎士団",
+        "translated": {
+          "ko": "수호천사 기사단",
+          "en": "Guardian Angel Knights"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "kan-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客",
+        "translated": {
+          "ko": "관객",
+          "en": "Spectator"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "神",
+        "translated": {
+          "ko": "신",
+          "en": "God"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "shin-soku-kan-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "神側観客",
+        "translated": {
+          "ko": "신 측 관객",
+          "en": "Spectator on the Gods' Side"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "男",
+        "translated": {
+          "ko": "남자",
+          "en": "Man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "shin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "神々",
+        "translated": {
+          "ko": "신들",
+          "en": "Gods"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "kan-kyaku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客 2",
+        "translated": {
+          "ko": "관객 2",
+          "en": "Spectator 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "shin-2-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "神 2",
+        "translated": {
+          "ko": "신 2",
+          "en": "God 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "shin-2-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "神々 2",
+        "translated": {
+          "ko": "신들 2",
+          "en": "Gods 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "official": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 3",
+        "official": {
+          "ko": "이름 없는 캐릭터 3",
+          "en": "Unnamed character 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 4",
+        "official": {
+          "ko": "이름 없는 캐릭터 4",
+          "en": "Unnamed character 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 5",
+        "official": {
+          "ko": "이름 없는 캐릭터 5",
+          "en": "Unnamed character 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 6",
+        "official": {
+          "ko": "이름 없는 캐릭터 6",
+          "en": "Unnamed character 6"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 7",
+        "official": {
+          "ko": "이름 없는 캐릭터 7",
+          "en": "Unnamed character 7"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-8",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 8",
+        "official": {
+          "ko": "이름 없는 캐릭터 8",
+          "en": "Unnamed character 8"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-9",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 9",
+        "official": {
+          "ko": "이름 없는 캐릭터 9",
+          "en": "Unnamed character 9"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-10",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 10",
+        "official": {
+          "ko": "이름 없는 캐릭터 10",
+          "en": "Unnamed character 10"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-11",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 11",
+        "official": {
+          "ko": "이름 없는 캐릭터 11",
+          "en": "Unnamed character 11"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-12",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 12",
+        "official": {
+          "ko": "이름 없는 캐릭터 12",
+          "en": "Unnamed character 12"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-2"
+      }
+    },
+    {
+      "id": "suparuta-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "スパルタ兵",
+        "translated": {
+          "ko": "스파르타 병사",
+          "en": "Spartan Soldier"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    },
+    {
+      "id": "jo-shin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "女神 2",
+        "translated": {
+          "ko": "여신 2",
+          "en": "Goddess 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-13",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 13",
+        "official": {
+          "ko": "이름 없는 캐릭터 13",
+          "en": "Unnamed character 13"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "shumatsu-no-warukyure-3"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B5%82%E6%9C%AB%E3%81%AE%E3%83%AF%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%AC",
+      "title": "終末のワルキューレ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/Record_of_Ragnarok",
+      "title": "Record of Ragnarok",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

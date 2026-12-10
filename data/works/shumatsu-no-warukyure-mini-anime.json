@@ -1,0 +1,81 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "shumatsu-no-warukyure-mini-anime",
+  "franchise_id": "shumatsu-no-warukyure",
+  "type": "anime_ona",
+  "title": {
+    "original_lang": "ja",
+    "original": "終末のワルキューレ ミニアニメ",
+    "translated": {
+      "ko": "종말의 발키리 미니 애니메이션",
+      "en": "Record of Ragnarok Mini Anime"
+    },
+    "aliases": {
+      "ja": [
+        "神&偉人紹介",
+        "戦乙女作戦会議",
+        "神々の体力テスト"
+      ]
+    }
+  },
+  "order": 2,
+  "status": "finished",
+  "start_date": "2021-07-27",
+  "end_date": "2021-10-01",
+  "episodes": 14,
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%B5%82%E6%9C%AB%E3%81%AE%E3%83%AF%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%AC",
+    "en": "https://en.wikipedia.org/wiki/Record_of_Ragnarok"
+  },
+  "note": {
+    "original_lang": "ja",
+    "original": "YouTube「Warner Bros.Japan Anime」チャンネルで配信された短編アニメ（全14本）",
+    "translations": {
+      "ko": "YouTube \"Warner Bros.Japan Anime\" 채널에서 공개된 단편 애니메이션(14편)",
+      "en": "Short anime (14 shorts) released on the Warner Bros. Japan Anime YouTube channel"
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2021-07-27",
+      "credits": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B5%82%E6%9C%AB%E3%81%AE%E3%83%AF%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%AC",
+      "title": "終末のワルキューレ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

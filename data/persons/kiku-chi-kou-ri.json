@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kiku-chi-kou-ri",
+  "slug": "yukitoshi-kikuchi",
+  "name": {
+    "original_lang": "ja",
+    "original": "菊池幸利",
+    "latin": "Yukitoshi Kikuchi",
+    "aliases": {
+      "ja": [
+        "きくちゆきとし"
+      ]
+    },
+    "translated": {
+      "ko": "키쿠치 유키토시",
+      "en": "Yukitoshi Kikuchi"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E5%B9%B8%E5%88%A9"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E5%B9%B8%E5%88%A9",
+      "title": "菊池幸利",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}
