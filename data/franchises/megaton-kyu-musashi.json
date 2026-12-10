@@ -1,0 +1,2997 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "megaton-kyu-musashi",
+  "title": {
+    "original_lang": "ja",
+    "original": "メガトン級ムサシ",
+    "latin": "Megaton-kyu Musashi",
+    "official": {
+      "en": "Megaton Musashi",
+      "ko": "메가톤급 무사시"
+    },
+    "aliases": {
+      "ja": [
+        "めがとんきゅうむさし"
+      ],
+      "en": [
+        "MEGATON MUSASHI"
+      ]
+    }
+  },
+  "original_media": "game",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%AC%E3%83%88%E3%83%B3%E7%B4%9A%E3%83%A0%E3%82%B5%E3%82%B7",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%A9%94%EA%B0%80%ED%86%A4%EA%B8%89_%EB%AC%B4%EC%82%AC%EC%8B%9C",
+    "en": "https://en.wikipedia.org/wiki/Megaton_Musashi"
+  },
+  "characters": [
+    {
+      "id": "ichi-tai-ji-tai-wa",
+      "name": {
+        "original_lang": "ja",
+        "original": "一大寺大和",
+        "latin": "Yamato Ichidaiji",
+        "aliases": {
+          "ja": [
+            "いちだいじやまと"
+          ]
+        },
+        "translated": {
+          "ko": "이치다이지 야마토",
+          "en": "Yamato Ichidaiji"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-pilot-film"
+      }
+    },
+    {
+      "id": "sen-kai-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "浅海輝",
+        "latin": "Teru Asami",
+        "aliases": {
+          "ja": [
+            "あさみてる"
+          ]
+        },
+        "translated": {
+          "ko": "아사미 테루",
+          "en": "Teru Asami"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-pilot-film"
+      }
+    },
+    {
+      "id": "do-hou-ryuu-go",
+      "name": {
+        "original_lang": "ja",
+        "original": "土方龍吾",
+        "latin": "Ryugo Hijikata",
+        "aliases": {
+          "ja": [
+            "ひじかたりゅうご"
+          ]
+        },
+        "translated": {
+          "ko": "히지카타 류고",
+          "en": "Ryugo Hijikata"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-pilot-film"
+      }
+    },
+    {
+      "id": "u-kyuu-rei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "雨宮零士",
+        "latin": "Reiji Amemiya",
+        "aliases": {
+          "ja": [
+            "あめみやれいじ"
+          ]
+        },
+        "translated": {
+          "ko": "아메미야 레이지",
+          "en": "Reiji Amemiya"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-pilot-film"
+      }
+    },
+    {
+      "id": "mu-tou-jun",
+      "name": {
+        "original_lang": "ja",
+        "original": "霧島ジュン",
+        "latin": "Jun Kirishima",
+        "aliases": {
+          "ja": [
+            "きりしまじゅん"
+          ]
+        },
+        "translated": {
+          "ko": "키리시마 준",
+          "en": "Jun Kirishima"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "sou-otsu-jo-hou-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "早乙女萌々香",
+        "latin": "Momoka Saotome",
+        "aliases": {
+          "ja": [
+            "さおとめももか"
+          ]
+        },
+        "translated": {
+          "ko": "사오토메 모모카",
+          "en": "Momoka Saotome"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "kai-sen-kou-ta",
+      "name": {
+        "original_lang": "ja",
+        "original": "芥川康太",
+        "latin": "Kota Akutagawa",
+        "aliases": {
+          "ja": [
+            "あくたがわこうた"
+          ]
+        },
+        "translated": {
+          "ko": "아쿠타가와 코타",
+          "en": "Kota Akutagawa"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "kin-den-ichi-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "金田一巧",
+        "latin": "Takumi Kindaichi",
+        "aliases": {
+          "ja": [
+            "きんだいちたくみ"
+          ]
+        },
+        "translated": {
+          "ko": "킨다이치 타쿠미",
+          "en": "Takumi Kindaichi"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "sei-ya-sei-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "西野清夏",
+        "latin": "Kiyoka Nishino",
+        "aliases": {
+          "ja": [
+            "にしのきよか",
+            "西野夕夏"
+          ]
+        },
+        "translated": {
+          "ko": "니시노 키요카",
+          "en": "Kiyoka Nishino"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-pilot-film"
+      }
+    },
+    {
+      "id": "shin-ki-mei-nichi-sai",
+      "name": {
+        "original_lang": "ja",
+        "original": "神崎明日菜",
+        "latin": "Asuna Kanzaki",
+        "aliases": {
+          "ja": [
+            "かんざきあすな"
+          ]
+        },
+        "translated": {
+          "ko": "칸자키 아스나",
+          "en": "Asuna Kanzaki"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "kyuu-se-sei-shuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "九世正宗",
+        "latin": "Masamune Kuze",
+        "aliases": {
+          "ja": [
+            "くぜまさむね"
+          ]
+        },
+        "translated": {
+          "ko": "쿠제 마사무네",
+          "en": "Masamune Kuze"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "man-ha-shizuka",
+      "name": {
+        "original_lang": "ja",
+        "original": "万波シズカ",
+        "latin": "Shizuka Manami",
+        "aliases": {
+          "ja": [
+            "まなみしずか"
+          ]
+        },
+        "translated": {
+          "ko": "마나미 시즈카",
+          "en": "Shizuka Manami"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "sen-kai-mi-rai",
+      "name": {
+        "original_lang": "ja",
+        "original": "浅海未来",
+        "latin": "Mirai Asami",
+        "aliases": {
+          "ja": [
+            "あさみみらい",
+            "ミライ"
+          ]
+        },
+        "translated": {
+          "ko": "아사미 미라이",
+          "en": "Mirai Asami"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "nan-sa-ya-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "南沙也加",
+        "latin": "Sayaka Minami",
+        "aliases": {
+          "ja": [
+            "みなみさやか"
+          ]
+        },
+        "translated": {
+          "ko": "미나미 사야카",
+          "en": "Sayaka Minami"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-pilot-film"
+      }
+    },
+    {
+      "id": "ten-dou-sho-on",
+      "name": {
+        "original_lang": "ja",
+        "original": "天堂初音",
+        "latin": "Hatsune Tendo",
+        "aliases": {
+          "ja": [
+            "てんどうはつね"
+          ]
+        },
+        "translated": {
+          "ko": "텐도 하츠네",
+          "en": "Hatsune Tendo"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-pilot-film"
+      }
+    },
+    {
+      "id": "i-fuku-gin-ta",
+      "name": {
+        "original_lang": "ja",
+        "original": "伊伏銀太",
+        "latin": "Ginta Ibushi",
+        "aliases": {
+          "ja": [
+            "いぶしぎんた"
+          ]
+        },
+        "translated": {
+          "ko": "이부시 긴타",
+          "en": "Ginta Ibushi"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-pilot-film"
+      }
+    },
+    {
+      "id": "hoku-kon-you-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "北根陽葵",
+        "latin": "Himari Kitane",
+        "aliases": {
+          "ja": [
+            "きたねひまり"
+          ]
+        },
+        "translated": {
+          "ko": "키타네 히마리",
+          "en": "Himari Kitane"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "sei-ya-aoi",
+      "name": {
+        "original_lang": "ja",
+        "original": "星野あおい",
+        "latin": "Aoi Hoshino",
+        "aliases": {
+          "ja": [
+            "ほしのあおい"
+          ]
+        },
+        "translated": {
+          "ko": "호시노 아오이",
+          "en": "Aoi Hoshino"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "tou-san-shuu-ichi-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "東山修一郎",
+        "latin": "Shuichiro Higashiyama",
+        "aliases": {
+          "ja": [
+            "ひがしやましゅういちろう"
+          ]
+        },
+        "translated": {
+          "ko": "히가시야마 슈이치로",
+          "en": "Shuichiro Higashiyama"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "deyuku-tou-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "デューク藤咲",
+        "latin": "Duke Fujisaki",
+        "aliases": {
+          "ja": [
+            "でゅーくふじさき"
+          ]
+        },
+        "translated": {
+          "ko": "듀크 후지사키",
+          "en": "Duke Fujisaki"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "magaretto-burekunen",
+      "name": {
+        "original_lang": "ja",
+        "original": "マーガレット・ブレクネン",
+        "aliases": {
+          "en": [
+            "Margaret Brecknen"
+          ]
+        },
+        "translated": {
+          "ko": "마거릿 브레크넨",
+          "en": "Margaret Brecknen"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "saimon-reida",
+      "name": {
+        "original_lang": "ja",
+        "original": "サイモン・レイダー",
+        "aliases": {
+          "en": [
+            "Simon Raider"
+          ]
+        },
+        "translated": {
+          "ko": "사이먼 레이더",
+          "en": "Simon Raider"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "vikuto-iga",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴィクト・イーガー",
+        "aliases": {
+          "ja": [
+            "早乙女勇元"
+          ],
+          "en": [
+            "Victor Jaeger"
+          ]
+        },
+        "translated": {
+          "ko": "빅트 이거",
+          "en": "Vict Eager"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "tetsuo-iwata",
+      "name": {
+        "original_lang": "ja",
+        "original": "テツオ・イワタ",
+        "aliases": {
+          "en": [
+            "Tetsuo Iwata"
+          ]
+        },
+        "translated": {
+          "ko": "테츠오 이와타",
+          "en": "Tetsuo Iwata"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "riu-tanen",
+      "name": {
+        "original_lang": "ja",
+        "original": "リウ・タネン",
+        "aliases": {
+          "en": [
+            "Liu Tanen"
+          ]
+        },
+        "translated": {
+          "ko": "리우 타넨",
+          "en": "Liu Tanen"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "ashemu-raia",
+      "name": {
+        "original_lang": "ja",
+        "original": "アーシェム・ライア",
+        "aliases": {
+          "en": [
+            "Arshem Laia"
+          ]
+        },
+        "translated": {
+          "ko": "아솀 라이아",
+          "en": "Arshem Laia"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "sazanto-eboru",
+      "name": {
+        "original_lang": "ja",
+        "original": "サーザント・エボル",
+        "aliases": {
+          "en": [
+            "Sazant Evol",
+            "Evol Sarzant"
+          ]
+        },
+        "translated": {
+          "ko": "사잔트 에볼",
+          "en": "Sazant Evol"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "kurouzedo-raia",
+      "name": {
+        "original_lang": "ja",
+        "original": "クロウゼード・ライア",
+        "aliases": {
+          "ja": [
+            "クィーン"
+          ],
+          "en": [
+            "Crouzade Laia",
+            "Crowsade Laia"
+          ]
+        },
+        "translated": {
+          "ko": "크로우제드 라이아",
+          "en": "Crouzade Laia"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-pilot-film"
+      }
+    },
+    {
+      "id": "gurifasu-kuredo",
+      "name": {
+        "original_lang": "ja",
+        "original": "グリファース・クレド",
+        "aliases": {
+          "en": [
+            "Grieffas Kredo",
+            "Griffers Credo"
+          ]
+        },
+        "translated": {
+          "ko": "그리파스 크레도",
+          "en": "Grieffas Kredo"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-pilot-film"
+      }
+    },
+    {
+      "id": "demiru-gaura",
+      "name": {
+        "original_lang": "ja",
+        "original": "デミル・ガウラ",
+        "aliases": {
+          "ja": [
+            "デミル"
+          ],
+          "en": [
+            "Demir Gawler"
+          ]
+        },
+        "translated": {
+          "ko": "데미르 가울라",
+          "en": "Demir Gawler"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-pilot-film"
+      }
+    },
+    {
+      "id": "yugura-defanguru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユグラ・デファングル",
+        "aliases": {
+          "en": [
+            "Yugura de Fangle"
+          ]
+        },
+        "translated": {
+          "ko": "유구라 데팡글",
+          "en": "Yugura de Fangle"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "mishisu-nataru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミーシス・ナタール",
+        "aliases": {
+          "en": [
+            "Mishis Natal"
+          ]
+        },
+        "translated": {
+          "ko": "미시스 나타르",
+          "en": "Mishis Natal"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "beroa-gidesu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベローア・ギデス",
+        "aliases": {
+          "en": [
+            "Veroa Guidesse"
+          ]
+        },
+        "translated": {
+          "ko": "베로아 기데스",
+          "en": "Veroa Guidesse"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "shinoagu-varesu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シノアグ・ヴァレス",
+        "aliases": {
+          "en": [
+            "Shinoag Varess"
+          ]
+        },
+        "translated": {
+          "ko": "시노아그 바레스",
+          "en": "Shinoag Varess"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "voido-baren",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴォイド・バレン",
+        "translated": {
+          "ko": "보이드 바렌",
+          "en": "Void Baren"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "zasuka-dain",
+      "name": {
+        "original_lang": "ja",
+        "original": "ザスカー・ダイン",
+        "translated": {
+          "ko": "자스카 다인",
+          "en": "Zasker Dine"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "degato-dikusenberugu",
+      "name": {
+        "original_lang": "ja",
+        "original": "デガート・ディクセンベルグ",
+        "latin": "Dechart Dixenberg",
+        "aliases": {
+          "ja": [
+            "デカート・ディクセンベルグ"
+          ],
+          "en": [
+            "Degart Dixenberg",
+            "Degart Dixenbelg"
+          ]
+        },
+        "translated": {
+          "ko": "데가트 딕센베르크",
+          "en": "Dechart Dixenberg"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "haineru-burekunen",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハイネル・ブレクネン",
+        "translated": {
+          "ko": "하이넬 브레크넨",
+          "en": "Heinel Brecknen"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "gai-san-shou-ji-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "外山小次郎",
+        "latin": "Kojiro Toyama",
+        "aliases": {
+          "ja": [
+            "とやまこじろう"
+          ]
+        },
+        "translated": {
+          "ko": "토야마 코지로",
+          "en": "Kojiro Toyama"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "haruma-ryuusei",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハルマ・リュウセイ",
+        "aliases": {
+          "en": [
+            "Haruma Ryūsei"
+          ]
+        },
+        "translated": {
+          "ko": "하루마 류세이",
+          "en": "Haruma Ryusei"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "maku-randa",
+      "name": {
+        "original_lang": "ja",
+        "original": "マーク・ランダー",
+        "aliases": {
+          "ja": [
+            "デミオドネラ＝マーク・ランダー"
+          ]
+        },
+        "translated": {
+          "ko": "마크 랜더",
+          "en": "Mark Lander"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "adamu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アダム",
+        "aliases": {
+          "en": [
+            "Adam"
+          ]
+        },
+        "translated": {
+          "ko": "아담",
+          "en": "Adam"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "ivu",
+      "name": {
+        "original_lang": "ja",
+        "original": "イヴ",
+        "aliases": {
+          "ja": [
+            "イブ"
+          ],
+          "en": [
+            "Eve"
+          ]
+        },
+        "translated": {
+          "ko": "이브",
+          "en": "Eve"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "efinroa",
+      "name": {
+        "original_lang": "ja",
+        "original": "エフィンロア",
+        "translated": {
+          "ko": "에핀로아",
+          "en": "Efinroa"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "ichi-tai-ji-mina",
+      "name": {
+        "original_lang": "ja",
+        "original": "一大寺ミナ",
+        "translated": {
+          "ko": "이치다이지 미나",
+          "en": "Mina Ichidaiji"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "do-hou-mina-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "土方みな江",
+        "translated": {
+          "ko": "히지카타 미나에",
+          "en": "Minae Hijikata"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "ki-no-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "輝の母",
+        "translated": {
+          "ko": "테루의 어머니",
+          "en": "Teru's Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "ki-no-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "輝の父",
+        "translated": {
+          "ko": "테루의 아버지",
+          "en": "Teru's Father"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "doroshi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドロシー",
+        "translated": {
+          "ko": "도로시",
+          "en": "Dorothy"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "haruka",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハルカ",
+        "translated": {
+          "ko": "하루카",
+          "en": "Haruka"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "san-hon-sakura",
+      "name": {
+        "original_lang": "ja",
+        "original": "山本さくら",
+        "translated": {
+          "ko": "야마모토 사쿠라",
+          "en": "Sakura Yamamoto"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "seiren",
+      "name": {
+        "original_lang": "ja",
+        "original": "セイレーン",
+        "translated": {
+          "ko": "세이렌",
+          "en": "Siren"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "tan-ro-bu",
+      "name": {
+        "original_lang": "ja",
+        "original": "淡路武",
+        "translated": {
+          "ko": "아와지 타케시",
+          "en": "Takeshi Awaji"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "boku-so-dou-soku",
+      "name": {
+        "original_lang": "ja",
+        "original": "木曾道則",
+        "translated": {
+          "ko": "키소 미치노리",
+          "en": "Michinori Kiso"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "kon-den-shun",
+      "name": {
+        "original_lang": "ja",
+        "original": "今田瞬",
+        "translated": {
+          "ko": "이마다 슌",
+          "en": "Shun Imada"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "hon-shuu-kou-ni",
+      "name": {
+        "original_lang": "ja",
+        "original": "本州浩二",
+        "translated": {
+          "ko": "혼슈 코지",
+          "en": "Koji Honshu"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "sou-ya-hou-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "滝野芳行",
+        "translated": {
+          "ko": "타키노 요시유키",
+          "en": "Yoshiyuki Takino"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "maru",
+      "name": {
+        "original_lang": "ja",
+        "original": "マル",
+        "translated": {
+          "ko": "마루",
+          "en": "Maru"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "tei-den-mo",
+      "name": {
+        "original_lang": "ja",
+        "original": "釘田茂",
+        "translated": {
+          "ko": "쿠기타 시게루",
+          "en": "Shigeru Kugita"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "ko-den-shuu-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "袴田宗次",
+        "translated": {
+          "ko": "하카마다 소지",
+          "en": "Soji Hakamada"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "iburimu",
+      "name": {
+        "original_lang": "ja",
+        "original": "イブリム",
+        "translated": {
+          "ko": "이브림",
+          "en": "Ibrim"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "kyuu-shuu-sei-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "九州成人",
+        "translated": {
+          "ko": "큐슈 나루토",
+          "en": "Naruto Kyushu"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "gai-san-tai-go",
+      "name": {
+        "original_lang": "ja",
+        "original": "外山大吾",
+        "translated": {
+          "ko": "토야마 다이고",
+          "en": "Daigo Toyama"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "nichi-ka-bu-sou-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "日下部早紀",
+        "translated": {
+          "ko": "쿠사카베 사키",
+          "en": "Saki Kusakabe"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "bou-ya-ka-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "茅野佳子",
+        "translated": {
+          "ko": "카야노 요시코",
+          "en": "Yoshiko Kayano"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "gan-bu-mi-rai",
+      "name": {
+        "original_lang": "ja",
+        "original": "岸部未来",
+        "translated": {
+          "ko": "키시베 미라이",
+          "en": "Mirai Kishibe"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "buchi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブチ",
+        "translated": {
+          "ko": "부치",
+          "en": "Buchi"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "mikatchi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミカッチ",
+        "translated": {
+          "ko": "미캇치",
+          "en": "Mikacchi"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "maya",
+      "name": {
+        "original_lang": "ja",
+        "original": "マーヤ",
+        "translated": {
+          "ko": "마야",
+          "en": "Maya"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "ana",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナ",
+        "translated": {
+          "ko": "아나",
+          "en": "Ana"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "shi-koku-tai-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "四国泰輔",
+        "translated": {
+          "ko": "시코쿠 타이스케",
+          "en": "Taisuke Shikoku"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "mei-shaku-gaku-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "明石岳人",
+        "translated": {
+          "ko": "아카시 타케토",
+          "en": "Taketo Akashi"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "hoku-kai-dou-toku",
+      "name": {
+        "original_lang": "ja",
+        "original": "北海道徳",
+        "translated": {
+          "ko": "홋카이 미치노리",
+          "en": "Michinori Hokkai"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "sa-shou-kou-ichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "佐沼光一",
+        "translated": {
+          "ko": "사누마 코이치",
+          "en": "Koichi Sanuma"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "kyuu-taku-yuu-ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "宮沢友也",
+        "translated": {
+          "ko": "미야자와 토모야",
+          "en": "Tomoya Miyazawa"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "shaku-ki-shuu-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "石崎秀介",
+        "aliases": {
+          "en": [
+            "Shūsuke Ishizaki"
+          ]
+        },
+        "translated": {
+          "ko": "이시자키 슈스케",
+          "en": "Shusuke Ishizaki"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "shuu-ki-koku-mei",
+      "name": {
+        "original_lang": "ja",
+        "original": "洲崎克明",
+        "translated": {
+          "ko": "스자키 카츠아키",
+          "en": "Katsuaki Suzaki"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "dou-koku-tei-ichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "桐谷帝一",
+        "aliases": {
+          "en": [
+            "Teiichi Kiritani"
+          ]
+        },
+        "translated": {
+          "ko": "키리타니 테이이치",
+          "en": "Teiichi Kiritani"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "joni-batsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョニー・バーツ",
+        "translated": {
+          "ko": "조니 바츠",
+          "en": "Johnny Barts"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "baruto",
+      "name": {
+        "original_lang": "ja",
+        "original": "バルト",
+        "translated": {
+          "ko": "발트",
+          "en": "Balt"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "san-hon-gen-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "山本元祐",
+        "translated": {
+          "ko": "야마모토 겐스케",
+          "en": "Gensuke Yamamoto"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "han-tou-kai-ji-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "坂東介次郎",
+        "aliases": {
+          "en": [
+            "Kaijirō Sakahigashi"
+          ]
+        },
+        "translated": {
+          "ko": "반도 카이지로",
+          "en": "Kaijiro Bando"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "tou-den",
+      "name": {
+        "original_lang": "ja",
+        "original": "島田",
+        "translated": {
+          "ko": "시마다",
+          "en": "Shimada"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "kou-hi-gou",
+      "name": {
+        "original_lang": "ja",
+        "original": "甲斐剛",
+        "translated": {
+          "ko": "카이 츠요시",
+          "en": "Tsuyoshi Kai"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "makorin",
+      "name": {
+        "original_lang": "ja",
+        "original": "まこりん",
+        "translated": {
+          "ko": "마코린",
+          "en": "Makorin"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "chiku-yuu-han-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "竹熊繁弘",
+        "aliases": {
+          "en": [
+            "Shigehiro Takekuma"
+          ]
+        },
+        "translated": {
+          "ko": "타케쿠마 시게히로",
+          "en": "Shigehiro Takekuma"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "gan-bu-shou-ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "岸部勝利",
+        "translated": {
+          "ko": "키시베 쇼리",
+          "en": "Shori Kishibe"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "dorisukonti-soruda",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドリスコンティ・ソルダ",
+        "translated": {
+          "ko": "드리스콘티 솔다",
+          "en": "Driscontti Solda"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "hachi-kan-minori",
+      "name": {
+        "original_lang": "ja",
+        "original": "八巻ミノリ",
+        "translated": {
+          "ko": "야마키 미노리",
+          "en": "Minori Yamaki"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "tou-kou-akie",
+      "name": {
+        "original_lang": "ja",
+        "original": "樋口あきえ",
+        "translated": {
+          "ko": "히구치 아키에",
+          "en": "Akie Higuchi"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "ka-kan-fuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "花巻楓",
+        "translated": {
+          "ko": "하나마키 카에데",
+          "en": "Kaede Hanamaki"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "kan-ya-rin",
+      "name": {
+        "original_lang": "ja",
+        "original": "菅野凛",
+        "translated": {
+          "ko": "칸노 린",
+          "en": "Rin Kanno"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "bi-ki-chi-bi",
+      "name": {
+        "original_lang": "ja",
+        "original": "尾崎知美",
+        "translated": {
+          "ko": "오자키 토모미",
+          "en": "Tomomi Ozaki"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "rai-ko-a-i-na",
+      "name": {
+        "original_lang": "ja",
+        "original": "瀬戸亜衣奈",
+        "translated": {
+          "ko": "세토 아이나",
+          "en": "Aina Seto"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "kou-tou-yuu-ka-ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "江藤友加里",
+        "translated": {
+          "ko": "에토 유카리",
+          "en": "Yukari Eto"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "shi-an-yuu-bi",
+      "name": {
+        "original_lang": "ja",
+        "original": "子安優美",
+        "translated": {
+          "ko": "코야스 유미",
+          "en": "Yumi Koyasu"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "den-chuu-kyuu-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "田中久史",
+        "translated": {
+          "ko": "타나카 히사시",
+          "en": "Hisashi Tanaka"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "sei-sen-norisuke",
+      "name": {
+        "original_lang": "ja",
+        "original": "西川のりすけ",
+        "translated": {
+          "ko": "니시카와 노리스케",
+          "en": "Norisuke Nishikawa"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "tai-ya-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "大野正",
+        "translated": {
+          "ko": "오노 타다시",
+          "en": "Tadashi Ono"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "ken-shi-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "犬飼治",
+        "translated": {
+          "ko": "이누카이 오사무",
+          "en": "Osamu Inukai"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "tai-san-ta",
+      "name": {
+        "original_lang": "ja",
+        "original": "大杉太",
+        "translated": {
+          "ko": "오스기 후토시",
+          "en": "Futoshi Osugi"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "dorasan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドラさん",
+        "translated": {
+          "ko": "도라 씨",
+          "en": "Dora-san"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "shou-san-dai-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "小山内誠",
+        "translated": {
+          "ko": "오사나이 마코토",
+          "en": "Makoto Osanai"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "mokonyan",
+      "name": {
+        "original_lang": "ja",
+        "original": "もこにゃん",
+        "translated": {
+          "ko": "모코냥",
+          "en": "Mokonyan"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "han-tou-sho-bi",
+      "name": {
+        "original_lang": "ja",
+        "original": "坂東初美",
+        "translated": {
+          "ko": "반도 하츠미",
+          "en": "Hatsumi Bando"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "yuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユキ",
+        "translated": {
+          "ko": "유키",
+          "en": "Yuki"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "shaku-juu-chihiro",
+      "name": {
+        "original_lang": "ja",
+        "original": "石住ちひろ",
+        "translated": {
+          "ko": "이시즈미 치히로",
+          "en": "Chihiro Ishizumi"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "getsu-tou-sa-yuu-ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "月島沙友里",
+        "translated": {
+          "ko": "츠키시마 사유리",
+          "en": "Sayuri Tsukishima"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "shu-dou-a-jitsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "朱堂亜実",
+        "translated": {
+          "ko": "스도 아미",
+          "en": "Ami Sudo"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "kai-shoku-no-byou",
+      "name": {
+        "original_lang": "ja",
+        "original": "灰色の猫",
+        "translated": {
+          "ko": "회색 고양이",
+          "en": "Gray Cat"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "kou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "弘人",
+        "translated": {
+          "ko": "히로토",
+          "en": "Hiroto"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "shin-ka-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "森下翔",
+        "translated": {
+          "ko": "모리시타 쇼",
+          "en": "Sho Morishita"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "rin-den-tatsu-sai",
+      "name": {
+        "original_lang": "ja",
+        "original": "林田達哉",
+        "translated": {
+          "ko": "하야시다 타츠야",
+          "en": "Tatsuya Hayashida"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "yoru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヨル",
+        "translated": {
+          "ko": "요루",
+          "en": "Yoru"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "matsu-ei-noa",
+      "name": {
+        "original_lang": "ja",
+        "original": "末永ノア",
+        "translated": {
+          "ko": "스에나가 노아",
+          "en": "Noa Suenaga"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "mii-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミイ公",
+        "translated": {
+          "ko": "미이코",
+          "en": "Miiko"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "sa-hon-ken",
+      "name": {
+        "original_lang": "ja",
+        "original": "砂本健",
+        "translated": {
+          "ko": "스나모토 켄",
+          "en": "Ken Sunamoto"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "burusu-ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブルース・リー",
+        "translated": {
+          "ko": "브루스 리",
+          "en": "Bruce Lee"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "i-fuku-no-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "伊伏の母",
+        "translated": {
+          "ko": "이부시의 어머니",
+          "en": "Ibushi's Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "ta-bu-you-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "多部葉子",
+        "translated": {
+          "ko": "타베 요코",
+          "en": "Yoko Tabe"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "shin-den-bi-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "新田美希",
+        "translated": {
+          "ko": "닛타 미키",
+          "en": "Miki Nitta"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "rai-sei-marimo",
+      "name": {
+        "original_lang": "ja",
+        "original": "来生まりも",
+        "translated": {
+          "ko": "키스기 마리모",
+          "en": "Marimo Kisugi"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "shou-shun",
+      "name": {
+        "original_lang": "ja",
+        "original": "小春",
+        "translated": {
+          "ko": "코하루",
+          "en": "Koharu"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "jin-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "仁志",
+        "translated": {
+          "ko": "히토시",
+          "en": "Hitoshi"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "suchuato",
+      "name": {
+        "original_lang": "ja",
+        "original": "スチュアート",
+        "translated": {
+          "ko": "스튜어트",
+          "en": "Stuart"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "kanoko",
+      "name": {
+        "original_lang": "ja",
+        "original": "カノコ",
+        "translated": {
+          "ko": "카노코",
+          "en": "Kanoko"
+        }
+      },
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "opereta",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター",
+        "translated": {
+          "ko": "오퍼레이터",
+          "en": "Operator"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "i-fuku-tai-tai-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "伊伏隊隊員",
+        "translated": {
+          "ko": "이부시대 대원",
+          "en": "Ibushi Squad Member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "koku-fuku-no-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒服の男",
+        "translated": {
+          "ko": "검은 옷의 남자",
+          "en": "Man in Black"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "opereta-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 2",
+        "translated": {
+          "ko": "오퍼레이터 2",
+          "en": "Operator 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "opereta-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 3",
+        "translated": {
+          "ko": "오퍼레이터 3",
+          "en": "Operator 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "opereta-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 4",
+        "translated": {
+          "ko": "오퍼레이터 4",
+          "en": "Operator 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "rajio-tei-sou-no-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラジオ体操の声",
+        "translated": {
+          "ko": "라디오 체조 목소리",
+          "en": "Radio Calisthenics Voice"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "opereta-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 5",
+        "translated": {
+          "ko": "오퍼레이터 5",
+          "en": "Operator 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "i-fuku-tai-tai-in-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "伊伏隊隊員 2",
+        "translated": {
+          "ko": "이부시대 대원 2",
+          "en": "Ibushi Squad Member 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "koku-fuku-no-dan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒服の男 2",
+        "translated": {
+          "ko": "검은 옷의 남자 2",
+          "en": "Man in Black 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "opereta-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 6",
+        "translated": {
+          "ko": "오퍼레이터 6",
+          "en": "Operator 6"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "jo-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "女医",
+        "translated": {
+          "ko": "여의사",
+          "en": "Female Doctor"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "i-fuku-tai-tai-in-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "伊伏隊隊員 3",
+        "translated": {
+          "ko": "이부시대 대원 3",
+          "en": "Ibushi Squad Member 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "opereta-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 7",
+        "translated": {
+          "ko": "오퍼레이터 7",
+          "en": "Operator 7"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "i-ryou-han",
+      "name": {
+        "original_lang": "ja",
+        "original": "医療班",
+        "translated": {
+          "ko": "의료반",
+          "en": "Medical Team"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "opereta-8",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 8",
+        "translated": {
+          "ko": "오퍼레이터 8",
+          "en": "Operator 8"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "hei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "兵士",
+        "translated": {
+          "ko": "병사",
+          "en": "Soldier"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "kan-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "看守",
+        "translated": {
+          "ko": "간수",
+          "en": "Prison Guard"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "opereta-9",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 9",
+        "translated": {
+          "ko": "오퍼레이터 9",
+          "en": "Operator 9"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "opereta-10",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 10",
+        "translated": {
+          "ko": "오퍼레이터 10",
+          "en": "Operator 10"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "opereta-11",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 11",
+        "translated": {
+          "ko": "오퍼레이터 11",
+          "en": "Operator 11"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "jo-shi-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子生徒",
+        "translated": {
+          "ko": "여학생",
+          "en": "Female Student"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "opereta-12",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 12",
+        "translated": {
+          "ko": "오퍼레이터 12",
+          "en": "Operator 12"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "opereta-13",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 13",
+        "translated": {
+          "ko": "오퍼레이터 13",
+          "en": "Operator 13"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "opereta-14",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 14",
+        "translated": {
+          "ko": "오퍼레이터 14",
+          "en": "Operator 14"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "shi-kai-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "司会者",
+        "translated": {
+          "ko": "사회자",
+          "en": "Host"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "opereta-15",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 15",
+        "translated": {
+          "ko": "오퍼레이터 15",
+          "en": "Operator 15"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "opereta-16",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 16",
+        "translated": {
+          "ko": "오퍼레이터 16",
+          "en": "Operator 16"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "i-fuku-tai-tai-in-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "伊伏隊隊員 4",
+        "translated": {
+          "ko": "이부시대 대원 4",
+          "en": "Ibushi Squad Member 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "ejento",
+      "name": {
+        "original_lang": "ja",
+        "original": "エージェント",
+        "translated": {
+          "ko": "에이전트",
+          "en": "Agent"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "opereta-17",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 17",
+        "translated": {
+          "ko": "오퍼레이터 17",
+          "en": "Operator 17"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "opereta-18",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 18",
+        "translated": {
+          "ko": "오퍼레이터 18",
+          "en": "Operator 18"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "shisutemu-on-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "システム音声",
+        "translated": {
+          "ko": "시스템 음성",
+          "en": "System Voice"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "byou",
+      "name": {
+        "original_lang": "ja",
+        "original": "猫",
+        "translated": {
+          "ko": "고양이",
+          "en": "Cat"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi"
+      }
+    },
+    {
+      "id": "opereta-19",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 19",
+        "translated": {
+          "ko": "오퍼레이터 19",
+          "en": "Operator 19"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "opereta-20",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 20",
+        "translated": {
+          "ko": "오퍼레이터 20",
+          "en": "Operator 20"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "店員",
+        "translated": {
+          "ko": "점원",
+          "en": "Clerk"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "opereta-21",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 21",
+        "translated": {
+          "ko": "오퍼레이터 21",
+          "en": "Operator 21"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "opereta-22",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 22",
+        "translated": {
+          "ko": "오퍼레이터 22",
+          "en": "Operator 22"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "opereta-23",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 23",
+        "translated": {
+          "ko": "오퍼레이터 23",
+          "en": "Operator 23"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "opereta-24",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 24",
+        "translated": {
+          "ko": "오퍼레이터 24",
+          "en": "Operator 24"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "kan-sai-rogupairotto",
+      "name": {
+        "original_lang": "ja",
+        "original": "艦載ローグパイロット",
+        "translated": {
+          "ko": "함재 로그 파일럿",
+          "en": "Carrier-based Rogue Pilot"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "opereta-25",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 25",
+        "translated": {
+          "ko": "오퍼레이터 25",
+          "en": "Operator 25"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "opereta-26",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 26",
+        "translated": {
+          "ko": "오퍼레이터 26",
+          "en": "Operator 26"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "opereta-27",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 27",
+        "translated": {
+          "ko": "오퍼레이터 27",
+          "en": "Operator 27"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "opereta-28",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 28",
+        "translated": {
+          "ko": "오퍼레이터 28",
+          "en": "Operator 28"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "opereta-29",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 29",
+        "translated": {
+          "ko": "오퍼레이터 29",
+          "en": "Operator 29"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "kan-go-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "看護師",
+        "translated": {
+          "ko": "간호사",
+          "en": "Nurse"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "shisutemu-on-sei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "システム音声 2",
+        "translated": {
+          "ko": "시스템 음성 2",
+          "en": "System Voice 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "opereta-30",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 30",
+        "translated": {
+          "ko": "오퍼레이터 30",
+          "en": "Operator 30"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "opereta-31",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 31",
+        "translated": {
+          "ko": "오퍼레이터 31",
+          "en": "Operator 31"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-season-2"
+      }
+    },
+    {
+      "id": "dorakuta-hei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドラクター兵士",
+        "translated": {
+          "ko": "드락터 병사",
+          "en": "Dractor Soldier"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "official": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 3",
+        "official": {
+          "ko": "이름 없는 캐릭터 3",
+          "en": "Unnamed character 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 4",
+        "official": {
+          "ko": "이름 없는 캐릭터 4",
+          "en": "Unnamed character 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 5",
+        "official": {
+          "ko": "이름 없는 캐릭터 5",
+          "en": "Unnamed character 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 6",
+        "official": {
+          "ko": "이름 없는 캐릭터 6",
+          "en": "Unnamed character 6"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 7",
+        "official": {
+          "ko": "이름 없는 캐릭터 7",
+          "en": "Unnamed character 7"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-8",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 8",
+        "official": {
+          "ko": "이름 없는 캐릭터 8",
+          "en": "Unnamed character 8"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-9",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 9",
+        "official": {
+          "ko": "이름 없는 캐릭터 9",
+          "en": "Unnamed character 9"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "megaton-kyu-musashi-game"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%AC%E3%83%88%E3%83%B3%E7%B4%9A%E3%83%A0%E3%82%B5%E3%82%B7",
+      "title": "メガトン級ムサシ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/Megaton_Musashi",
+      "title": "Megaton Musashi",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "shumatsu-no-warukyure-the-day-of-judgment",
+  "franchise_id": "shumatsu-no-warukyure",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "終末のワルキューレ The Day of Judgment",
+    "translated": {
+      "ko": "종말의 발키리 The Day of Judgment",
+      "en": "Record of Ragnarok: The Day of Judgment"
+    }
+  },
+  "order": 4,
+  "status": "live_service",
+  "start_date": "2025-04-24",
+  "platforms": [
+    "ios",
+    "android"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "株式会社EX",
+      "translated": {
+        "ko": "EX",
+        "en": "EX Inc."
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%B5%82%E6%9C%AB%E3%81%AE%E3%83%AF%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%AC",
+    "en": "https://en.wikipedia.org/wiki/Record_of_Ragnarok"
+  },
+  "cast_follows_anime": true,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2025-04-24",
+      "credits": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B5%82%E6%9C%AB%E3%81%AE%E3%83%AF%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%AC",
+      "title": "終末のワルキューレ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s2",
+      "url": "https://apps.apple.com/jp/app/id6670435186",
+      "title": "終末のワルキューレ The Day of Judgment",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s3",
+      "url": "https://ragnarok-official.com/game/index.html",
+      "title": "GAME -アニメ『終末のワルキューレⅢ』-",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

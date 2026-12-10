@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-10-shumatsu-no-warukyure-toda-seigen-kagekatsu",
+  "date": "2026-12-10",
+  "kind": "naming",
+  "subjects": [
+    {
+      "kind": "character",
+      "id": "shumatsu-no-warukyure/fu-den-kei-shou"
+    },
+    {
+      "kind": "character",
+      "id": "shumatsu-no-warukyure/fu-den-sei-gen"
+    }
+  ],
+  "decision": "佐々木小次郎 회상의 스승 일문 원어 표기를 富田勢源·富田景勝로 한다(宮田 표기는 aliases.ja와 ja 크레딧 note로 남김). 캐릭터 ID를 character-id.ts로 재산출(kyuu-den-kei-shou → fu-den-kei-shou, kyuu-den-sei-gen → fu-den-sei-gen, 둘 다 staging 신규라 redirect 없음). 富田景勝의 ko 표시는 넷플릭스 한국어 더빙 표기 '토다 가게카쓰'를 official.ko로, 富田勢源은 translated.ko '토다 세이겐'",
+  "rationale": "宮田 표기는 두 성우의 ja.wikipedia 출연 목록에만 있다. 작품 ja.wikipedia 본문은 小次郎의 스승을 富田勢源으로 쓰고, 성우 DB(mau2)는 배역을 '富田 勢源'(宮澤正)·'富田 景勝'(田島章寛)로 적으며, 한국어 더빙도 '토다'(とだ)로 읽는다. 富田勢源은 小次郎의 스승으로 전해지는 실존 검객이고 宮田勢源이라는 인물은 출처가 없다. 공식 사이트(1기 캐릭터·회차 페이지)에는 두 배역이 실리지 않아 tier1 확인은 못 함",
+  "evidence": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E7%B5%82%E6%9C%AB%E3%81%AE%E3%83%AF%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%AC",
+      "quote": "師匠の富田勢源",
+      "tier": 2
+    },
+    {
+      "url": "https://www.mau2.com/anime/shuumatunowalkure",
+      "quote": "富田 勢源 | 宮澤正 / 富田 景勝 | 田島章寛",
+      "tier": 3
+    },
+    {
+      "url": "https://m.cafe.daum.net/CastingBank/Rzzx/146",
+      "quote": "무닌 / 토다 가게카츠 / 헤라클레스: 임채빈",
+      "tier": 3
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%B3%B6%E7%AB%A0%E5%AF%9B",
+      "quote": "宮田景勝",
+      "tier": 2
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E6%BE%A4%E6%AD%A3",
+      "quote": "終末のワルキューレ（宮田勢源）",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "den-han-kou-ju",
+  "slug": "hiroki-tasaka",
+  "name": {
+    "original_lang": "ja",
+    "original": "田坂浩樹",
+    "latin": "Hiroki Tasaka",
+    "aliases": {
+      "ja": [
+        "たさかひろき"
+      ]
+    },
+    "translated": {
+      "ko": "타사카 히로키",
+      "en": "Hiroki Tasaka"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%9D%82%E6%B5%A9%E6%A8%B9"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%9D%82%E6%B5%A9%E6%A8%B9",
+      "title": "田坂浩樹",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

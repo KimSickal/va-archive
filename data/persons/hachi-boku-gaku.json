@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hachi-boku-gaku",
+  "slug": "takeru-yagi",
+  "name": {
+    "original_lang": "ja",
+    "original": "八木岳",
+    "latin": "Takeru Yagi",
+    "aliases": {
+      "ja": [
+        "やぎたける"
+      ]
+    },
+    "translated": {
+      "ko": "야기 타케루",
+      "en": "Takeru Yagi"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1986-10-21",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%9C%A8%E5%B2%B3"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%9C%A8%E5%B2%B3",
+      "title": "八木岳",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}
