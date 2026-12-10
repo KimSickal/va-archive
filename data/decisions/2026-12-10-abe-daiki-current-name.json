@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-10-abe-daiki-current-name",
+  "date": "2026-12-10",
+  "kind": "naming",
+  "subjects": [
+    {
+      "kind": "person",
+      "id": "a-bu-ta-ju"
+    },
+    {
+      "kind": "person",
+      "id": "a-bu-tai-ju"
+    }
+  ],
+  "decision": "original을 현 활동명 阿部太樹로 바꾸고 내부 ID를 a-bu-tai-ju → a-bu-ta-ju(person-id.ts 기본형)로 이전. 阿部大樹는 aliases.ja, slug daiki-abe 유지. suwabe-b32 스테이징에 새 인물 파일, bleach-tybw-2 overlay 사본(1건), akiba-meido-senso-tv 3건 참조 갱신 + 개명 전 방송(2022-10)이라 credited_as 阿部大樹, 스테이징 redirects.json 에 a-bu-tai-ju → a-bu-ta-ju. 병합 때 data/persons/a-bu-tai-ju.json 삭제 필요",
+  "rationale": "ja.wikipedia: 2023-06-26 芸名을 阿部大樹에서 阿部太樹로 변경(읽기 같음), EARLY WING 소속. docs/03 '활동명이 본명과 다른 성우: 원어 표기를 활동명으로, ID가 바뀌면 redirects' 및 2026-12-04 原田マサオ 결정과 같은 기준. BLEACH 千年血戦篇-訣別譚-(2023-07 방영)은 개명 뒤라 credited_as 근거 없음",
+  "evidence": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E9%83%A8%E5%A4%AA%E6%A8%B9",
+      "quote": "旧芸名は阿部 大樹（読み同じ）",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "jenya",
+  "slug": "jenya",
+  "name": {
+    "original_lang": "ja",
+    "original": "ジェーニャ",
+    "latin": "Jenya",
+    "translated": {
+      "ko": "제냐",
+      "en": "Jenya"
+    }
+  },
+  "gender": "female",
+  "birth": "1981-03-22",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%BC%E3%83%8B%E3%83%A3_%28%E5%A3%B0%E5%84%AA%29"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%BC%E3%83%8B%E3%83%A3_%28%E5%A3%B0%E5%84%AA%29",
+      "title": "ジェーニャ (声優) - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}
