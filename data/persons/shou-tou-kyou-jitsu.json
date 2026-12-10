@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-tou-kyou-jitsu",
+  "slug": "ami-matsushima",
+  "name": {
+    "original_lang": "ja",
+    "original": "松嶌杏実",
+    "latin": "Ami Matsushima",
+    "aliases": {
+      "ja": [
+        "まつしまあみ"
+      ]
+    },
+    "translated": {
+      "ko": "마츠시마 아미",
+      "en": "Ami Matsushima"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B6%8C%E6%9D%8F%E5%AE%9F"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B6%8C%E6%9D%8F%E5%AE%9F",
+      "title": "松嶌杏実",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

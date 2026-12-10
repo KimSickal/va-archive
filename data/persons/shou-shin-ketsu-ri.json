@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-shin-ketsu-ri",
+  "slug": "yuri-komori",
+  "name": {
+    "original_lang": "ja",
+    "original": "小森結梨",
+    "latin": "Yuri Komori",
+    "aliases": {
+      "ja": [
+        "こもりゆり"
+      ]
+    },
+    "translated": {
+      "ko": "코모리 유리",
+      "en": "Yuri Komori"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A3%AE%E7%B5%90%E6%A2%A8"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A3%AE%E7%B5%90%E6%A2%A8",
+      "title": "小森結梨",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

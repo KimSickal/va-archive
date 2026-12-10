@@ -1,0 +1,578 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "chimimo",
+  "title": {
+    "original_lang": "ja",
+    "original": "ちみも",
+    "official": {
+      "en": "Chimimo"
+    },
+    "translated": {
+      "ko": "치미모"
+    }
+  },
+  "original_media": "anime_original",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%BF%E3%82%82",
+    "en": "https://en.wikipedia.org/wiki/Chimimo"
+  },
+  "characters": [
+    {
+      "id": "ki-shin-mei",
+      "name": {
+        "original_lang": "ja",
+        "original": "鬼神めい",
+        "aliases": {
+          "ja": [
+            "おにがみめい"
+          ]
+        },
+        "translated": {
+          "ko": "오니가미 메이",
+          "en": "Mei Onigami"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "鬼神家の三女で中学生。",
+        "translations": {
+          "ko": "오니가미 가의 셋째 딸로 중학생.",
+          "en": "The youngest Onigami sister, a middle-school student."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "ki-shin-hazuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "鬼神はづき",
+        "aliases": {
+          "ja": [
+            "おにがみはづき"
+          ]
+        },
+        "translated": {
+          "ko": "오니가미 하즈키",
+          "en": "Hazuki Onigami"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "鬼神家の次女で美大生。",
+        "translations": {
+          "ko": "오니가미 가의 둘째 딸로 미대생.",
+          "en": "The middle Onigami sister, an art student."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "ki-shin-mutsumi",
+      "name": {
+        "original_lang": "ja",
+        "original": "鬼神むつみ",
+        "aliases": {
+          "ja": [
+            "おにがみむつみ"
+          ]
+        },
+        "translated": {
+          "ko": "오니가미 무츠미",
+          "en": "Mutsumi Onigami"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "鬼神家の長女で会社員。",
+        "translations": {
+          "ko": "오니가미 가의 장녀로 회사원.",
+          "en": "The eldest Onigami sister, an office worker."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "chi-goku-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "地獄さん",
+        "aliases": {
+          "ja": [
+            "じごくさん"
+          ]
+        },
+        "translated": {
+          "ko": "지옥 씨",
+          "en": "Jigoku-san"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "人間界を地獄にするためにやって来た地獄からの使者。",
+        "translations": {
+          "ko": "인간계를 지옥으로 만들러 온 지옥의 사자.",
+          "en": "A messenger from hell sent to turn the human world into hell."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "chimimo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ちみも",
+        "translated": {
+          "ko": "치미모",
+          "en": "Chimimo"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "地獄さんと共に人間界に来た12匹の魑魅魍魎。",
+        "translations": {
+          "ko": "지옥 씨와 함께 인간계에 온 12마리의 도깨비들.",
+          "en": "The twelve little demons who came to the human world with Jigoku-san."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "chi-goku-sen-hai",
+      "name": {
+        "original_lang": "ja",
+        "original": "地獄先輩",
+        "aliases": {
+          "ja": [
+            "じごくせんぱい"
+          ]
+        },
+        "translated": {
+          "ko": "지옥 선배",
+          "en": "Jigoku-senpai"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "地獄さんの上司。",
+        "translations": {
+          "ko": "지옥 씨의 상사.",
+          "en": "Jigoku-san's superior."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "kin-ji-shin-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "金持紳士",
+        "translated": {
+          "ko": "부자 신사",
+          "en": "Rich gentleman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "fumio",
+      "name": {
+        "original_lang": "ja",
+        "original": "ふみお",
+        "translated": {
+          "ko": "후미오",
+          "en": "Fumio"
+        }
+      },
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "ryuu-soku-kyou-ju",
+      "name": {
+        "original_lang": "ja",
+        "original": "溜息教授",
+        "translated": {
+          "ko": "한숨 교수",
+          "en": "Sighing Professor"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "shibuken",
+      "name": {
+        "original_lang": "ja",
+        "original": "シブケン",
+        "translated": {
+          "ko": "시부켄",
+          "en": "Shibuken"
+        }
+      },
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "sunakkunomama",
+      "name": {
+        "original_lang": "ja",
+        "original": "スナックのママ",
+        "translated": {
+          "ko": "스낵바 마담",
+          "en": "Snack bar hostess"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "fu-dou-san-kai-sha-no-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "不動産会社の店員",
+        "translated": {
+          "ko": "부동산 회사 직원",
+          "en": "Real estate agent"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "kebabu-ten-no-ten-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケバブ店の店長",
+        "translated": {
+          "ko": "케밥 가게 점장",
+          "en": "Kebab shop manager"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "ka-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "課長",
+        "translated": {
+          "ko": "과장",
+          "en": "Section chief"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "okushonsutaffu",
+      "name": {
+        "original_lang": "ja",
+        "original": "オークションスタッフ",
+        "translated": {
+          "ko": "경매 스태프",
+          "en": "Auction staff"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "gomi-kai-shuu-gyou-sha-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴミ回収業者B",
+        "translated": {
+          "ko": "쓰레기 수거업자 B",
+          "en": "Garbage collector B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "ka-sei-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "家政婦",
+        "translated": {
+          "ko": "가정부",
+          "en": "Maid"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "yagippa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤギッパ",
+        "translated": {
+          "ko": "야깃파",
+          "en": "Yagippa"
+        }
+      },
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "母親",
+        "translated": {
+          "ko": "어머니",
+          "en": "Mother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "jo-shi-kou-sei-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子高生B",
+        "translated": {
+          "ko": "여고생 B",
+          "en": "High school girl B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "gaku-sei-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "学生C",
+        "translated": {
+          "ko": "학생 C",
+          "en": "Student C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "gaku-sei-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "学生A",
+        "translated": {
+          "ko": "학생 A",
+          "en": "Student A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "gaku-sei-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "学生B",
+        "translated": {
+          "ko": "학생 B",
+          "en": "Student B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "jo-shi-kou-sei-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子高生A",
+        "translated": {
+          "ko": "여고생 A",
+          "en": "High school girl A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "meino-yuu-tatsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "めいの友達",
+        "translated": {
+          "ko": "메이의 친구",
+          "en": "Mei's friend"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "gomi-shuu-shuu-saku-gyou-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴミ収集作業員",
+        "translated": {
+          "ko": "쓰레기 수집 작업원",
+          "en": "Garbage collection worker"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "gomi-kai-shuu-gyou-sha-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴミ回収業者A",
+        "translated": {
+          "ko": "쓰레기 수거업자 A",
+          "en": "Garbage collector A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    },
+    {
+      "id": "ten-in-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "店員B",
+        "translated": {
+          "ko": "점원 B",
+          "en": "Clerk B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "chimimo-tv"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%BF%E3%82%82",
+      "title": "ちみも",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s2",
+      "url": "https://sh-anime.shochiku.co.jp/chimimo/index.html",
+      "title": "TVアニメ「ちみも」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/Chimimo",
+      "title": "Chimimo",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

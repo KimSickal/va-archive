@@ -1,0 +1,565 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "chimimo-tv",
+  "franchise_id": "chimimo",
+  "type": "anime_tv",
+  "title": {
+    "original_lang": "ja",
+    "original": "ちみも",
+    "official": {
+      "en": "Chimimo"
+    },
+    "translated": {
+      "ko": "치미모"
+    }
+  },
+  "order": 1,
+  "status": "finished",
+  "start_date": "2022-07-08",
+  "end_date": "2022-09-30",
+  "episodes": 12,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "シンエイ動画",
+      "official": {
+        "en": "Shin-Ei Animation"
+      },
+      "translated": {
+        "ko": "신에이 동화"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%BF%E3%82%82",
+    "en": "https://en.wikipedia.org/wiki/Chimimo"
+  },
+  "note": {
+    "original_lang": "ja",
+    "original": "テレビ放送に先駆けて2022年5月30日から6月23日にかけて8エピソードの先行配信が行われた",
+    "translations": {
+      "ko": "TV 방송에 앞서 2022년 5월 30일부터 6월 23일까지 8개 에피소드가 선행 공개되었다",
+      "en": "Eight episodes were streamed in advance from May 30 to June 23, 2022, before the TV broadcast"
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "distributor": {
+        "original_lang": "ja",
+        "original": "テレビ東京",
+        "official": {
+          "en": "TV Tokyo"
+        },
+        "translated": {
+          "ko": "TV 도쿄"
+        }
+      },
+      "release_date": "2022-07-08",
+      "last_release_date": "2022-09-30",
+      "credits": [
+        {
+          "character": "ki-shin-mei",
+          "person": "shin-getsu-yuu-chi-ai",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s7"
+          ]
+        },
+        {
+          "character": "ki-shin-hazuki",
+          "person": "ka-wai-a-i",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "ki-shin-mutsumi",
+          "person": "nou-tou-ma-bi-shi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "chi-goku-san",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "chimimo",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "supporting",
+          "note": {
+            "original_lang": "ja",
+            "original": "単体のちみもの台詞は12匹すべて諏訪部が兼役",
+            "translations": {
+              "ko": "단독으로 말하는 치미모의 대사는 12마리 모두 스와베가 겸역",
+              "en": "Suwabe voices all twelve chimimo when one speaks alone"
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          },
+          "source_refs": [
+            "s1",
+            "s6",
+            "s8"
+          ]
+        },
+        {
+          "character": "nareshon",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s8"
+          ]
+        },
+        {
+          "character": "chi-goku-sen-hai",
+          "person": "shou-shou-mi-ka-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s5",
+            "s9"
+          ]
+        },
+        {
+          "character": "kin-ji-shin-shi",
+          "person": "san-boku-shin-ichi-rou",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s10"
+          ]
+        },
+        {
+          "character": "fumio",
+          "person": "shou-rin-yuu-bi-shi",
+          "role": "minor",
+          "source_refs": [
+            "s11"
+          ]
+        },
+        {
+          "character": "ryuu-soku-kyou-ju",
+          "person": "do-shi-kou-ya",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s12"
+          ]
+        },
+        {
+          "character": "shibuken",
+          "person": "sho-hou-ken-ichi",
+          "role": "minor",
+          "source_refs": [
+            "s13"
+          ]
+        },
+        {
+          "character": "sunakkunomama",
+          "person": "i-tou-bi-ki",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s14"
+          ]
+        },
+        {
+          "character": "fu-dou-san-kai-sha-no-ten-in",
+          "person": "kou-kyou-shin-ya",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s15"
+          ]
+        },
+        {
+          "character": "kebabu-ten-no-ten-chou",
+          "person": "kou-kyou-shin-ya",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s15"
+          ]
+        },
+        {
+          "character": "ka-chou",
+          "person": "kou-kyou-shin-ya",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s15"
+          ]
+        },
+        {
+          "character": "okushonsutaffu",
+          "person": "kou-kyou-shin-ya",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s15"
+          ]
+        },
+        {
+          "character": "gomi-kai-shuu-gyou-sha-b",
+          "person": "kou-kyou-shin-ya",
+          "role": "minor",
+          "source_refs": [
+            "s15"
+          ]
+        },
+        {
+          "character": "ka-sei-fu",
+          "person": "sei-sui-sai-kou",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s16"
+          ]
+        },
+        {
+          "character": "yagippa",
+          "person": "ka-kou-ka-ju",
+          "role": "minor",
+          "source_refs": [
+            "s17"
+          ]
+        },
+        {
+          "character": "bo-shin",
+          "person": "haku-shaku-sei-kou",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s18"
+          ]
+        },
+        {
+          "character": "jo-shi-kou-sei-b",
+          "person": "shou-boku-dou",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s19"
+          ]
+        },
+        {
+          "character": "gaku-sei-c",
+          "person": "haku-shaku-ken-to",
+          "role": "minor",
+          "source_refs": [
+            "s20"
+          ]
+        },
+        {
+          "character": "gaku-sei-a",
+          "person": "jou-sei-tetsu-hei",
+          "role": "minor",
+          "source_refs": [
+            "s21"
+          ]
+        },
+        {
+          "character": "gaku-sei-b",
+          "person": "kyuu-jou-ichi-ki",
+          "role": "minor",
+          "source_refs": [
+            "s22"
+          ]
+        },
+        {
+          "character": "jo-shi-kou-sei-a",
+          "person": "bai-taku-megu",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s23"
+          ]
+        },
+        {
+          "character": "meino-yuu-tatsu",
+          "person": "bai-taku-megu",
+          "role": "minor",
+          "source_refs": [
+            "s23"
+          ]
+        },
+        {
+          "character": "gomi-shuu-shuu-saku-gyou-in",
+          "person": "ryuu-kou-hei",
+          "role": "minor",
+          "source_refs": [
+            "s3",
+            "s24"
+          ]
+        },
+        {
+          "character": "gomi-kai-shuu-gyou-sha-a",
+          "person": "ryuu-kou-hei",
+          "role": "minor",
+          "source_refs": [
+            "s24"
+          ]
+        },
+        {
+          "character": "ten-in-b",
+          "person": "tai-boku-shou-kai-shi",
+          "role": "minor",
+          "source_refs": [
+            "s25"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%BF%E3%82%82",
+      "title": "ちみも",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s2",
+      "url": "https://sh-anime.shochiku.co.jp/chimimo/index.html",
+      "title": "TVアニメ「ちみも」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25264",
+      "title": "Chimimo (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/Chimimo",
+      "title": "Chimimo",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s5",
+      "url": "https://animeanime.jp/article/2022/09/02/71832.html",
+      "title": "夏アニメ「ちみも」地獄さん（CV.諏訪部順一）が最も恐れる地獄先輩役は小松未可子！ コメントが到着",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s6",
+      "url": "https://animageplus.jp/articles/detail/46887",
+      "title": "『ちみも』最終話 さよなら地獄さん！？人間界地獄化計画の集大成！",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s7",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%9C%88%E6%9F%9A%E8%8E%89%E6%84%9B",
+      "title": "神月柚莉愛",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s8",
+      "url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E9%83%A8%E9%A0%86%E4%B8%80",
+      "title": "諏訪部順一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s9",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9D%BE%E6%9C%AA%E5%8F%AF%E5%AD%90",
+      "title": "小松未可子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s10",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9C%A8%E7%9C%9E%E4%B8%80%E9%83%8E",
+      "title": "三木眞一郎",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s11",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E7%94%B1%E7%BE%8E%E5%AD%90",
+      "title": "小林由美子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s12",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E5%B8%AB%E5%AD%9D%E4%B9%9F",
+      "title": "土師孝也",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s13",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B7%92%E6%96%B9%E8%B3%A2%E4%B8%80",
+      "title": "緒方賢一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s14",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%97%A4%E7%BE%8E%E7%B4%80_%28%E5%A3%B0%E5%84%AA%29",
+      "title": "伊藤美紀 (声優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s15",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A9%8B%E4%BC%B8%E4%B9%9F_%28%E5%A3%B0%E5%84%AA%29",
+      "title": "高橋伸也 (声優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s16",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BD%A9%E9%A6%99",
+      "title": "清水彩香",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s17",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E6%B1%9F%E5%A4%8F%E6%A8%B9",
+      "title": "花江夏樹",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s18",
+      "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E6%99%B4%E9%A6%99",
+      "title": "白石晴香",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s19",
+      "url": "https://ja.wikipedia.org/wiki/%E5%92%B2%E3%80%85%E6%9C%A8%E7%9E%B3",
+      "title": "咲々木瞳",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s20",
+      "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E5%85%BC%E6%96%97",
+      "title": "白石兼斗",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s21",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E8%A5%BF%E5%93%B2%E5%B9%B3",
+      "title": "上西哲平",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s22",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%9F%8E%E4%B8%80%E8%B2%B4",
+      "title": "宮城一貴",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s23",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E6%BE%A4%E3%82%81%E3%81%90",
+      "title": "梅澤めぐ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s24",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9F%B3%E6%99%83%E5%B9%B3",
+      "title": "柳晃平",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s25",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9C%A8%E5%92%B2%E7%B5%B5%E5%AD%90",
+      "title": "大木咲絵子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

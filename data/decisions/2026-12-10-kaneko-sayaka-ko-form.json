@@ -1,0 +1,21 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-10-kaneko-sayaka-ko-form",
+  "date": "2026-12-10",
+  "kind": "naming",
+  "subjects": [
+    {
+      "kind": "person",
+      "id": "kin-shi-sai-ka"
+    }
+  ],
+  "decision": "suwabe-b31·b32 두 스테이징의 kin-shi-sai-ka(金子彩花)는 같은 사람·같은 파일로 본다. 한국어 음역은 '가네코 사야카'(translated.ko)로 통일하고 두 스테이징 파일 내용을 같게 맞춤(b32 판 기준)",
+  "rationale": "두 파일은 원어·읽기(かねこさやか)·latin·위키백과 링크가 같은 동일인. 공식 한국어 표기가 없어 직접 음역이며, 외래어 표기법상 어두 カ는 '가'이고 data/ 의 金子 성 인물도 가네코 6건·카네코 2건으로 '가네코'가 다수",
+  "evidence": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%AD%90%E5%BD%A9%E8%8A%B1",
+      "tier": 2
+    }
+  ],
+  "decided_by": "mediator"
+}
