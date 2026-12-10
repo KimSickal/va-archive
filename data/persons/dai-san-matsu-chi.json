@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "dai-san-matsu-chi",
+  "slug": "mari-uchiyama",
+  "name": {
+    "original_lang": "ja",
+    "original": "内山茉莉",
+    "latin": "Mari Uchiyama",
+    "translated": {
+      "ko": "우치야마 마리",
+      "en": "Mari Uchiyama"
+    },
+    "aliases": {
+      "ja": [
+        "うちやままり"
+      ]
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%86%85%E5%B1%B1%E8%8C%89%E8%8E%89"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E5%B1%B1%E8%8C%89%E8%8E%89",
+      "title": "内山茉莉",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

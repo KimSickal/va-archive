@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "getsu-tou-shin-kyuu",
+  "slug": "mayumi-tsukishima",
+  "name": {
+    "original_lang": "ja",
+    "original": "月嶋真弓",
+    "latin": "Mayumi Tsukishima",
+    "translated": {
+      "ko": "쓰키시마 마유미",
+      "en": "Mayumi Tsukishima"
+    },
+    "aliases": {
+      "ja": [
+        "つきしままゆみ"
+      ]
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9C%88%E5%B6%8B%E7%9C%9F%E5%BC%93"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E5%B6%8B%E7%9C%9F%E5%BC%93",
+      "title": "月嶋真弓",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}

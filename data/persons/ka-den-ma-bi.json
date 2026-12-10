@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ka-den-ma-bi",
+  "slug": "asami-shimoda",
+  "name": {
+    "original_lang": "ja",
+    "original": "下田麻美",
+    "latin": "Asami Shimoda",
+    "translated": {
+      "ko": "시모다 아사미",
+      "en": "Asami Shimoda"
+    },
+    "aliases": {
+      "ja": [
+        "しもだあさみ"
+      ]
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1986-01-30",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E7%94%B0%E9%BA%BB%E7%BE%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E7%94%B0%E9%BA%BB%E7%BE%8E",
+      "title": "下田麻美",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-10"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-10",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    "skill_version": "0.10.0"
+  }
+}
