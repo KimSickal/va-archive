@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sa-tou-azusa",
+  "slug": "azusa-sato",
+  "name": {
+    "original_lang": "ja",
+    "original": "佐藤あずさ",
+    "latin": "Azusa Sato",
+    "aliases": {
+      "ja": [
+        "さとうあずさ"
+      ]
+    },
+    "translated": {
+      "ko": "사토 아즈사",
+      "en": "Azusa Sato"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1990-01-08",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E3%81%82%E3%81%9A%E3%81%95_%28%E5%A3%B0%E5%84%AA%29"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E3%81%82%E3%81%9A%E3%81%95_%28%E5%A3%B0%E5%84%AA%29",
+      "title": "佐藤あずさ (声優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

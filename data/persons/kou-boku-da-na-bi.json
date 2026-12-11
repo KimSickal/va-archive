@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kou-boku-da-na-bi",
+  "slug": "nanami-atsugi",
+  "name": {
+    "original_lang": "ja",
+    "original": "厚木那奈美",
+    "latin": "Nanami Atsugi",
+    "aliases": {
+      "ja": [
+        "あつぎななみ"
+      ]
+    },
+    "translated": {
+      "ko": "아츠기 나나미",
+      "en": "Nanami Atsugi"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1997-10-11",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%8E%9A%E6%9C%A8%E9%82%A3%E5%A5%88%E7%BE%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8E%9A%E6%9C%A8%E9%82%A3%E5%A5%88%E7%BE%8E",
+      "title": "厚木那奈美",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

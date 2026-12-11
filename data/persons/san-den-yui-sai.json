@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-den-yui-sai",
+  "slug": "yuina-yamada",
+  "name": {
+    "original_lang": "ja",
+    "original": "山田唯菜",
+    "latin": "Yuina Yamada",
+    "aliases": {
+      "ja": [
+        "やまだゆいな"
+      ]
+    },
+    "translated": {
+      "ko": "야마다 유이나",
+      "en": "Yuina Yamada"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E7%94%B0%E5%94%AF%E8%8F%9C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E7%94%B0%E5%94%AF%E8%8F%9C",
+      "title": "山田唯菜",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

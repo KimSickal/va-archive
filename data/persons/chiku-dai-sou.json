@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "chiku-dai-sou",
+  "slug": "so-takeuchi",
+  "name": {
+    "original_lang": "ja",
+    "original": "竹内想",
+    "latin": "So Takeuchi",
+    "aliases": {
+      "ja": [
+        "たけうちそう"
+      ]
+    },
+    "translated": {
+      "ko": "타케우치 소",
+      "en": "So Takeuchi"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E6%83%B3"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E6%83%B3",
+      "title": "竹内想",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
