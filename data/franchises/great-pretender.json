@@ -1,0 +1,2384 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "great-pretender",
+  "title": {
+    "original_lang": "ja",
+    "original": "GREAT PRETENDER",
+    "latin": "GREAT PRETENDER",
+    "official": {
+      "en": "Great Pretender",
+      "ko": "그레이트 프리텐더"
+    },
+    "aliases": {
+      "ja": [
+        "グレートプリテンダー",
+        "グレプリ"
+      ]
+    }
+  },
+  "original_media": "anime_original",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/GREAT_PRETENDER",
+    "en": "https://en.wikipedia.org/wiki/Great_Pretender_(TV_series)"
+  },
+  "characters": [
+    {
+      "id": "shi-son-shin-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "枝村真人",
+        "latin": "Makoto Edamura",
+        "aliases": {
+          "ja": [
+            "えだむらまこと",
+            "エダマメ"
+          ],
+          "ko": [
+            "에다마메"
+          ],
+          "en": [
+            "Edamame"
+          ]
+        },
+        "translated": {
+          "ko": "에다무라 마코토",
+          "en": "Makoto Edamura"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "roran-tieri",
+      "name": {
+        "original_lang": "ja",
+        "original": "ローラン・ティエリー",
+        "latin": "Laurent Thierry",
+        "translated": {
+          "ko": "로랑 티에리",
+          "en": "Laurent Thierry"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "abigeiru-jonzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アビゲイル・ジョーンズ",
+        "latin": "Abigail Jones",
+        "aliases": {
+          "ja": [
+            "アビー"
+          ],
+          "ko": [
+            "애비"
+          ],
+          "en": [
+            "Abbie"
+          ]
+        },
+        "translated": {
+          "ko": "애비게일 존스",
+          "en": "Abigail Jones"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "shinshia-mua",
+      "name": {
+        "original_lang": "ja",
+        "original": "シンシア・ムーア",
+        "latin": "Cynthia Moore",
+        "translated": {
+          "ko": "신시아 무어",
+          "en": "Cynthia Moore"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "kou-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "工藤",
+        "latin": "Kudo",
+        "aliases": {
+          "ja": [
+            "くどう"
+          ]
+        },
+        "translated": {
+          "ko": "구도",
+          "en": "Kudo"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "kimu-shiuon",
+      "name": {
+        "original_lang": "ja",
+        "original": "キム・シウォン",
+        "latin": "Kim Shi-won",
+        "translated": {
+          "ko": "김시원",
+          "en": "Kim Shi-won"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "bi-ki-sei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "尾崎誠司",
+        "latin": "Seiji Ozaki",
+        "aliases": {
+          "ja": [
+            "おざきせいじ",
+            "オズ"
+          ],
+          "ko": [
+            "오즈"
+          ],
+          "en": [
+            "Oz"
+          ]
+        },
+        "translated": {
+          "ko": "오자키 세이지",
+          "en": "Seiji Ozaki"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "doroshi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドロシー",
+        "latin": "Dorothy",
+        "translated": {
+          "ko": "도로시",
+          "en": "Dorothy"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "edi-kassano",
+      "name": {
+        "original_lang": "ja",
+        "original": "エディ・カッサーノ",
+        "latin": "Eddie Cassano",
+        "translated": {
+          "ko": "에디 카사노",
+          "en": "Eddie Cassano"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "sarazaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "サラザール",
+        "latin": "Salazar",
+        "translated": {
+          "ko": "살라자르",
+          "en": "Salazar"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "andason-kei-bu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンダーソン警部",
+        "translated": {
+          "ko": "앤더슨 경감",
+          "en": "Inspector Anderson"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "samu-iburahimu",
+      "name": {
+        "original_lang": "ja",
+        "original": "サム・イブラヒム",
+        "latin": "Sam Ibrahim",
+        "translated": {
+          "ko": "샘 이브라힘",
+          "en": "Sam Ibrahim"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "kuraku-iburahimu",
+      "name": {
+        "original_lang": "ja",
+        "original": "クラーク・イブラヒム",
+        "latin": "Clark Ibrahim",
+        "translated": {
+          "ko": "클라크 이브라힘",
+          "en": "Clark Ibrahim"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "ruisu-myura",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルイス・ミューラー",
+        "latin": "Luis Muller",
+        "translated": {
+          "ko": "루이스 뮐러",
+          "en": "Luis Müller"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "izaberu-myura",
+      "name": {
+        "original_lang": "ja",
+        "original": "イザベル・ミューラー",
+        "latin": "Isabelle Muller",
+        "translated": {
+          "ko": "이자벨 뮐러",
+          "en": "Isabelle Müller"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "jemusu-koruman",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジェームス・コールマン",
+        "latin": "James Coleman",
+        "translated": {
+          "ko": "제임스 콜먼",
+          "en": "James Coleman"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "sebasuchan",
+      "name": {
+        "original_lang": "ja",
+        "original": "セバスチャン",
+        "latin": "Sebastien",
+        "translated": {
+          "ko": "세바스티앙",
+          "en": "Sébastien"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "mari",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリー",
+        "latin": "Marie",
+        "translated": {
+          "ko": "마리",
+          "en": "Marie"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "fara-buraun",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファラ・ブラウン",
+        "latin": "Farrah Brown",
+        "translated": {
+          "ko": "파라 브라운",
+          "en": "Farrah Brown"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "timu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ティム",
+        "latin": "Tim",
+        "translated": {
+          "ko": "팀",
+          "en": "Tim"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "tomasu-meiya",
+      "name": {
+        "original_lang": "ja",
+        "original": "トーマス・メイヤー",
+        "latin": "Thomas Mayer",
+        "translated": {
+          "ko": "토머스 마이어",
+          "en": "Thomas Mayer"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "shu-jaku-akemi",
+      "name": {
+        "original_lang": "ja",
+        "original": "朱雀アケミ",
+        "latin": "Akemi Suzaku",
+        "translated": {
+          "ko": "스자쿠 아케미",
+          "en": "Akemi Suzaku"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "shaku-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "石神",
+        "latin": "Ishigami",
+        "translated": {
+          "ko": "이시가미",
+          "en": "Ishigami"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "ru-gyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "劉暁",
+        "latin": "Liu Xiao",
+        "aliases": {
+          "ja": [
+            "劉 暁"
+          ]
+        },
+        "translated": {
+          "ko": "류샤오",
+          "en": "Liu Xiao"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "chin-gyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "陳尭",
+        "latin": "Chen Yao",
+        "aliases": {
+          "ja": [
+            "陳 堯",
+            "陳堯"
+          ]
+        },
+        "translated": {
+          "ko": "천야오",
+          "en": "Chen Yao"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "pora-dikinsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ポーラ・ディキンス",
+        "latin": "Paula Dickins",
+        "translated": {
+          "ko": "폴라 디킨스",
+          "en": "Paula Dickins"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "tomu",
+      "name": {
+        "original_lang": "ja",
+        "original": "トム",
+        "latin": "Tom",
+        "translated": {
+          "ko": "톰",
+          "en": "Tom"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "shi-son-bi-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "枝村美紀",
+        "latin": "Miki Edamura",
+        "translated": {
+          "ko": "에다무라 미키",
+          "en": "Miki Edamura"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "ema",
+      "name": {
+        "original_lang": "ja",
+        "original": "エマ",
+        "latin": "Emma",
+        "translated": {
+          "ko": "에마",
+          "en": "Emma"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "hyugo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒューゴ",
+        "latin": "Hugo",
+        "translated": {
+          "ko": "휴고",
+          "en": "Hugo"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "go-juu-ran",
+      "name": {
+        "original_lang": "ja",
+        "original": "五十嵐",
+        "latin": "Igarashi",
+        "aliases": {
+          "ja": [
+            "いがらし"
+          ]
+        },
+        "translated": {
+          "ko": "이가라시",
+          "en": "Igarashi"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "shanshan",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャンシャン",
+        "latin": "Xiang Xiang",
+        "translated": {
+          "ko": "샹샹",
+          "en": "Xiang Xiang"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "spoiler": true
+    },
+    {
+      "id": "chuu-shi-tou-sei-go",
+      "name": {
+        "original_lang": "ja",
+        "original": "中之島正吾",
+        "latin": "Shogo Nakanoshima",
+        "translated": {
+          "ko": "나카노시마 쇼고",
+          "en": "Shogo Nakanoshima"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "raji",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラジー",
+        "latin": "Razzie",
+        "translated": {
+          "ko": "라지",
+          "en": "Razzie"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "tai-tou-ryou",
+      "name": {
+        "original_lang": "ja",
+        "original": "大統領",
+        "translated": {
+          "ko": "대통령",
+          "en": "President"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "benjamin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベンジャミン",
+        "latin": "Benjamin",
+        "translated": {
+          "ko": "벤저민",
+          "en": "Benjamin"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "女",
+        "translated": {
+          "ko": "여자",
+          "en": "Woman"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "女 2",
+        "translated": {
+          "ko": "여자 2",
+          "en": "Woman 2"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "女 3",
+        "translated": {
+          "ko": "여자 3",
+          "en": "Woman 3"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性店員",
+        "translated": {
+          "ko": "여자 점원",
+          "en": "Female Clerk"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shu-nin-ken-kyuu-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "主任研究員",
+        "translated": {
+          "ko": "주임 연구원",
+          "en": "Chief Researcher"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-bi-sutaffu",
+      "name": {
+        "original_lang": "ja",
+        "original": "整備スタッフ",
+        "translated": {
+          "ko": "정비 스태프",
+          "en": "Maintenance Staff"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dani",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダニー",
+        "latin": "Danny",
+        "translated": {
+          "ko": "대니",
+          "en": "Danny"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "kaio-bisukonti",
+      "name": {
+        "original_lang": "ja",
+        "original": "カイオ・ビスコンティ",
+        "latin": "Caio Bisconti",
+        "translated": {
+          "ko": "카이우 비스콘티",
+          "en": "Caio Bisconti"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "sai",
+      "name": {
+        "original_lang": "ja",
+        "original": "妻",
+        "translated": {
+          "ko": "아내",
+          "en": "Wife"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "ko": "아이",
+          "en": "Child"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kauin",
+      "name": {
+        "original_lang": "ja",
+        "original": "カウィン",
+        "latin": "Kawin",
+        "translated": {
+          "ko": "카윈",
+          "en": "Kawin"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "anaunsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナウンス",
+        "translated": {
+          "ko": "안내 방송",
+          "en": "Announcement"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rori",
+      "name": {
+        "original_lang": "ja",
+        "original": "ローリー",
+        "latin": "Laurie",
+        "translated": {
+          "ko": "로리",
+          "en": "Laurie"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "ju-fu-jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "受付嬢",
+        "translated": {
+          "ko": "접수원",
+          "en": "Receptionist"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sai-han-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "裁判長",
+        "translated": {
+          "ko": "재판장",
+          "en": "Chief Judge"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-bi-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "警備員",
+        "translated": {
+          "ko": "경비원",
+          "en": "Security Guard"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tsuu-yaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "通訳",
+        "translated": {
+          "ko": "통역",
+          "en": "Interpreter"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "部下",
+        "translated": {
+          "ko": "부하",
+          "en": "Subordinate"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bu-ka-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "部下 2",
+        "translated": {
+          "ko": "부하 2",
+          "en": "Subordinate 2"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "手下",
+        "translated": {
+          "ko": "졸개",
+          "en": "Minion"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "男",
+        "translated": {
+          "ko": "남자",
+          "en": "Man"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "男 2",
+        "translated": {
+          "ko": "남자 2",
+          "en": "Man 2"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "男 3",
+        "translated": {
+          "ko": "남자 3",
+          "en": "Man 3"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "男 4",
+        "translated": {
+          "ko": "남자 4",
+          "en": "Man 4"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "男 5",
+        "translated": {
+          "ko": "남자 5",
+          "en": "Man 5"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "beteran-kei-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベテラン刑事",
+        "translated": {
+          "ko": "베테랑 형사",
+          "en": "Veteran Detective"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei-sutaffu",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性スタッフ",
+        "translated": {
+          "ko": "여자 스태프",
+          "en": "Female Staff"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shu-fu-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "主婦たち",
+        "translated": {
+          "ko": "주부들",
+          "en": "Housewives"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shu-fu-tachi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "主婦たち 2",
+        "translated": {
+          "ko": "주부들 2",
+          "en": "Housewives 2"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shoku-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "職員",
+        "translated": {
+          "ko": "직원",
+          "en": "Staff Member"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "anaunsa",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナウンサー",
+        "translated": {
+          "ko": "아나운서",
+          "en": "Announcer"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "anaunsa-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナウンサー 2",
+        "translated": {
+          "ko": "아나운서 2",
+          "en": "Announcer 2"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "deishana",
+      "name": {
+        "original_lang": "ja",
+        "original": "デイシャナ",
+        "latin": "Dyshana",
+        "translated": {
+          "ko": "데이샤나",
+          "en": "Dyshana"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "edo",
+      "name": {
+        "original_lang": "ja",
+        "original": "エド",
+        "latin": "Ed",
+        "translated": {
+          "ko": "에드",
+          "en": "Ed"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "kurisutina",
+      "name": {
+        "original_lang": "ja",
+        "original": "クリスティーナ",
+        "latin": "Christina",
+        "translated": {
+          "ko": "크리스티나",
+          "en": "Christina"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "kei-mu-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "刑務官",
+        "translated": {
+          "ko": "교도관",
+          "en": "Prison Guard"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ten-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "店長",
+        "translated": {
+          "ko": "점장",
+          "en": "Store Manager"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sapata",
+      "name": {
+        "original_lang": "ja",
+        "original": "サパタ",
+        "latin": "Sapata",
+        "translated": {
+          "ko": "사파타",
+          "en": "Sapata"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "gen-jou-kan-toku",
+      "name": {
+        "original_lang": "ja",
+        "original": "現場監督",
+        "translated": {
+          "ko": "현장 감독",
+          "en": "Site Director"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "so-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "組員",
+        "translated": {
+          "ko": "조직원",
+          "en": "Gang Member"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rida",
+      "name": {
+        "original_lang": "ja",
+        "original": "リーダー",
+        "translated": {
+          "ko": "리더",
+          "en": "Leader"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyaba-jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "キャバ嬢",
+        "translated": {
+          "ko": "캬바쿠라 아가씨",
+          "en": "Hostess"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "客",
+        "translated": {
+          "ko": "손님",
+          "en": "Customer"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "刑事",
+        "translated": {
+          "ko": "형사",
+          "en": "Detective"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "fbi-sou-sa-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "FBI捜査官",
+        "translated": {
+          "ko": "FBI 수사관",
+          "en": "FBI Agent"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gin-kou-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "銀行員",
+        "translated": {
+          "ko": "은행원",
+          "en": "Banker"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kebin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケビン",
+        "latin": "Kevin",
+        "translated": {
+          "ko": "케빈",
+          "en": "Kevin"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "kei-ji-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "刑事 2",
+        "translated": {
+          "ko": "형사 2",
+          "en": "Detective 2"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ben-go-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "弁護士",
+        "translated": {
+          "ko": "변호사",
+          "en": "Lawyer"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-mu-kan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "刑務官 2",
+        "translated": {
+          "ko": "교도관 2",
+          "en": "Prison Guard 2"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "toto-biari",
+      "name": {
+        "original_lang": "ja",
+        "original": "トト・ビアリ",
+        "translated": {
+          "ko": "토토 비알리",
+          "en": "Tootoo Vialli"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "dan-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "男 6",
+        "translated": {
+          "ko": "남자 6",
+          "en": "Man 6"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "夫",
+        "translated": {
+          "ko": "남편",
+          "en": "Husband"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "men-setsu-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "面接官",
+        "translated": {
+          "ko": "면접관",
+          "en": "Interviewer"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "intabyua",
+      "name": {
+        "original_lang": "ja",
+        "original": "インタビュアー",
+        "translated": {
+          "ko": "인터뷰어",
+          "en": "Interviewer"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "司会",
+        "translated": {
+          "ko": "사회자",
+          "en": "Moderator"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "businessman",
+      "name": {
+        "original_lang": "en",
+        "original": "Businessman",
+        "translated": {
+          "ja": "ビジネスマン",
+          "ko": "사업가"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "collector",
+      "name": {
+        "original_lang": "en",
+        "original": "Collector",
+        "translated": {
+          "ja": "コレクター",
+          "ko": "수집가"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dealer",
+      "name": {
+        "original_lang": "en",
+        "original": "Dealer",
+        "translated": {
+          "ja": "ディーラー",
+          "ko": "딜러"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "employee",
+      "name": {
+        "original_lang": "en",
+        "original": "Employee",
+        "translated": {
+          "ja": "社員",
+          "ko": "사원"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "live-commentary",
+      "name": {
+        "original_lang": "en",
+        "original": "Live Commentary",
+        "translated": {
+          "ja": "実況",
+          "ko": "실황"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "pilot",
+      "name": {
+        "original_lang": "en",
+        "original": "Pilot",
+        "translated": {
+          "ja": "パイロット",
+          "ko": "파일럿"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "toy-shopkeeper",
+      "name": {
+        "original_lang": "en",
+        "original": "Toy Shopkeeper",
+        "translated": {
+          "ja": "おもちゃ屋の店主",
+          "ko": "장난감 가게 주인"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "young-chief",
+      "name": {
+        "original_lang": "en",
+        "original": "Young Chief",
+        "translated": {
+          "ja": "若頭",
+          "ko": "젊은 우두머리"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "female-newscaster",
+      "name": {
+        "original_lang": "en",
+        "original": "Female Newscaster",
+        "translated": {
+          "ja": "女性ニュースキャスター",
+          "ko": "여성 뉴스캐스터"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "girl",
+      "name": {
+        "original_lang": "en",
+        "original": "Girl",
+        "translated": {
+          "ja": "少女",
+          "ko": "소녀"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "interpreter-moderator",
+      "name": {
+        "original_lang": "en",
+        "original": "Interpreter Moderator",
+        "translated": {
+          "ja": "通訳司会",
+          "ko": "통역 사회자"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "waitress",
+      "name": {
+        "original_lang": "en",
+        "original": "Waitress",
+        "translated": {
+          "ja": "ウェイトレス",
+          "ko": "웨이트리스"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "woman",
+      "name": {
+        "original_lang": "en",
+        "original": "Woman",
+        "translated": {
+          "ja": "女性",
+          "ko": "여성"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "customer",
+      "name": {
+        "original_lang": "en",
+        "original": "Customer",
+        "translated": {
+          "ja": "客",
+          "ko": "고객"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "customer-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Customer 2",
+        "translated": {
+          "ja": "客 2",
+          "ko": "고객 2"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gallery-staff",
+      "name": {
+        "original_lang": "en",
+        "original": "Gallery Staff",
+        "translated": {
+          "ja": "ギャラリースタッフ",
+          "ko": "갤러리 직원"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "komada",
+      "name": {
+        "original_lang": "en",
+        "original": "Komada",
+        "translated": {
+          "ja": "駒田",
+          "ko": "고마다"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      }
+    },
+    {
+      "id": "driver",
+      "name": {
+        "original_lang": "en",
+        "original": "Driver",
+        "translated": {
+          "ja": "運転手",
+          "ko": "운전사"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "director",
+      "name": {
+        "original_lang": "en",
+        "original": "Director",
+        "translated": {
+          "ja": "ディレクター",
+          "ko": "감독"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "master",
+      "name": {
+        "original_lang": "en",
+        "original": "Master",
+        "translated": {
+          "ja": "マスター",
+          "ko": "마스터"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ticket-agent",
+      "name": {
+        "original_lang": "en",
+        "original": "Ticket Agent",
+        "translated": {
+          "ja": "発券係",
+          "ko": "발권 직원"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chestnut-vendor",
+      "name": {
+        "original_lang": "en",
+        "original": "Chestnut Vendor",
+        "translated": {
+          "ja": "焼き栗売り",
+          "ko": "군밤 장수"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "clerk",
+      "name": {
+        "original_lang": "en",
+        "original": "Clerk",
+        "translated": {
+          "ja": "店員",
+          "ko": "점원"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "clerk-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Clerk 2",
+        "translated": {
+          "ja": "店員 2",
+          "ko": "점원 2"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "clerk-3",
+      "name": {
+        "original_lang": "en",
+        "original": "Clerk 3",
+        "translated": {
+          "ja": "店員 3",
+          "ko": "점원 3"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "old-mother",
+      "name": {
+        "original_lang": "en",
+        "original": "Old Mother",
+        "translated": {
+          "ja": "老母",
+          "ko": "노모"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "old-mother-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Old Mother 2",
+        "translated": {
+          "ja": "老母 2",
+          "ko": "노모 2"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "old-father",
+      "name": {
+        "original_lang": "en",
+        "original": "Old Father",
+        "translated": {
+          "ja": "老父",
+          "ko": "노부"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "minion",
+      "name": {
+        "original_lang": "en",
+        "original": "Minion",
+        "translated": {
+          "ja": "手下",
+          "ko": "졸개"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "minion-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Minion 2",
+        "translated": {
+          "ja": "手下 2",
+          "ko": "졸개 2"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "moderator",
+      "name": {
+        "original_lang": "en",
+        "original": "Moderator",
+        "translated": {
+          "ja": "司会者",
+          "ko": "사회자"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "store-manager",
+      "name": {
+        "original_lang": "en",
+        "original": "Store Manager",
+        "translated": {
+          "ja": "店長",
+          "ko": "점장"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kou-hin-shaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "江品爵",
+        "aliases": {
+          "ja": [
+            "ジェイ"
+          ],
+          "ko": [
+            "제이"
+          ],
+          "en": [
+            "Jei"
+          ]
+        },
+        "translated": {
+          "ko": "장핀줴",
+          "en": "Jiang Pinjue"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      }
+    },
+    {
+      "id": "you-kon-gi",
+      "name": {
+        "original_lang": "ja",
+        "original": "楊崑義",
+        "aliases": {
+          "ja": [
+            "アイ"
+          ],
+          "ko": [
+            "아이"
+          ],
+          "en": [
+            "Ai"
+          ]
+        },
+        "translated": {
+          "ko": "양쿤이",
+          "en": "Yang Kunyi"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      }
+    },
+    {
+      "id": "rin",
+      "name": {
+        "original_lang": "ja",
+        "original": "林",
+        "latin": "Lin",
+        "translated": {
+          "ko": "린",
+          "en": "Lin"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      }
+    },
+    {
+      "id": "ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "王",
+        "latin": "Wan",
+        "translated": {
+          "ko": "왕",
+          "en": "Wang"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      }
+    },
+    {
+      "id": "sai-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "蔡",
+        "latin": "Sai",
+        "translated": {
+          "ko": "사이",
+          "en": "Sai"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      }
+    },
+    {
+      "id": "binien",
+      "name": {
+        "original_lang": "ja",
+        "original": "ビンイェン",
+        "aliases": {
+          "en": [
+            "Bin"
+          ]
+        },
+        "translated": {
+          "ko": "빈옌",
+          "en": "Binyan"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      }
+    },
+    {
+      "id": "echiopia-ryou-ri-ten-noobasan",
+      "name": {
+        "original_lang": "ja",
+        "original": "エチオピア料理店のオバサン",
+        "translated": {
+          "ko": "에티오피아 식당 아주머니",
+          "en": "Ethiopian Restaurant Lady"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      },
+      "nameless": true
+    },
+    {
+      "id": "white-woman-female-customer",
+      "name": {
+        "original_lang": "en",
+        "original": "White Woman (Female Customer)",
+        "translated": {
+          "ja": "白人女性（女性客）",
+          "ko": "백인 여성 (여성 손님)"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      },
+      "nameless": true
+    },
+    {
+      "id": "black-woman-female-customer",
+      "name": {
+        "original_lang": "en",
+        "original": "Black Woman (Female Customer)",
+        "translated": {
+          "ja": "黒人女性（女性客）",
+          "ko": "흑인 여성 (여성 손님)"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      },
+      "nameless": true
+    },
+    {
+      "id": "henchman-a",
+      "name": {
+        "original_lang": "en",
+        "original": "Henchman A",
+        "translated": {
+          "ja": "手下A",
+          "ko": "부하 A"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      },
+      "nameless": true
+    },
+    {
+      "id": "henchman-b",
+      "name": {
+        "original_lang": "en",
+        "original": "Henchman B",
+        "translated": {
+          "ja": "手下B",
+          "ko": "부하 B"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      },
+      "nameless": true
+    },
+    {
+      "id": "henchman-c",
+      "name": {
+        "original_lang": "en",
+        "original": "Henchman C",
+        "translated": {
+          "ja": "手下C",
+          "ko": "부하 C"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      },
+      "nameless": true
+    },
+    {
+      "id": "henchman-d",
+      "name": {
+        "original_lang": "en",
+        "original": "Henchman D",
+        "translated": {
+          "ja": "手下D",
+          "ko": "부하 D"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      },
+      "nameless": true
+    },
+    {
+      "id": "henchman-d-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Henchman D 2",
+        "translated": {
+          "ja": "手下D 2",
+          "ko": "부하 D 2"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      },
+      "nameless": true
+    },
+    {
+      "id": "henchman-e",
+      "name": {
+        "original_lang": "en",
+        "original": "Henchman E",
+        "translated": {
+          "ja": "手下E",
+          "ko": "부하 E"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      },
+      "nameless": true
+    },
+    {
+      "id": "detective-ando",
+      "name": {
+        "original_lang": "en",
+        "original": "Detective Ando",
+        "translated": {
+          "ja": "安藤刑事",
+          "ko": "안도 형사"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      }
+    },
+    {
+      "id": "counterfeiter",
+      "name": {
+        "original_lang": "en",
+        "original": "Counterfeiter",
+        "translated": {
+          "ja": "偽造屋",
+          "ko": "위조범"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      },
+      "nameless": true
+    },
+    {
+      "id": "executive",
+      "name": {
+        "original_lang": "en",
+        "original": "Executive",
+        "translated": {
+          "ja": "重役",
+          "ko": "간부"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ca-announcement",
+      "name": {
+        "original_lang": "en",
+        "original": "CA Announcement",
+        "translated": {
+          "ja": "CAアナウンス",
+          "ko": "승무원 안내 방송"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      },
+      "nameless": true
+    },
+    {
+      "id": "young-detective",
+      "name": {
+        "original_lang": "en",
+        "original": "Young Detective",
+        "translated": {
+          "ja": "若い刑事",
+          "ko": "젊은 형사"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      },
+      "nameless": true
+    },
+    {
+      "id": "black-suit",
+      "name": {
+        "original_lang": "en",
+        "original": "Black Suit",
+        "translated": {
+          "ja": "黒スーツ",
+          "ko": "검은 양복"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      },
+      "nameless": true
+    },
+    {
+      "id": "miyata",
+      "name": {
+        "original_lang": "en",
+        "original": "Miyata",
+        "translated": {
+          "ja": "ミヤタ",
+          "ko": "미야타"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      }
+    },
+    {
+      "id": "tourist",
+      "name": {
+        "original_lang": "en",
+        "original": "Tourist",
+        "translated": {
+          "ja": "観光客",
+          "ko": "관광객"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      },
+      "nameless": true
+    },
+    {
+      "id": "narita",
+      "name": {
+        "original_lang": "en",
+        "original": "Narita",
+        "translated": {
+          "ja": "ナリタ",
+          "ko": "나리타"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      }
+    },
+    {
+      "id": "backpacker",
+      "name": {
+        "original_lang": "en",
+        "original": "Backpacker",
+        "translated": {
+          "ja": "バックパッカー",
+          "ko": "배낭여행객"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      },
+      "nameless": true
+    },
+    {
+      "id": "old-mother-3",
+      "name": {
+        "original_lang": "en",
+        "original": "Old Mother 3",
+        "translated": {
+          "ja": "老母 3",
+          "ko": "노모 3"
+        }
+      },
+      "first_appearance": {
+        "work": "great-pretender-razbliuto"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/GREAT_PRETENDER",
+      "title": "GREAT PRETENDER",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22317",
+      "title": "Great Pretender (TV) - Anime News Network:W",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.netflix.com/kr/title/81220435",
+      "title": "그레이트 프리텐더, 지금 시청하세요 | 넷플릭스 공식 사이트",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

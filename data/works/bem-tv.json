@@ -1,0 +1,1230 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "bem-tv",
+  "franchise_id": "bem",
+  "type": "anime_tv",
+  "title": {
+    "original_lang": "ja",
+    "original": "BEM",
+    "latin": "BEM",
+    "official": {
+      "en": "BEM"
+    },
+    "aliases": {
+      "ja": [
+        "ベム",
+        "妖怪人間ベム BEM"
+      ]
+    },
+    "translated": {
+      "ko": "BEM"
+    }
+  },
+  "order": 1,
+  "status": "finished",
+  "start_date": "2019-07-15",
+  "end_date": "2019-10-14",
+  "episodes": 12,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "ランドック・スタジオ",
+      "official": {
+        "en": "LandQ studios"
+      },
+      "translated": {
+        "ko": "랜드큐 스튜디오"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%A6%96%E6%80%AA%E4%BA%BA%E9%96%93%E3%83%99%E3%83%A0",
+    "en": "https://en.wikipedia.org/wiki/Humanoid_Monster_Bem"
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2019-07-15",
+      "source_refs": [
+        "s1",
+        "s4"
+      ],
+      "credits": [
+        {
+          "character": "bemu",
+          "person": "shou-sei-koku-kou",
+          "role": "main",
+          "source_refs": [
+            "s2",
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "character": "bera",
+          "person": "m-a-o",
+          "role": "main",
+          "source_refs": [
+            "s2",
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "character": "bero",
+          "person": "shou-ya-ken-shou",
+          "role": "main",
+          "source_refs": [
+            "s2",
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "character": "sonia-samazu",
+          "person": "dai-den-shin-rei",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "character": "joeru-uzzu",
+          "person": "dai-son-ken-ji",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "character": "rodi-uoka",
+          "person": "sei-san-kou-ta-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "character": "dariru-buraison",
+          "person": "sei-tou-sou-ba",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "character": "dr-risaikuru",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "character": "herumuto-feruto",
+          "person": "shou-ya-tai-fu",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "character": "bega",
+          "person": "han-hon-shin-ryou",
+          "role": "supporting",
+          "note": {
+            "original_lang": "ja",
+            "original": "公式キャスト表記「謎の女」",
+            "translations": {
+              "ko": "공식 캐스트 표기 「수수께끼의 여자」",
+              "en": "Credited as \"Mysterious Woman\" in the official cast list"
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          },
+          "source_refs": [
+            "s2",
+            "s1",
+            "s3",
+            "s14"
+          ]
+        },
+        {
+          "character": "kurisu",
+          "person": "shin-ka-yuu-ju-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s3",
+            "s15"
+          ]
+        },
+        {
+          "character": "migan",
+          "person": "unochihiro",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s3",
+            "s16"
+          ]
+        },
+        {
+          "character": "keiti",
+          "person": "kou-shin-na-shin-bi",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s3",
+            "s17"
+          ]
+        },
+        {
+          "character": "deibu",
+          "person": "mi-ei-ken-jin",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "character": "maaya",
+          "person": "san-den-ma-chi-na",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s3",
+            "s18"
+          ]
+        },
+        {
+          "character": "kebin",
+          "person": "shou-den-kyuu-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s3",
+            "s19"
+          ]
+        },
+        {
+          "character": "haraji",
+          "person": "shou-gen-kou-bi",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s3",
+            "s10",
+            "s20"
+          ]
+        },
+        {
+          "character": "varu",
+          "person": "tou-chi-kou-ju",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s3",
+            "s10",
+            "s21"
+          ]
+        },
+        {
+          "character": "jansen",
+          "person": "sei-den-ken",
+          "role": "minor",
+          "source_refs": [
+            "s5",
+            "s3",
+            "s22"
+          ]
+        },
+        {
+          "character": "sui-dan",
+          "person": "kai-san-shuu-shi",
+          "role": "minor",
+          "source_refs": [
+            "s5",
+            "s1",
+            "s3",
+            "s23"
+          ]
+        },
+        {
+          "character": "eren",
+          "person": "tai-chi-you",
+          "role": "minor",
+          "source_refs": [
+            "s6",
+            "s1",
+            "s3",
+            "s24"
+          ]
+        },
+        {
+          "character": "bouringu-dan",
+          "person": "shou-san-you-shi",
+          "role": "minor",
+          "source_refs": [
+            "s6",
+            "s1",
+            "s3",
+            "s25"
+          ]
+        },
+        {
+          "character": "ei-dan",
+          "person": "i-gan-kou-toku",
+          "role": "minor",
+          "source_refs": [
+            "s7",
+            "s1",
+            "s3",
+            "s26"
+          ]
+        },
+        {
+          "character": "buraison",
+          "person": "kutsu-dai-ken-yuu",
+          "role": "minor",
+          "source_refs": [
+            "s7",
+            "s1",
+            "s3",
+            "s27"
+          ]
+        },
+        {
+          "character": "kava",
+          "person": "hei-sen-tai-fu",
+          "role": "minor",
+          "source_refs": [
+            "s7",
+            "s3",
+            "s28"
+          ]
+        },
+        {
+          "character": "kan-den-dan",
+          "person": "gan-den-kou-ou",
+          "role": "minor",
+          "source_refs": [
+            "s8",
+            "s1",
+            "s3",
+            "s29"
+          ]
+        },
+        {
+          "character": "fun-dan",
+          "person": "hi-den-ten-dan",
+          "role": "minor",
+          "source_refs": [
+            "s8",
+            "s1",
+            "s3",
+            "s30"
+          ]
+        },
+        {
+          "character": "kyuu-komu-dan",
+          "person": "jou-den-you-shi",
+          "role": "minor",
+          "source_refs": [
+            "s9",
+            "s1",
+            "s3",
+            "s31"
+          ]
+        },
+        {
+          "character": "ken-teki-no-dan",
+          "person": "ni-yuu-ichi-sei",
+          "role": "minor",
+          "source_refs": [
+            "s11",
+            "s3",
+            "s32"
+          ]
+        },
+        {
+          "character": "juria",
+          "person": "tai-gen-sayaka",
+          "role": "minor",
+          "source_refs": [
+            "s12",
+            "s1",
+            "s3",
+            "s33"
+          ]
+        },
+        {
+          "character": "arubato",
+          "person": "dai-den-shuu-ichi",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s3",
+            "s34"
+          ]
+        },
+        {
+          "character": "gyavin",
+          "person": "sei-koku-ka-sei",
+          "role": "minor",
+          "source_refs": [
+            "s13",
+            "s3",
+            "s35"
+          ]
+        },
+        {
+          "character": "sai-han-chou",
+          "person": "terasomamasaki",
+          "role": "minor",
+          "source_refs": [
+            "s36",
+            "s3"
+          ]
+        },
+        {
+          "character": "yohane",
+          "person": "i-tou-wa-kou",
+          "role": "minor",
+          "source_refs": [
+            "s37",
+            "s3"
+          ]
+        },
+        {
+          "character": "kou-shi",
+          "person": "an-bu-sen-ken-ji-rou",
+          "role": "minor",
+          "source_refs": [
+            "s38",
+            "s3"
+          ]
+        },
+        {
+          "character": "viran-a",
+          "person": "kyuu-ka-ei-ji",
+          "role": "minor",
+          "source_refs": [
+            "s39",
+            "s3"
+          ]
+        },
+        {
+          "character": "fudono-dan",
+          "person": "kyuu-ka-ei-ji",
+          "role": "minor",
+          "source_refs": [
+            "s39",
+            "s3"
+          ]
+        },
+        {
+          "character": "viran-b",
+          "person": "gan-den-kou-ou",
+          "role": "minor",
+          "source_refs": [
+            "s29"
+          ]
+        },
+        {
+          "character": "viran-c",
+          "person": "koku-den-suu-shi",
+          "role": "minor",
+          "source_refs": [
+            "s40"
+          ]
+        },
+        {
+          "character": "kai-ryoku-dan",
+          "person": "koku-den-suu-shi",
+          "role": "minor",
+          "source_refs": [
+            "s40",
+            "s3"
+          ]
+        },
+        {
+          "character": "viran-d",
+          "person": "sei-den-zen-shi",
+          "role": "minor",
+          "source_refs": [
+            "s41",
+            "s3"
+          ]
+        },
+        {
+          "character": "dominiku",
+          "person": "sei-den-zen-shi",
+          "role": "minor",
+          "source_refs": [
+            "s41",
+            "s3"
+          ]
+        },
+        {
+          "character": "viran-e",
+          "person": "jou-den-you-shi",
+          "role": "minor",
+          "source_refs": [
+            "s31"
+          ]
+        },
+        {
+          "character": "hon-bu-chou",
+          "person": "an-gen-gi-jin",
+          "role": "minor",
+          "source_refs": [
+            "s42",
+            "s3"
+          ]
+        },
+        {
+          "character": "ka-chou",
+          "person": "nan-tai-ten",
+          "role": "minor",
+          "source_refs": [
+            "s43",
+            "s3"
+          ]
+        },
+        {
+          "character": "jo-ka-shu",
+          "person": "shaku-sei-mi-sa",
+          "role": "minor",
+          "source_refs": [
+            "s44",
+            "s3"
+          ]
+        },
+        {
+          "character": "shou-gen-sha",
+          "person": "ka-en-ai-bi",
+          "role": "minor",
+          "source_refs": [
+            "s45",
+            "s3"
+          ]
+        },
+        {
+          "character": "sumisu-gi-in",
+          "person": "jaku-rin-yuu",
+          "role": "minor",
+          "source_refs": [
+            "s46",
+            "s3"
+          ]
+        },
+        {
+          "character": "sei-fuku-kei-kan",
+          "person": "jaku-rin-yuu",
+          "role": "minor",
+          "source_refs": [
+            "s46",
+            "s3"
+          ]
+        },
+        {
+          "character": "purodeyusa",
+          "person": "jaku-rin-yuu",
+          "role": "minor",
+          "source_refs": [
+            "s46",
+            "s3"
+          ]
+        },
+        {
+          "character": "ten-shu",
+          "person": "ren-gaku-tai",
+          "role": "minor",
+          "source_refs": [
+            "s47",
+            "s3"
+          ]
+        },
+        {
+          "character": "teki-tai-chimuno-shou-nen-b",
+          "person": "bi-den-tai-shi",
+          "role": "minor",
+          "source_refs": [
+            "s48",
+            "s3"
+          ]
+        },
+        {
+          "character": "anaunsa",
+          "person": "kou-den-sa-ki-i",
+          "role": "minor",
+          "source_refs": [
+            "s49",
+            "s3"
+          ]
+        },
+        {
+          "character": "dan-chou",
+          "person": "chou-kai-kou-fu",
+          "role": "minor",
+          "source_refs": [
+            "s50",
+            "s3"
+          ]
+        },
+        {
+          "character": "sui-futsu-i",
+          "person": "kou-kyou-shin-ya",
+          "role": "minor",
+          "source_refs": [
+            "s51",
+            "s3"
+          ]
+        },
+        {
+          "character": "ken-jin-kan",
+          "person": "kou-kyou-shin-ya",
+          "role": "minor",
+          "source_refs": [
+            "s51",
+            "s3"
+          ]
+        },
+        {
+          "character": "kan-shiki",
+          "person": "kou-kyou-shin-ya",
+          "role": "minor",
+          "source_refs": [
+            "s51",
+            "s3"
+          ]
+        },
+        {
+          "character": "sesu",
+          "person": "kou-kyou-shin-ya",
+          "role": "minor",
+          "source_refs": [
+            "s51",
+            "s3"
+          ]
+        },
+        {
+          "character": "komenteta",
+          "person": "kou-kyou-shin-ya",
+          "role": "minor",
+          "source_refs": [
+            "s51",
+            "s3"
+          ]
+        },
+        {
+          "character": "leader",
+          "person": "kou-san-ta-ki",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "opposing-team-leader",
+          "person": "kou-san-ta-ki",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "boy-a-from-the-opposing-team",
+          "person": "katsutoshi-niwa",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "witness",
+          "person": "eriko-mizuno",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "witness-2",
+          "person": "san-chuu-sa-shoku",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "witness-3",
+          "person": "tomoki-takayama",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "aide",
+          "person": "tomoki-takayama",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "child",
+          "person": "ki-ho-hiro-shi",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "woman",
+          "person": "reimi",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "newscaster",
+          "person": "ta-den-sa-ryou",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "manager",
+          "person": "haku-ko-yuu-ta-rou",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "yaku-mei-nashi-1",
+          "person": "tan-ji-hon-tai-ju",
+          "role": "minor",
+          "note": {
+            "original_lang": "ja",
+            "original": "配役不明",
+            "translations": {
+              "ko": "배역 미상",
+              "en": "Role unknown"
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          },
+          "source_refs": [
+            "s3",
+            "s52"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "yaku-mei-nashi-2",
+          "person": "kin-kou-ri",
+          "role": "minor",
+          "note": {
+            "original_lang": "ja",
+            "original": "配役不明",
+            "translations": {
+              "ko": "배역 미상",
+              "en": "Role unknown"
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          },
+          "source_refs": [
+            "s3",
+            "s53"
+          ],
+          "verification": "unverified"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A6%96%E6%80%AA%E4%BA%BA%E9%96%93%E3%83%99%E3%83%A0",
+      "title": "妖怪人間ベム",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://newbem.jp/staff-cast/index.html",
+      "title": "新作アニメ「BEM」STAFF&CAST",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21994",
+      "title": "BEM (TV 2019) - Anime News Network:W",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s4",
+      "url": "https://newbem.jp/onair/",
+      "title": "ON AIR",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s5",
+      "url": "https://newbem.jp/story/178/index.html",
+      "title": "新作アニメ「BEM」第12話 Wishing to become human someday",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s6",
+      "url": "https://newbem.jp/story/260/index.html",
+      "title": "新作アニメ「BEM」第12話 Wishing to become human someday",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s7",
+      "url": "https://newbem.jp/story/358/index.html",
+      "title": "新作アニメ「BEM」第12話 Wishing to become human someday",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s8",
+      "url": "https://newbem.jp/story/613/index.html",
+      "title": "新作アニメ「BEM」第12話 Wishing to become human someday",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s9",
+      "url": "https://newbem.jp/story/624/index.html",
+      "title": "新作アニメ「BEM」第12話 Wishing to become human someday",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s10",
+      "url": "https://newbem.jp/story/655/index.html",
+      "title": "新作アニメ「BEM」第12話 Wishing to become human someday",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s11",
+      "url": "https://newbem.jp/story/685/index.html",
+      "title": "新作アニメ「BEM」第12話 Wishing to become human someday",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s12",
+      "url": "https://newbem.jp/story/708/index.html",
+      "title": "新作アニメ「BEM」第12話 Wishing to become human someday",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s13",
+      "url": "https://newbem.jp/story/794/index.html",
+      "title": "新作アニメ「BEM」第12話 Wishing to become human someday",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s14",
+      "url": "https://newbem.jp/story/863/index.html",
+      "title": "新作アニメ「BEM」第12話 Wishing to become human someday",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s15",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E4%B8%8B%E7%94%B1%E6%A8%B9%E5%AD%90",
+      "title": "森下由樹子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s16",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%AE%E3%81%A1%E3%81%B2%E3%82%8D",
+      "title": "うのちひろ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s17",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A3%AE%E5%A5%88%E6%B4%A5%E7%BE%8E",
+      "title": "高森奈津美",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s18",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E7%94%B0%E9%BA%BB%E8%8E%89%E5%A5%88",
+      "title": "山田麻莉奈",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s19",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E4%B9%85%E5%8F%B2",
+      "title": "小田久史",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s20",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%8E%9F%E5%A5%BD%E7%BE%8E",
+      "title": "小原好美",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s21",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%9C%B0%E5%AE%8F%E6%A8%B9",
+      "title": "東地宏樹",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s22",
+      "url": "https://ja.wikipedia.org/wiki/%E6%88%90%E7%94%B0%E5%89%A3",
+      "title": "成田剣",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s23",
+      "url": "https://ja.wikipedia.org/wiki/%E6%AA%9C%E5%B1%B1%E4%BF%AE%E4%B9%8B",
+      "title": "檜山修之",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s24",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%9C%B0%E8%91%89",
+      "title": "大地葉",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s25",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E9%B7%B9%E5%BF%97",
+      "title": "松山鷹志",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s26",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E4%B8%B8%E5%B2%A1%E7%AF%A4",
+      "title": "伊丸岡篤",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s27",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%86%85%E8%B3%A2%E9%9B%84",
+      "title": "堀内賢雄",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s28",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%B7%9D%E5%A4%A7%E8%BC%94",
+      "title": "平川大輔",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s29",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E7%94%B0%E5%85%89%E5%A4%AE",
+      "title": "岩田光央",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s30",
+      "url": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E7%94%B0%E5%B1%95%E7%94%B7",
+      "title": "飛田展男",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s31",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%B0%E7%87%BF%E5%8F%B8",
+      "title": "上田燿司",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s32",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E5%8F%88%E4%B8%80%E6%88%90",
+      "title": "二又一成",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s33",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%8E%9F%E3%81%95%E3%82%84%E3%81%8B",
+      "title": "大原さやか",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s34",
+      "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E7%94%B0%E4%BF%AE%E4%B8%80",
+      "title": "内田修一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s35",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B4%B0%E8%B0%B7%E4%BD%B3%E6%AD%A3",
+      "title": "細谷佳正",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s36",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%A6%E3%82%89%E3%81%9D%E3%81%BE%E3%81%BE%E3%81%95%E3%81%8D",
+      "title": "てらそままさき",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s37",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%97%A4%E5%92%8C%E6%99%83",
+      "title": "伊藤和晃",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s38",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E9%83%A8%E5%B7%9D%E8%B3%A2%E6%B2%BB%E9%83%8E",
+      "title": "安部川賢治郎",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s39",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E4%B8%8B%E6%A0%84%E6%B2%BB",
+      "title": "宮下栄治",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s40",
+      "url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E7%94%B0%E5%B4%87%E7%9F%A2",
+      "title": "黒田崇矢",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s41",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%9F%E7%94%B0%E5%96%84%E5%AD%90",
+      "title": "生田善子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s42",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E5%8E%9F%E7%BE%A9%E4%BA%BA",
+      "title": "安原義人",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s43",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A5%A0%E5%A4%A7%E5%85%B8",
+      "title": "楠大典",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s44",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E4%BA%95%E6%9C%AA%E7%B4%97",
+      "title": "石井未紗",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s45",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E5%9C%92%E6%84%9B%E7%BE%8E",
+      "title": "花園愛美",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s46",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%9E%97%E4%BD%91",
+      "title": "若林佑",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s47",
+      "url": "https://ja.wikipedia.org/wiki/%E8%93%AE%E5%B2%B3%E5%A4%A7",
+      "title": "蓮岳大",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s48",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A2%B6%E7%94%B0%E5%A4%A7%E5%97%A3",
+      "title": "梶田大嗣",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s49",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%94%B0%E7%B4%97%E5%B8%8C%E8%A1%A3",
+      "title": "高田紗希衣",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s50",
+      "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E6%B5%B7%E6%B5%A9%E8%BC%94",
+      "title": "鳥海浩輔",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s51",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A9%8B%E4%BC%B8%E4%B9%9F_%28%E5%A3%B0%E5%84%AA%29",
+      "title": "高橋伸也 (声優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s52",
+      "url": "https://ja.wikipedia.org/wiki/%E9%8D%9B%E6%B2%BB%E6%9C%AC%E5%A4%A7%E6%A8%B9",
+      "title": "鍛治本大樹",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s53",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E9%A6%99%E9%87%8C",
+      "title": "金香里",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-12"
+    },
+    "skill_version": "0.10.0"
+  }
+}

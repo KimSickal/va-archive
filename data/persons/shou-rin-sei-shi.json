@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-rin-sei-shi",
+  "slug": "kiyoshi-kobayashi",
+  "name": {
+    "original_lang": "ja",
+    "original": "小林清志",
+    "latin": "Kiyoshi Kobayashi",
+    "aliases": {
+      "ja": [
+        "こばやしきよし"
+      ]
+    },
+    "translated": {
+      "ko": "고바야시 기요시",
+      "en": "Kiyoshi Kobayashi"
+    }
+  },
+  "gender": "male",
+  "birth": "1933-01-11",
+  "death": "2022-07-30",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E6%B8%85%E5%BF%97"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E6%B8%85%E5%BF%97",
+      "title": "小林清志",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=2170",
+      "title": "Kiyoshi KOBAYASHI (seiyuu) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23539",
+      "title": "BEM: BECOME HUMAN (movie) - Anime News Network:W",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

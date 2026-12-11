@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "fabrice-boutique",
+  "slug": "fabrice-boutique",
+  "name": {
+    "original_lang": "en",
+    "original": "Fabrice Boutique",
+    "aliases": {
+      "ja": [
+        "ファブリース・ブディック"
+      ],
+      "en": [
+        "Febreze Boutique"
+      ]
+    },
+    "translated": {
+      "ko": "파브리스 부티크"
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=195255",
+      "title": "Febreze BOUTIQUE - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22317",
+      "title": "Great Pretender (TV) - Anime News Network:W",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/GREAT_PRETENDER",
+      "title": "GREAT PRETENDER",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
