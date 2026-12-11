@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "tou-sei-kan",
+  "slug": "tamaki-fujii",
+  "name": {
+    "original_lang": "ja",
+    "original": "藤井環",
+    "latin": "Tamaki Fujii",
+    "aliases": {
+      "ja": [
+        "ふじいたまき"
+      ]
+    },
+    "translated": {
+      "ko": "후지이 타마키",
+      "en": "Tamaki Fujii"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%97%A4%E4%BA%95%E7%92%B0"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E4%BA%95%E7%92%B0",
+      "title": "藤井環",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

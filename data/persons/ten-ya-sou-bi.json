@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ten-ya-sou-bi",
+  "slug": "satomi-amano",
+  "name": {
+    "original_lang": "ja",
+    "original": "天野聡美",
+    "latin": "Satomi Amano",
+    "aliases": {
+      "ja": [
+        "あまのさとみ"
+      ]
+    },
+    "translated": {
+      "ko": "아마노 사토미",
+      "en": "Satomi Amano"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E9%87%8E%E8%81%A1%E7%BE%8E_%28%E5%A3%B0%E5%84%AA%29"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E9%87%8E%E8%81%A1%E7%BE%8E_%28%E5%A3%B0%E5%84%AA%29",
+      "title": "天野聡美 (声優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

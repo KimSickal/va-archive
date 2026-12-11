@@ -1,0 +1,1092 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "maojo-de-oyasumi",
+  "title": {
+    "original_lang": "ja",
+    "original": "魔王城でおやすみ",
+    "latin": "Maoujo de Oyasumi",
+    "official": {
+      "ko": "마왕성에서 잘 자요",
+      "en": "Sleepy Princess in the Demon Castle"
+    },
+    "aliases": {
+      "ja": [
+        "まおうじょうでおやすみ"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%AD%94%E7%8E%8B%E5%9F%8E%E3%81%A7%E3%81%8A%E3%82%84%E3%81%99%E3%81%BF",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%99%95%EC%84%B1%EC%97%90%EC%84%9C_%EC%9E%98_%EC%9E%90%EC%9A%94",
+    "en": "https://en.wikipedia.org/wiki/Sleepy_Princess_in_the_Demon_Castle"
+  },
+  "characters": [
+    {
+      "id": "suyarisu-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "スヤリス姫",
+        "aliases": {
+          "ja": [
+            "すやりすひめ",
+            "オーロラ・栖夜・リース・カイミーン"
+          ]
+        },
+        "official": {
+          "en": "Princess Syalis"
+        },
+        "translated": {
+          "ko": "스야리스 공주"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "ma-ou-tasogare",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔王タソガレ",
+        "aliases": {
+          "ja": [
+            "まおうたそがれ"
+          ],
+          "en": [
+            "Demon King Tasogare"
+          ]
+        },
+        "official": {
+          "en": "Twilight the Demon King"
+        },
+        "translated": {
+          "ko": "마왕 타소가레"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "akumashuudoushi",
+      "name": {
+        "original_lang": "ja",
+        "original": "あくましゅうどうし",
+        "official": {
+          "en": "Demon Cleric"
+        },
+        "translated": {
+          "ko": "악마 수도사"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "yuu-sha-akatsuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "勇者アカツキ",
+        "aliases": {
+          "ja": [
+            "ゆうしゃあかつき"
+          ],
+          "en": [
+            "Hero Akatsuki"
+          ]
+        },
+        "official": {
+          "en": "Dawner the Hero"
+        },
+        "translated": {
+          "ko": "용사 아카츠키"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "haritogemajiro",
+      "name": {
+        "original_lang": "ja",
+        "original": "はりとげマジロ",
+        "official": {
+          "en": "Quilladillo"
+        },
+        "translated": {
+          "ko": "가시 아르마딜로"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "yashiki-shu-ka-goburin",
+      "name": {
+        "original_lang": "ja",
+        "original": "やしき手下ゴブリン",
+        "official": {
+          "en": "Castle Goblin Grunt"
+        },
+        "translated": {
+          "ko": "저택 졸개 고블린"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "minotaurosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミノタウロス",
+        "official": {
+          "en": "Minotaur"
+        },
+        "translated": {
+          "ko": "미노타우로스"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "furankenzonbi",
+      "name": {
+        "original_lang": "ja",
+        "original": "フランケンゾンビ",
+        "official": {
+          "en": "Frankenzombie"
+        },
+        "translated": {
+          "ko": "프랑켄 좀비"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "obakefuroshiki",
+      "name": {
+        "original_lang": "ja",
+        "original": "おばけふろしき",
+        "official": {
+          "en": "Ghost Shroud"
+        },
+        "translated": {
+          "ko": "유령 보자기"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "reddoshiberian-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "レッドシベリアン・改",
+        "aliases": {
+          "en": [
+            "Red Siberian"
+          ]
+        },
+        "official": {
+          "en": "Great Red Siberian"
+        },
+        "translated": {
+          "ko": "레드 시베리안·개"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "shizamajishan",
+      "name": {
+        "original_lang": "ja",
+        "original": "シザーマジシャン",
+        "official": {
+          "en": "Scissors Sorcerer"
+        },
+        "translated": {
+          "ko": "시저 매지션"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "neo-aruraune",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネオ＝アルラウネ",
+        "official": {
+          "en": "Neo Alraune"
+        },
+        "translated": {
+          "ko": "네오 알라우네"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "kaendokuryuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "かえんどくりゅう",
+        "official": {
+          "en": "Fire Venom Dragon"
+        },
+        "translated": {
+          "ko": "화염 독룡"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "poseidon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ポセイドン",
+        "official": {
+          "en": "Poseidon"
+        },
+        "translated": {
+          "ko": "포세이돈"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "hadesu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハデス",
+        "official": {
+          "en": "Hades"
+        },
+        "translated": {
+          "ko": "하데스"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "hapi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハーピィ",
+        "official": {
+          "en": "Harpy"
+        },
+        "translated": {
+          "ko": "하피"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "arajifu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アラージフ",
+        "official": {
+          "en": "Alazif"
+        },
+        "translated": {
+          "ko": "알라지프"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "sui-ma",
+      "name": {
+        "original_lang": "ja",
+        "original": "睡魔",
+        "aliases": {
+          "ja": [
+            "すいま"
+          ]
+        },
+        "official": {
+          "en": "Hypnos"
+        },
+        "translated": {
+          "ko": "수마"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "sakkyun",
+      "name": {
+        "original_lang": "ja",
+        "original": "さっきゅん",
+        "aliases": {
+          "en": [
+            "Bussy"
+          ]
+        },
+        "official": {
+          "en": "Cubey"
+        },
+        "translated": {
+          "ko": "삿큥"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "debiakuma",
+      "name": {
+        "original_lang": "ja",
+        "original": "でびあくま",
+        "official": {
+          "en": "Teddy Demons"
+        },
+        "translated": {
+          "ko": "데비아쿠마"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "orora-on-mu-risu-puraia-kaimin",
+      "name": {
+        "original_lang": "ja",
+        "original": "オーロラ・音無・リース・プライア・カイミーン",
+        "aliases": {
+          "ja": [
+            "カイミーン女王"
+          ],
+          "en": [
+            "Aurora Nem Lis Goodereste"
+          ]
+        },
+        "official": {
+          "en": "Queen Nemlis"
+        },
+        "translated": {
+          "ko": "오로라 네무 리스 프라이어 카이민"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "giaboruto-haku-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギアボルト博士",
+        "aliases": {
+          "ja": [
+            "ギアボルド博士"
+          ]
+        },
+        "official": {
+          "en": "Gearbolt"
+        },
+        "translated": {
+          "ko": "기어볼트 박사"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "warumokujin",
+      "name": {
+        "original_lang": "ja",
+        "original": "わるもくじん",
+        "official": {
+          "en": "Evil Tree Spirit"
+        },
+        "translated": {
+          "ko": "나쁜 나무 정령"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "aisugoremu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アイスゴーレム",
+        "official": {
+          "en": "Ice Golem"
+        },
+        "translated": {
+          "ko": "아이스 골렘"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "keru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケル",
+        "official": {
+          "en": "Ker"
+        },
+        "translated": {
+          "ko": "케르"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "bero",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベロ",
+        "official": {
+          "en": "Ber"
+        },
+        "translated": {
+          "ko": "베로"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "su",
+      "name": {
+        "original_lang": "ja",
+        "original": "スゥ",
+        "official": {
+          "en": "Ros"
+        },
+        "translated": {
+          "ko": "스우"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "morugen",
+      "name": {
+        "original_lang": "ja",
+        "original": "モルゲン",
+        "official": {
+          "en": "Morgen"
+        },
+        "translated": {
+          "ko": "모르겐"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "myoujou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミョウジョウ",
+        "official": {
+          "en": "Evening Star"
+        },
+        "translated": {
+          "ko": "묘조"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "bianko",
+      "name": {
+        "original_lang": "ja",
+        "original": "ビアンコ",
+        "translated": {
+          "ko": "비앙코",
+          "en": "Bianco"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "furorensu",
+      "name": {
+        "original_lang": "ja",
+        "original": "フローレンス",
+        "translated": {
+          "ko": "플로렌스",
+          "en": "Florence"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "futakubidoragon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ふたくびドラゴン",
+        "translated": {
+          "ko": "쌍두 드래곤",
+          "en": "Two-Headed Dragon"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "urokotonakai",
+      "name": {
+        "original_lang": "ja",
+        "original": "うろこトナカイ",
+        "translated": {
+          "ko": "비늘 순록",
+          "en": "Scale Reindeer"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "nekosutanpu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネコスタンプ",
+        "translated": {
+          "ko": "고양이 스탬프",
+          "en": "Cat Stamp"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "kaibutsufuroshiki",
+      "name": {
+        "original_lang": "ja",
+        "original": "かいぶつふろしき",
+        "translated": {
+          "ko": "괴물 보자기",
+          "en": "Monster Shroud"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "noroinoshikaishi",
+      "name": {
+        "original_lang": "ja",
+        "original": "のろいのしかいし",
+        "translated": {
+          "ko": "저주의 사회자",
+          "en": "Cursed Emcee"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "reddoshiberian",
+      "name": {
+        "original_lang": "ja",
+        "original": "レッドシベリアン",
+        "translated": {
+          "ko": "레드 시베리안",
+          "en": "Red Siberian"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "reddoshiberian-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "レッドシベリアン",
+        "translated": {
+          "ko": "레드 시베리안",
+          "en": "Red Siberian"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jou-kyuu-gaikotsu-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "上級ガイコツ兵",
+        "translated": {
+          "ko": "상급 해골병",
+          "en": "Senior Skeleton Soldier"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gaikotsu-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガイコツ兵",
+        "translated": {
+          "ko": "해골병",
+          "en": "Skeleton Soldier"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "長老",
+        "translated": {
+          "ko": "장로",
+          "en": "Elder"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mon-ban",
+      "name": {
+        "original_lang": "ja",
+        "original": "門番",
+        "translated": {
+          "ko": "문지기",
+          "en": "Gatekeeper"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "meido",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイド",
+        "translated": {
+          "ko": "메이드",
+          "en": "Maid"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "meido-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイド",
+        "translated": {
+          "ko": "메이드",
+          "en": "Maid"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性",
+        "translated": {
+          "ko": "여성",
+          "en": "Woman"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性",
+        "translated": {
+          "ko": "여성",
+          "en": "Woman"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gurouuisupu",
+      "name": {
+        "original_lang": "ja",
+        "original": "グロウウィスプ",
+        "translated": {
+          "ko": "글로우 위스프",
+          "en": "Glow Wisp"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "satsurikukabuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "さつりくカブト",
+        "translated": {
+          "ko": "살육 투구벌레",
+          "en": "Slaughter Beetle"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "morinochourou",
+      "name": {
+        "original_lang": "ja",
+        "original": "もりのちょうろう",
+        "translated": {
+          "ko": "숲의 장로",
+          "en": "Forest Elder"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "piero-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "ピエロ兵",
+        "translated": {
+          "ko": "피에로병",
+          "en": "Clown Soldier"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "oeraipengin",
+      "name": {
+        "original_lang": "ja",
+        "original": "おえらいペンギン",
+        "translated": {
+          "ko": "높으신 펭귄",
+          "en": "Important Penguin"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "demiborabea",
+      "name": {
+        "original_lang": "ja",
+        "original": "デミボーラベア",
+        "translated": {
+          "ko": "데미볼라 베어",
+          "en": "Demi-Bora Bear"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "kirasunoman",
+      "name": {
+        "original_lang": "ja",
+        "original": "キラースノーマン",
+        "translated": {
+          "ko": "킬러 스노맨",
+          "en": "Killer Snowman"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      }
+    },
+    {
+      "id": "baburu-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "バブル兵",
+        "translated": {
+          "ko": "버블병",
+          "en": "Bubble Soldier"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "opereta",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター",
+        "translated": {
+          "ko": "오퍼레이터",
+          "en": "Operator"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shuu-jin-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "囚人A",
+        "translated": {
+          "ko": "죄수 A",
+          "en": "Prisoner A"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shuu-jin-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "囚人B",
+        "translated": {
+          "ko": "죄수 B",
+          "en": "Prisoner B"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shuu-jin-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "囚人C",
+        "translated": {
+          "ko": "죄수 C",
+          "en": "Prisoner C"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性",
+        "translated": {
+          "ko": "남성",
+          "en": "Man"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ki-zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "貴族",
+        "translated": {
+          "ko": "귀족",
+          "en": "Noble"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "anaunsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナウンス",
+        "translated": {
+          "ko": "안내 방송",
+          "en": "Announcement"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-ki-shi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "聖騎士1",
+        "translated": {
+          "ko": "성기사 1",
+          "en": "Paladin 1"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-ki-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "聖騎士2",
+        "translated": {
+          "ko": "성기사 2",
+          "en": "Paladin 2"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-ki-shi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "聖騎士3",
+        "translated": {
+          "ko": "성기사 3",
+          "en": "Paladin 3"
+        }
+      },
+      "first_appearance": {
+        "work": "maojo-de-oyasumi"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AD%94%E7%8E%8B%E5%9F%8E%E3%81%A7%E3%81%8A%E3%82%84%E3%81%99%E3%81%BF",
+      "title": "魔王城でおやすみ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/Sleepy_Princess_in_the_Demon_Castle",
+      "title": "Sleepy Princess in the Demon Castle",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,513 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "mushikago-no-kagasuteru",
+  "title": {
+    "original_lang": "ja",
+    "original": "虫籠のカガステル",
+    "latin": "Mushikago no Kagasuteru",
+    "official": {
+      "ko": "가가스테루의 습격",
+      "en": "Cagaster of an Insect Cage"
+    },
+    "aliases": {
+      "ja": [
+        "むしかごのかがすてる"
+      ],
+      "en": [
+        "Cagaster"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%99%AB%E7%B1%A0%E3%81%AE%E3%82%AB%E3%82%AC%E3%82%B9%E3%83%86%E3%83%AB",
+    "en": "https://en.wikipedia.org/wiki/Cagaster_of_an_Insect_Cage"
+  },
+  "characters": [
+    {
+      "id": "kidou",
+      "name": {
+        "original_lang": "ja",
+        "original": "キドウ",
+        "official": {
+          "en": "Kido"
+        },
+        "translated": {
+          "ko": "키도"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "iri",
+      "name": {
+        "original_lang": "ja",
+        "original": "イリ",
+        "official": {
+          "en": "Ilie"
+        },
+        "translated": {
+          "ko": "이리"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "ahato",
+      "name": {
+        "original_lang": "ja",
+        "original": "アハト",
+        "official": {
+          "en": "Acht"
+        },
+        "translated": {
+          "ko": "아하트"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "mario",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリオ",
+        "official": {
+          "en": "Mario"
+        },
+        "translated": {
+          "ko": "마리오"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジン",
+        "official": {
+          "en": "Jin"
+        },
+        "translated": {
+          "ko": "진"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "naji",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナジ",
+        "official": {
+          "en": "Naji"
+        },
+        "translated": {
+          "ko": "나지"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "riji",
+      "name": {
+        "original_lang": "ja",
+        "original": "リジー",
+        "official": {
+          "en": "Lydi"
+        },
+        "translated": {
+          "ko": "리지"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "kashimu",
+      "name": {
+        "original_lang": "ja",
+        "original": "カシム",
+        "official": {
+          "en": "Qasim"
+        },
+        "translated": {
+          "ko": "카심"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "hadi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハディ",
+        "official": {
+          "en": "Hadi"
+        },
+        "translated": {
+          "ko": "하디"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "aisha",
+      "name": {
+        "original_lang": "ja",
+        "original": "アイシャ",
+        "official": {
+          "en": "Aisha"
+        },
+        "translated": {
+          "ko": "아이샤"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "harubu-adohamu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハルブ・アドハム",
+        "official": {
+          "en": "Harb Adham"
+        },
+        "translated": {
+          "ko": "하르브 아드함"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "razaro",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラザロ",
+        "official": {
+          "en": "Lazaro"
+        },
+        "translated": {
+          "ko": "라자로"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "edoarudo-petorofu",
+      "name": {
+        "original_lang": "ja",
+        "original": "エドアルド・ペトロフ",
+        "official": {
+          "en": "Petrov"
+        },
+        "translated": {
+          "ko": "에두아르도 페트로프"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "kara",
+      "name": {
+        "original_lang": "ja",
+        "original": "カーラ",
+        "official": {
+          "en": "Kara"
+        },
+        "translated": {
+          "ko": "카라"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "furantsu-kirio",
+      "name": {
+        "original_lang": "ja",
+        "original": "フランツ・キーリオ",
+        "official": {
+          "en": "Franz Kirio"
+        },
+        "translated": {
+          "ko": "프란츠 키리오"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "gurifisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "グリフィス",
+        "official": {
+          "en": "Griffith"
+        },
+        "translated": {
+          "ko": "그리피스"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "tania",
+      "name": {
+        "original_lang": "ja",
+        "original": "タニア",
+        "translated": {
+          "ko": "타니아",
+          "en": "Tania"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "shou-ku-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "商区長",
+        "official": {
+          "en": "Trade District Director"
+        },
+        "translated": {
+          "ko": "상구장"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      },
+      "nameless": true
+    },
+    {
+      "id": "naji-ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナジ爺",
+        "translated": {
+          "ko": "나지 할아버지",
+          "en": "Naji's Grandfather"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tariku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ターリク",
+        "translated": {
+          "ko": "타리크",
+          "en": "Tariq"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "hi-nan-min",
+      "name": {
+        "original_lang": "ja",
+        "original": "避難民",
+        "translated": {
+          "ko": "피난민",
+          "en": "Evacuee"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      },
+      "nameless": true
+    },
+    {
+      "id": "nimu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニム",
+        "translated": {
+          "ko": "님",
+          "en": "Nim"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "iason",
+      "name": {
+        "original_lang": "ja",
+        "original": "イアソン",
+        "translated": {
+          "ko": "이아손",
+          "en": "Iason"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "romusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロムス",
+        "translated": {
+          "ko": "롬스",
+          "en": "Romus"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "suta",
+      "name": {
+        "original_lang": "ja",
+        "original": "スター",
+        "translated": {
+          "ko": "스타",
+          "en": "Star"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "hekisa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヘキサ",
+        "translated": {
+          "ko": "헥사",
+          "en": "Hexa"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "adohamu-fuku-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "アドハム副官",
+        "translated": {
+          "ko": "아드함 부관",
+          "en": "Adham's Adjutant"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      },
+      "nameless": true
+    },
+    {
+      "id": "baharu",
+      "name": {
+        "original_lang": "ja",
+        "original": "バハール",
+        "translated": {
+          "ko": "바하르",
+          "en": "Bahar"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "translated": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "translated": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "first_appearance": {
+        "work": "mushikago-no-kagasuteru"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%99%AB%E7%B1%A0%E3%81%AE%E3%82%AB%E3%82%AC%E3%82%B9%E3%83%86%E3%83%AB",
+      "title": "虫籠のカガステル",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/Cagaster_of_an_Insect_Cage",
+      "title": "Cagaster of an Insect Cage",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
