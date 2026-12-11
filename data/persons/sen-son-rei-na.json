@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sen-son-rei-na",
+  "slug": "reina-kawamura",
+  "name": {
+    "original_lang": "ja",
+    "original": "川村玲奈",
+    "latin": "Reina Kawamura",
+    "aliases": {
+      "ja": [
+        "かわむられいな"
+      ]
+    },
+    "translated": {
+      "ko": "카와무라 레이나",
+      "en": "Reina Kawamura"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "アイムエンタープライズ",
+        "translated": {
+          "ko": "아임 엔터프라이즈"
+        }
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E6%9D%91%E7%8E%B2%E5%A5%88"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E6%9D%91%E7%8E%B2%E5%A5%88",
+      "title": "川村玲奈",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

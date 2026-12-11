@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kiku-chi-sa-shi-kou",
+  "slug": "sayaka-kikuchi",
+  "name": {
+    "original_lang": "ja",
+    "original": "菊池紗矢香",
+    "latin": "Sayaka Kikuchi",
+    "aliases": {
+      "ja": [
+        "きくちさやか"
+      ]
+    },
+    "translated": {
+      "ko": "키쿠치 사야카",
+      "en": "Sayaka Kikuchi"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "クレアボイス",
+        "translated": {
+          "ko": "크레어보이스",
+          "en": "Clare Voice"
+        }
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E7%B4%97%E7%9F%A2%E9%A6%99"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E7%B4%97%E7%9F%A2%E9%A6%99",
+      "title": "菊池紗矢香",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

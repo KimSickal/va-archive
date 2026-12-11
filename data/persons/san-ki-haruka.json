@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-ki-haruka",
+  "slug": "haruka-yamazaki",
+  "name": {
+    "original_lang": "ja",
+    "original": "山崎はるか",
+    "latin": "Haruka Yamazaki",
+    "aliases": {
+      "ja": [
+        "やまざきはるか"
+      ]
+    },
+    "translated": {
+      "ko": "야마자키 하루카",
+      "en": "Haruka Yamazaki"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1991-06-27",
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "アーツビジョン",
+        "latin": "Arts Vision",
+        "official": {
+          "en": "Arts Vision"
+        },
+        "translated": {
+          "ko": "아츠비전"
+        }
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%B4%8E%E3%81%AF%E3%82%8B%E3%81%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%B4%8E%E3%81%AF%E3%82%8B%E3%81%8B",
+      "title": "山崎はるか",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

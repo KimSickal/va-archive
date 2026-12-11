@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "boku-ya-yuu-i",
+  "slug": "yui-makino",
+  "name": {
+    "original_lang": "ja",
+    "original": "牧野由依",
+    "latin": "Yui Makino",
+    "aliases": {
+      "ja": [
+        "まきのゆい"
+      ]
+    },
+    "translated": {
+      "ko": "마키노 유이",
+      "en": "Yui Makino"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1986-01-19",
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "アミューズ",
+        "latin": "Amuse",
+        "official": {
+          "en": "Amuse"
+        },
+        "translated": {
+          "ko": "아뮤즈"
+        }
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%89%A7%E9%87%8E%E7%94%B1%E4%BE%9D"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%89%A7%E9%87%8E%E7%94%B1%E4%BE%9D",
+      "title": "牧野由依",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
