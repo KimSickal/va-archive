@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "den-no-chuu-yuu",
+  "slug": "den-no-chuu-yuu",
+  "name": {
+    "original_lang": "ja",
+    "original": "田の中勇",
+    "aliases": {
+      "ja": [
+        "たのなかいさむ"
+      ]
+    },
+    "translated": {
+      "ko": "타노나카 이사무",
+      "en": "Isamu Tanonaka"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1932-07-19",
+  "death": "2010-01-13",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%94%B0%E3%81%AE%E4%B8%AD%E5%8B%87"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E3%81%AE%E4%B8%AD%E5%8B%87",
+      "title": "田の中勇 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

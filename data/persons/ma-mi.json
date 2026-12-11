@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ma-mi",
+  "slug": "ma-mi",
+  "name": {
+    "original_lang": "ja",
+    "original": "摩味",
+    "aliases": {
+      "ja": [
+        "まみ",
+        "松井摩味",
+        "まついまみ"
+      ]
+    },
+    "translated": {
+      "ko": "마미",
+      "en": "Mami"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1962-12-08",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%91%A9%E5%91%B3"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%91%A9%E5%91%B3",
+      "title": "摩味 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

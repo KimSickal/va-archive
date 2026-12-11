@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-kou-ken",
+  "slug": "san-kou-ken",
+  "name": {
+    "original_lang": "ja",
+    "original": "山口健",
+    "aliases": {
+      "ja": [
+        "やまぐちけん"
+      ]
+    },
+    "translated": {
+      "ko": "야마구치 켄",
+      "en": "Ken Yamaguchi"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1956-03-24",
+  "death": "2011-10-24",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E5%81%A5"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E5%81%A5",
+      "title": "山口健 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

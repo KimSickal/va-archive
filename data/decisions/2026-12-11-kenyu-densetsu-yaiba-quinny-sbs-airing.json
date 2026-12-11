@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-11-kenyu-densetsu-yaiba-quinny-sbs-airing",
+  "date": "2026-12-11",
+  "kind": "other",
+  "subjects": [
+    {
+      "kind": "work",
+      "id": "kenyu-densetsu-yaiba",
+      "field": "/versions"
+    }
+  ],
+  "decision": "퀴니·SBS 판본을 만들지 않는다. 판본은 ko-video, ko-daekyo 두 개를 유지한다.",
+  "rationale": "ko.wikipedia는 인포박스에 방송사 '대교어린이TV, 퀴니'를 적고 'SBS의 텔레비전 애니메이션' 분류를 달았으나 둘 다 출처가 없다. 나무위키는 SBS 방영 주장을 사실이 아니라고 한다(researcher 확인). 독립 웹 검색에서도 퀴니·SBS 방영이나 별도 더빙을 뒷받침하는 자료를 찾지 못했다. 퀴니 방영이 사실이더라도 같은 대교판의 재방송일 가능성이 높고 재방송은 판본이 아니다. 지침상 한국어 더빙 판본은 더빙 존재 근거가 필요하므로 근거 없는 판본은 만들지 않는다. 새 근거가 나오면 다시 연다.",
+  "evidence": [
+    {
+      "url": "https://ko.wikipedia.org/wiki/YAIBA",
+      "quote": "방송사 = 대교어린이TV, 퀴니 / 분류:SBS의 텔레비전 애니메이션",
+      "tier": 2
+    },
+    {
+      "url": "https://namu.wiki/w/%EA%B2%80%EC%9A%A9%EC%A0%84%EC%84%A4%20%EC%95%BC%EC%9D%B4%EB%B0%94",
+      "tier": 3
+    }
+  ],
+  "decided_by": "mediator"
+}

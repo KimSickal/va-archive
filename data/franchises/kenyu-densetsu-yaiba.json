@@ -1,0 +1,397 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "kenyu-densetsu-yaiba",
+  "title": {
+    "original_lang": "ja",
+    "original": "剣勇伝説YAIBA",
+    "latin": "Kenyu Densetsu YAIBA",
+    "official": {
+      "ko": "검용전설 야이바"
+    },
+    "aliases": {
+      "ja": [
+        "けんゆうでんせつやいば",
+        "剣勇伝説Y∀IBA"
+      ],
+      "en": [
+        "Legend of the Swordmaster Yaiba",
+        "Kenyū Densetsu Yaiba"
+      ],
+      "ko": [
+        "검용전설 YAIBA"
+      ]
+    },
+    "translated": {
+      "en": "Kenyu Densetsu Yaiba"
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/YAIBA",
+    "ko": "https://ko.wikipedia.org/wiki/YAIBA"
+  },
+  "characters": [
+    {
+      "id": "ankou",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンコウ",
+        "translated": {
+          "ko": "아귀",
+          "en": "Anglerfish"
+        }
+      },
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "shi-so",
+      "name": {
+        "original_lang": "ja",
+        "original": "始祖",
+        "translated": {
+          "ko": "시조",
+          "en": "Founding ancestor"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "ken-dou-bu-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣道部員",
+        "translated": {
+          "ko": "검도부원",
+          "en": "Kendo club member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "hachi-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "八鬼",
+        "translated": {
+          "ko": "팔귀",
+          "en": "Eight Oni member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "un-ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "運転手",
+        "translated": {
+          "ko": "운전수",
+          "en": "Driver"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "sp",
+      "name": {
+        "original_lang": "ja",
+        "original": "SP",
+        "translated": {
+          "ko": "SP",
+          "en": "Security police"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "shuku-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "宿主",
+        "translated": {
+          "ko": "여관 주인",
+          "en": "Innkeeper"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "kei-bi-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "警備員",
+        "translated": {
+          "ko": "경비원",
+          "en": "Security guard"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "pankusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "パンクス",
+        "translated": {
+          "ko": "펑크족",
+          "en": "Punk"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "obaba",
+      "name": {
+        "original_lang": "ja",
+        "original": "おばば",
+        "translated": {
+          "ko": "할멈",
+          "en": "Old woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "sou-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "僧正",
+        "translated": {
+          "ko": "승정",
+          "en": "High priest"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "ten-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "店長",
+        "translated": {
+          "ko": "점장",
+          "en": "Store manager"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "jo-no-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "女の子",
+        "translated": {
+          "ko": "여자아이",
+          "en": "Girl"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "jo-shi-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子生徒",
+        "translated": {
+          "ko": "여학생",
+          "en": "Schoolgirl"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "dan-shi-sei-to-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子生徒A",
+        "translated": {
+          "ko": "남학생 A",
+          "en": "Schoolboy A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "schoolboy-b",
+      "name": {
+        "original_lang": "en",
+        "original": "Schoolboy B",
+        "translated": {
+          "ko": "남학생 B",
+          "ja": "男子生徒B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "sou-ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "総理",
+        "translated": {
+          "ko": "총리",
+          "en": "Prime Minister"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "woman",
+      "name": {
+        "original_lang": "en",
+        "original": "Woman",
+        "translated": {
+          "ko": "여자",
+          "ja": "女"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "landlady",
+      "name": {
+        "original_lang": "en",
+        "original": "Landlady",
+        "translated": {
+          "ko": "여주인",
+          "ja": "女主人"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "official": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 3",
+        "official": {
+          "ko": "이름 없는 캐릭터 3",
+          "en": "Unnamed character 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kenyu-densetsu-yaiba"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/YAIBA",
+      "title": "YAIBA - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1751",
+      "title": "Kenyū Densetsu Yaiba (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://ko.wikipedia.org/wiki/YAIBA",
+      "title": "YAIBA - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

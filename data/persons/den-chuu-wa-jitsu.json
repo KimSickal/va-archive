@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "den-chuu-wa-jitsu",
+  "slug": "den-chuu-wa-jitsu",
+  "name": {
+    "original_lang": "ja",
+    "original": "田中和実",
+    "aliases": {
+      "ja": [
+        "たなかかずみ"
+      ]
+    },
+    "translated": {
+      "ko": "타나카 카즈미",
+      "en": "Kazumi Tanaka"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1951-08-11",
+  "death": "2007-12-20",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E5%92%8C%E5%AE%9F"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E5%92%8C%E5%AE%9F",
+      "title": "田中和実 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

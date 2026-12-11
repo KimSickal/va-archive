@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-11-kenyu-densetsu-yaiba-ko-video-tsukikage-gekko",
+  "date": "2026-12-11",
+  "kind": "field_value",
+  "subjects": [
+    {
+      "kind": "credit",
+      "id": "kenyu-densetsu-yaiba#ko-video#11",
+      "field": "/versions/1/credits/11/person"
+    },
+    {
+      "kind": "credit",
+      "id": "kenyu-densetsu-yaiba#ko-video#12",
+      "field": "/versions/1/credits/12/person"
+    }
+  ],
+  "decision": "결론 보류(unresolved). 비디오판 츠키카게=이인성, 겟코=홍시호(나무위키 개별 문서 값)를 그대로 두고 두 Credit을 verification: disputed로 바꾸고 루리웹 글(s5)을 출처에 추가. 사용자 확인 대상.",
+  "rationale": "나무위키 캐릭터 문서(tier3, 근거 미표기)는 츠키카게=이인성·겟코=홍시호, 루리웹 시청 후기(tier3, 2부 테이프 직접 시청, 다만 판별 방법 미기재)는 월터(츠키카게)=홍시호·월차(겟코)=이인성으로 정반대다. ko.wikipedia 'YAIBA의 등장인물 목록'은 대교판 성우만 적고 비디오판 배정은 없다. 독립 검색에서 제3의 출처를 찾지 못했고 나무위키는 이번 조사 환경에서 접근이 막혀(403) 각주를 확인하지 못했다. 등급이 같고 1차 출처(테이프 크레딧)가 없어 억지로 고르지 않는다.",
+  "evidence": [
+    {
+      "url": "https://m.ruliweb.com/av/board/320035/read/21011",
+      "quote": "홍시호(월터) 이인성(월차)가 연기를 해서",
+      "tier": 3
+    },
+    {
+      "url": "https://namu.wiki/w/%EC%B8%A0%ED%82%A4%EC%B9%B4%EA%B2%8C%28Y%E2%88%80IBA%29",
+      "tier": 3
+    },
+    {
+      "url": "https://namu.wiki/w/%EA%B2%9F%EC%BD%94%28Y%E2%88%80IBA%29",
+      "tier": 3
+    }
+  ],
+  "decided_by": "mediator"
+}
