@@ -1,0 +1,1164 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "shumatsu-no-akasha",
+  "title": {
+    "original_lang": "ja",
+    "original": "終末のアーカーシャ",
+    "aliases": {
+      "ja": [
+        "終アカ"
+      ],
+      "zh-Hans": [
+        "幻书启世录"
+      ]
+    },
+    "translated": {
+      "ko": "종말의 아카샤",
+      "en": "Akasha at the End"
+    }
+  },
+  "original_media": "game",
+  "characters": [
+    {
+      "id": "arena",
+      "name": {
+        "original_lang": "ja",
+        "original": "アレナ",
+        "aliases": {
+          "ja": [
+            "「砂の本」アレナ"
+          ]
+        },
+        "translated": {
+          "ko": "아레나",
+          "en": "Arena"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "beato",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベアト",
+        "aliases": {
+          "ja": [
+            "「神曲」ベアト"
+          ]
+        },
+        "translated": {
+          "ko": "베아트",
+          "en": "Beato"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "bajiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "バージル",
+        "aliases": {
+          "ja": [
+            "「神曲」バージル"
+          ]
+        },
+        "translated": {
+          "ko": "버질",
+          "en": "Virgil"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "beatoriche",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベアトリーチェ",
+        "aliases": {
+          "ja": [
+            "「神曲」ベアトリーチェ"
+          ]
+        },
+        "translated": {
+          "ko": "베아트리체",
+          "en": "Beatrice"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "neko",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネコ",
+        "aliases": {
+          "ja": [
+            "「吾輩は猫である」ネコ"
+          ]
+        },
+        "translated": {
+          "ko": "네코",
+          "en": "Neko"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "kyou-en",
+      "name": {
+        "original_lang": "ja",
+        "original": "キョウ・エン",
+        "aliases": {
+          "ja": [
+            "「封神演義」キョウ・エン"
+          ]
+        },
+        "translated": {
+          "ko": "쿄 엔",
+          "en": "Kyo En"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "musu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ムース",
+        "aliases": {
+          "ja": [
+            "「昆虫記」ムース"
+          ]
+        },
+        "translated": {
+          "ko": "무스",
+          "en": "Mousse"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "you",
+      "name": {
+        "original_lang": "ja",
+        "original": "葉",
+        "aliases": {
+          "ja": [
+            "「人間失格」葉"
+          ]
+        },
+        "translated": {
+          "ko": "요",
+          "en": "Yo"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "berikova",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベリコヴァ",
+        "aliases": {
+          "ja": [
+            "「箱に入った男」ベリコヴァ",
+            "ベルコヴァ"
+          ]
+        },
+        "translated": {
+          "ko": "벨리코바",
+          "en": "Belikova"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "arisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アリス",
+        "aliases": {
+          "ja": [
+            "「不思議の国のアリス」アリス"
+          ]
+        },
+        "translated": {
+          "ko": "앨리스",
+          "en": "Alice"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "furankenshutain",
+      "name": {
+        "original_lang": "ja",
+        "original": "フランケンシュタイン",
+        "aliases": {
+          "ja": [
+            "「フランケンシュタイン」フランケンシュタイン"
+          ]
+        },
+        "translated": {
+          "ko": "프랑켄슈타인",
+          "en": "Frankenstein"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "yuunei",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユウネイ",
+        "aliases": {
+          "ja": [
+            "「詩経」ユウネイ"
+          ]
+        },
+        "translated": {
+          "ko": "유네이",
+          "en": "Yunei"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "kyoku-ryuushou",
+      "name": {
+        "original_lang": "ja",
+        "original": "キョク・リュウショウ",
+        "aliases": {
+          "ja": [
+            "「蘭亭序」キョク・リュウショウ"
+          ]
+        },
+        "translated": {
+          "ko": "쿄쿠 류쇼",
+          "en": "Kyoku Ryusho"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "purinsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "プリンス",
+        "aliases": {
+          "ja": [
+            "「星の王子さま」プリンス"
+          ]
+        },
+        "translated": {
+          "ko": "프린스",
+          "en": "Prince"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "chinrou",
+      "name": {
+        "original_lang": "ja",
+        "original": "チンロウ",
+        "aliases": {
+          "ja": [
+            "「碁経」チンロウ"
+          ]
+        },
+        "translated": {
+          "ko": "친로",
+          "en": "Chinro"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "ryuu-chan",
+      "name": {
+        "original_lang": "ja",
+        "original": "竜ちゃん",
+        "translated": {
+          "ko": "류짱",
+          "en": "Ryu-chan"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "hakusensei",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハクセンセイ",
+        "translated": {
+          "ko": "하쿠 선생",
+          "en": "Haku-sensei"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "bai",
+      "name": {
+        "original_lang": "ja",
+        "original": "梅",
+        "aliases": {
+          "ja": [
+            "「梅花易数」梅"
+          ]
+        },
+        "translated": {
+          "ko": "우메",
+          "en": "Ume"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "houbokushi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ホウボクシ",
+        "aliases": {
+          "ja": [
+            "「抱朴子」ホウボクシ"
+          ]
+        },
+        "translated": {
+          "ko": "호보쿠시",
+          "en": "Hobokushi"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "oshirisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "オシリス",
+        "aliases": {
+          "ja": [
+            "「死者の書」オシリス"
+          ]
+        },
+        "translated": {
+          "ko": "오시리스",
+          "en": "Osiris"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "ivu",
+      "name": {
+        "original_lang": "ja",
+        "original": "イヴ",
+        "aliases": {
+          "ja": [
+            "「死海文書」イヴ"
+          ]
+        },
+        "translated": {
+          "ko": "이브",
+          "en": "Eve"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "sharotto",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャーロット",
+        "aliases": {
+          "ja": [
+            "「シャーロック・ホームズの冒険」シャーロット"
+          ]
+        },
+        "translated": {
+          "ko": "샬럿",
+          "en": "Charlotte"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "fafuna",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファーフナー",
+        "aliases": {
+          "ja": [
+            "「ニーベルングの指環」ファーフナー"
+          ]
+        },
+        "translated": {
+          "ko": "파프너",
+          "en": "Fafner"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "karin",
+      "name": {
+        "original_lang": "ja",
+        "original": "カリン",
+        "aliases": {
+          "ja": [
+            "「戦争論」カリン"
+          ]
+        },
+        "translated": {
+          "ko": "카린",
+          "en": "Karin"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "nattsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナッツ",
+        "aliases": {
+          "ja": [
+            "「くるみ割り人形」ナッツ"
+          ]
+        },
+        "translated": {
+          "ko": "너츠",
+          "en": "Nuts"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "ivenchua",
+      "name": {
+        "original_lang": "ja",
+        "original": "イヴェンチュア",
+        "aliases": {
+          "ja": [
+            "「アンデルセン童話」イヴェンチュア"
+          ]
+        },
+        "translated": {
+          "ko": "이벤추어",
+          "en": "Eventure"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダン",
+        "aliases": {
+          "ja": [
+            "「グリム童話」ダン"
+          ]
+        },
+        "translated": {
+          "ko": "단",
+          "en": "Dan"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "vikutoria",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴィクトリア",
+        "aliases": {
+          "ja": [
+            "「国富論」ヴィクトリア"
+          ]
+        },
+        "translated": {
+          "ko": "빅토리아",
+          "en": "Victoria"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "esu",
+      "name": {
+        "original_lang": "ja",
+        "original": "エース",
+        "aliases": {
+          "ja": [
+            "「ゲーム理論」エース"
+          ]
+        },
+        "translated": {
+          "ko": "에이스",
+          "en": "Ace"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "kyasarin",
+      "name": {
+        "original_lang": "ja",
+        "original": "キャサリン",
+        "aliases": {
+          "ja": [
+            "「夢判断」キャサリン"
+          ]
+        },
+        "translated": {
+          "ko": "캐서린",
+          "en": "Catherine"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "ren-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "蓮華",
+        "aliases": {
+          "ja": [
+            "「今昔物語集」蓮華"
+          ]
+        },
+        "translated": {
+          "ko": "렌게",
+          "en": "Renge"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "einei",
+      "name": {
+        "original_lang": "ja",
+        "original": "エイネイ",
+        "aliases": {
+          "ja": [
+            "「聊斎志異」エイネイ"
+          ]
+        },
+        "translated": {
+          "ko": "에이네이",
+          "en": "Einei"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "oboro",
+      "name": {
+        "original_lang": "ja",
+        "original": "おぼろ",
+        "aliases": {
+          "ja": [
+            "「画図百鬼夜行」おぼろ",
+            "「百鬼夜行」おぼろ"
+          ]
+        },
+        "translated": {
+          "ko": "오보로",
+          "en": "Oboro"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "shamashu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャマシュ",
+        "aliases": {
+          "ja": [
+            "「ハンムラビ法典」シャマシュ"
+          ]
+        },
+        "translated": {
+          "ko": "샤마시",
+          "en": "Shamash"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "sheherazado",
+      "name": {
+        "original_lang": "ja",
+        "original": "シェヘラザード",
+        "aliases": {
+          "ja": [
+            "「千夜一夜物語」シェヘラザード"
+          ]
+        },
+        "translated": {
+          "ko": "셰에라자드",
+          "en": "Scheherazade"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "emerado",
+      "name": {
+        "original_lang": "ja",
+        "original": "エメラード",
+        "aliases": {
+          "ja": [
+            "「エメラルド・タブレット」エメラード"
+          ]
+        },
+        "translated": {
+          "ko": "에메라드",
+          "en": "Emerade"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "ruruie",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルルイエ",
+        "aliases": {
+          "ja": [
+            "「ルルイエ異本」ルルイエ",
+            "ルルイエ・深海"
+          ]
+        },
+        "translated": {
+          "ko": "룰루이에",
+          "en": "Rlyeh"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "doroshi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドロシー",
+        "aliases": {
+          "ja": [
+            "「オズの魔法使い」ドロシー"
+          ]
+        },
+        "translated": {
+          "ko": "도로시",
+          "en": "Dorothy"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "karumen",
+      "name": {
+        "original_lang": "ja",
+        "original": "カルメン",
+        "aliases": {
+          "ja": [
+            "「カルメン」カルメン"
+          ]
+        },
+        "translated": {
+          "ko": "카르멘",
+          "en": "Carmen"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "shiruba",
+      "name": {
+        "original_lang": "ja",
+        "original": "シルバー",
+        "aliases": {
+          "ja": [
+            "「宝島」シルバー"
+          ]
+        },
+        "translated": {
+          "ko": "실버",
+          "en": "Silver"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "anita",
+      "name": {
+        "original_lang": "ja",
+        "original": "アニタ",
+        "aliases": {
+          "ja": [
+            "「ドン・キホーテ」アニタ"
+          ]
+        },
+        "translated": {
+          "ko": "아니타",
+          "en": "Anita"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "nochirasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ノーチラス",
+        "aliases": {
+          "ja": [
+            "「海底二万里」ノーチラス"
+          ]
+        },
+        "translated": {
+          "ko": "노틸러스",
+          "en": "Nautilus"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "shutsu-un",
+      "name": {
+        "original_lang": "ja",
+        "original": "出雲",
+        "aliases": {
+          "ja": [
+            "「古事記」出雲"
+          ]
+        },
+        "translated": {
+          "ko": "이즈모",
+          "en": "Izumo"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "kurisutinu",
+      "name": {
+        "original_lang": "ja",
+        "original": "クリスティーヌ",
+        "aliases": {
+          "ja": [
+            "「オペラ座の怪人」クリスティーヌ",
+            "クリスティーン"
+          ]
+        },
+        "translated": {
+          "ko": "크리스틴",
+          "en": "Christine"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "hakushi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハクシ",
+        "aliases": {
+          "ja": [
+            "「本草綱目」ハクシ"
+          ]
+        },
+        "translated": {
+          "ko": "하쿠시",
+          "en": "Hakushi"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "moran",
+      "name": {
+        "original_lang": "ja",
+        "original": "モーラン",
+        "aliases": {
+          "ja": [
+            "「人間詞話」モーラン"
+          ]
+        },
+        "translated": {
+          "ko": "모란",
+          "en": "Moran"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "roran",
+      "name": {
+        "original_lang": "ja",
+        "original": "ローラン",
+        "aliases": {
+          "ja": [
+            "「ローランの歌」ローラン"
+          ]
+        },
+        "translated": {
+          "ko": "롤랑",
+          "en": "Roland"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "ishana",
+      "name": {
+        "original_lang": "ja",
+        "original": "イシャナ",
+        "aliases": {
+          "ja": [
+            "「プラーナ文献」イシャナ"
+          ]
+        },
+        "translated": {
+          "ko": "이샤나",
+          "en": "Ishana"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "bori",
+      "name": {
+        "original_lang": "ja",
+        "original": "ボーリ",
+        "aliases": {
+          "ja": [
+            "「量子論」ボーリ"
+          ]
+        },
+        "translated": {
+          "ko": "보리",
+          "en": "Bori"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "enosa",
+      "name": {
+        "original_lang": "ja",
+        "original": "エノサ",
+        "aliases": {
+          "ja": [
+            "「自然哲学の数学的諸原理」エノサ"
+          ]
+        },
+        "translated": {
+          "ko": "에노사",
+          "en": "Enosa"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "dorakyura",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドラキュラ",
+        "aliases": {
+          "ja": [
+            "「ドラキュラ」ドラキュラ"
+          ]
+        },
+        "translated": {
+          "ko": "드라큘라",
+          "en": "Dracula"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "sandiego",
+      "name": {
+        "original_lang": "ja",
+        "original": "サンディエゴ",
+        "aliases": {
+          "ja": [
+            "「老人と海」サンディエゴ"
+          ]
+        },
+        "translated": {
+          "ko": "산디에고",
+          "en": "Sandiego"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "soromon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ソロモン",
+        "aliases": {
+          "ja": [
+            "「ソロモンの鍵」ソロモン"
+          ]
+        },
+        "translated": {
+          "ko": "솔로몬",
+          "en": "Solomon"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "rupan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルパン",
+        "aliases": {
+          "ja": [
+            "「アルセーヌ・ルパン」ルパン",
+            "アルセーヌ・ルパン"
+          ]
+        },
+        "translated": {
+          "ko": "뤼팽",
+          "en": "Lupin"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "vajinia",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴァージニア",
+        "aliases": {
+          "ja": [
+            "「ヴァージニアン」ヴァージニア"
+          ]
+        },
+        "translated": {
+          "ko": "버지니아",
+          "en": "Virginia"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "aru-ajifu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アル・アジフ",
+        "aliases": {
+          "ja": [
+            "「ネクロノミコン」アル・アジフ"
+          ]
+        },
+        "translated": {
+          "ko": "알 아지프",
+          "en": "Al Azif"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "chishe",
+      "name": {
+        "original_lang": "ja",
+        "original": "チーシェー",
+        "aliases": {
+          "ja": [
+            "「子不語」チーシェー"
+          ]
+        },
+        "translated": {
+          "ko": "치셰",
+          "en": "Chishe"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "erizabesu",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリザベス",
+        "aliases": {
+          "ja": [
+            "「マザー・グース」エリザベス"
+          ]
+        },
+        "translated": {
+          "ko": "엘리자베스",
+          "en": "Elizabeth"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    },
+    {
+      "id": "kaosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "カオス",
+        "aliases": {
+          "ja": [
+            "「群衆心理」カオス"
+          ]
+        },
+        "translated": {
+          "ko": "카오스",
+          "en": "Chaos"
+        }
+      },
+      "first_appearance": {
+        "work": "shumatsu-no-akasha"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gamebiz.jp/news/330169",
+      "title": "NetEase、擬人化した「本」と共に終末後の世界を救っていく「本」格幻想RPG『終末のアーカーシャ』を配信開始",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.4gamer.net/games/549/G054913/20211209044/",
+      "title": "「終末のアーカーシャ」，2022年2月14日11：00をもってサービスを終了",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
