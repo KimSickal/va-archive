@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-son-yuuna",
+  "slug": "yuna-mimura",
+  "name": {
+    "original_lang": "ja",
+    "original": "三村ゆうな",
+    "latin": "Yuna Mimura",
+    "aliases": {
+      "ja": [
+        "みむらゆうな"
+      ]
+    },
+    "translated": {
+      "ko": "미무라 유나",
+      "en": "Yuna Mimura"
+    }
+  },
+  "gender": "female",
+  "birth": "1990-12-12",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9D%91%E3%82%86%E3%81%86%E3%81%AA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9D%91%E3%82%86%E3%81%86%E3%81%AA",
+      "title": "三村ゆうな",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

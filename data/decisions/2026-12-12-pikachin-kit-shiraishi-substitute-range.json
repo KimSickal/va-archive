@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-12-pikachin-kit-shiraishi-substitute-range",
+  "date": "2026-12-12",
+  "kind": "field_value",
+  "subjects": [
+    { "kind": "work", "id": "pochitto-hatsumei-pikachin-kit-tv" },
+    { "kind": "person", "id": "haku-shaku-ryou-shi" },
+    { "kind": "character", "id": "pochitto-hatsumei-pikachin-kit/en-shou-eiji" }
+  ],
+  "decision": "白石涼子의 遠松エイジ 대역(part: substitute) 배역은 유지하고, 출처마다 다른 대역 구간(第37話 - 第46話 / 第37話 - 第47話)은 note에서 뺀다",
+  "rationale": "대역 사실은 작품 문서·沢城みゆき·白石涼子 문서(Tier 2)가 모두 일치. 끝 회차는 작품 문서 46화, 沢城みゆき 문서 47화로 다르고, 작품 문서 회차표가 방송 회차(第N話)와 소제목 번호(#N)를 함께 써서 어느 기준인지도 알 수 없음. 白石涼子 문서는 구간 없이 〈代役〉만 적음. 1차 출처(공식 사이트·크레딧)를 찾지 못함. 교체 시점은 출처에 분명히 적혀 있을 때만 note에 쓰는 규칙(docs/03 Credit.note)에 따라 분명하지 않은 구간은 적지 않음. part가 substitute라 '代役'만 남긴 note는 중복이므로 note 자체를 제거",
+  "evidence": [
+    { "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%81%E3%81%A3%E3%81%A8%E7%99%BA%E6%98%8E_%E3%83%94%E3%82%AB%E3%81%A1%E3%82%93%E3%82%AD%E3%83%83%E3%83%88", "tier": 2 },
+    { "url": "https://ja.wikipedia.org/wiki/%E6%B2%A2%E5%9F%8E%E3%81%BF%E3%82%86%E3%81%8D", "tier": 2 },
+    { "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E6%B6%BC%E5%AD%90", "tier": 2 }
+  ],
+  "decided_by": "mediator"
+}

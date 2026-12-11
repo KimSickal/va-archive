@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ya-den-tetsurou",
+  "slug": "tetsuro-noda",
+  "name": {
+    "original_lang": "ja",
+    "original": "野田てつろう",
+    "latin": "Tetsuro Noda",
+    "aliases": {
+      "ja": [
+        "のだてつろう"
+      ]
+    },
+    "translated": {
+      "ko": "노다 데쓰로",
+      "en": "Tetsuro Noda"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%87%8E%E7%94%B0%E3%81%A6%E3%81%A4%E3%82%8D%E3%81%86"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E7%94%B0%E3%81%A6%E3%81%A4%E3%82%8D%E3%81%86",
+      "title": "野田てつろう",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
