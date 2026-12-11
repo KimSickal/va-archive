@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hai-shi-miho",
+  "slug": "miho-hayashi",
+  "name": {
+    "original_lang": "ja",
+    "original": "拝師みほ",
+    "latin": "Miho Hayashi",
+    "aliases": {
+      "ja": [
+        "はやしみほ"
+      ]
+    },
+    "translated": {
+      "ko": "하야시 미호",
+      "en": "Miho Hayashi"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%8B%9D%E5%B8%AB%E3%81%BF%E3%81%BB"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%8B%9D%E5%B8%AB%E3%81%BF%E3%81%BB",
+      "title": "拝師みほ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

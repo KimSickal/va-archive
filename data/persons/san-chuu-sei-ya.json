@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-chuu-sei-ya",
+  "slug": "seiya-yamanaka",
+  "name": {
+    "original_lang": "ja",
+    "original": "山中誠也",
+    "latin": "Seiya Yamanaka",
+    "aliases": {
+      "ja": [
+        "やまなかせいや"
+      ]
+    },
+    "translated": {
+      "ko": "야마나카 세이야",
+      "en": "Seiya Yamanaka"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1965-11-19",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E4%B8%AD%E8%AA%A0%E4%B9%9F"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E4%B8%AD%E8%AA%A0%E4%B9%9F",
+      "title": "山中誠也",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

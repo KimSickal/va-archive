@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-ei-akane",
+  "slug": "akane-matsunaga",
+  "name": {
+    "original_lang": "ja",
+    "original": "松永あかね",
+    "latin": "Akane Matsunaga",
+    "aliases": {
+      "ja": [
+        "まつながあかね"
+      ]
+    },
+    "translated": {
+      "ko": "마츠나가 아카네",
+      "en": "Akane Matsunaga"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "2001-10-14",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%B0%B8%E3%81%82%E3%81%8B%E3%81%AD"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%B0%B8%E3%81%82%E3%81%8B%E3%81%AD",
+      "title": "松永あかね",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
