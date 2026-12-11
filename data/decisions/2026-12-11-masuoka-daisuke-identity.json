@@ -1,0 +1,16 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-11-masuoka-daisuke-identity",
+  "date": "2026-12-11",
+  "kind": "same_person",
+  "subjects": [
+    { "kind": "person", "id": "zou-kou-tai-kai" }
+  ],
+  "decision": "暗殺貴族 ロナハ의 増岡大介와 賢者の孫 カート＝フォン＝リッツバーグ의 増岡大介는 같은 사람. zou-kou-tai-kai 한 레코드 유지, ANN 출처와 생년월일 1992-01-31·국적 JP 추가. 성별은 명시 출처가 없어 비움",
+  "rationale": "ANN people 182857(native name 増岡 大介)이 Wise Man's Grandchild의 Kurt von Rietsburg와 World's Finest Assassin의 Ronah를 한 인물의 출연작으로 묶고 생년월일 1992-01-31을 싣는다. data/에 같은 이름 인물 없음. ANN이 링크한 소속사(マックスミックス) 프로필 URL은 현재 다른 사이트로 넘어가 확인 불가. 기존 인물 増岡太郎(masuokatarou)와는 이름이 달라 무관",
+  "evidence": [
+    { "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=182857", "quote": "増岡 大介 / Date of birth: 1992-01-31 / Wise Man's Grandchild: Kurt von Rietsburg / World's Finest Assassin: Ronah", "tier": 2 },
+    { "url": "https://ja.wikipedia.org/wiki/%E8%B3%A2%E8%80%85%E3%81%AE%E5%AD%AB", "quote": "カート＝フォン＝リッツバーグ 声 - 増岡大介", "tier": 2 }
+  ],
+  "decided_by": "mediator"
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shin-hon-reo",
+  "slug": "leo-morimoto",
+  "name": {
+    "original_lang": "ja",
+    "original": "森本レオ",
+    "latin": "Leo Morimoto",
+    "aliases": {
+      "ja": [
+        "もりもとれお"
+      ]
+    },
+    "translated": {
+      "ko": "모리모토 레오",
+      "en": "Leo Morimoto"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1943-02-13",
+  "death": "2026-09-04",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E6%9C%AC%E3%83%AC%E3%82%AA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E6%9C%AC%E3%83%AC%E3%82%AA",
+      "title": "森本レオ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
