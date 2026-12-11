@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "rei-boku-shou-go",
+  "slug": "shogo-suzuki",
+  "name": {
+    "original_lang": "ja",
+    "original": "鈴木勝吾",
+    "latin": "Shogo Suzuki",
+    "aliases": {
+      "ja": [
+        "すずきしょうご"
+      ],
+      "ko": [
+        "스즈키 쇼고"
+      ]
+    },
+    "translated": {
+      "en": "Shogo Suzuki"
+    }
+  },
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1989-02-04",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E5%8B%9D%E5%90%BE"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E5%8B%9D%E5%90%BE",
+      "title": "鈴木勝吾",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

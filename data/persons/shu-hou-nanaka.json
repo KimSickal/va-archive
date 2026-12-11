@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shu-hou-nanaka",
+  "slug": "nanaka-suwa",
+  "name": {
+    "original_lang": "ja",
+    "original": "諏訪ななか",
+    "latin": "Nanaka Suwa",
+    "aliases": {
+      "ja": [
+        "すわななか"
+      ],
+      "ko": [
+        "스와 나나카"
+      ]
+    },
+    "translated": {
+      "en": "Nanaka Suwa"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1994-11-02",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E3%81%AA%E3%81%AA%E3%81%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E3%81%AA%E3%81%AA%E3%81%8B",
+      "title": "諏訪ななか",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,1610 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "senjushi",
+  "title": {
+    "original_lang": "ja",
+    "original": "千銃士",
+    "latin": "Senjushi",
+    "official": {
+      "en": "The Thousand Noble Musketeers"
+    },
+    "aliases": {
+      "ja": [
+        "せんじゅうし"
+      ],
+      "en": [
+        "The Thousand Musketeers"
+      ]
+    },
+    "translated": {
+      "ko": "천총사"
+    }
+  },
+  "original_media": "game",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%8D%83%E9%8A%83%E5%A3%AB",
+    "en": "https://en.wikipedia.org/wiki/The_Thousand_Musketeers"
+  },
+  "characters": [
+    {
+      "id": "buraun-besu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブラウン・ベス",
+        "translated": {
+          "ko": "브라운 베스",
+          "en": "Brown Bess"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "sharuruviru",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャルルヴィル",
+        "translated": {
+          "ko": "샤를빌",
+          "en": "Charleville"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/france/chara_whole1.png",
+        "page_url": "https://rose.marv.jp/game/character/group_france/chara1.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "supuringufirudo",
+      "name": {
+        "original_lang": "ja",
+        "original": "スプリングフィールド",
+        "translated": {
+          "ko": "스프링필드",
+          "en": "Springfield"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/america/chara_whole4.png",
+        "page_url": "https://rose.marv.jp/game/character/group_america/chara4.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "kentakki",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケンタッキー",
+        "translated": {
+          "ko": "켄터키",
+          "en": "Kentucky"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/america/chara_whole2.png",
+        "page_url": "https://rose.marv.jp/game/character/group_america/chara2.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "naporeon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナポレオン",
+        "translated": {
+          "ko": "나폴레옹",
+          "en": "Napoleon"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "rappu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラップ",
+        "translated": {
+          "ko": "라프",
+          "en": "Rapp"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "nikora",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニコラ",
+        "translated": {
+          "ko": "니콜라",
+          "en": "Nicola"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "noeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ノエル",
+        "translated": {
+          "ko": "노엘",
+          "en": "Noel"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "ieyasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "イエヤス",
+        "translated": {
+          "ko": "이에야스",
+          "en": "Ieyasu"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "hidetada",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒデタダ",
+        "translated": {
+          "ko": "히데타다",
+          "en": "Hidetada"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "yukimura",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユキムラ",
+        "translated": {
+          "ko": "유키무라",
+          "en": "Yukimura"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "doraize",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドライゼ",
+        "translated": {
+          "ko": "드라이제",
+          "en": "Dreyse"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/german/chara_whole1.png",
+        "page_url": "https://rose.marv.jp/game/character/group_german/chara1.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "shasupo",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャスポー",
+        "translated": {
+          "ko": "샤스포",
+          "en": "Chassepot"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/france/chara_whole2.png",
+        "page_url": "https://rose.marv.jp/game/character/group_france/chara2.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "tabatieru",
+      "name": {
+        "original_lang": "ja",
+        "original": "タバティエール",
+        "translated": {
+          "ko": "타바티에르",
+          "en": "Tabatiere"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/france/chara_whole4.png",
+        "page_url": "https://rose.marv.jp/game/character/group_france/chara4.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "rorentsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ローレンツ",
+        "translated": {
+          "ko": "로렌츠",
+          "en": "Lorenz"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/austria/chara_whole2.png",
+        "page_url": "https://rose.marv.jp/game/character/group_austria/chara2.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "arekusandoru",
+      "name": {
+        "original_lang": "ja",
+        "original": "アレクサンドル",
+        "translated": {
+          "ko": "알렉산드르",
+          "en": "Aleksandr"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "ekacherina",
+      "name": {
+        "original_lang": "ja",
+        "original": "エカチェリーナ",
+        "translated": {
+          "ko": "예카테리나",
+          "en": "Ekaterina"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "karu",
+      "name": {
+        "original_lang": "ja",
+        "original": "カール",
+        "translated": {
+          "ko": "카를",
+          "en": "Karl"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/austria/chara_whole1.png",
+        "page_url": "https://rose.marv.jp/game/character/group_austria/chara1.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "reoporuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "レオポルト",
+        "translated": {
+          "ko": "레오폴트",
+          "en": "Leopold"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "marugarita",
+      "name": {
+        "original_lang": "ja",
+        "original": "マルガリータ",
+        "translated": {
+          "ko": "마르가리타",
+          "en": "Margarita"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "ari-pasha",
+      "name": {
+        "original_lang": "ja",
+        "original": "アリ・パシャ",
+        "translated": {
+          "ko": "알리 파샤",
+          "en": "Ali Pasha"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "esen",
+      "name": {
+        "original_lang": "ja",
+        "original": "エセン",
+        "translated": {
+          "ko": "에센",
+          "en": "Esen"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "mafumuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "マフムト",
+        "translated": {
+          "ko": "마흐무트",
+          "en": "Mahmut"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "kiseru",
+      "name": {
+        "original_lang": "ja",
+        "original": "キセル",
+        "translated": {
+          "ko": "키세루",
+          "en": "Kiseru"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "kein",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケイン",
+        "translated": {
+          "ko": "케인",
+          "en": "Cane"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "katorari",
+      "name": {
+        "original_lang": "ja",
+        "original": "カトラリー",
+        "translated": {
+          "ko": "커틀러리",
+          "en": "Cutlery"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/belgium/chara_whole3.png",
+        "page_url": "https://rose.marv.jp/game/character/group_belgium/chara3.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "furusato",
+      "name": {
+        "original_lang": "ja",
+        "original": "フルサト",
+        "translated": {
+          "ko": "후루사토",
+          "en": "Furusato"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "kinbee",
+      "name": {
+        "original_lang": "ja",
+        "original": "キンベエ",
+        "translated": {
+          "ko": "킨베에",
+          "en": "Kinbee"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "sakai",
+      "name": {
+        "original_lang": "ja",
+        "original": "サカイ",
+        "translated": {
+          "ko": "사카이",
+          "en": "Sakai"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "kunitomo",
+      "name": {
+        "original_lang": "ja",
+        "original": "クニトモ",
+        "translated": {
+          "ko": "쿠니토모",
+          "en": "Kunitomo"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "horu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ホール",
+        "translated": {
+          "ko": "홀",
+          "en": "Hall"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "geberu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲベール",
+        "translated": {
+          "ko": "게베르",
+          "en": "Geweer"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "enfirudo",
+      "name": {
+        "original_lang": "ja",
+        "original": "エンフィールド",
+        "translated": {
+          "ko": "엔필드",
+          "en": "Enfield"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/uk/chara_whole3.png",
+        "page_url": "https://rose.marv.jp/game/character/group_uk/chara3.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "sunaida",
+      "name": {
+        "original_lang": "ja",
+        "original": "スナイダー",
+        "translated": {
+          "ko": "스나이더",
+          "en": "Snider"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "mikaeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミカエル",
+        "translated": {
+          "ko": "미카엘",
+          "en": "Michael"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/belgium/chara_whole2.png",
+        "page_url": "https://rose.marv.jp/game/character/group_belgium/chara2.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "efu",
+      "name": {
+        "original_lang": "ja",
+        "original": "エフ",
+        "translated": {
+          "ko": "에프",
+          "en": "F"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "gosuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴースト",
+        "translated": {
+          "ko": "고스트",
+          "en": "Ghost"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "kyuruchu",
+      "name": {
+        "original_lang": "ja",
+        "original": "きゅるちゅ",
+        "translated": {
+          "ko": "큐르츄",
+          "en": "Kyuruchu"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "beruga",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベルガー",
+        "translated": {
+          "ko": "베르거",
+          "en": "Belger"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/austria/chara_whole3.png",
+        "page_url": "https://rose.marv.jp/game/character/group_austria/chara3.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "hokusai",
+      "name": {
+        "original_lang": "ja",
+        "original": "ホクサイ",
+        "translated": {
+          "ko": "호쿠사이",
+          "en": "Hokusai"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "ainsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アインス",
+        "translated": {
+          "ko": "아인스",
+          "en": "Einz"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "89",
+      "name": {
+        "original_lang": "ja",
+        "original": "89",
+        "aliases": {
+          "ja": [
+            "八九",
+            "はちきゅう"
+          ]
+        },
+        "translated": {
+          "ko": "89",
+          "en": "89"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/japan/chara_whole5.png",
+        "page_url": "https://rose.marv.jp/game/character/group_japan/chara5.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "faru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファル",
+        "translated": {
+          "ko": "팔",
+          "en": "FAL"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/belgium/chara_whole1.png",
+        "page_url": "https://rose.marv.jp/game/character/group_belgium/chara1.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "rabu-wan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラブ☆ワン",
+        "translated": {
+          "ko": "러브☆원",
+          "en": "Love☆One"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "raiku-tsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ライク♡ツー",
+        "translated": {
+          "ko": "라이크♡투",
+          "en": "Like♡Two"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "kyou-en-guranbado",
+      "name": {
+        "original_lang": "ja",
+        "original": "恭遠・グランバード",
+        "translated": {
+          "ko": "쿄토 그랜버드"
+        },
+        "aliases": {
+          "ja": [
+            "きょうとうぐらんばーど"
+          ],
+          "en": [
+            "Kyodo Granbird"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi"
+      }
+    },
+    {
+      "id": "karuro",
+      "name": {
+        "original_lang": "ja",
+        "original": "カルロ",
+        "translated": {
+          "ko": "카를로",
+          "en": "Carlo"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      }
+    },
+    {
+      "id": "yohan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヨハン",
+        "translated": {
+          "ko": "요한",
+          "en": "Johan"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      }
+    },
+    {
+      "id": "rou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "老人",
+        "translated": {
+          "ko": "노인",
+          "en": "Old Man"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ingo",
+      "name": {
+        "original_lang": "ja",
+        "original": "インゴ",
+        "translated": {
+          "ko": "잉고",
+          "en": "Ingo"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      }
+    },
+    {
+      "id": "oniru",
+      "name": {
+        "original_lang": "ja",
+        "original": "オニール",
+        "translated": {
+          "ko": "오닐",
+          "en": "O'Neil"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      }
+    },
+    {
+      "id": "ana",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナ",
+        "translated": {
+          "ko": "아나",
+          "en": "Anna"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      }
+    },
+    {
+      "id": "ka-motsu-oku-ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "果物屋店主",
+        "translated": {
+          "ko": "과일 가게 주인",
+          "en": "Fruit shop owner"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "obaasan",
+      "name": {
+        "original_lang": "ja",
+        "original": "おばあさん",
+        "translated": {
+          "ko": "할머니",
+          "en": "Grandmother"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "pan-oku-shin-hou",
+      "name": {
+        "original_lang": "ja",
+        "original": "パン屋親方",
+        "translated": {
+          "ko": "빵집 주인",
+          "en": "Bakery master"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "母親",
+        "translated": {
+          "ko": "어머니",
+          "en": "Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "you-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "幼児",
+        "translated": {
+          "ko": "유아",
+          "en": "Infant"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-nen-ki-zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "青年貴族",
+        "translated": {
+          "ko": "청년 귀족",
+          "en": "Young aristocrat"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャン",
+        "translated": {
+          "ko": "장",
+          "en": "Jean"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      }
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "ko": "아이",
+          "en": "Child"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyou-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供 2",
+        "translated": {
+          "ko": "아이 2",
+          "en": "Child 2"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gai-no-jo-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の女性",
+        "translated": {
+          "ko": "거리의 여성",
+          "en": "Woman in the city"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gai-no-jo-sei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の女性 2",
+        "translated": {
+          "ko": "거리의 여성 2",
+          "en": "Woman in the city 2"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gai-no-jo-sei-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の女性 3",
+        "translated": {
+          "ko": "거리의 여성 3",
+          "en": "Woman in the city 3"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rejisutansu",
+      "name": {
+        "original_lang": "ja",
+        "original": "レジスタンス",
+        "translated": {
+          "ko": "레지스탕스",
+          "en": "Resistance member"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rejisutansu-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "レジスタンス 2",
+        "translated": {
+          "ko": "레지스탕스 2",
+          "en": "Resistance member 2"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rogan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ローガン",
+        "translated": {
+          "ko": "로건",
+          "en": "Logan"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      }
+    },
+    {
+      "id": "nou-jou-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "農場主",
+        "translated": {
+          "ko": "농장주",
+          "en": "Farmer"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ki-fu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "貴婦人",
+        "translated": {
+          "ko": "귀부인",
+          "en": "Lady"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ki-fu-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "貴婦人 2",
+        "translated": {
+          "ko": "귀부인 2",
+          "en": "Lady 2"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ki-fu-jin-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "貴婦人 3",
+        "translated": {
+          "ko": "귀부인 3",
+          "en": "Lady 3"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "cafe-female-customer",
+      "name": {
+        "original_lang": "en",
+        "original": "Cafe Female Customer",
+        "translated": {
+          "ko": "카페의 여성 손님",
+          "ja": "カフェの女性客"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "cafe-female-customer-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Cafe Female Customer 2",
+        "translated": {
+          "ko": "카페의 여성 손님 2",
+          "ja": "カフェの女性客 2"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "makusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "マークス",
+        "translated": {
+          "ko": "마크스",
+          "en": "Marks"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-rhodoknight"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/kathariste/chara_whole1.png",
+        "page_url": "https://rose.marv.jp/game/character/group_kathariste/chara1.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "raiku-tsu-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "ライク・ツー",
+        "translated": {
+          "ko": "라이크 투",
+          "en": "Like Two"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-rhodoknight"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/kathariste/chara_whole2.png",
+        "page_url": "https://rose.marv.jp/game/character/group_kathariste/chara2.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "joji",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョージ",
+        "translated": {
+          "ko": "조지",
+          "en": "George"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-rhodoknight"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/kathariste/chara_whole3.png",
+        "page_url": "https://rose.marv.jp/game/character/group_kathariste/chara3.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "juu-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "十手",
+        "aliases": {
+          "ja": [
+            "じって"
+          ]
+        },
+        "translated": {
+          "ko": "짓테",
+          "en": "Jitte"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-rhodoknight"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/kathariste/chara_whole4.png",
+        "page_url": "https://rose.marv.jp/game/character/group_kathariste/chara4.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "penshiruvania",
+      "name": {
+        "original_lang": "ja",
+        "original": "ペンシルヴァニア",
+        "translated": {
+          "ko": "펜실베이니아",
+          "en": "Pennsylvania"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-rhodoknight"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/america/chara_whole3.png",
+        "page_url": "https://rose.marv.jp/game/character/group_america/chara3.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "gurasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "グラース",
+        "translated": {
+          "ko": "그라스",
+          "en": "Gras"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-rhodoknight"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/france/chara_whole3.png",
+        "page_url": "https://rose.marv.jp/game/character/group_france/chara3.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "erume",
+      "name": {
+        "original_lang": "ja",
+        "original": "エルメ",
+        "translated": {
+          "ko": "에르메",
+          "en": "Erme"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-rhodoknight"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/german/chara_whole2.png",
+        "page_url": "https://rose.marv.jp/game/character/group_german/chara2.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "jiguburuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジーグブルート",
+        "translated": {
+          "ko": "지그블루트",
+          "en": "Siegblut"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-rhodoknight"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/german/chara_whole3.png",
+        "page_url": "https://rose.marv.jp/game/character/group_german/chara3.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "yuu-den",
+      "name": {
+        "original_lang": "ja",
+        "original": "邑田",
+        "aliases": {
+          "ja": [
+            "むらた"
+          ]
+        },
+        "translated": {
+          "ko": "무라타",
+          "en": "Murata"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-rhodoknight"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/japan/chara_whole3.png",
+        "page_url": "https://rose.marv.jp/game/character/group_japan/chara3.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "zai-han",
+      "name": {
+        "original_lang": "ja",
+        "original": "在坂",
+        "aliases": {
+          "ja": [
+            "ありさか"
+          ]
+        },
+        "translated": {
+          "ko": "아리사카",
+          "en": "Arisaka"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-rhodoknight"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/japan/chara_whole4.png",
+        "page_url": "https://rose.marv.jp/game/character/group_japan/chara4.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "sunaida-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "スナイダー",
+        "translated": {
+          "ko": "스나이더",
+          "en": "Snider"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-rhodoknight"
+      },
+      "image": {
+        "url": "https://rose.marv.jp/game/img/character/uk/chara_whole4.png",
+        "page_url": "https://rose.marv.jp/game/character/group_uk/chara4.html",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©Marvelous Inc."
+      }
+    },
+    {
+      "id": "sukeretto",
+      "name": {
+        "original_lang": "ja",
+        "original": "スケレット",
+        "translated": {
+          "ko": "스켈레트",
+          "en": "Skelett"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-rhodoknight"
+      }
+    },
+    {
+      "id": "ganma",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガンマ",
+        "translated": {
+          "ko": "감마",
+          "en": "Gamma"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-rhodoknight"
+      }
+    },
+    {
+      "id": "vivian-rintonrojji",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴィヴィアン・リントンロッジ",
+        "translated": {
+          "ko": "비비안 린턴로지",
+          "en": "Vivian Lintonlodge"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-rhodoknight"
+      }
+    },
+    {
+      "id": "rasseru-burusumairu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラッセル・ブルースマイル",
+        "translated": {
+          "ko": "러셀 블루스마일",
+          "en": "Russell Bluesmile"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-rhodoknight"
+      }
+    },
+    {
+      "id": "beika",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベイカー",
+        "translated": {
+          "ko": "베이커",
+          "en": "Baker"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-rhodoknight-switch"
+      },
+      "image": {
+        "url": "https://senjyushir-cs.jp/common/img/chara/chara_on/ch_img_uk05.png",
+        "page_url": "https://senjyushir-cs.jp/character/uk_chara5.php",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "© G-MODE Corporation / © Marvelous Inc."
+      }
+    },
+    {
+      "id": "benetta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベネッタ",
+        "translated": {
+          "ko": "베네타",
+          "en": "Benetta"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-rhodoknight-switch"
+      },
+      "image": {
+        "url": "https://senjyushir-cs.jp/common/img/chara/chara_on/ch_img_ita01.png",
+        "page_url": "https://senjyushir-cs.jp/character/ita_chara1.php",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "© G-MODE Corporation / © Marvelous Inc."
+      }
+    },
+    {
+      "id": "karukanore",
+      "name": {
+        "original_lang": "ja",
+        "original": "カルカノーレ",
+        "translated": {
+          "ko": "카르카노레",
+          "en": "Carcanore"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-rhodoknight-switch"
+      },
+      "image": {
+        "url": "https://senjyushir-cs.jp/common/img/chara/chara_on/ch_img_ita02.png",
+        "page_url": "https://senjyushir-cs.jp/character/ita_chara2.php",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "© G-MODE Corporation / © Marvelous Inc."
+      }
+    },
+    {
+      "id": "rukasu-rododenrodon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルーカス・ロドデンロドン",
+        "translated": {
+          "ko": "루카스 로도덴로돈",
+          "en": "Lucas Rododenrodon"
+        }
+      },
+      "first_appearance": {
+        "work": "senjushi-rhodoknight-switch"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E9%8A%83%E5%A3%AB",
+      "title": "千銃士",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://rose.marv.jp/game/character/",
+      "title": "キャラクター｜『千銃士R』公式サイト（せんじゅうしろーどないと）",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://senjyushir-cs.jp/character/",
+      "title": "Character|千銃士:Rhodoknight for Nintendo Switch",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

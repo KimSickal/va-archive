@@ -1,0 +1,1450 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "ragnador",
+  "title": {
+    "original_lang": "ja",
+    "original": "ラグナドール 妖しき皇帝と終焉の夜叉姫",
+    "official": {
+      "ko": "라그나돌: 사라진 야차공주"
+    },
+    "aliases": {
+      "ja": [
+        "らぐなどーるあやしきこうていとしゅうえんのやしゃひめ",
+        "ラグナドール",
+        "ラグナド"
+      ],
+      "ko": [
+        "라그나돌"
+      ],
+      "en": [
+        "Ragnador"
+      ]
+    },
+    "translated": {
+      "en": "Ragnador: The Bewitching Emperor and the Yasha Princess of the End"
+    }
+  },
+  "original_media": "game",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B0%E3%83%8A%E3%83%89%E3%83%BC%E3%83%AB_%E5%A6%96%E3%81%97%E3%81%8D%E7%9A%87%E5%B8%9D%E3%81%A8%E7%B5%82%E7%84%89%E3%81%AE%E5%A4%9C%E5%8F%89%E5%A7%AB"
+  },
+  "characters": [
+    {
+      "id": "nurikabe",
+      "name": {
+        "original_lang": "ja",
+        "original": "ぬりかべ",
+        "translated": {
+          "ko": "누리카베",
+          "en": "Nurikabe"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "izuna",
+      "name": {
+        "original_lang": "ja",
+        "original": "イヅナ",
+        "translated": {
+          "ko": "이즈나",
+          "en": "Izuna"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "shi-kyuu-ki-ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "子泣き爺",
+        "aliases": {
+          "ja": [
+            "こなきじい"
+          ]
+        },
+        "translated": {
+          "ko": "코나키지지",
+          "en": "Konaki-jiji"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "nopperabou",
+      "name": {
+        "original_lang": "ja",
+        "original": "のっぺらぼう",
+        "translated": {
+          "ko": "놋페라보",
+          "en": "Nopperabo"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "kuda",
+      "name": {
+        "original_lang": "ja",
+        "original": "クダ",
+        "translated": {
+          "ko": "쿠다",
+          "en": "Kuda"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "sou-ya-sha-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "滝夜叉姫",
+        "aliases": {
+          "ja": [
+            "たきやしゃひめ"
+          ]
+        },
+        "translated": {
+          "ko": "타키야샤히메",
+          "en": "Takiyasha-hime"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "za-fu-warashi",
+      "name": {
+        "original_lang": "ja",
+        "original": "座敷わらし",
+        "aliases": {
+          "ja": [
+            "ざしきわらし"
+          ]
+        },
+        "translated": {
+          "ko": "자시키와라시",
+          "en": "Zashiki-warashi"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "un-gai-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "雲外鏡",
+        "aliases": {
+          "ja": [
+            "うんがいきょう"
+          ]
+        },
+        "translated": {
+          "ko": "운가이쿄",
+          "en": "Ungaikyo"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "azuki-sen-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "あずき洗い",
+        "aliases": {
+          "ja": [
+            "あずきあらい"
+          ]
+        },
+        "translated": {
+          "ko": "아즈키아라이",
+          "en": "Azuki-arai"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "sou-bokko",
+      "name": {
+        "original_lang": "ja",
+        "original": "倉ぼっこ",
+        "aliases": {
+          "ja": [
+            "くらぼっこ"
+          ]
+        },
+        "translated": {
+          "ko": "쿠라봇코",
+          "en": "Kurabokko"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "ya-mi",
+      "name": {
+        "original_lang": "ja",
+        "original": "邪魅",
+        "aliases": {
+          "ja": [
+            "じゃみ"
+          ]
+        },
+        "translated": {
+          "ko": "자미",
+          "en": "Jami"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "ma-mi",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔魅",
+        "aliases": {
+          "ja": [
+            "まみ"
+          ]
+        },
+        "translated": {
+          "ko": "마미",
+          "en": "Mami"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "kaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "覚",
+        "aliases": {
+          "ja": [
+            "さとり"
+          ]
+        },
+        "translated": {
+          "ko": "사토리",
+          "en": "Satori"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "ten-ya-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "天邪鬼",
+        "aliases": {
+          "ja": [
+            "あまのじゃく"
+          ]
+        },
+        "translated": {
+          "ko": "아마노자쿠",
+          "en": "Amanojaku"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "hi-hi",
+      "name": {
+        "original_lang": "ja",
+        "original": "狒狒",
+        "aliases": {
+          "ja": [
+            "ひひ"
+          ]
+        },
+        "translated": {
+          "ko": "히히",
+          "en": "Hihi"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "ku-you",
+      "name": {
+        "original_lang": "ja",
+        "original": "紅葉",
+        "aliases": {
+          "ja": [
+            "くれは"
+          ]
+        },
+        "translated": {
+          "ko": "쿠레하",
+          "en": "Kureha"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "mou-shou-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "毛倡妓",
+        "aliases": {
+          "ja": [
+            "けじょうろう"
+          ]
+        },
+        "translated": {
+          "ko": "케조로",
+          "en": "Kejoro"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "raku-shin-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "絡新婦",
+        "aliases": {
+          "ja": [
+            "じょろうぐも"
+          ]
+        },
+        "translated": {
+          "ko": "조로구모",
+          "en": "Jorogumo"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "kou-shou-me",
+      "name": {
+        "original_lang": "ja",
+        "original": "垢嘗め",
+        "aliases": {
+          "ja": [
+            "あかなめ"
+          ]
+        },
+        "translated": {
+          "ko": "아카나메",
+          "en": "Akaname"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "chin-hen-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "枕返し",
+        "aliases": {
+          "ja": [
+            "まくらがえし"
+          ]
+        },
+        "translated": {
+          "ko": "마쿠라가에시",
+          "en": "Makuragaeshi"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "sazae-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "さざえ鬼",
+        "aliases": {
+          "ja": [
+            "さざえおに"
+          ]
+        },
+        "translated": {
+          "ko": "사자에오니",
+          "en": "Sazae-oni"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "in-shin-kei-bu",
+      "name": {
+        "original_lang": "ja",
+        "original": "隠神刑部",
+        "aliases": {
+          "ja": [
+            "いぬがみぎょうぶ"
+          ]
+        },
+        "translated": {
+          "ko": "이누가미 교부",
+          "en": "Inugami Gyobu"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "tetsu-so",
+      "name": {
+        "original_lang": "ja",
+        "original": "鉄鼠",
+        "aliases": {
+          "ja": [
+            "てっそ"
+          ]
+        },
+        "translated": {
+          "ko": "텟소",
+          "en": "Tesso"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "byou-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "猫又",
+        "aliases": {
+          "ja": [
+            "ねこまた"
+          ]
+        },
+        "translated": {
+          "ko": "네코마타",
+          "en": "Nekomata"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "ichi-han-boku-men",
+      "name": {
+        "original_lang": "ja",
+        "original": "一反木綿",
+        "aliases": {
+          "ja": [
+            "いったんもめん"
+          ]
+        },
+        "translated": {
+          "ko": "잇탄모멘",
+          "en": "Ittan-momen"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "nurarihyon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ぬらりひょん",
+        "translated": {
+          "ko": "누라리횬",
+          "en": "Nurarihyon"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "en-ra-en-ra",
+      "name": {
+        "original_lang": "ja",
+        "original": "煙羅煙羅",
+        "aliases": {
+          "ja": [
+            "えんらえんら"
+          ]
+        },
+        "translated": {
+          "ko": "엔라엔라",
+          "en": "Enraenra"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "shu-no-bon",
+      "name": {
+        "original_lang": "ja",
+        "original": "朱の盆",
+        "aliases": {
+          "ja": [
+            "しゅのぼん"
+          ]
+        },
+        "translated": {
+          "ko": "슈노본",
+          "en": "Shu no Bon"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "ichi-hon-datara",
+      "name": {
+        "original_lang": "ja",
+        "original": "一本だたら",
+        "translated": {
+          "ko": "잇폰다타라",
+          "en": "Ippon-datara"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "shu-don-dou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "酒呑童子",
+        "aliases": {
+          "ja": [
+            "しゅてんどうじ"
+          ]
+        },
+        "translated": {
+          "ko": "슈텐도지",
+          "en": "Shuten-doji"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "ki-dou-gan",
+      "name": {
+        "original_lang": "ja",
+        "original": "鬼童丸",
+        "aliases": {
+          "ja": [
+            "きどうまる"
+          ]
+        },
+        "translated": {
+          "ko": "키도마루",
+          "en": "Kidomaru"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "shi-boku-dou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "茨木童子",
+        "aliases": {
+          "ja": [
+            "いばらきどうじ"
+          ]
+        },
+        "translated": {
+          "ko": "이바라키도지",
+          "en": "Ibaraki-doji"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "rei-roku-gyo-zen",
+      "name": {
+        "original_lang": "ja",
+        "original": "鈴鹿御前",
+        "aliases": {
+          "ja": [
+            "すずかごぜん"
+          ]
+        },
+        "translated": {
+          "ko": "스즈카 고젠",
+          "en": "Suzuka Gozen"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "en-ma-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "閻魔王",
+        "aliases": {
+          "ja": [
+            "えんまおう"
+          ]
+        },
+        "translated": {
+          "ko": "염마왕",
+          "en": "King Enma"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "gyuu-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "牛頭",
+        "aliases": {
+          "ja": [
+            "ごず"
+          ]
+        },
+        "translated": {
+          "ko": "고즈",
+          "en": "Gozu"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "ba-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "馬頭",
+        "aliases": {
+          "ja": [
+            "めず"
+          ]
+        },
+        "translated": {
+          "ko": "메즈",
+          "en": "Mezu"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "ka-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "火車",
+        "aliases": {
+          "ja": [
+            "かしゃ"
+          ]
+        },
+        "translated": {
+          "ko": "카샤",
+          "en": "Kasha"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "haku-taku",
+      "name": {
+        "original_lang": "ja",
+        "original": "白澤",
+        "aliases": {
+          "ja": [
+            "はくたく"
+          ]
+        },
+        "translated": {
+          "ko": "하쿠타쿠",
+          "en": "Hakutaku"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "an-ba-ten-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "鞍馬天狗",
+        "aliases": {
+          "ja": [
+            "くらまてんぐ"
+          ]
+        },
+        "translated": {
+          "ko": "쿠라마 텐구",
+          "en": "Kurama Tengu"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "sou-bou-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "蒼坊主",
+        "aliases": {
+          "ja": [
+            "あおぼうず"
+          ]
+        },
+        "translated": {
+          "ko": "아오보즈",
+          "en": "Aobozu"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "a-ten-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "鴉天狗",
+        "aliases": {
+          "ja": [
+            "からすてんぐ"
+          ]
+        },
+        "translated": {
+          "ko": "카라스텐구",
+          "en": "Karasu Tengu"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "haku-rou-ten-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "白狼天狗",
+        "aliases": {
+          "ja": [
+            "はくろうてんぐ"
+          ]
+        },
+        "translated": {
+          "ko": "하쿠로텐구",
+          "en": "Hakuro Tengu"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "boku-no-you-ten-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "木の葉天狗",
+        "aliases": {
+          "ja": [
+            "このはてんぐ"
+          ]
+        },
+        "translated": {
+          "ko": "코노하텐구",
+          "en": "Konoha Tengu"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "ren-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "鎌鼬",
+        "aliases": {
+          "ja": [
+            "かまいたち"
+          ]
+        },
+        "translated": {
+          "ko": "카마이타치",
+          "en": "Kamaitachi"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "en-ryo-chi-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "遠呂智姫",
+        "aliases": {
+          "ja": [
+            "おろちひめ"
+          ]
+        },
+        "translated": {
+          "ko": "오로치히메",
+          "en": "Orochi-hime"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "u-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "雨女",
+        "aliases": {
+          "ja": [
+            "あめおんな"
+          ]
+        },
+        "translated": {
+          "ko": "아메온나",
+          "en": "Ame-onna"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "sei-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "清姫",
+        "aliases": {
+          "ja": [
+            "きよひめ"
+          ]
+        },
+        "translated": {
+          "ko": "키요히메",
+          "en": "Kiyohime"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "nei-shi-ka-dou",
+      "name": {
+        "original_lang": "ja",
+        "original": "寧々子河童",
+        "aliases": {
+          "ja": [
+            "ねねこかっぱ"
+          ]
+        },
+        "translated": {
+          "ko": "네네코 갓파",
+          "en": "Neneko Kappa"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "ten-ko",
+      "name": {
+        "original_lang": "ja",
+        "original": "天狐",
+        "aliases": {
+          "ja": [
+            "てんこ"
+          ]
+        },
+        "translated": {
+          "ko": "텐코",
+          "en": "Tenko"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "kin-ko",
+      "name": {
+        "original_lang": "ja",
+        "original": "金狐",
+        "aliases": {
+          "ja": [
+            "きんこ"
+          ]
+        },
+        "translated": {
+          "ko": "킨코",
+          "en": "Kinko"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "gin-ko",
+      "name": {
+        "original_lang": "ja",
+        "original": "銀狐",
+        "aliases": {
+          "ja": [
+            "ぎんこ"
+          ]
+        },
+        "translated": {
+          "ko": "긴코",
+          "en": "Ginko"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "貂",
+        "aliases": {
+          "ja": [
+            "てん"
+          ]
+        },
+        "translated": {
+          "ko": "텐",
+          "en": "Ten"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "an-bai-sei-mei",
+      "name": {
+        "original_lang": "ja",
+        "original": "安倍晴明",
+        "official": {
+          "ko": "아베노 세이메이"
+        },
+        "aliases": {
+          "ja": [
+            "あべのせいめい"
+          ]
+        },
+        "translated": {
+          "en": "Abe no Seimei"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "shu-jaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "朱雀",
+        "aliases": {
+          "ja": [
+            "すざく"
+          ]
+        },
+        "translated": {
+          "ko": "스자쿠",
+          "en": "Suzaku"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "haku-ko",
+      "name": {
+        "original_lang": "ja",
+        "original": "白虎",
+        "aliases": {
+          "ja": [
+            "びゃっこ"
+          ]
+        },
+        "translated": {
+          "ko": "뱟코",
+          "en": "Byakko"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "gen-bu",
+      "name": {
+        "original_lang": "ja",
+        "original": "玄武",
+        "official": {
+          "ko": "현무"
+        },
+        "aliases": {
+          "ja": [
+            "げんぶ"
+          ]
+        },
+        "translated": {
+          "en": "Genbu"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "sei-ryuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "青龍",
+        "aliases": {
+          "ja": [
+            "せいりゅう"
+          ]
+        },
+        "translated": {
+          "ko": "세이류",
+          "en": "Seiryu"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "ji-nashi-hou-ichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "耳なし芳一",
+        "aliases": {
+          "ja": [
+            "みみなしほういち"
+          ]
+        },
+        "translated": {
+          "ko": "미미나시 호이치",
+          "en": "Miminashi Hoichi"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "hachi-ki-tai-ja",
+      "name": {
+        "original_lang": "ja",
+        "original": "八岐大蛇",
+        "aliases": {
+          "ja": [
+            "やまたのおろち"
+          ]
+        },
+        "translated": {
+          "ko": "야마타노오로치",
+          "en": "Yamata no Orochi"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "kyuu-bi",
+      "name": {
+        "original_lang": "ja",
+        "original": "九尾",
+        "aliases": {
+          "ja": [
+            "きゅうび"
+          ]
+        },
+        "translated": {
+          "ko": "큐비",
+          "en": "Kyubi"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "tai-gaku-gan",
+      "name": {
+        "original_lang": "ja",
+        "original": "大嶽丸",
+        "aliases": {
+          "ja": [
+            "おおたけまる"
+          ]
+        },
+        "translated": {
+          "ko": "오타케마루",
+          "en": "Otakemaru"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "gyoku-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "玉兎",
+        "aliases": {
+          "ja": [
+            "ぎょくと"
+          ]
+        },
+        "translated": {
+          "ko": "교쿠토",
+          "en": "Gyokuto"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "rokuro-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ろくろ首",
+        "aliases": {
+          "ja": [
+            "ろくろくび"
+          ]
+        },
+        "translated": {
+          "ko": "로쿠로쿠비",
+          "en": "Rokurokubi"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "shin-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "針女",
+        "aliases": {
+          "ja": [
+            "はりおんな"
+          ]
+        },
+        "translated": {
+          "ko": "하리온나",
+          "en": "Hari-onna"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "ji-shin-shin-ten",
+      "name": {
+        "original_lang": "ja",
+        "original": "似津真天",
+        "aliases": {
+          "ja": [
+            "いつまで"
+          ]
+        },
+        "translated": {
+          "ko": "이쓰마데",
+          "en": "Itsumade"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "seki-ko",
+      "name": {
+        "original_lang": "ja",
+        "original": "赤狐",
+        "aliases": {
+          "ja": [
+            "せきこ"
+          ]
+        },
+        "translated": {
+          "ko": "세키코",
+          "en": "Sekiko"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "sudama",
+      "name": {
+        "original_lang": "ja",
+        "original": "スダマ",
+        "translated": {
+          "ko": "스다마",
+          "en": "Sudama"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "ju-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "濡女",
+        "aliases": {
+          "ja": [
+            "ぬれおんな"
+          ]
+        },
+        "translated": {
+          "ko": "누레온나",
+          "en": "Nure-onna"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "shin-ki-na",
+      "name": {
+        "original_lang": "ja",
+        "original": "真紀奈",
+        "aliases": {
+          "ja": [
+            "まきな"
+          ]
+        },
+        "translated": {
+          "ko": "마키나",
+          "en": "Makina"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "keukegen",
+      "name": {
+        "original_lang": "ja",
+        "original": "けうけげん",
+        "translated": {
+          "ko": "케우케겐",
+          "en": "Keukegen"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "gyuu-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "牛鬼",
+        "aliases": {
+          "ja": [
+            "ぎゅうき"
+          ]
+        },
+        "translated": {
+          "ko": "규키",
+          "en": "Gyuki"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "鵺",
+        "aliases": {
+          "ja": [
+            "ぬえ"
+          ]
+        },
+        "translated": {
+          "ko": "누에",
+          "en": "Nue"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "setsu-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "雪女",
+        "aliases": {
+          "ja": [
+            "ゆきおんな"
+          ]
+        },
+        "translated": {
+          "ko": "유키온나",
+          "en": "Yuki-onna"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "amabie",
+      "name": {
+        "original_lang": "ja",
+        "original": "アマビエ",
+        "translated": {
+          "ko": "아마비에",
+          "en": "Amabie"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    },
+    {
+      "id": "baku",
+      "name": {
+        "original_lang": "ja",
+        "original": "獏",
+        "aliases": {
+          "ja": [
+            "ばく"
+          ]
+        },
+        "translated": {
+          "ko": "바쿠",
+          "en": "Baku"
+        }
+      },
+      "first_appearance": {
+        "work": "ragnador"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B0%E3%83%8A%E3%83%89%E3%83%BC%E3%83%AB_%E5%A6%96%E3%81%97%E3%81%8D%E7%9A%87%E5%B8%9D%E3%81%A8%E7%B5%82%E7%84%89%E3%81%AE%E5%A4%9C%E5%8F%89%E5%A7%AB",
+      "title": "ラグナドール 妖しき皇帝と終焉の夜叉姫",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://ragnador.jp/",
+      "title": "ラグナドール（ラグナド）公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://dealsite.co.kr/articles/109791",
+      "title": "웹젠, 모바일 신작 '라그나돌' 정식 서비스 7일 시작",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

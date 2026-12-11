@@ -1,0 +1,741 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "ragnador",
+  "franchise_id": "ragnador",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "ラグナドール 妖しき皇帝と終焉の夜叉姫",
+    "official": {
+      "ko": "라그나돌: 사라진 야차공주"
+    },
+    "aliases": {
+      "ja": [
+        "らぐなどーるあやしきこうていとしゅうえんのやしゃひめ",
+        "ラグナドール",
+        "ラグナド"
+      ],
+      "ko": [
+        "라그나돌"
+      ],
+      "en": [
+        "Ragnador"
+      ]
+    },
+    "translated": {
+      "en": "Ragnador: The Bewitching Emperor and the Yasha Princess of the End"
+    }
+  },
+  "order": 1,
+  "status": "live_service",
+  "start_date": "2021-10-21",
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "グラムス",
+      "translated": {
+        "ko": "그람스",
+        "en": "GRAMS"
+      }
+    }
+  ],
+  "platforms": [
+    "ios",
+    "android",
+    "pc"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "グラムス",
+      "translated": {
+        "ko": "그람스",
+        "en": "GRAMS"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B0%E3%83%8A%E3%83%89%E3%83%BC%E3%83%AB_%E5%A6%96%E3%81%97%E3%81%8D%E7%9A%87%E5%B8%9D%E3%81%A8%E7%B5%82%E7%84%89%E3%81%AE%E5%A4%9C%E5%8F%89%E5%A7%AB"
+  },
+  "note": {
+    "original_lang": "ja",
+    "original": "韓国ではウェブゼンが『라그나돌: 사라진 야차공주』として2023年9月7日にサービス開始（日本語音声）。",
+    "translations": {
+      "ko": "한국에서는 웹젠이 『라그나돌: 사라진 야차공주』로 2023년 9월 7일 서비스 시작(일본어 음성).",
+      "en": "Launched in Korea by Webzen as 'Ragnadol: The Lost Yasha Princess' on September 7, 2023 (Japanese voices)."
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2021-10-21",
+      "source_refs": [
+        "s1",
+        "s2"
+      ],
+      "credits": [
+        {
+          "character": "nurikabe",
+          "person": "sui-rai-inori",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "izuna",
+          "person": "nichi-ryuu-you-shi",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "shi-kyuu-ki-ya",
+          "person": "ka-kou-ka-ju",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "nopperabou",
+          "person": "ka-taku-kou-sai",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "kuda",
+          "person": "fuku-san-jun",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "sou-ya-sha-ki",
+          "person": "lynn",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "za-fu-warashi",
+          "person": "tai-shin-nichi-ga",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "un-gai-kyou",
+          "person": "wa-ki-azu-mi",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "azuki-sen-i",
+          "person": "sentochihiro-chitchi",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "sou-bokko",
+          "person": "ayuni-d",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ya-mi",
+          "person": "yuu-boku-heki",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ma-mi",
+          "person": "chiku-tatsu-sai-na",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "kaku",
+          "person": "kou-kyou-ri-i",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ten-ya-ki",
+          "person": "shou-shou-mi-ka-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "hi-hi",
+          "person": "san-taku-ken-ta",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ku-you",
+          "person": "i-tou-sei",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "mou-shou-ki",
+          "person": "dai-den-shin-rei",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "raku-shin-fu",
+          "person": "kou-shin-na-shin-bi",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "kou-shou-me",
+          "person": "seki-bi-hikaru",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "chin-hen-shi",
+          "person": "chou-jou-maria",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "sazae-ki",
+          "person": "tai-shou-kai-bi",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "in-shin-kei-bu",
+          "person": "shi-an-bu-jin",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "tetsu-so",
+          "person": "shaku-sen-kai-jin",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "byou-yuu",
+          "person": "ki-tou-mei-ri",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ichi-han-boku-men",
+          "person": "kou-den-yuu-ki",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "nurarihyon",
+          "person": "san-den-chi-wa",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "en-ra-en-ra",
+          "person": "kou-kyou-minami",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "shu-no-bon",
+          "person": "dai-den-yuu-ba",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ichi-hon-datara",
+          "person": "fairuzuai",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "shu-don-dou-shi",
+          "person": "shou-ya-tai-fu",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ki-dou-gan",
+          "person": "shou-ya-ken-shou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "shi-boku-dou-shi",
+          "person": "shou-taku-a-ri",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "rei-roku-gyo-zen",
+          "person": "jou-den-rei-na",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "en-ma-ou",
+          "person": "tou-san-na-ou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "gyuu-tou",
+          "person": "i-tou-ken-jin",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ba-tou",
+          "person": "chuu-tou-yoshiki",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ka-sha",
+          "person": "rei-dai-sa-kyuu",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "haku-taku",
+          "person": "shaku-den-shou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "an-ba-ten-kou",
+          "person": "shou-sou-yui",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "sou-bou-shu",
+          "person": "bu-dai-shun-fu",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "a-ten-kou",
+          "person": "zen-ya-chi-shou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "haku-rou-ten-kou",
+          "person": "kin-tou-rei-na",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "boku-no-you-ten-kou",
+          "person": "do-ki-jun-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ren-yuu",
+          "person": "ka-kichi-yuuko",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "en-ryo-chi-ki",
+          "person": "taku-jou-miyuki",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "u-jo",
+          "person": "shu-hou-nanaka",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "sei-ki",
+          "person": "shou-han-yuu-ka",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "nei-shi-ka-dou",
+          "person": "kou-shou-bi-ho",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ten-ko",
+          "person": "sou-ken-sa-shoku",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "kin-ko",
+          "person": "sei-san-kou-ta-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "gin-ko",
+          "person": "bai-gen-yuu-ichi-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "chou",
+          "person": "ka-wai-a-i",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "an-bai-sei-mei",
+          "person": "soku-sui-shou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "shu-jaku",
+          "person": "sei-jou-ki-kyuu-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "haku-ko",
+          "person": "shin-sen-chi-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "gen-bu",
+          "person": "sa-sou-ryou-on",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "sei-ryuu",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ji-nashi-hou-ichi",
+          "person": "kan-kon-mei-ryou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "hachi-ki-tai-ja",
+          "person": "kyou-shin-wa-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "kyuu-bi",
+          "person": "den-chuu-ri-kei",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "tai-gaku-gan",
+          "person": "kou-kou-taku-ya",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "gyoku-to",
+          "person": "kou-sei-rei-ryou",
+          "role": "supporting",
+          "credited_as": "荒井レイラ",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "rokuro-shu",
+          "person": "kyuu-ki-ri-na",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "shin-jo",
+          "person": "kou-kyou-ka-rei",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ji-shin-shin-ten",
+          "person": "tou-ri-ka",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "seki-ko",
+          "person": "han-taku-fuu",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "sudama",
+          "person": "den-dai-mei",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ju-jo",
+          "person": "hon-sei-sai-ki-han",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "shin-ki-na",
+          "person": "ko-ga-ki",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "keukegen",
+          "person": "ka-shu-yumiri",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "gyuu-ki",
+          "person": "ko-sen-shin",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ya",
+          "person": "shou-kou-tei-shou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "setsu-jo",
+          "person": "jou-han-sumire",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "amabie",
+          "person": "dai-san-seki-jitsu",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "baku",
+          "person": "shi-shutsu-kyuu-a",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B0%E3%83%8A%E3%83%89%E3%83%BC%E3%83%AB_%E5%A6%96%E3%81%97%E3%81%8D%E7%9A%87%E5%B8%9D%E3%81%A8%E7%B5%82%E7%84%89%E3%81%AE%E5%A4%9C%E5%8F%89%E5%A7%AB",
+      "title": "ラグナドール 妖しき皇帝と終焉の夜叉姫",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://ragnador.jp/",
+      "title": "ラグナドール（ラグナド）公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://dealsite.co.kr/articles/109791",
+      "title": "웹젠, 모바일 신작 '라그나돌' 정식 서비스 7일 시작",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.4gamer.net/games/586/G058618/20210827139/",
+      "title": "国産の新作オンラインRPG「ラグナドール 妖しき皇帝と終焉の夜叉姫」インタビュー。黒騎士の谷 直史氏による新作，いや渾身作",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-12"
+    },
+    "skill_version": "0.10.0"
+  }
+}

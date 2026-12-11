@@ -1,0 +1,187 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "ragnador-pachislot",
+  "franchise_id": "ragnador",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "スマスロ ラグナドール",
+    "translated": {
+      "ko": "스마슬로 라그나돌",
+      "en": "Smart Slot Ragnador"
+    }
+  },
+  "order": 3,
+  "status": "released",
+  "start_date": "2026-11-02",
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "ミズホ",
+      "translated": {
+        "ko": "미즈호",
+        "en": "Mizuho"
+      }
+    }
+  ],
+  "platforms": [
+    "other"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "ミズホ",
+      "translated": {
+        "ko": "미즈호",
+        "en": "Mizuho"
+      }
+    }
+  ],
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2026-11-02",
+      "source_refs": [
+        "s2"
+      ],
+      "credits": [
+        {
+          "character": "izuna",
+          "person": "nichi-ryuu-you-shi",
+          "role": "main",
+          "assumption": "continued_cast",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "haku-ko",
+          "person": "shin-sen-chi-shi",
+          "role": "supporting",
+          "assumption": "continued_cast",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "gen-bu",
+          "person": "sa-sou-ryou-on",
+          "role": "supporting",
+          "assumption": "continued_cast",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "shu-jaku",
+          "person": "sei-jou-ki-kyuu-shi",
+          "role": "supporting",
+          "assumption": "continued_cast",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "nopperabou",
+          "person": "ka-taku-kou-sai",
+          "role": "main",
+          "assumption": "continued_cast",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "chou",
+          "person": "ka-wai-a-i",
+          "role": "supporting",
+          "assumption": "continued_cast",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "keukegen",
+          "person": "ka-shu-yumiri",
+          "role": "supporting",
+          "assumption": "continued_cast",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "nurikabe",
+          "person": "sui-rai-inori",
+          "role": "main",
+          "assumption": "continued_cast",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B0%E3%83%8A%E3%83%89%E3%83%BC%E3%83%AB_%E5%A6%96%E3%81%97%E3%81%8D%E7%9A%87%E5%B8%9D%E3%81%A8%E7%B5%82%E7%84%89%E3%81%AE%E5%A4%9C%E5%8F%89%E5%A7%AB",
+      "title": "ラグナドール 妖しき皇帝と終焉の夜叉姫",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://p-town.dmm.com/machines/5079",
+      "title": "スマスロ ラグナドール",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.p-world.co.jp/sp/kisyu.cgi?code=10546",
+      "title": "スマスロ ラグナドール",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s4",
+      "url": "https://nana-press.com/kaiseki/machine/1250/39826/",
+      "title": "スマスロ ラグナドール サブ液晶の示唆(終了画面/エンディングのボイス)",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-12"
+    },
+    "skill_version": "0.10.0"
+  }
+}

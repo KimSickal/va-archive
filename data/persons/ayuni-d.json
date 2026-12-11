@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ayuni-d",
+  "slug": "ayuni-d",
+  "name": {
+    "original_lang": "ja",
+    "original": "アユニ・D",
+    "aliases": {
+      "ja": [
+        "あゆにでぃー"
+      ],
+      "ko": [
+        "아유니 D"
+      ]
+    },
+    "translated": {
+      "en": "Ayuni D"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1999-10-12",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A6%E3%83%8B%E3%83%BBD"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A6%E3%83%8B%E3%83%BBD",
+      "title": "アユニ・D",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

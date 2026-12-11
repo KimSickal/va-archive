@@ -1,0 +1,502 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "senjushi",
+  "franchise_id": "senjushi",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "千銃士",
+    "latin": "Senjushi",
+    "aliases": {
+      "ja": [
+        "せんじゅうし"
+      ],
+      "en": [
+        "The Thousand Noble Musketeers"
+      ]
+    },
+    "translated": {
+      "ko": "천총사",
+      "en": "The Thousand Noble Musketeers"
+    }
+  },
+  "order": 1,
+  "status": "ended_service",
+  "start_date": "2018-03-22",
+  "end_date": "2019-06-11",
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "LINE",
+      "official": {
+        "en": "LINE"
+      },
+      "translated": {
+        "ko": "LINE"
+      }
+    },
+    {
+      "original_lang": "ja",
+      "original": "マーベラス",
+      "official": {
+        "en": "Marvelous"
+      },
+      "translated": {
+        "ko": "마블러스"
+      }
+    }
+  ],
+  "platforms": [
+    "ios",
+    "android"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "LINE",
+      "official": {
+        "en": "LINE"
+      },
+      "translated": {
+        "ko": "LINE"
+      }
+    },
+    {
+      "original_lang": "ja",
+      "original": "マーベラス",
+      "official": {
+        "en": "Marvelous"
+      },
+      "translated": {
+        "ko": "마블러스"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%8D%83%E9%8A%83%E5%A3%AB"
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2018-03-22",
+      "last_release_date": "2019-06-11",
+      "source_refs": [
+        "s1"
+      ],
+      "credits": [
+        {
+          "character": "buraun-besu",
+          "person": "hachi-dai-taku",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "sharuruviru",
+          "person": "ritsu-ka-shin-shi-kai",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "supuringufirudo",
+          "person": "sou-sei-shou-ta",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "kentakki",
+          "person": "bi-yuu-ki",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "naporeon",
+          "person": "rou-sen-tai-fu",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "rappu",
+          "person": "u-ta-ya-shou",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "nikora",
+          "person": "son-rai-ho",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "noeru",
+          "person": "son-rai-ho",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ieyasu",
+          "person": "bai-gen-yuu-ichi-rou",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "hidetada",
+          "person": "sei-tou-sou-ba",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "yukimura",
+          "person": "chuu-tou-yoshiki",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "doraize",
+          "person": "sa-tou-taku-ya",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "shasupo",
+          "person": "kou-kou-taku-ya",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "tabatieru",
+          "person": "kou-kyou-kou-ju",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "rorentsu",
+          "person": "sei-san-kou-ta-rou",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "arekusandoru",
+          "person": "hei-ya-ryou-2",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ekacherina",
+          "person": "dai-ei-yoku",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "karu",
+          "person": "san-koku-shou-sei",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "reoporuto",
+          "person": "hin-den-ken-ni",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "marugarita",
+          "person": "ka-kou-ka-ju",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ari-pasha",
+          "person": "shou-ya-yuu-ju",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "esen",
+          "person": "san-hon-ichi-kei",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "mafumuto",
+          "person": "ko-sen-shin",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "kiseru",
+          "person": "rei-boku-tatsu-ou",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "kein",
+          "person": "shin-en-son-jo",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "katorari",
+          "person": "shou-kou-tei-shou",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "furusato",
+          "person": "kou-jou-gen-ki",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "kinbee",
+          "person": "shou-sei-koku-kou",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "sakai",
+          "person": "ren-gai-ken-ta",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "kunitomo",
+          "person": "seki-taku-ryou-ta-rou",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "horu",
+          "person": "haku-sei-yuu-kai",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "geberu",
+          "person": "dai-den-yuu-ba",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "enfirudo",
+          "person": "rei-boku-shou-go",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "sunaida",
+          "person": "shi-gen-tetsu-ya",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "mikaeru",
+          "person": "ya-tou-ken-ji",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "efu",
+          "person": "hei-sen-tai-fu",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "gosuto",
+          "person": "shin-ten-kou-shou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "kyuruchu",
+          "person": "ka-ya-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "beruga",
+          "person": "hou-ei-ri-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "hokusai",
+          "person": "kou-hon-shin-gen",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ainsu",
+          "person": "an-gen-you-ki",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "89",
+          "person": "rei-son-ken-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "faru",
+          "person": "zen-ya-chi-shou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "rabu-wan",
+          "person": "shin-kyuu-ho-shou-ta-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "raiku-tsu",
+          "person": "kou-rai-yuu-ya",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "kyou-en-guranbado",
+          "person": "sen-you-shin-ho",
+          "role": "supporting",
+          "note": {
+            "original_lang": "ja",
+            "original": "2018年8月17日開催イベント「夏空のノスタルジア」でボイス実装",
+            "translations": {
+              "ko": "2018년 8월 17일 개최 이벤트 「여름 하늘의 노스탤지어」에서 음성 구현",
+              "en": "Voice added in the event 'Natsuzora no Nostalgia' held on August 17, 2018"
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          },
+          "source_refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E9%8A%83%E5%A3%AB",
+      "title": "千銃士",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-12"
+    },
+    "skill_version": "0.10.0"
+  }
+}
