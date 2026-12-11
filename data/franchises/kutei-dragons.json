@@ -1,0 +1,735 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "kutei-dragons",
+  "title": {
+    "original_lang": "ja",
+    "original": "空挺ドラゴンズ",
+    "latin": "Kutei Dragons",
+    "official": {
+      "ko": "공정 드래곤즈",
+      "en": "Drifting Dragons"
+    },
+    "aliases": {
+      "ja": [
+        "くうていどらごんず"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%A9%BA%E6%8C%BA%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%BA",
+    "ko": "https://ko.wikipedia.org/wiki/%EA%B3%B5%EC%A0%95_%EB%93%9C%EB%9E%98%EA%B3%A4%EC%A6%88",
+    "en": "https://en.wikipedia.org/wiki/Drifting_Dragons"
+  },
+  "characters": [
+    {
+      "id": "mika",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミカ",
+        "official": {
+          "en": "Mika"
+        },
+        "translated": {
+          "ko": "미카"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "takita",
+      "name": {
+        "original_lang": "ja",
+        "original": "タキタ",
+        "official": {
+          "en": "Takita"
+        },
+        "translated": {
+          "ko": "다키타"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "jiro",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジロー",
+        "aliases": {
+          "ja": [
+            "ジロー・アスタ"
+          ],
+          "en": [
+            "Jiraud",
+            "Jiro"
+          ]
+        },
+        "official": {
+          "en": "Giraud"
+        },
+        "translated": {
+          "ko": "지로"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "vanaberu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴァナベル",
+        "aliases": {
+          "ja": [
+            "ヴァナベル・ノヴァ・ラニ"
+          ]
+        },
+        "official": {
+          "en": "Vanabelle"
+        },
+        "translated": {
+          "ko": "바나벨"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "gibusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギブス",
+        "aliases": {
+          "ja": [
+            "ギブス・ニーブール"
+          ]
+        },
+        "official": {
+          "en": "Gibbs"
+        },
+        "translated": {
+          "ko": "깁스"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "kurokko",
+      "name": {
+        "original_lang": "ja",
+        "original": "クロッコ",
+        "aliases": {
+          "ja": [
+            "クロッコ・デルカン"
+          ]
+        },
+        "official": {
+          "en": "Crocco"
+        },
+        "translated": {
+          "ko": "크로코"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "niko",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニコ",
+        "aliases": {
+          "ja": [
+            "ニコ・ブラーコ"
+          ]
+        },
+        "official": {
+          "en": "Niko"
+        },
+        "translated": {
+          "ko": "니코"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "bako",
+      "name": {
+        "original_lang": "ja",
+        "original": "バーコ",
+        "aliases": {
+          "ja": [
+            "バーコ・バックス"
+          ]
+        },
+        "official": {
+          "en": "Berko"
+        },
+        "translated": {
+          "ko": "바코"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "kapera",
+      "name": {
+        "original_lang": "ja",
+        "original": "カペラ",
+        "aliases": {
+          "ja": [
+            "カペラ・メッテ"
+          ]
+        },
+        "official": {
+          "en": "Capella"
+        },
+        "translated": {
+          "ko": "카펠라"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "gaga",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガガ",
+        "aliases": {
+          "ja": [
+            "ガガ・ルビィ"
+          ]
+        },
+        "official": {
+          "en": "Gaga"
+        },
+        "translated": {
+          "ko": "가가"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "fei",
+      "name": {
+        "original_lang": "ja",
+        "original": "フェイ",
+        "official": {
+          "en": "Faye"
+        },
+        "aliases": {
+          "en": [
+            "Fei"
+          ]
+        },
+        "translated": {
+          "ko": "페이"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "badakin",
+      "name": {
+        "original_lang": "ja",
+        "original": "バダキン",
+        "aliases": {
+          "ja": [
+            "バダキン・バーデ"
+          ]
+        },
+        "official": {
+          "en": "Badakin"
+        },
+        "translated": {
+          "ko": "바다킨"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "oken",
+      "name": {
+        "original_lang": "ja",
+        "original": "オーケン",
+        "aliases": {
+          "ja": [
+            "オーケン・ララフ"
+          ]
+        },
+        "official": {
+          "en": "Oken"
+        },
+        "translated": {
+          "ko": "오켄"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "soraya",
+      "name": {
+        "original_lang": "ja",
+        "original": "ソラヤ",
+        "official": {
+          "en": "Soraya"
+        },
+        "translated": {
+          "ko": "소라야"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "mein",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイン",
+        "aliases": {
+          "ja": [
+            "メイン・オウル"
+          ]
+        },
+        "official": {
+          "en": "Mayne"
+        },
+        "translated": {
+          "ko": "메인"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "hiro",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒーロ",
+        "aliases": {
+          "ja": [
+            "ヒーロ・スマッツ"
+          ]
+        },
+        "official": {
+          "en": "Hiro"
+        },
+        "translated": {
+          "ko": "히로"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "yoshi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヨシ",
+        "aliases": {
+          "ja": [
+            "ヨシ・アオラキ"
+          ]
+        },
+        "official": {
+          "en": "Yoshi"
+        },
+        "translated": {
+          "ko": "요시"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "リー",
+        "aliases": {
+          "ja": [
+            "リー・スバマラ"
+          ]
+        },
+        "official": {
+          "en": "Lee"
+        },
+        "translated": {
+          "ko": "리"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "kacha",
+      "name": {
+        "original_lang": "ja",
+        "original": "カーチャ",
+        "aliases": {
+          "ja": [
+            "カーチャ・グリンカ"
+          ]
+        },
+        "official": {
+          "en": "Katja"
+        },
+        "translated": {
+          "ko": "카챠"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "nanami",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナナミ",
+        "official": {
+          "en": "Nanami"
+        },
+        "translated": {
+          "ko": "나나미"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "ura-ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウラ爺",
+        "aliases": {
+          "ja": [
+            "ウラ・ウルラ"
+          ],
+          "en": [
+            "Ura"
+          ]
+        },
+        "official": {
+          "en": "Ula"
+        },
+        "translated": {
+          "ko": "우라 할아범"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "asukera",
+      "name": {
+        "original_lang": "ja",
+        "original": "アスケラ",
+        "aliases": {
+          "ja": [
+            "アスケラ・キトラーク"
+          ],
+          "en": [
+            "Ascella"
+          ]
+        },
+        "official": {
+          "en": "Aschera"
+        },
+        "translated": {
+          "ko": "아스케라"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "kuu-chuu-kai-zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "空中海賊",
+        "translated": {
+          "ko": "공중 해적",
+          "en": "Sky Pirate"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kuu-chuu-kai-zoku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "空中海賊 2",
+        "translated": {
+          "ko": "공중 해적 2",
+          "en": "Sky Pirate 2"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kuu-chuu-kai-zoku-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "空中海賊 3",
+        "translated": {
+          "ko": "공중 해적 3",
+          "en": "Sky Pirate 3"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kuu-chuu-kai-zoku-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "空中海賊 4",
+        "translated": {
+          "ko": "공중 해적 4",
+          "en": "Sky Pirate 4"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tai-kei-sen-ho-ryuu-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "大型船捕龍士",
+        "translated": {
+          "ko": "대형선 포룡사",
+          "en": "Large Dragon Catcher"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tai-kei-sen-ho-ryuu-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "大型船捕龍士 2",
+        "translated": {
+          "ko": "대형선 포룡사 2",
+          "en": "Large Dragon Catcher 2"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sui-futsu-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "酔っ払い",
+        "translated": {
+          "ko": "술주정뱅이",
+          "en": "Drunkard"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "商人",
+        "translated": {
+          "ko": "상인",
+          "en": "Trader"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "asukeranoo-ba-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "アスケラのお婆さん",
+        "official": {
+          "en": "Aschera's Grandmother"
+        },
+        "translated": {
+          "ko": "아스케라의 할머니"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ueitoresu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウェイトレス",
+        "translated": {
+          "ko": "웨이트리스",
+          "en": "Waitress"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jirono-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジローの父",
+        "official": {
+          "en": "Giraud's Father"
+        },
+        "translated": {
+          "ko": "지로의 아버지"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tamara",
+      "name": {
+        "original_lang": "ja",
+        "original": "タマラ",
+        "official": {
+          "en": "Tamara"
+        },
+        "translated": {
+          "ko": "타마라"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narrator"
+        }
+      },
+      "first_appearance": {
+        "work": "kutei-dragons-tv"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://drifting-dragons.jp/staffcast/cast.php",
+      "title": "Staff&Cast | アニメ「空挺ドラゴンズ」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A9%BA%E6%8C%BA%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%BA",
+      "title": "空挺ドラゴンズ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21954",
+      "title": "Drifting Dragons (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.netflix.com/kr/title/80992788",
+      "title": "공정 드래곤즈, 지금 시청하세요 | 넷플릭스 공식 사이트",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s5",
+      "url": "https://en.wikipedia.org/wiki/Drifting_Dragons",
+      "title": "Drifting Dragons",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s6",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B3%B5%EC%A0%95_%EB%93%9C%EB%9E%98%EA%B3%A4%EC%A6%88",
+      "title": "공정 드래곤즈",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
