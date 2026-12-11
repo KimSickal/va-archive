@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-tou-tou-shi",
+  "slug": "momoko-yamafuji",
+  "name": {
+    "original_lang": "ja",
+    "original": "山藤桃子",
+    "latin": "Momoko Yamafuji",
+    "aliases": {
+      "ja": [
+        "やまふじももこ"
+      ]
+    },
+    "translated": {
+      "ko": "야마후지 모모코",
+      "en": "Momoko Yamafuji"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E8%97%A4%E6%A1%83%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E8%97%A4%E6%A1%83%E5%AD%90",
+      "title": "山藤桃子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

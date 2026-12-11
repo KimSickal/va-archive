@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "i-tatsu-chuu-chi",
+  "slug": "tadanori-date",
+  "name": {
+    "original_lang": "ja",
+    "original": "伊達忠智",
+    "latin": "Tadanori Date",
+    "aliases": {
+      "ja": [
+        "だてただのり"
+      ]
+    },
+    "translated": {
+      "ko": "다테 다다노리",
+      "en": "Tadanori Date"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%81%94%E5%BF%A0%E6%99%BA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%81%94%E5%BF%A0%E6%99%BA",
+      "title": "伊達忠智",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

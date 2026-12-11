@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-ba-kou-jin",
+  "slug": "yukito-soma",
+  "name": {
+    "original_lang": "ja",
+    "original": "相馬幸人",
+    "latin": "Yukito Soma",
+    "aliases": {
+      "ja": [
+        "そうまゆきと"
+      ]
+    },
+    "translated": {
+      "ko": "소마 유키토",
+      "en": "Yukito Soma"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E9%A6%AC%E5%B9%B8%E4%BA%BA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E9%A6%AC%E5%B9%B8%E4%BA%BA",
+      "title": "相馬幸人",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

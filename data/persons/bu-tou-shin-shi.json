@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "bu-tou-shin-shi",
+  "slug": "mako-muto",
+  "name": {
+    "original_lang": "ja",
+    "original": "武藤真子",
+    "latin": "Mako Muto",
+    "aliases": {
+      "ja": [
+        "むとうまこ"
+      ]
+    },
+    "translated": {
+      "ko": "무토 마코",
+      "en": "Mako Muto"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E8%97%A4%E7%9C%9F%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E8%97%A4%E7%9C%9F%E5%AD%90",
+      "title": "武藤真子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

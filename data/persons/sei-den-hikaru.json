@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sei-den-hikaru",
+  "slug": "hikaru-ikuta",
+  "name": {
+    "original_lang": "ja",
+    "original": "生田ひかる",
+    "latin": "Hikaru Ikuta",
+    "aliases": {
+      "ja": [
+        "いくたひかる"
+      ]
+    },
+    "translated": {
+      "ko": "이쿠타 히카루",
+      "en": "Hikaru Ikuta"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%94%9F%E7%94%B0%E3%81%B2%E3%81%8B%E3%82%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%9F%E7%94%B0%E3%81%B2%E3%81%8B%E3%82%8B",
+      "title": "生田ひかる",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-ki-banira",
+  "slug": "vanilla-yamazaki",
+  "name": {
+    "original_lang": "ja",
+    "original": "山崎バニラ",
+    "latin": "Vanilla Yamazaki",
+    "aliases": {
+      "ja": [
+        "やまざきばにら"
+      ]
+    },
+    "translated": {
+      "ko": "야마자키 바닐라",
+      "en": "Vanilla Yamazaki"
+    }
+  },
+  "gender": "female",
+  "birth": "1978",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%B4%8E%E3%83%90%E3%83%8B%E3%83%A9"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%B4%8E%E3%83%90%E3%83%8B%E3%83%A9",
+      "title": "山崎バニラ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

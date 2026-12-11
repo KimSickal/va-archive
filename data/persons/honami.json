@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "honami",
+  "slug": "honami",
+  "name": {
+    "original_lang": "ja",
+    "original": "ほなみ",
+    "latin": "Honami",
+    "translated": {
+      "ko": "호나미",
+      "en": "Honami"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%81%BB%E3%81%AA%E3%81%BF"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%BB%E3%81%AA%E3%81%BF",
+      "title": "ほなみ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

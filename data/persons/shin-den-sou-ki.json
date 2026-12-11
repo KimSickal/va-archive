@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shin-den-sou-ki",
+  "slug": "saki-nitta",
+  "name": {
+    "original_lang": "ja",
+    "original": "新田早規",
+    "latin": "Saki Nitta",
+    "aliases": {
+      "ja": [
+        "にったさき"
+      ]
+    },
+    "translated": {
+      "ko": "닛타 사키",
+      "en": "Saki Nitta"
+    }
+  },
+  "gender": "female",
+  "birth": "1990-08-02",
+  "death": "2022-02-06",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%96%B0%E7%94%B0%E6%97%A9%E8%A6%8F"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E7%94%B0%E6%97%A9%E8%A6%8F",
+      "title": "新田早規",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

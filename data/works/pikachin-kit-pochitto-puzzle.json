@@ -1,0 +1,148 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "pikachin-kit-pochitto-puzzle",
+  "franchise_id": "pochitto-hatsumei-pikachin-kit",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "ピカちんキット ポチっとパズル",
+    "aliases": {
+      "ja": [
+        "ぴかちんきっとぽちっとぱずる"
+      ]
+    },
+    "translated": {
+      "ko": "피카친 키트 포칫 퍼즐",
+      "en": "Pikachin-Kit Pochitto Puzzle"
+    }
+  },
+  "order": 2,
+  "status": "released",
+  "start_date": "2018-07-23",
+  "platforms": [
+    "ios",
+    "android"
+  ],
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "KITERETSU",
+      "translated": {
+        "ko": "키테레츠"
+      }
+    }
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "KITERETSU",
+      "translated": {
+        "ko": "키테레츠"
+      }
+    }
+  ],
+  "cast_follows_anime": true,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2018-07-23",
+      "credits": [
+        {
+          "character": "ai-tou-romu",
+          "person": "ka-boku-shun-mi",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "harimetaru",
+          "person": "ni-kyuu-minori",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ai-tou-ran",
+          "person": "jaku-ou-yuu-ri",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s3"
+          ],
+          "credited_as": "結崎有理"
+        },
+        {
+          "character": "kumaron",
+          "person": "sen-bu-yuu-ki",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s4"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%81%E3%81%A3%E3%81%A8%E7%99%BA%E6%98%8E_%E3%83%94%E3%82%AB%E3%81%A1%E3%82%93%E3%82%AD%E3%83%83%E3%83%88",
+      "title": "ポチっと発明 ピカちんキット",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A6%8E%E6%9C%A8%E6%B7%B3%E5%BC%A5",
+      "title": "榎木淳弥",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%A1%9C%E6%9C%89%E7%90%86",
+      "title": "若桜有理",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E9%83%A8%E6%9C%89%E7%B4%80",
+      "title": "川部有紀",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-12"
+    },
+    "skill_version": "0.10.0"
+  }
+}

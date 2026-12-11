@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sen-bu-yuu-ki",
+  "slug": "yuki-kawabe",
+  "name": {
+    "original_lang": "ja",
+    "original": "川部有紀",
+    "latin": "Yuki Kawabe",
+    "aliases": {
+      "ja": [
+        "かわべゆき"
+      ]
+    },
+    "translated": {
+      "ko": "가와베 유키",
+      "en": "Yuki Kawabe"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E9%83%A8%E6%9C%89%E7%B4%80"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E9%83%A8%E6%9C%89%E7%B4%80",
+      "title": "川部有紀",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

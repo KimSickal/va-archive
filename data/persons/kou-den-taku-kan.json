@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kou-den-taku-kan",
+  "slug": "takuhiro-eda",
+  "name": {
+    "original_lang": "ja",
+    "original": "江田拓寛",
+    "latin": "Takuhiro Eda",
+    "aliases": {
+      "ja": [
+        "えだたくひろ"
+      ]
+    },
+    "translated": {
+      "ko": "에다 다쿠히로",
+      "en": "Takuhiro Eda"
+    }
+  },
+  "gender": "male",
+  "birth": "1994-08-09",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E7%94%B0%E6%8B%93%E5%AF%9B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E7%94%B0%E6%8B%93%E5%AF%9B",
+      "title": "江田拓寛",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
