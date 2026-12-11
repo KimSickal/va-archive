@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hen-hei-bi-da",
+  "slug": "mina-katahira",
+  "name": {
+    "original_lang": "ja",
+    "original": "片平美那",
+    "latin": "Mina Katahira",
+    "aliases": {
+      "ja": [
+        "かたひらみな"
+      ]
+    },
+    "translated": {
+      "ko": "가타히라 미나",
+      "en": "Mina Katahira"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1999-07-02",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%89%87%E5%B9%B3%E7%BE%8E%E9%82%A3"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%89%87%E5%B9%B3%E7%BE%8E%E9%82%A3",
+      "title": "片平美那",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

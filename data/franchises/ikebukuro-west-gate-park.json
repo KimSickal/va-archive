@@ -1,0 +1,1676 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "ikebukuro-west-gate-park",
+  "title": {
+    "original_lang": "ja",
+    "original": "池袋ウエストゲートパーク",
+    "latin": "Ikebukuro West Gate Park",
+    "official": {
+      "ko": "이케부쿠로 웨스트 게이트 파크",
+      "en": "Ikebukuro West Gate Park"
+    },
+    "aliases": {
+      "ja": [
+        "いけぶくろうえすとげーとぱーく",
+        "IWGP"
+      ],
+      "en": [
+        "IWGP"
+      ]
+    }
+  },
+  "original_media": "novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E8%A2%8B%E3%82%A6%E3%82%A8%E3%82%B9%E3%83%88%E3%82%B2%E3%83%BC%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF",
+    "ko": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%BC%80%EB%B6%80%EC%BF%A0%EB%A1%9C_%EC%9B%A8%EC%8A%A4%ED%8A%B8_%EA%B2%8C%EC%9D%B4%ED%8A%B8_%ED%8C%8C%ED%81%AC",
+    "en": "https://en.wikipedia.org/wiki/Ikebukuro_West_Gate_Park"
+  },
+  "characters": [
+    {
+      "id": "makoto",
+      "name": {
+        "original_lang": "ja",
+        "original": "マコト",
+        "aliases": {
+          "ja": [
+            "真島マコト",
+            "真島誠"
+          ]
+        },
+        "translated": {
+          "ko": "마코토",
+          "en": "Makoto"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "takashi",
+      "name": {
+        "original_lang": "ja",
+        "original": "タカシ",
+        "aliases": {
+          "ja": [
+            "安藤タカシ",
+            "安藤崇"
+          ]
+        },
+        "translated": {
+          "ko": "다카시",
+          "en": "Takashi"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "kyouichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "キョウイチ",
+        "aliases": {
+          "ja": [
+            "尾崎キョウイチ"
+          ]
+        },
+        "translated": {
+          "ko": "교이치",
+          "en": "Kyoichi"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "hiroto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒロト",
+        "aliases": {
+          "ja": [
+            "池内ヒロト"
+          ]
+        },
+        "translated": {
+          "ko": "히로토",
+          "en": "Hiroto"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "ki-bai",
+      "name": {
+        "original_lang": "ja",
+        "original": "磯貝",
+        "aliases": {
+          "ja": [
+            "磯貝トモミ"
+          ]
+        },
+        "translated": {
+          "ko": "이소가이",
+          "en": "Isogai"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "koku-kou-masaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "谷口マサル",
+        "translated": {
+          "ko": "다니구치 마사루",
+          "en": "Masaru Taniguchi"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "tou-hon-mitsuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "藤本ミツキ",
+        "translated": {
+          "ko": "후지모토 미쓰키",
+          "en": "Mitsuki Fujimoto"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "minoru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミノル",
+        "translated": {
+          "ko": "미노루",
+          "en": "Minoru"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "tamotsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "タモツ",
+        "translated": {
+          "ko": "다모쓰",
+          "en": "Tamotsu"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "kurou",
+      "name": {
+        "original_lang": "ja",
+        "original": "クロウ",
+        "translated": {
+          "ko": "크로우",
+          "en": "Crow"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "saru",
+      "name": {
+        "original_lang": "ja",
+        "original": "サル",
+        "translated": {
+          "ko": "사루",
+          "en": "Saru"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "zerowan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゼロワン",
+        "translated": {
+          "ko": "제로원",
+          "en": "Zero-One"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "shadou",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャドウ",
+        "translated": {
+          "ko": "섀도",
+          "en": "Shadow"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "ou-san-rei-ichi-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "横山礼一郎",
+        "aliases": {
+          "ja": [
+            "よこやまれいいちろう"
+          ]
+        },
+        "translated": {
+          "ko": "요코야마 레이이치로",
+          "en": "Reiichiro Yokoyama"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "kichi-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "吉岡",
+        "aliases": {
+          "ja": [
+            "よしおか"
+          ]
+        },
+        "translated": {
+          "ko": "요시오카",
+          "en": "Yoshioka"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "makotono-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "マコトの母",
+        "aliases": {
+          "en": [
+            "Ritsuko Majima"
+          ]
+        },
+        "translated": {
+          "ko": "마코토의 어머니",
+          "en": "Makoto's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "i-rai-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "依頼人",
+        "translated": {
+          "ko": "의뢰인",
+          "en": "Client"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mion",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミオン",
+        "aliases": {
+          "en": [
+            "Mion Kurashina"
+          ]
+        },
+        "translated": {
+          "ko": "미온",
+          "en": "Mion"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "ookoshi",
+      "name": {
+        "original_lang": "ja",
+        "original": "オオコシ",
+        "translated": {
+          "ko": "오코시",
+          "en": "Okoshi"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "mionno-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミオンの母",
+        "translated": {
+          "ko": "미온의 어머니",
+          "en": "Mion's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "店員",
+        "translated": {
+          "ko": "점원",
+          "en": "Clerk"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ten-in-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "店員 2",
+        "translated": {
+          "ko": "점원 2",
+          "en": "Clerk 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "140-ryuu-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "140☆流星",
+        "aliases": {
+          "ja": [
+            "140★流星"
+          ]
+        },
+        "translated": {
+          "ko": "140☆유성",
+          "en": "140☆Ryusei"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "ko-den-kyou-desutoroiya-z1",
+      "name": {
+        "original_lang": "ja",
+        "original": "戸田橋デストロイヤーZ1",
+        "translated": {
+          "ko": "도다바시 디스트로이어 Z1",
+          "en": "Todabashi Destroyer Z1"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "ko-den-kyou-desutoroiya-z2",
+      "name": {
+        "original_lang": "ja",
+        "original": "戸田橋デストロイヤーZ2",
+        "translated": {
+          "ko": "도다바시 디스트로이어 Z2",
+          "en": "Todabashi Destroyer Z2"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "ko-den-kyou-desutoroiya-z3",
+      "name": {
+        "original_lang": "ja",
+        "original": "戸田橋デストロイヤーZ3",
+        "translated": {
+          "ko": "도다바시 디스트로이어 Z3",
+          "en": "Todabashi Destroyer Z3"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "ko-den-kyou-desutoroiya-z4",
+      "name": {
+        "original_lang": "ja",
+        "original": "戸田橋デストロイヤーZ4",
+        "translated": {
+          "ko": "도다바시 디스트로이어 Z4",
+          "en": "Todabashi Destroyer Z4"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "gongu-sei-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴング斉藤",
+        "translated": {
+          "ko": "공 사이토",
+          "en": "Gong Saito"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "chidoru-ou-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "チードル横井",
+        "translated": {
+          "ko": "치들 요코이",
+          "en": "Cheedle Yokoi"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "nan-jou-sei-you",
+      "name": {
+        "original_lang": "ja",
+        "original": "南条靖洋",
+        "translated": {
+          "ko": "난조 야스히로",
+          "en": "Yasuhiro Nanjo"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "chou-kyo-rin-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "長居林太郎",
+        "aliases": {
+          "ja": [
+            "林太郎"
+          ]
+        },
+        "translated": {
+          "ko": "나가이 린타로",
+          "en": "Rintaro Nagai"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "shou-den-sei-bi",
+      "name": {
+        "original_lang": "ja",
+        "original": "松田晴美",
+        "aliases": {
+          "ja": [
+            "晴美"
+          ]
+        },
+        "translated": {
+          "ko": "마쓰다 하루미",
+          "en": "Harumi Matsuda"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "shou-den-mei-you",
+      "name": {
+        "original_lang": "ja",
+        "original": "松田明洋",
+        "aliases": {
+          "ja": [
+            "明洋"
+          ]
+        },
+        "translated": {
+          "ko": "마쓰다 아키히로",
+          "en": "Akihiro Matsuda"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "mi-sa-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "未佐子",
+        "aliases": {
+          "en": [
+            "Misako Matsuoka"
+          ]
+        },
+        "translated": {
+          "ko": "미사코",
+          "en": "Misako"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "mi-sa-shi-no-tan-da",
+      "name": {
+        "original_lang": "ja",
+        "original": "未佐子の旦那",
+        "translated": {
+          "ko": "미사코의 남편",
+          "en": "Misako's husband"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rin-gaotai",
+      "name": {
+        "original_lang": "ja",
+        "original": "リン・ガオタイ",
+        "translated": {
+          "ko": "린 가오타이",
+          "en": "Lin Gaotai"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "ku-shungui",
+      "name": {
+        "original_lang": "ja",
+        "original": "クー・シュングイ",
+        "aliases": {
+          "en": [
+            "Shungui Guo"
+          ]
+        },
+        "translated": {
+          "ko": "쿠 슌구이",
+          "en": "Ku Shungui"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "yan-fon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤン・フォン",
+        "translated": {
+          "ko": "양 펑",
+          "en": "Yang Feng"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "tou-ryuu-no-so-in-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "東龍の組員A",
+        "translated": {
+          "ko": "둥룽 조직원 A",
+          "en": "Tong Long member A"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tou-ryuu-no-so-in-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "東龍の組員B",
+        "translated": {
+          "ko": "둥룽 조직원 B",
+          "en": "Tong Long member B"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "toshiaki",
+      "name": {
+        "original_lang": "ja",
+        "original": "トシアキ",
+        "translated": {
+          "ko": "도시아키",
+          "en": "Toshiaki"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "yui",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユイ",
+        "aliases": {
+          "en": [
+            "Yui Ohnuki"
+          ]
+        },
+        "translated": {
+          "ko": "유이",
+          "en": "Yui"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "kazushi",
+      "name": {
+        "original_lang": "ja",
+        "original": "カズシ",
+        "translated": {
+          "ko": "가즈시",
+          "en": "Kazushi"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "shinji",
+      "name": {
+        "original_lang": "ja",
+        "original": "シンジ",
+        "aliases": {
+          "en": [
+            "Shinji Naganuma"
+          ]
+        },
+        "translated": {
+          "ko": "신지",
+          "en": "Shinji"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "kyuu-ya-shun-ju",
+      "name": {
+        "original_lang": "ja",
+        "original": "久野俊樹",
+        "aliases": {
+          "ja": [
+            "久野"
+          ]
+        },
+        "translated": {
+          "ko": "구노 도시키",
+          "en": "Toshiki Kuno"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "jou-shi-dai-bun-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "城之内文香",
+        "translated": {
+          "ko": "조노우치 후미카",
+          "en": "Fumika Jonouchi"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "chou-hon-kou-zou",
+      "name": {
+        "original_lang": "ja",
+        "original": "塚本孝造",
+        "aliases": {
+          "ja": [
+            "塚本"
+          ]
+        },
+        "translated": {
+          "ko": "쓰카모토 고조",
+          "en": "Kozo Tsukamoto"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "meifa",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイファ",
+        "translated": {
+          "ko": "메이파",
+          "en": "Meifa"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "kutsu-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "堀口",
+        "translated": {
+          "ko": "호리구치",
+          "en": "Horiguchi"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "chou-sei-rou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "鳥井老人",
+        "translated": {
+          "ko": "도리이 노인",
+          "en": "Old man Torii"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "kan-koku-zen-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "関谷善爾",
+        "translated": {
+          "ko": "세키야 젠지",
+          "en": "Zenji Sekiya"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "san-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "山下",
+        "translated": {
+          "ko": "야마시타",
+          "en": "Yamashita"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "you-san-chihiro",
+      "name": {
+        "original_lang": "ja",
+        "original": "葉山チヒロ",
+        "translated": {
+          "ko": "하야마 치히로",
+          "en": "Chihiro Hayama"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "you-san-tsukasa",
+      "name": {
+        "original_lang": "ja",
+        "original": "葉山ツカサ",
+        "translated": {
+          "ko": "하야마 쓰카사",
+          "en": "Tsukasa Hayama"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "on-sen-eiji",
+      "name": {
+        "original_lang": "ja",
+        "original": "音川エイジ",
+        "translated": {
+          "ko": "오토카와 에이지",
+          "en": "Eiji Otokawa"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "kichi-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "吉松",
+        "aliases": {
+          "en": [
+            "Tohru Yoshimatsu"
+          ]
+        },
+        "translated": {
+          "ko": "요시마쓰",
+          "en": "Yoshimatsu"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "kun",
+      "name": {
+        "original_lang": "ja",
+        "original": "薫",
+        "translated": {
+          "ko": "가오루",
+          "en": "Kaoru"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "dai-kai-shigeyuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "内海シゲユキ",
+        "translated": {
+          "ko": "우쓰미 시게유키",
+          "en": "Shigeyuki Utsumi"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "tsuu-kou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "通行人",
+        "translated": {
+          "ko": "행인",
+          "en": "Passerby"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "intabyua",
+      "name": {
+        "original_lang": "ja",
+        "original": "インタビュアー",
+        "translated": {
+          "ko": "인터뷰어",
+          "en": "Interviewer"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyou-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "鏡島",
+        "translated": {
+          "ko": "가가시마",
+          "en": "Kagashima"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "tai-boku-sha-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "大木社長",
+        "translated": {
+          "ko": "오키 사장",
+          "en": "President Oki"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "ken-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "憲兵",
+        "translated": {
+          "ko": "헌병",
+          "en": "Military police officer"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jou-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "上岡",
+        "translated": {
+          "ko": "가미오카",
+          "en": "Kamioka"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "san-hon",
+      "name": {
+        "original_lang": "ja",
+        "original": "山本",
+        "translated": {
+          "ko": "야마모토",
+          "en": "Yamamoto"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "kou-gen",
+      "name": {
+        "original_lang": "ja",
+        "original": "公元",
+        "translated": {
+          "ko": "기미모토",
+          "en": "Kimimoto"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "kou-sei-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "構成員",
+        "translated": {
+          "ko": "조직원",
+          "en": "Gang member"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "den-wa-anaunsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "電話アナウンス",
+        "translated": {
+          "ko": "전화 안내 음성",
+          "en": "Phone announcement"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ripota",
+      "name": {
+        "original_lang": "ja",
+        "original": "リポーター",
+        "translated": {
+          "ko": "리포터",
+          "en": "Reporter"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ad",
+      "name": {
+        "original_lang": "ja",
+        "original": "AD",
+        "translated": {
+          "ko": "AD",
+          "en": "Assistant director"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hiroto-ha",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒロト派",
+        "translated": {
+          "ko": "히로토파",
+          "en": "Hiroto faction member"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "g-boi-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "GボーイA",
+        "translated": {
+          "ko": "G보이 A",
+          "en": "G-Boy A"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "g-boi-a-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "GボーイA 2",
+        "translated": {
+          "ko": "G보이 A 2",
+          "en": "G-Boy A 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "g-boi-a-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "GボーイA 3",
+        "translated": {
+          "ko": "G보이 A 3",
+          "en": "G-Boy A 3"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "g-boi-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "GボーイB",
+        "translated": {
+          "ko": "G보이 B",
+          "en": "G-Boy B"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "g-boi-b-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "GボーイB 2",
+        "translated": {
+          "ko": "G보이 B 2",
+          "en": "G-Boy B 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "g-boi-b-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "GボーイB 3",
+        "translated": {
+          "ko": "G보이 B 3",
+          "en": "G-Boy B 3"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "g-boi-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "GボーイC",
+        "translated": {
+          "ko": "G보이 C",
+          "en": "G-Boy C"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "g-boi-c-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "GボーイC 2",
+        "translated": {
+          "ko": "G보이 C 2",
+          "en": "G-Boy C 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "g-boi-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "GボーイD",
+        "translated": {
+          "ko": "G보이 D",
+          "en": "G-Boy D"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "g-boi-d-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "GボーイD 2",
+        "translated": {
+          "ko": "G보이 D 2",
+          "en": "G-Boy D 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chinpira-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "チンピラA",
+        "translated": {
+          "ko": "양아치 A",
+          "en": "Thug A"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chinpira-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "チンピラB",
+        "translated": {
+          "ko": "양아치 B",
+          "en": "Thug B"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chinpira-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "チンピラC",
+        "translated": {
+          "ko": "양아치 C",
+          "en": "Thug C"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gyangu-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギャングB",
+        "translated": {
+          "ko": "갱 B",
+          "en": "Gang member B"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gyangu-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギャングC",
+        "translated": {
+          "ko": "갱 C",
+          "en": "Gang member C"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "男A",
+        "translated": {
+          "ko": "남자 A",
+          "en": "Man A"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "男C",
+        "translated": {
+          "ko": "남자 C",
+          "en": "Man C"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "男D",
+        "translated": {
+          "ko": "남자 D",
+          "en": "Man D"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "reddoenjerusu-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "レッドエンジェルスA",
+        "translated": {
+          "ko": "레드 엔젤스 A",
+          "en": "Red Angels A"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "reddoenjerusu-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "レッドエンジェルスB",
+        "translated": {
+          "ko": "레드 엔젤스 B",
+          "en": "Red Angels B"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "reddoenjerusu-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "レッドエンジェルスC",
+        "translated": {
+          "ko": "레드 엔젤스 C",
+          "en": "Red Angels C"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "reddoenjerusu-e",
+      "name": {
+        "original_lang": "ja",
+        "original": "レッドエンジェルスE",
+        "translated": {
+          "ko": "레드 엔젤스 E",
+          "en": "Red Angels E"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "reddoenjerusu-h",
+      "name": {
+        "original_lang": "ja",
+        "original": "レッドエンジェルスH",
+        "translated": {
+          "ko": "레드 엔젤스 H",
+          "en": "Red Angels H"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "demonstrator-a",
+      "name": {
+        "original_lang": "en",
+        "original": "Demonstrator A",
+        "translated": {
+          "ko": "시위대 A",
+          "ja": "デモ参加者A"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "g-boys-b",
+      "name": {
+        "original_lang": "en",
+        "original": "G-Boys B",
+        "translated": {
+          "ko": "G-Boys B",
+          "ja": "Gボーイズ B"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "g-boys-c",
+      "name": {
+        "original_lang": "en",
+        "original": "G-Boys C",
+        "translated": {
+          "ko": "G-Boys C",
+          "ja": "Gボーイズ C"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gang-member-a",
+      "name": {
+        "original_lang": "en",
+        "original": "Gang Member A",
+        "translated": {
+          "ko": "갱 A",
+          "ja": "ギャングA"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tsuzuki",
+      "name": {
+        "original_lang": "en",
+        "original": "Tsuzuki",
+        "translated": {
+          "ko": "쓰즈키",
+          "ja": "ツヅキ"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      }
+    },
+    {
+      "id": "g-boys-e",
+      "name": {
+        "original_lang": "en",
+        "original": "G-Boys E",
+        "translated": {
+          "ko": "G-Boys E",
+          "ja": "Gボーイズ E"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "red-angels-g",
+      "name": {
+        "original_lang": "en",
+        "original": "Red Angels G",
+        "translated": {
+          "ko": "레드 엔젤스 G",
+          "ja": "レッドエンジェルス G"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "red-angels-d",
+      "name": {
+        "original_lang": "en",
+        "original": "Red Angels D",
+        "translated": {
+          "ko": "레드 엔젤스 D",
+          "ja": "レッドエンジェルス D"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "man-b",
+      "name": {
+        "original_lang": "en",
+        "original": "Man B",
+        "translated": {
+          "ko": "남자 B",
+          "ja": "男 B"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    },
+    {
+      "id": "red-angels-f",
+      "name": {
+        "original_lang": "en",
+        "original": "Red Angels F",
+        "translated": {
+          "ko": "레드 엔젤스 F",
+          "ja": "レッドエンジェルス F"
+        }
+      },
+      "first_appearance": {
+        "work": "ikebukuro-west-gate-park"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://iwgp-anime.com/",
+      "title": "TVアニメ『池袋ウエストゲートパーク』",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E8%A2%8B%E3%82%A6%E3%82%A8%E3%82%B9%E3%83%88%E3%82%B2%E3%83%BC%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF",
+      "title": "池袋ウエストゲートパーク",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/Ikebukuro_West_Gate_Park",
+      "title": "Ikebukuro West Gate Park",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s9",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%BC%80%EB%B6%80%EC%BF%A0%EB%A1%9C_%EC%9B%A8%EC%8A%A4%ED%8A%B8_%EA%B2%8C%EC%9D%B4%ED%8A%B8_%ED%8C%8C%ED%81%AC",
+      "title": "이케부쿠로 웨스트 게이트 파크",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

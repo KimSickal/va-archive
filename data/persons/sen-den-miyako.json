@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sen-den-miyako",
+  "slug": "miyako-chida",
+  "name": {
+    "original_lang": "ja",
+    "original": "千田ミヤコ",
+    "latin": "Miyako Chida",
+    "aliases": {
+      "ja": [
+        "ちだみやこ"
+      ]
+    },
+    "translated": {
+      "ko": "지다 미야코",
+      "en": "Miyako Chida"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%8D%83%E7%94%B0%E3%83%9F%E3%83%A4%E3%82%B3"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E7%94%B0%E3%83%9F%E3%83%A4%E3%82%B3",
+      "title": "千田ミヤコ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

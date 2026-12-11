@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ei-hou-sen-shou",
+  "slug": "chiaki-nagatomi",
+  "name": {
+    "original_lang": "ja",
+    "original": "永宝千晶",
+    "latin": "Chiaki Nagatomi",
+    "aliases": {
+      "ja": [
+        "ながとみちあき"
+      ]
+    },
+    "translated": {
+      "ko": "나가토미 지아키",
+      "en": "Chiaki Nagatomi"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1983-09-09",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E5%AE%9D%E5%8D%83%E6%99%B6"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E5%AE%9D%E5%8D%83%E6%99%B6",
+      "title": "永宝千晶",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
