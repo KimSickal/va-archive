@@ -1,0 +1,1019 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "shumatsu-no-akasha",
+  "franchise_id": "shumatsu-no-akasha",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "終末のアーカーシャ",
+    "aliases": {
+      "ja": [
+        "終アカ"
+      ],
+      "zh-Hans": [
+        "幻书启世录"
+      ]
+    },
+    "translated": {
+      "ko": "종말의 아카샤",
+      "en": "Akasha at the End"
+    }
+  },
+  "order": 1,
+  "status": "ended_service",
+  "start_date": "2021-07-29",
+  "end_date": "2022-02-14",
+  "developers": [
+    {
+      "original_lang": "en",
+      "original": "NetEase Games",
+      "official": {
+        "ja": "NetEase Games"
+      },
+      "translated": {
+        "ko": "넷이즈 게임즈"
+      }
+    }
+  ],
+  "platforms": [
+    "ios",
+    "android"
+  ],
+  "publishers": [
+    {
+      "original_lang": "en",
+      "original": "NetEase Games",
+      "official": {
+        "ja": "NetEase Games"
+      },
+      "translated": {
+        "ko": "넷이즈 게임즈"
+      }
+    }
+  ],
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2021-07-29",
+      "last_release_date": "2022-02-14",
+      "source_refs": [
+        "s1",
+        "s2",
+        "s54"
+      ],
+      "credits": [
+        {
+          "character": "arena",
+          "person": "bou-ya-ai-i",
+          "role": "main",
+          "source_refs": [
+            "s36"
+          ]
+        },
+        {
+          "character": "beato",
+          "person": "shou-sou-yui",
+          "role": "main",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "bajiru",
+          "person": "bou-ya-ai-i",
+          "role": "main",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "beatoriche",
+          "person": "shaku-sen-yuu-i",
+          "role": "main",
+          "source_refs": [
+            "s6"
+          ]
+        },
+        {
+          "character": "neko",
+          "person": "chiku-tatsu-sai-na",
+          "role": "main",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "kyou-en",
+          "person": "chiku-tatsu-sai-na",
+          "role": "supporting",
+          "source_refs": [
+            "s37"
+          ]
+        },
+        {
+          "character": "musu",
+          "person": "nou-tou-ma-bi-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s4"
+          ]
+        },
+        {
+          "character": "you",
+          "person": "nou-tou-ma-bi-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s51"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "berikova",
+          "person": "shou-sou-yui",
+          "role": "supporting",
+          "source_refs": [
+            "s48",
+            "s51"
+          ]
+        },
+        {
+          "character": "arisu",
+          "person": "yuu-boku-heki",
+          "role": "main",
+          "source_refs": [
+            "s38"
+          ]
+        },
+        {
+          "character": "furankenshutain",
+          "person": "yuu-boku-heki",
+          "role": "supporting",
+          "source_refs": [
+            "s38"
+          ]
+        },
+        {
+          "character": "yuunei",
+          "person": "yuu-boku-heki",
+          "role": "supporting",
+          "source_refs": [
+            "s38"
+          ]
+        },
+        {
+          "character": "kyoku-ryuushou",
+          "person": "chou-kai-kou-fu",
+          "role": "supporting",
+          "source_refs": [
+            "s12"
+          ]
+        },
+        {
+          "character": "purinsu",
+          "person": "shaku-gen-ka-shoku",
+          "role": "supporting",
+          "source_refs": [
+            "s30"
+          ]
+        },
+        {
+          "character": "chinrou",
+          "person": "sui-rai-inori",
+          "role": "supporting",
+          "source_refs": [
+            "s29"
+          ]
+        },
+        {
+          "character": "ryuu-chan",
+          "person": "ou-sei-kou-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s29",
+            "s49"
+          ]
+        },
+        {
+          "character": "hakusensei",
+          "person": "fuku-san-jun",
+          "role": "supporting",
+          "source_refs": [
+            "s29",
+            "s50"
+          ]
+        },
+        {
+          "character": "bai",
+          "person": "sui-rai-inori",
+          "role": "supporting",
+          "source_refs": [
+            "s51"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "houbokushi",
+          "person": "ou-sei-kou-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s25"
+          ]
+        },
+        {
+          "character": "oshirisu",
+          "person": "fuku-san-jun",
+          "role": "supporting",
+          "source_refs": [
+            "s28"
+          ]
+        },
+        {
+          "character": "ivu",
+          "person": "ko-shou-you",
+          "role": "supporting",
+          "source_refs": [
+            "s39"
+          ]
+        },
+        {
+          "character": "sharotto",
+          "person": "ko-shou-you",
+          "role": "supporting",
+          "source_refs": [
+            "s51"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "fafuna",
+          "person": "ka-wai-a-i",
+          "role": "supporting",
+          "source_refs": [
+            "s24"
+          ]
+        },
+        {
+          "character": "karin",
+          "person": "hou-ki-ai-sei",
+          "role": "supporting",
+          "source_refs": [
+            "s40"
+          ]
+        },
+        {
+          "character": "nattsu",
+          "person": "hou-ki-ai-sei",
+          "role": "supporting",
+          "source_refs": [
+            "s53"
+          ],
+          "verification": "disputed",
+          "note": {
+            "original_lang": "ja",
+            "original": "出典により声優が異なる（鵜澤正太郎とする攻略wikiあり）",
+            "translations": {
+              "ko": "출처에 따라 성우가 다름 (우자와 쇼타로로 적은 공략 위키 있음)",
+              "en": "Sources disagree on the voice actor (a strategy wiki lists Shotaro Uzawa)"
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          }
+        },
+        {
+          "character": "ivenchua",
+          "person": "kutsu-kou-yuu-i",
+          "role": "supporting",
+          "source_refs": [
+            "s41"
+          ]
+        },
+        {
+          "character": "dan",
+          "person": "nan-jou-ai-dai",
+          "role": "supporting",
+          "source_refs": [
+            "s9"
+          ]
+        },
+        {
+          "character": "vikutoria",
+          "person": "sa-sou-ryou-on",
+          "role": "supporting",
+          "source_refs": [
+            "s10"
+          ]
+        },
+        {
+          "character": "esu",
+          "person": "ka-ya-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s42"
+          ]
+        },
+        {
+          "character": "kyasarin",
+          "person": "den-chuu-ri-kei",
+          "role": "supporting",
+          "source_refs": [
+            "s7"
+          ]
+        },
+        {
+          "character": "ren-ka",
+          "person": "sa-tou-ri-na",
+          "role": "supporting",
+          "source_refs": [
+            "s22"
+          ]
+        },
+        {
+          "character": "einei",
+          "person": "yukana",
+          "role": "supporting",
+          "source_refs": [
+            "s15"
+          ]
+        },
+        {
+          "character": "oboro",
+          "person": "rai-ko-ma-sa-bi",
+          "role": "supporting",
+          "source_refs": [
+            "s11"
+          ]
+        },
+        {
+          "character": "shamashu",
+          "person": "rai-ko-ma-sa-bi",
+          "role": "supporting",
+          "source_refs": [
+            "s51",
+            "s52"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "sheherazado",
+          "person": "sei-kou-yuu-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s21"
+          ]
+        },
+        {
+          "character": "emerado",
+          "person": "sei-kou-yuu-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s51"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "ruruie",
+          "person": "kin-gen-ju-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s17"
+          ]
+        },
+        {
+          "character": "doroshi",
+          "person": "nichi-kou-ri-sai",
+          "role": "supporting",
+          "source_refs": [
+            "s43"
+          ]
+        },
+        {
+          "character": "karumen",
+          "person": "sou-tou-hou-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s44"
+          ]
+        },
+        {
+          "character": "shiruba",
+          "person": "a-chou-ka-na",
+          "role": "supporting",
+          "source_refs": [
+            "s20"
+          ]
+        },
+        {
+          "character": "anita",
+          "person": "a-chou-ka-na",
+          "role": "supporting",
+          "source_refs": [
+            "s51"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "nochirasu",
+          "person": "tou-san-na-ou",
+          "role": "supporting",
+          "source_refs": [
+            "s19"
+          ]
+        },
+        {
+          "character": "shutsu-un",
+          "person": "gen-yuu-jitsu",
+          "role": "supporting",
+          "source_refs": [
+            "s8"
+          ]
+        },
+        {
+          "character": "kurisutinu",
+          "person": "gen-yuu-jitsu",
+          "role": "supporting",
+          "source_refs": [
+            "s45"
+          ]
+        },
+        {
+          "character": "hakushi",
+          "person": "chou-jou-maria",
+          "role": "supporting",
+          "source_refs": [
+            "s27"
+          ]
+        },
+        {
+          "character": "moran",
+          "person": "ka-taku-kou-sai",
+          "role": "supporting",
+          "source_refs": [
+            "s26"
+          ]
+        },
+        {
+          "character": "roran",
+          "person": "shaku-sen-kai-jin",
+          "role": "supporting",
+          "source_refs": [
+            "s18"
+          ]
+        },
+        {
+          "character": "ishana",
+          "person": "sei-koku-ka-sei",
+          "role": "supporting",
+          "source_refs": [
+            "s16"
+          ]
+        },
+        {
+          "character": "bori",
+          "person": "shou-sei-sui-a-bi",
+          "role": "supporting",
+          "source_refs": [
+            "s14"
+          ]
+        },
+        {
+          "character": "enosa",
+          "person": "sen-sen-yuu",
+          "role": "supporting",
+          "source_refs": [
+            "s13"
+          ]
+        },
+        {
+          "character": "dorakyura",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s23"
+          ]
+        },
+        {
+          "character": "sandiego",
+          "person": "gen-den-tetsu-shou",
+          "role": "supporting",
+          "source_refs": [
+            "s31"
+          ]
+        },
+        {
+          "character": "soromon",
+          "person": "bi-yuu-ki",
+          "role": "supporting",
+          "source_refs": [
+            "s35"
+          ]
+        },
+        {
+          "character": "rupan",
+          "person": "ko-sen-shin",
+          "role": "supporting",
+          "source_refs": [
+            "s46"
+          ]
+        },
+        {
+          "character": "vajinia",
+          "person": "koku-ritsu-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s33"
+          ]
+        },
+        {
+          "character": "aru-ajifu",
+          "person": "tai-gen-sayaka",
+          "role": "supporting",
+          "source_refs": [
+            "s32"
+          ]
+        },
+        {
+          "character": "chishe",
+          "person": "yuu-ki-chi-go",
+          "role": "supporting",
+          "source_refs": [
+            "s47"
+          ]
+        },
+        {
+          "character": "erizabesu",
+          "person": "mei-han-sou-bi",
+          "role": "supporting",
+          "source_refs": [
+            "s34"
+          ]
+        },
+        {
+          "character": "kaosu",
+          "person": "tei-taku-sei-ta-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s51"
+          ],
+          "verification": "unverified"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gamebiz.jp/news/330169",
+      "title": "NetEase、擬人化した「本」と共に終末後の世界を救っていく「本」格幻想RPG『終末のアーカーシャ』を配信開始",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.4gamer.net/games/549/G054913/20211209044/",
+      "title": "「終末のアーカーシャ」，2022年2月14日11：00をもってサービスを終了",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://twitter.com/akashabook_jp/status/1356135194030448640",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年2月1日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s4",
+      "url": "https://twitter.com/akashabook_jp/status/1358671910201139202",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年2月8日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s5",
+      "url": "https://twitter.com/akashabook_jp/status/1361208623372767237",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年2月15日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s6",
+      "url": "https://twitter.com/akashabook_jp/status/1361571013172092928",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年2月16日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s7",
+      "url": "https://twitter.com/akashabook_jp/status/1369490694851620864",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年3月10日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s8",
+      "url": "https://twitter.com/akashabook_jp/status/1374254588862283783",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年3月23日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s9",
+      "url": "https://twitter.com/akashabook_jp/status/1375643738832257033",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年3月27日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s10",
+      "url": "https://twitter.com/akashabook_jp/status/1379713052820434947",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年4月7日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s11",
+      "url": "https://twitter.com/akashabook_jp/status/1382227123201400837",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年4月14日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s12",
+      "url": "https://twitter.com/akashabook_jp/status/1388342415996686339",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年5月1日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s13",
+      "url": "https://twitter.com/akashabook_jp/status/1389429579484385280",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年5月4日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s14",
+      "url": "https://twitter.com/akashabook_jp/status/1390879130766303235",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年5月8日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s15",
+      "url": "https://twitter.com/akashabook_jp/status/1393038358956285954",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年5月14日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s16",
+      "url": "https://twitter.com/akashabook_jp/status/1394495457758486535",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年5月18日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s17",
+      "url": "https://twitter.com/akashabook_jp/status/1395937461620989953",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年5月22日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s18",
+      "url": "https://twitter.com/akashabook_jp/status/1397447414013911041",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年5月26日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s19",
+      "url": "https://twitter.com/akashabook_jp/status/1398474175359205378",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年5月29日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s20",
+      "url": "https://twitter.com/akashabook_jp/status/1400376718892826625",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年6月3日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s21",
+      "url": "https://twitter.com/akashabook_jp/status/1401010893157249024",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年6月5日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s22",
+      "url": "https://twitter.com/akashabook_jp/status/1402883227757383684",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年6月10日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s23",
+      "url": "https://twitter.com/akashabook_jp/status/1403547608593825792",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年6月12日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s24",
+      "url": "https://twitter.com/akashabook_jp/status/1405782330262704132",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年6月18日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s25",
+      "url": "https://twitter.com/akashabook_jp/status/1407956660912627712",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年6月24日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s26",
+      "url": "https://twitter.com/akashabook_jp/status/1409406209296257029",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年6月28日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s27",
+      "url": "https://twitter.com/akashabook_jp/status/1413332078481973253",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年7月9日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s28",
+      "url": "https://twitter.com/akashabook_jp/status/1415506407663706114",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年7月15日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s29",
+      "url": "https://twitter.com/akashabook_jp/status/1416955957771345923",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年7月19日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s30",
+      "url": "https://twitter.com/akashabook_jp/status/1418043120533520385",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年7月22日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s31",
+      "url": "https://twitter.com/akashabook_jp/status/1422391778884431889",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年8月3日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s32",
+      "url": "https://twitter.com/akashabook_jp/status/1423916827634188289",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年8月7日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s33",
+      "url": "https://twitter.com/akashabook_jp/status/1424626500477722625",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年8月9日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s34",
+      "url": "https://twitter.com/akashabook_jp/status/1433701296951996416",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年9月3日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s35",
+      "url": "https://twitter.com/akashabook_jp/status/1434350576653979650",
+      "title": "終末のアーカーシャ公式 (@akashabook_jp) 2021年9月5日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s36",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8C%85%E9%87%8E%E6%84%9B%E8%A1%A3",
+      "title": "茅野愛衣",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s37",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E9%81%94%E5%BD%A9%E5%A5%88",
+      "title": "竹達彩奈",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s38",
+      "url": "https://ja.wikipedia.org/wiki/%E6%82%A0%E6%9C%A8%E7%A2%A7",
+      "title": "悠木碧",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s39",
+      "url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E6%9D%BE%E9%81%A5",
+      "title": "戸松遥",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s40",
+      "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B4%8E%E6%84%9B%E7%94%9F",
+      "title": "豊崎愛生",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s41",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E6%B1%9F%E7%94%B1%E8%A1%A3",
+      "title": "堀江由衣",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s42",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E9%87%8E%E7%B4%98",
+      "title": "下野紘",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s43",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%AB%98%E9%87%8C%E8%8F%9C",
+      "title": "日高里菜",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s44",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A1%91%E5%B3%B6%E6%B3%95%E5%AD%90",
+      "title": "桑島法子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s45",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%94%B1%E5%AE%9F",
+      "title": "原由実",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s46",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E5%B7%9D%E6%85%8E",
+      "title": "古川慎",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s47",
+      "url": "https://ja.wikipedia.org/wiki/%E5%84%AA%E5%B8%8C%E7%9F%A5%E5%86%B4",
+      "title": "優希知冴",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s48",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%89%E5%94%AF",
+      "title": "小倉唯",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s49",
+      "url": "https://ja.wikipedia.org/wiki/%E6%AB%BB%E4%BA%95%E5%AD%9D%E5%AE%8F",
+      "title": "櫻井孝宏",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s50",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B1%B1%E6%BD%A4",
+      "title": "福山潤",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s51",
+      "url": "https://gamerch.com/akashabook/222994",
+      "title": "【終末のアーカーシャ】幻書一覧 - 終アカ攻略wiki",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s52",
+      "url": "https://nekolog.jp/games/akashabook/",
+      "title": "【終アカ】声優（CV）・キャラクター一覧【終末のアーカーシャ】",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s53",
+      "url": "https://www.youtube.com/watch?v=tgzozralKoo",
+      "title": "【終末のアーカーシャ】- akashabook -　追憶「くるみ割り人形」CV #豊崎愛生",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s54",
+      "url": "https://www.akasha-book.com/news/notice/20211208/35636_990570.html",
+      "title": "『終末のアーカーシャ』絶賛配信中－多世界名著擬人化ゲーム",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "disputed"
+    },
+    "skill_version": "0.10.0"
+  }
+}

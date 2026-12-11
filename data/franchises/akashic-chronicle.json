@@ -1,0 +1,472 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "akashic-chronicle",
+  "title": {
+    "original_lang": "ja",
+    "original": "アカシッククロニクル～黎明の黙示録",
+    "aliases": {
+      "ja": [
+        "アカシッククロニクル〜黎明の黙示録",
+        "アカシッククロニクル",
+        "アカクロ"
+      ]
+    },
+    "translated": {
+      "ko": "아카식 크로니클 ~여명의 묵시록~",
+      "en": "Akashic Chronicle: Apocalypse of Dawn"
+    }
+  },
+  "original_media": "game",
+  "characters": [
+    {
+      "id": "raira",
+      "name": {
+        "original_lang": "ja",
+        "original": "ライラ",
+        "translated": {
+          "ko": "라일라",
+          "en": "Layla"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "shin-gaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "神楽",
+        "translated": {
+          "ko": "카구라",
+          "en": "Kagura"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "verusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴェルス",
+        "translated": {
+          "ko": "베르스",
+          "en": "Vers"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "tiguraru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ティグラル",
+        "translated": {
+          "ko": "티그랄",
+          "en": "Tigral"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "matisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "マーティス",
+        "translated": {
+          "ko": "마티스",
+          "en": "Martis"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "ka-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "花火",
+        "translated": {
+          "ko": "하나비",
+          "en": "Hanabi"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "odetto",
+      "name": {
+        "original_lang": "ja",
+        "original": "オデット",
+        "translated": {
+          "ko": "오데트",
+          "en": "Odette"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "han-zou",
+      "name": {
+        "original_lang": "ja",
+        "original": "半蔵",
+        "translated": {
+          "ko": "한조",
+          "en": "Hanzo"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "arisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アリス",
+        "aliases": {
+          "ja": [
+            "常夜アリス"
+          ]
+        },
+        "translated": {
+          "ko": "앨리스",
+          "en": "Alice"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "roin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロイン",
+        "translated": {
+          "ko": "로인",
+          "en": "Roin"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "razuri",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラズリー",
+        "translated": {
+          "ko": "라즐리",
+          "en": "Razley"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "akasha",
+      "name": {
+        "original_lang": "ja",
+        "original": "アーカーシャ",
+        "translated": {
+          "ko": "아카샤",
+          "en": "Akasha"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "anna",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンナ",
+        "translated": {
+          "ko": "안나",
+          "en": "Anna"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "sei-mu",
+      "name": {
+        "original_lang": "ja",
+        "original": "星夢",
+        "translated": {
+          "ko": "세이무",
+          "en": "Seimu"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "eudora",
+      "name": {
+        "original_lang": "ja",
+        "original": "エウドラ",
+        "translated": {
+          "ko": "에우도라",
+          "en": "Eudora"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "orora",
+      "name": {
+        "original_lang": "ja",
+        "original": "オーロラ",
+        "translated": {
+          "ko": "오로라",
+          "en": "Aurora"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "rafaeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラファエル",
+        "translated": {
+          "ko": "라파엘",
+          "en": "Raphael"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "karimetto",
+      "name": {
+        "original_lang": "ja",
+        "original": "カリメット",
+        "translated": {
+          "ko": "칼리메트",
+          "en": "Kalimet"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "chuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "翀",
+        "aliases": {
+          "ja": [
+            "ぞん",
+            "黒龍"
+          ]
+        },
+        "translated": {
+          "ko": "존",
+          "en": "Zon"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "maiya",
+      "name": {
+        "original_lang": "ja",
+        "original": "マイヤ",
+        "translated": {
+          "ko": "마이야",
+          "en": "Maiya"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "anjera",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンジェラ",
+        "translated": {
+          "ko": "안젤라",
+          "en": "Angela"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "ginevia",
+      "name": {
+        "original_lang": "ja",
+        "original": "グィネヴィア",
+        "translated": {
+          "ko": "귀네비어",
+          "en": "Guinevere"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "shi-ryuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "子龍",
+        "translated": {
+          "ko": "자룡",
+          "en": "Zilong"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "sharu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャル",
+        "translated": {
+          "ko": "샤르",
+          "en": "Shar"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "ereshiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "エレシル",
+        "translated": {
+          "ko": "에레실",
+          "en": "Eresil"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "diga",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディガー",
+        "translated": {
+          "ko": "디거",
+          "en": "Digger"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "arugosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルゴス",
+        "translated": {
+          "ko": "아르고스",
+          "en": "Argos"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "ten-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "天照",
+        "translated": {
+          "ko": "아마테라스",
+          "en": "Amaterasu"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    },
+    {
+      "id": "fan-jini",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファン・ジニ",
+        "translated": {
+          "ko": "황진이",
+          "en": "Hwang Jini"
+        }
+      },
+      "first_appearance": {
+        "work": "akashic-chronicle"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://prtimes.jp/main/html/rd/p/000000033.000039466.html",
+      "title": "放置系RPG新作『アカシッククロニクル～黎明の黙示録』リリース日が6月3日に決定！事前登録特典が豪華！最大無料ガチャ50連＆SSRキャラを獲得できます！",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s21",
+      "url": "https://apps.apple.com/jp/app/id1555987629",
+      "title": "アカシッククロニクル~黎明の黙示録 - App Store",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s20",
+      "url": "https://x.com/AkakuroJP",
+      "title": "【公式】アカシッククロニクル～黎明の黙示録（アカクロ） (@AkakuroJP) / X",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

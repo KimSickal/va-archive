@@ -1,0 +1,512 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "akashic-chronicle",
+  "franchise_id": "akashic-chronicle",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "アカシッククロニクル～黎明の黙示録",
+    "aliases": {
+      "ja": [
+        "アカシッククロニクル〜黎明の黙示録",
+        "アカシッククロニクル",
+        "アカクロ"
+      ]
+    },
+    "translated": {
+      "ko": "아카식 크로니클 ~여명의 묵시록~",
+      "en": "Akashic Chronicle: Apocalypse of Dawn"
+    }
+  },
+  "order": 1,
+  "status": "live_service",
+  "start_date": "2021-06-03",
+  "developers": [
+    {
+      "original_lang": "en",
+      "original": "Moonton",
+      "official": {
+        "ja": "Moonton"
+      },
+      "translated": {
+        "ko": "문톤"
+      }
+    }
+  ],
+  "platforms": [
+    "ios",
+    "android"
+  ],
+  "publishers": [
+    {
+      "original_lang": "en",
+      "original": "Moonton",
+      "official": {
+        "ja": "Moonton"
+      },
+      "translated": {
+        "ko": "문톤"
+      }
+    }
+  ],
+  "note": {
+    "original_lang": "ja",
+    "original": "『モバイル・レジェンド』の世界観をもとにした放置系RPG。",
+    "translations": {
+      "ko": "『모바일 레전드』의 세계관을 바탕으로 한 방치형 RPG.",
+      "en": "An idle RPG based on the world of \"Mobile Legends\"."
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2021-06-03",
+      "source_refs": [
+        "s1",
+        "s20",
+        "s21"
+      ],
+      "credits": [
+        {
+          "character": "raira",
+          "person": "nichi-kou-ri-sai",
+          "role": "main",
+          "source_refs": [
+            "s9"
+          ]
+        },
+        {
+          "character": "shin-gaku",
+          "person": "nichi-kou-ri-sai",
+          "role": "supporting",
+          "source_refs": [
+            "s9"
+          ]
+        },
+        {
+          "character": "verusu",
+          "person": "san-den-chi-wa",
+          "role": "supporting",
+          "source_refs": [
+            "s7"
+          ]
+        },
+        {
+          "character": "tiguraru",
+          "person": "san-den-chi-wa",
+          "role": "supporting",
+          "source_refs": [
+            "s7"
+          ]
+        },
+        {
+          "character": "matisu",
+          "person": "tou-shou-ken-jin",
+          "role": "supporting",
+          "source_refs": [
+            "s10"
+          ]
+        },
+        {
+          "character": "ka-ka",
+          "person": "jou-den-rei-na",
+          "role": "supporting",
+          "source_refs": [
+            "s11"
+          ]
+        },
+        {
+          "character": "odetto",
+          "person": "jou-den-rei-na",
+          "role": "supporting",
+          "source_refs": [
+            "s17"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "han-zou",
+          "person": "rin-tai-chi",
+          "role": "supporting",
+          "source_refs": [
+            "s17"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "arisu",
+          "person": "nichi-ryuu-you-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s18"
+          ]
+        },
+        {
+          "character": "roin",
+          "person": "sa-sou-ryou-on",
+          "role": "supporting",
+          "source_refs": [
+            "s12"
+          ]
+        },
+        {
+          "character": "razuri",
+          "person": "hou-ki-ai-sei",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "akasha",
+          "person": "sou-sei-shou-ta",
+          "role": "supporting",
+          "source_refs": [
+            "s13"
+          ]
+        },
+        {
+          "character": "anna",
+          "person": "sou-sei-shou-ta",
+          "role": "supporting",
+          "source_refs": [
+            "s17"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "sei-mu",
+          "person": "den-son-yukari",
+          "role": "supporting",
+          "source_refs": [
+            "s14"
+          ]
+        },
+        {
+          "character": "eudora",
+          "person": "den-chuu-ri-kei",
+          "role": "supporting",
+          "source_refs": [
+            "s15"
+          ]
+        },
+        {
+          "character": "orora",
+          "person": "den-chuu-ri-kei",
+          "role": "supporting",
+          "source_refs": [
+            "s15"
+          ]
+        },
+        {
+          "character": "rafaeru",
+          "person": "shoku-den-ka-na",
+          "role": "supporting",
+          "source_refs": [
+            "s16"
+          ]
+        },
+        {
+          "character": "karimetto",
+          "person": "sen-chou-ryou-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s4"
+          ]
+        },
+        {
+          "character": "chuu",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "maiya",
+          "person": "shou-gan-sei-kotori",
+          "role": "supporting",
+          "source_refs": [
+            "s6"
+          ]
+        },
+        {
+          "character": "anjera",
+          "person": "shou-gan-sei-kotori",
+          "role": "supporting",
+          "source_refs": [
+            "s6"
+          ]
+        },
+        {
+          "character": "ginevia",
+          "person": "mei-chou-ka-shoku",
+          "role": "supporting",
+          "source_refs": [
+            "s17"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "shi-ryuu",
+          "person": "kou-kou-taku-ya",
+          "role": "supporting",
+          "source_refs": [
+            "s17"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "sharu",
+          "person": "ki-ta-son-ei-ri",
+          "role": "supporting",
+          "source_refs": [
+            "s17"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "ereshiru",
+          "person": "ka-tou-ei-bi-ri",
+          "role": "supporting",
+          "source_refs": [
+            "s17"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "diga",
+          "person": "ka-tou-ei-bi-ri",
+          "role": "supporting",
+          "source_refs": [
+            "s17"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "arugosu",
+          "person": "shi-an-bu-jin",
+          "role": "supporting",
+          "source_refs": [
+            "s17"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "ten-shou",
+          "person": "nou-tou-ma-bi-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s19"
+          ]
+        },
+        {
+          "character": "fan-jini",
+          "person": "you-kyuu-hi-da",
+          "role": "supporting",
+          "source_refs": [
+            "s8"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://prtimes.jp/main/html/rd/p/000000033.000039466.html",
+      "title": "放置系RPG新作『アカシッククロニクル～黎明の黙示録』リリース日が6月3日に決定！事前登録特典が豪華！最大無料ガチャ50連＆SSRキャラを獲得できます！",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://twitter.com/AkakuroJP/status/1383397329332432896",
+      "title": "【公式】アカシッククロニクル～黎明の黙示録 (@AkakuroJP) 2021年4月17日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://twitter.com/AkakuroJP/status/1380120741706883072",
+      "title": "【公式】アカシッククロニクル～黎明の黙示録 (@AkakuroJP) 2021年4月8日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s4",
+      "url": "https://twitter.com/AkakuroJP/status/1382310167765733380",
+      "title": "【公式】アカシッククロニクル～黎明の黙示録 (@AkakuroJP) 2021年4月14日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s5",
+      "url": "https://twitter.com/AkakuroJP/status/1384469396182114310",
+      "title": "【公式】アカシッククロニクル～黎明の黙示録 (@AkakuroJP) 2021年4月20日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s6",
+      "url": "https://twitter.com/AkakuroJP/status/1385934044341309441",
+      "title": "【公式】アカシッククロニクル～黎明の黙示録 (@AkakuroJP) 2021年4月24日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s7",
+      "url": "https://agrs.co.jp/information/2106071/",
+      "title": "ゲーム『アカシッククロニクル～黎明の黙示録』出演",
+      "publisher": "agency",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s8",
+      "url": "https://dengekionline.com/articles/99695/",
+      "title": "『アカシッククロニクル』新ヒーロー“ファン・ジニ（声優：羊宮妃那）”が公開 - 電撃オンライン",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s9",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%AB%98%E9%87%8C%E8%8F%9C",
+      "title": "日高里菜",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s10",
+      "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E6%B2%BC%E5%BB%BA%E4%BA%BA",
+      "title": "藤沼建人",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s11",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%B0%E9%BA%97%E5%A5%88",
+      "title": "上田麗奈",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s12",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%80%89%E7%B6%BE%E9%9F%B3",
+      "title": "佐倉綾音",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s13",
+      "url": "https://ja.wikipedia.org/wiki/%E8%92%BC%E4%BA%95%E7%BF%94%E5%A4%AA",
+      "title": "蒼井翔太",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s14",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E6%9D%91%E3%82%86%E3%81%8B%E3%82%8A",
+      "title": "田村ゆかり",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s15",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E7%90%86%E6%81%B5_%28%E5%A3%B0%E5%84%AA%29",
+      "title": "田中理恵 (声優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s16",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A4%8D%E7%94%B0%E4%BD%B3%E5%A5%88",
+      "title": "植田佳奈",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s17",
+      "url": "https://nekolog.jp/games/akakuro/",
+      "title": "【アカクロ】声優（CV）・キャラクター一覧【アカシッククロニクル】",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s18",
+      "url": "https://twitter.com/AkakuroJP/status/1658383743957221376",
+      "title": "【公式】アカシッククロニクル～黎明の黙示録 (@AkakuroJP) 2023年5月16日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s19",
+      "url": "https://www.4gamer.net/games/560/G056027/20210603138/",
+      "title": "【PR】始めるなら最大100連無料の今！　配信されたばかりの放置系RPG「アカシッククロニクル〜黎明の黙示録」プレイレポート",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s21",
+      "url": "https://apps.apple.com/jp/app/id1555987629",
+      "title": "アカシッククロニクル~黎明の黙示録 - App Store",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s20",
+      "url": "https://x.com/AkakuroJP",
+      "title": "【公式】アカシッククロニクル～黎明の黙示録（アカクロ） (@AkakuroJP) / X",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-12"
+    },
+    "skill_version": "0.10.0"
+  }
+}

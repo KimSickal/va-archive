@@ -1,0 +1,18 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-12-shumatsu-no-akasha-nattsu-voice",
+  "date": "2026-12-12",
+  "kind": "field_value",
+  "subjects": [
+    { "kind": "credit", "id": "shumatsu-no-akasha#0#24", "field": "/versions/0/credits/24/person" }
+  ],
+  "decision": "미결(unresolved). ナッツ 크레딧은 豊崎愛生(hou-ki-ai-sei)로 두고 verification을 unverified → disputed로 바꿈. 이견 note(鵜澤正太郎 기재 공략 위키) 유지. 추천안: 豊崎愛生 유지",
+  "rationale": "양쪽 모두 Tier 3. 鵜澤正太郎: gamerch 개별 페이지(231140) 프로필 CV란뿐이고, 바로 앞 페이지 「群衆心理」カオス(231132)의 CV와 같은 값(顕現日·身長은 서로 다름)이라 CV란 복사 오류 가능성이 있다. 豊崎愛生: 팬 채널(SilentCroweS, 2022-01-09) 追憶 음성 영상 설명 '追憶「くるみ割り人形」ナッツ CV #豊崎愛生'로 실제 게임 음성을 담은 영상이며, 챕터명 '謙遜な騎士ちゃん'과 프로필(155cm/42kg)은 여성 캐릭터 쪽에 맞는다. 豊崎愛生는 공식 사인 색지 캠페인(2021-07-14)으로 출연이 확인된 성우(カリン)다. 공식 캐릭터 목록·nekolog·ja.wikipedia(두 성우 문서) 어디에도 ナッツ 기재가 없어 1·2등급 근거로 확정하지 못함",
+  "evidence": [
+    { "url": "https://www.youtube.com/watch?v=tgzozralKoo", "quote": "追憶「くるみ割り人形」ナッツ　CV #豊崎愛生", "tier": 3 },
+    { "url": "https://gamerch.com/akashabook/231140", "quote": "原典 くるみ割り人形とねずみの王様 … ＣＶ 鵜澤正太郎 … 155cm 42kg", "tier": 3 },
+    { "url": "https://gamerch.com/akashabook/231132", "quote": "原典 群衆心理 … ＣＶ 鵜澤正太郎 … 165cm 45kg", "tier": 3 },
+    { "url": "https://x.com/akashabook_jp/status/1415219516418707458", "quote": "#豊崎愛生 さんの #声優直筆サイン色紙 をプレゼント", "tier": 1 }
+  ],
+  "decided_by": "mediator"
+}
