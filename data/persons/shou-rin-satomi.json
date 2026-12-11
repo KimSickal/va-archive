@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-rin-satomi",
+  "slug": "shou-rin-satomi",
+  "name": {
+    "original_lang": "ja",
+    "original": "小林さとみ",
+    "translated": {
+      "ko": "고바야시 사토미",
+      "en": "Satomi Kobayashi"
+    },
+    "aliases": {
+      "ja": [
+        "こばやしさとみ"
+      ]
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E3%81%95%E3%81%A8%E3%81%BF"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E3%81%95%E3%81%A8%E3%81%BF",
+      "title": "小林さとみ - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

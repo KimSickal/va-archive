@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ta-den-yuu-kai",
+  "slug": "ta-den-yuu-kai",
+  "name": {
+    "original_lang": "ja",
+    "original": "太田悠介",
+    "translated": {
+      "ko": "오타 유스케",
+      "en": "Yusuke Ota"
+    },
+    "aliases": {
+      "ja": [
+        "おおたゆうすけ"
+      ]
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1991-02-11",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E7%94%B0%E6%82%A0%E4%BB%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E7%94%B0%E6%82%A0%E4%BB%8B",
+      "title": "太田悠介 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

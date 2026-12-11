@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ei-hou-you",
+  "slug": "ei-hou-you",
+  "name": {
+    "original_lang": "ja",
+    "original": "永峰遙",
+    "translated": {
+      "ko": "나가미네 하루카",
+      "en": "Haruka Nagamine"
+    },
+    "aliases": {
+      "ja": [
+        "ながみねはるか"
+      ]
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1989-02-24",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E5%B3%B0%E9%81%99"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E5%B3%B0%E9%81%99",
+      "title": "永峰遙 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

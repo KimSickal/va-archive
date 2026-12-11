@@ -1,0 +1,896 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "uchi-no-shisho-wa-shippo-ga-nai",
+  "title": {
+    "original_lang": "ja",
+    "original": "うちの師匠はしっぽがない",
+    "official": {
+      "en": "My Master Has No Tail"
+    },
+    "aliases": {
+      "ja": [
+        "うちのししょうはしっぽがない"
+      ],
+      "ko": [
+        "우리 스승님은 꼬리가 없다"
+      ],
+      "en": [
+        "Uchi no Shishō wa Shippo ga Nai"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%A1%E3%81%AE%E5%B8%AB%E5%8C%A0%E3%81%AF%E3%81%97%E3%81%A3%E3%81%BD%E3%81%8C%E3%81%AA%E3%81%84",
+    "en": "https://en.wikipedia.org/wiki/My_Master_Has_No_Tail"
+  },
+  "characters": [
+    {
+      "id": "mameda",
+      "name": {
+        "original_lang": "ja",
+        "original": "まめだ",
+        "translated": {
+          "ko": "마메다",
+          "en": "Mameda"
+        }
+      },
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "tai-koku-tei-bun-ko",
+      "name": {
+        "original_lang": "ja",
+        "original": "大黒亭文狐",
+        "translated": {
+          "ko": "다이코쿠테이 분코",
+          "en": "Bunko Daikokutei"
+        },
+        "aliases": {
+          "ja": [
+            "だいこくていぶんこ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "chin-shirara",
+      "name": {
+        "original_lang": "ja",
+        "original": "椿しらら",
+        "translated": {
+          "ko": "쓰바키 시라라",
+          "en": "Shirara Tsubaki"
+        },
+        "aliases": {
+          "ja": [
+            "つばきしらら"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "chin-haku-dan-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "椿白團治",
+        "translated": {
+          "ko": "쓰바키 뱌쿠단지",
+          "en": "Byakudanji Tsubaki"
+        },
+        "aliases": {
+          "ja": [
+            "つばきびゃくだんじ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "mu-no-en-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "霧の圓紫",
+        "translated": {
+          "ko": "기리노 엔시",
+          "en": "Enshi Kirino"
+        },
+        "aliases": {
+          "ja": [
+            "きりのえんし"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "kei-hi-ju-ka-ka-ryoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "恵比寿家歌緑",
+        "translated": {
+          "ko": "에비스야 우타로쿠",
+          "en": "Utaroku Ebisuya"
+        },
+        "aliases": {
+          "ja": [
+            "えびすやうたろく"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "tai-koku-tei-bun-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "大黒亭文鳥",
+        "translated": {
+          "ko": "다이코쿠테이 분초",
+          "en": "Buncho Daikokutei"
+        },
+        "aliases": {
+          "ja": [
+            "だいこくていぶんちょう"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "saku-ji-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "作次郎",
+        "translated": {
+          "ko": "사쿠지로",
+          "en": "Sakujiro"
+        }
+      },
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "o-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "お松",
+        "translated": {
+          "ko": "오마쓰",
+          "en": "Omatsu"
+        }
+      },
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "shou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "小糸",
+        "translated": {
+          "ko": "고이토",
+          "en": "Koito"
+        }
+      },
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "rakuda",
+      "name": {
+        "original_lang": "ja",
+        "original": "らくだ",
+        "translated": {
+          "ko": "라쿠다",
+          "en": "Rakuda"
+        }
+      },
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "mameda-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "まめだ父",
+        "translated": {
+          "ko": "마메다의 아버지",
+          "en": "Mameda's father"
+        }
+      },
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "ten-shin-chan",
+      "name": {
+        "original_lang": "ja",
+        "original": "天神ちゃん",
+        "translated": {
+          "ko": "덴진 짱",
+          "en": "Tenjin-chan"
+        },
+        "aliases": {
+          "ja": [
+            "てんじんちゃん"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "chou-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "長老",
+        "translated": {
+          "ko": "장로",
+          "en": "Elder"
+        }
+      },
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "hei-hei-ei",
+      "name": {
+        "original_lang": "ja",
+        "original": "平兵衛",
+        "translated": {
+          "ko": "헤이베",
+          "en": "Heibe"
+        },
+        "aliases": {
+          "ja": [
+            "へいべえ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "en-u",
+      "name": {
+        "original_lang": "ja",
+        "original": "圓雨",
+        "translated": {
+          "ko": "엔우",
+          "en": "En'u"
+        }
+      },
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "kei-kan-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官1",
+        "translated": {
+          "ko": "경관 1",
+          "en": "Police officer 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "kei-kan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官2",
+        "translated": {
+          "ko": "경관 2",
+          "en": "Police officer 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "kei-kan-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官3",
+        "translated": {
+          "ko": "경관 3",
+          "en": "Police officer 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "kei-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官",
+        "translated": {
+          "ko": "경관",
+          "en": "Police officer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "wa-ka-shi-oku-jo-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "和菓子屋女将",
+        "translated": {
+          "ko": "화과자 가게 안주인",
+          "en": "Wagashi shop proprietress"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "dan-sei-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性客",
+        "translated": {
+          "ko": "남성 손님",
+          "en": "Male customer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "ojisan-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "おじさん1",
+        "translated": {
+          "ko": "아저씨 1",
+          "en": "Middle-aged man 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "gyo-oku",
+      "name": {
+        "original_lang": "ja",
+        "original": "魚屋",
+        "translated": {
+          "ko": "생선 가게 주인",
+          "en": "Fishmonger"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "kyaku-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "客1",
+        "translated": {
+          "ko": "손님 1",
+          "en": "Customer 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "dan-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "男A",
+        "translated": {
+          "ko": "남자 A",
+          "en": "Man A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "yakuza-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤクザ2",
+        "translated": {
+          "ko": "야쿠자 2",
+          "en": "Yakuza 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "oyaji",
+      "name": {
+        "original_lang": "ja",
+        "original": "オヤジ",
+        "translated": {
+          "ko": "아저씨",
+          "en": "Old man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "yakuza-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤクザ1",
+        "translated": {
+          "ko": "야쿠자 1",
+          "en": "Yakuza 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "jaku-ri-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "若狸B",
+        "translated": {
+          "ko": "젊은 너구리 B",
+          "en": "Young tanuki B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "gei-sha-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "芸者1",
+        "translated": {
+          "ko": "게이샤 1",
+          "en": "Geisha 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "jaku-ri-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "若狸A",
+        "translated": {
+          "ko": "젊은 너구리 A",
+          "en": "Young tanuki A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "shaku-kin-shu-ri-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "借金取り1",
+        "translated": {
+          "ko": "빚쟁이 1",
+          "en": "Debt collector 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "狸",
+        "translated": {
+          "ko": "너구리",
+          "en": "Tanuki"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "gei-sha-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "芸者2",
+        "translated": {
+          "ko": "게이샤 2",
+          "en": "Geisha 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "ko": "아이",
+          "en": "Child"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "女",
+        "translated": {
+          "ko": "여자",
+          "en": "Woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "obasan",
+      "name": {
+        "original_lang": "ja",
+        "original": "おばさん",
+        "translated": {
+          "ko": "아주머니",
+          "en": "Middle-aged woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "gei-sha-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "芸者3",
+        "translated": {
+          "ko": "게이샤 3",
+          "en": "Geisha 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "wa-ka-shi-oku-shu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "和菓子屋主人",
+        "translated": {
+          "ko": "화과자 가게 주인",
+          "en": "Wagashi shop owner"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "kyou-ri-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "競り手",
+        "translated": {
+          "ko": "경매 참가자",
+          "en": "Bidder"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "dan-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "男D",
+        "translated": {
+          "ko": "남자 D",
+          "en": "Man D"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "yakuza-2-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤクザ2",
+        "translated": {
+          "ko": "야쿠자 2",
+          "en": "Yakuza 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "shaku-kin-shu-ri-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "借金取り4",
+        "translated": {
+          "ko": "빚쟁이 4",
+          "en": "Debt collector 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "ojisan",
+      "name": {
+        "original_lang": "ja",
+        "original": "おじさん",
+        "translated": {
+          "ko": "아저씨",
+          "en": "Middle-aged man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "ojisan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "おじさん2",
+        "translated": {
+          "ko": "아저씨 2",
+          "en": "Middle-aged man 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "yakuza-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤクザ3",
+        "translated": {
+          "ko": "야쿠자 3",
+          "en": "Yakuza 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "kyaku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "客2",
+        "translated": {
+          "ko": "손님 2",
+          "en": "Customer 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "dan-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "男C",
+        "translated": {
+          "ko": "남자 C",
+          "en": "Man C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "yakuza-1-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤクザ1",
+        "translated": {
+          "ko": "야쿠자 1",
+          "en": "Yakuza 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "dan-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "男B",
+        "translated": {
+          "ko": "남자 B",
+          "en": "Man B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "kan-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客",
+        "translated": {
+          "ko": "관객",
+          "en": "Audience member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "shaku-kin-shu-ri-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "借金取り2",
+        "translated": {
+          "ko": "빚쟁이 2",
+          "en": "Debt collector 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    },
+    {
+      "id": "dai-tei-shi-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "内弟子D",
+        "translated": {
+          "ko": "내제자 D",
+          "en": "Live-in apprentice D"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "uchi-no-shisho-wa-shippo-ga-nai-tv"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%A1%E3%81%AE%E5%B8%AB%E5%8C%A0%E3%81%AF%E3%81%97%E3%81%A3%E3%81%BD%E3%81%8C%E3%81%AA%E3%81%84",
+      "title": "うちの師匠はしっぽがない - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/My_Master_Has_No_Tail",
+      "title": "My Master Has No Tail - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://pickle.plus/kr/ott/%EC%9A%B0%EB%A6%AC-%EC%8A%A4%EC%8A%B9%EB%8B%98%EC%9D%80-%EA%BC%AC%EB%A6%AC%EA%B0%80-%EC%97%86%EB%8B%A4-%EB%8B%A4%EC%8B%9C%EB%B3%B4%EA%B8%B0-%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4",
+      "title": "'우리 스승님은 꼬리가 없다' 어디서 볼 수 있나요?",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

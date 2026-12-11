@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-den-minami",
+  "slug": "shou-den-minami",
+  "name": {
+    "original_lang": "ja",
+    "original": "篠田みなみ",
+    "translated": {
+      "ko": "시노다 미나미",
+      "en": "Minami Shinoda"
+    },
+    "aliases": {
+      "ja": [
+        "しのだみなみ"
+      ]
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1994-06-03",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%AF%A0%E7%94%B0%E3%81%BF%E3%81%AA%E3%81%BF"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AF%A0%E7%94%B0%E3%81%BF%E3%81%AA%E3%81%BF",
+      "title": "篠田みなみ - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
