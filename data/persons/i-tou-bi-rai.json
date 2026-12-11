@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "i-tou-bi-rai",
+  "slug": "miku-ito",
+  "name": {
+    "original_lang": "ja",
+    "original": "伊藤美来",
+    "latin": "Miku Ito",
+    "aliases": {
+      "ja": [
+        "いとうみく"
+      ],
+      "ko": [
+        "이토 미쿠"
+      ]
+    },
+    "translated": {
+      "en": "Miku Ito"
+    }
+  },
+  "gender": "female",
+  "birth": "1996-10-12",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%97%A4%E7%BE%8E%E6%9D%A5"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%97%A4%E7%BE%8E%E6%9D%A5",
+      "title": "伊藤美来",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
