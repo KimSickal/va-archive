@@ -1,0 +1,1282 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "tesla-note",
+  "title": {
+    "original_lang": "ja",
+    "original": "テスラノート",
+    "official": {
+      "ko": "테슬라 노트",
+      "en": "Tesla Note"
+    },
+    "aliases": {
+      "en": [
+        "TESLA NOTE"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%B9%E3%83%A9%E3%83%8E%E3%83%BC%E3%83%88",
+    "en": "https://en.wikipedia.org/wiki/Tesla_Note"
+  },
+  "characters": [
+    {
+      "id": "kon-rai-bo-tan",
+      "name": {
+        "original_lang": "ja",
+        "original": "根来牡丹",
+        "latin": "Botan Negoro",
+        "translated": {
+          "ko": "네고로 보탄",
+          "en": "Botan Negoro"
+        },
+        "aliases": {
+          "ja": [
+            "ねごろぼたん"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "kuruma",
+      "name": {
+        "original_lang": "ja",
+        "original": "クルマ",
+        "latin": "Kuruma",
+        "translated": {
+          "ko": "쿠루마",
+          "en": "Kuruma"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "kou-shou-ryuu-shi-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "高松隆之助",
+        "latin": "Ryunosuke Takamatsu",
+        "translated": {
+          "ko": "다카마쓰 류노스케",
+          "en": "Ryunosuke Takamatsu"
+        },
+        "aliases": {
+          "ja": [
+            "たかまつりゅうのすけ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "mikki-mira",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミッキー・ミラー",
+        "latin": "Mickey Miller",
+        "translated": {
+          "ko": "미키 밀러",
+          "en": "Mickey Miller"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-mickey-to-oliver-no-agent-yosei-koza"
+      }
+    },
+    {
+      "id": "oriba-sonton",
+      "name": {
+        "original_lang": "ja",
+        "original": "オリバー・ソーントン",
+        "latin": "Oliver Thornton",
+        "translated": {
+          "ko": "올리버 손턴",
+          "en": "Oliver Thornton"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-mickey-to-oliver-no-agent-yosei-koza"
+      }
+    },
+    {
+      "id": "hyou-ken-kyou-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "氷見恭平",
+        "latin": "Kyohei Himi",
+        "translated": {
+          "ko": "히미 쿄헤이",
+          "en": "Kyohei Himi"
+        },
+        "aliases": {
+          "ja": [
+            "ひみきょうへい"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "kon-rai-shin-go",
+      "name": {
+        "original_lang": "ja",
+        "original": "根来甚吾",
+        "latin": "Jingo Negoro",
+        "translated": {
+          "ko": "네고로 진고",
+          "en": "Jingo Negoro"
+        },
+        "aliases": {
+          "ja": [
+            "ねごろじんご"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "chou-kai-ken-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "鳥海賢介",
+        "latin": "Kensuke Toriumi",
+        "translated": {
+          "ko": "도리우미 켄스케",
+          "en": "Kensuke Toriumi"
+        },
+        "aliases": {
+          "ja": [
+            "とりうみけんすけ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "riri-sutainemu",
+      "name": {
+        "original_lang": "ja",
+        "original": "リリー・スタイネム",
+        "translated": {
+          "ko": "릴리 스타이넘",
+          "en": "Lily Steinem"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "pino",
+      "name": {
+        "original_lang": "ja",
+        "original": "ピノ",
+        "latin": "Pino",
+        "translated": {
+          "ko": "피노",
+          "en": "Pino"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "erumo",
+      "name": {
+        "original_lang": "ja",
+        "original": "エルモ",
+        "latin": "Elmo",
+        "translated": {
+          "ko": "엘모",
+          "en": "Elmo"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "mr-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "Mr.D",
+        "latin": "Mr. D",
+        "translated": {
+          "ko": "Mr.D",
+          "en": "Mr. D"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "kon-rai-san-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "根来算子",
+        "translated": {
+          "ko": "네고로 카즈코",
+          "en": "Kazuko Negoro"
+        },
+        "aliases": {
+          "ja": [
+            "ねごろかずこ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "tai-tou-tai-wa",
+      "name": {
+        "original_lang": "ja",
+        "original": "大東大和",
+        "translated": {
+          "ko": "다이토 야마토",
+          "en": "Yamato Daito"
+        },
+        "aliases": {
+          "ja": [
+            "だいとうやまと"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "tesura",
+      "name": {
+        "original_lang": "ja",
+        "original": "テスラ",
+        "latin": "Tesla",
+        "translated": {
+          "ko": "테슬라",
+          "en": "Tesla"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "bai-den-chi-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "梅田莉子",
+        "latin": "Riko Umeda",
+        "translated": {
+          "ko": "우메다 리코",
+          "en": "Riko Umeda"
+        },
+        "aliases": {
+          "ja": [
+            "うめだりこ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "tai-en-bi-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "大垣美咲",
+        "latin": "Misaki Ogaki",
+        "translated": {
+          "ko": "오가키 미사키",
+          "en": "Misaki Ogaki"
+        },
+        "aliases": {
+          "ja": [
+            "おおがきみさき"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "nan-boku-shou-ta",
+      "name": {
+        "original_lang": "ja",
+        "original": "楠木翔太",
+        "latin": "Shota Kusunoki",
+        "translated": {
+          "ko": "구스노키 쇼타",
+          "en": "Shota Kusunoki"
+        },
+        "aliases": {
+          "ja": [
+            "くすのきしょうた"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "pureizu",
+      "name": {
+        "original_lang": "ja",
+        "original": "プレイズ",
+        "latin": "Prays",
+        "translated": {
+          "ko": "프레이즈",
+          "en": "Prays"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "teone",
+      "name": {
+        "original_lang": "ja",
+        "original": "テオーネ",
+        "latin": "Theone",
+        "translated": {
+          "ko": "테오네",
+          "en": "Theone"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "haoran",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハオラン",
+        "latin": "Haoran",
+        "translated": {
+          "ko": "하오란",
+          "en": "Haoran"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "boze",
+      "name": {
+        "original_lang": "ja",
+        "original": "ボゼ",
+        "latin": "Boze",
+        "translated": {
+          "ko": "보제",
+          "en": "Boze"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "serugei",
+      "name": {
+        "original_lang": "ja",
+        "original": "セルゲイ",
+        "latin": "Sergei",
+        "translated": {
+          "ko": "세르게이",
+          "en": "Sergei"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "egoru",
+      "name": {
+        "original_lang": "ja",
+        "original": "エゴール",
+        "latin": "Egor",
+        "translated": {
+          "ko": "예고르",
+          "en": "Egor"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "soku-kin",
+      "name": {
+        "original_lang": "ja",
+        "original": "側近",
+        "translated": {
+          "ko": "측근",
+          "en": "Aide"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "girigosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギリーゴス",
+        "latin": "Gilgos",
+        "translated": {
+          "ko": "길리고스",
+          "en": "Gilgos"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "omaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "オマール",
+        "latin": "Omar",
+        "translated": {
+          "ko": "오마르",
+          "en": "Omar"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "petta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ペッター",
+        "latin": "Petter",
+        "translated": {
+          "ko": "페테르",
+          "en": "Petter"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "sofi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ソフィー",
+        "latin": "Sophie",
+        "translated": {
+          "ko": "소피",
+          "en": "Sophie"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "ruise",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルイーセ",
+        "latin": "Louise",
+        "translated": {
+          "ko": "루이세",
+          "en": "Louise"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "kyuu-ji-kei-no-kyuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "鳩時計の鳩",
+        "translated": {
+          "ko": "뻐꾸기시계의 비둘기",
+          "en": "Cuckoo clock pigeon"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-jou-sou-bu",
+      "name": {
+        "original_lang": "ja",
+        "original": "艦上層部",
+        "translated": {
+          "ko": "함선 상층부",
+          "en": "Ship executive"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kin-ko-ban",
+      "name": {
+        "original_lang": "ja",
+        "original": "金庫番",
+        "translated": {
+          "ko": "금고지기",
+          "en": "Safe keeper"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "anaunsa",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナウンサー",
+        "translated": {
+          "ko": "아나운서",
+          "en": "Announcer"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "opereta",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター",
+        "translated": {
+          "ko": "오퍼레이터",
+          "en": "Operator"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "opereta-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 2",
+        "translated": {
+          "ko": "오퍼레이터 2",
+          "en": "Operator 2"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "opereta-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 3",
+        "translated": {
+          "ko": "오퍼레이터 3",
+          "en": "Operator 3"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mafia-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "マフィア1",
+        "translated": {
+          "ko": "마피아 1",
+          "en": "Mafia member 1"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mafia-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "マフィア2",
+        "translated": {
+          "ko": "마피아 2",
+          "en": "Mafia member 2"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mafia-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "マフィア3",
+        "translated": {
+          "ko": "마피아 3",
+          "en": "Mafia member 3"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mafia-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "マフィア4",
+        "translated": {
+          "ko": "마피아 4",
+          "en": "Mafia member 4"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mafia-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "マフィア5",
+        "translated": {
+          "ko": "마피아 5",
+          "en": "Mafia member 5"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性1",
+        "translated": {
+          "ko": "남성 1",
+          "en": "Man 1"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei-1-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性1 2",
+        "translated": {
+          "ko": "남성 1 (2)",
+          "en": "Man 1 (2)"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei-1-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性1 3",
+        "translated": {
+          "ko": "남성 1 (3)",
+          "en": "Man 1 (3)"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性2",
+        "translated": {
+          "ko": "남성 2",
+          "en": "Man 2"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei-2-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性2 2",
+        "translated": {
+          "ko": "남성 2 (2)",
+          "en": "Man 2 (2)"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性3",
+        "translated": {
+          "ko": "남성 3",
+          "en": "Man 3"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性4",
+        "translated": {
+          "ko": "남성 4",
+          "en": "Man 4"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性5",
+        "translated": {
+          "ko": "남성 5",
+          "en": "Man 5"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shoku-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "職員",
+        "translated": {
+          "ko": "직원",
+          "en": "Staff"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hei-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "兵士2",
+        "translated": {
+          "ko": "병사 2",
+          "en": "Soldier 2"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yonasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヨナス",
+        "latin": "Jonas",
+        "translated": {
+          "ko": "요나스",
+          "en": "Jonas"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "jou-sou-bu-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "上層部1",
+        "translated": {
+          "ko": "상층부 1",
+          "en": "Upper management 1"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jou-sou-bu-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "上層部2",
+        "translated": {
+          "ko": "상층부 2",
+          "en": "Upper management 2"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jou-sou-bu-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "上層部3",
+        "translated": {
+          "ko": "상층부 3",
+          "en": "Upper management 3"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shitsu-tou-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "執刀医",
+        "translated": {
+          "ko": "집도의",
+          "en": "Surgeon"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ejison",
+      "name": {
+        "original_lang": "ja",
+        "original": "エジソン",
+        "latin": "Edison",
+        "translated": {
+          "ko": "에디슨",
+          "en": "Edison"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "pairotto",
+      "name": {
+        "original_lang": "ja",
+        "original": "パイロット",
+        "translated": {
+          "ko": "파일럿",
+          "en": "Pilot"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sen-dai-kei-bi-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "船内警備員",
+        "translated": {
+          "ko": "선내 경비원",
+          "en": "Onboard security guard"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-satsu-kan-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "警察官1",
+        "translated": {
+          "ko": "경찰관 1",
+          "en": "Police officer 1"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-satsu-kan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "警察官2",
+        "translated": {
+          "ko": "경찰관 2",
+          "en": "Police officer 2"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hi-jou-anaunsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "非常アナウンス",
+        "translated": {
+          "ko": "비상 안내 방송",
+          "en": "Emergency announcement"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bi-na-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "美奈子",
+        "latin": "Minako",
+        "translated": {
+          "ko": "미나코",
+          "en": "Minako"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      }
+    },
+    {
+      "id": "bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "母親",
+        "translated": {
+          "ko": "어머니",
+          "en": "Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kou-kou-sei-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "高校生1",
+        "translated": {
+          "ko": "고등학생 1",
+          "en": "High school student 1"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kou-kou-sei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "高校生2",
+        "translated": {
+          "ko": "고등학생 2",
+          "en": "High school student 2"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "ko": "아이",
+          "en": "Child"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-bi-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "警備員",
+        "translated": {
+          "ko": "경비원",
+          "en": "Security guard"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-go-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "看護師",
+        "translated": {
+          "ko": "간호사",
+          "en": "Nurse"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kun-ren-sei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "訓練生2",
+        "translated": {
+          "ko": "훈련생 2",
+          "en": "Trainee 2"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tou-san-kyaku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "登山客2",
+        "translated": {
+          "ko": "등산객 2",
+          "en": "Climber 2"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "suri-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "スリ男",
+        "translated": {
+          "ko": "소매치기 남자",
+          "en": "Pickpocket"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "soldier-1",
+      "name": {
+        "original_lang": "en",
+        "original": "Soldier 1",
+        "translated": {
+          "ko": "병사 1",
+          "ja": "兵士1"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "trainee-1",
+      "name": {
+        "original_lang": "en",
+        "original": "Trainee 1",
+        "translated": {
+          "ko": "훈련생 1",
+          "ja": "訓練生1"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "trainee-3",
+      "name": {
+        "original_lang": "en",
+        "original": "Trainee 3",
+        "translated": {
+          "ko": "훈련생 3",
+          "ja": "訓練生3"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "climber-1",
+      "name": {
+        "original_lang": "en",
+        "original": "Climber 1",
+        "translated": {
+          "ko": "등산객 1",
+          "ja": "登山客1"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "policeman",
+      "name": {
+        "original_lang": "en",
+        "original": "Policeman",
+        "translated": {
+          "ko": "경찰관",
+          "ja": "警察官"
+        }
+      },
+      "first_appearance": {
+        "work": "tesla-note-tv"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%B9%E3%83%A9%E3%83%8E%E3%83%BC%E3%83%88",
+      "title": "テスラノート - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/Tesla_Note",
+      "title": "Tesla Note - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://teslanote.net/staffcast/",
+      "title": "STAFF&CAST | TVアニメ『テスラノート』公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24243",
+      "title": "Tesla Note (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

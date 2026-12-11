@@ -1,0 +1,133 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "tesla-note-mickey-to-oliver-no-agent-yosei-koza",
+  "franchise_id": "tesla-note",
+  "title": {
+    "original_lang": "ja",
+    "original": "ミッキーとオリバーのエージェント養成講座",
+    "aliases": {
+      "ja": [
+        "テスラノート ミッキーとオリバーのエージェント養成講座"
+      ],
+      "en": [
+        "Mickey to Oliver no Agent Yousei Kouza"
+      ]
+    },
+    "translated": {
+      "ko": "미키와 올리버의 에이전트 양성 강좌",
+      "en": "Mickey and Oliver's Agent Training Course"
+    }
+  },
+  "type": "anime_ona",
+  "order": 1,
+  "status": "finished",
+  "start_date": "2021-09-29",
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "ダブトゥーンスタジオ",
+      "official": {
+        "en": "W-Toon Studio"
+      },
+      "translated": {
+        "ko": "더블툰 스튜디오"
+      }
+    }
+  ],
+  "note": {
+    "original_lang": "ja",
+    "original": "YouTube・公式Twitterで配信されたショートアニメ。第0話「始まり」は公式Twitter・公式サイト、第14話「追加講義」はBlu-ray BOXに収録",
+    "translations": {
+      "ko": "YouTube·공식 트위터로 공개된 쇼트 애니메이션. 제0화 「시작」은 공식 트위터·공식 사이트, 제14화 「추가 강의」는 Blu-ray BOX에 수록",
+      "en": "Short anime released on YouTube and the official Twitter. Episode 0 \"Hajimari\" on the official Twitter/site; episode 14 \"Tsuika Kogi\" included in the Blu-ray BOX"
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2021-09-29",
+      "source_refs": [
+        "s1",
+        "s2"
+      ],
+      "credits": [
+        {
+          "character": "mikki-mira",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "oriba-sonton",
+          "person": "shin-koku-kou-shi",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://teslanote.net/news/280/",
+      "title": "ショートアニメ「ミッキーとオリバーのエージェント養成講座」追加制作が決定！ | TVアニメ『テスラノート』公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/Web%E3%82%A2%E3%83%8B%E3%83%A1",
+      "title": "Webアニメ - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.livechart.me/anime/10826",
+      "title": "Mickey to Oliver no Agent Yousei Kouza - LiveChart.me",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%96%E3%83%88%E3%82%A5%E3%83%BC%E3%83%B3%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA",
+      "title": "ダブトゥーンスタジオ - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-11"
+    },
+    "skill_version": "0.10.0"
+  }
+}

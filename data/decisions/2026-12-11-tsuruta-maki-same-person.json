@@ -1,0 +1,18 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-11-tsuruta-maki-same-person",
+  "date": "2026-12-11",
+  "kind": "same_person",
+  "subjects": [
+    { "kind": "person", "id": "maki-tsuruta" },
+    { "kind": "person", "id": "kaku-den-shin-ki" }
+  ],
+  "decision": "같은 사람. 영어 원어 인물 maki-tsuruta를 일본어 원어 鶴田真希(내부 ID kaku-den-shin-ki, slug maki-tsuruta, latin은 소속사 공식 표기 Maki Tsuruta)로 바꾸고 data/persons/maki-tsuruta.json 삭제. 異世界美少女受肉おじさんと TV(女性)·テスラノート TV(ルイーセ) 크레딧을 kaku-den-shin-ki로 변경. 옛 ID maki-tsuruta는 새 slug와 같아 URL이 유지되므로 redirects 없음(검증 규칙상 사용 중인 slug는 redirect 불가)",
+  "rationale": "ANN people 162858(기존 레코드의 유일한 출처)의 native name이 鶴田真希. ja.wikipedia 鶴田真希(青二プロダクション 소속 여성 성우) 출연란에 テスラノート(ルイーセ)와 異世界美少女受肉おじさんと(女性)가 함께 있어 두 크레딧이 같은 사람. 青二プロダクション 프로필 표기 'つるた まき / Maki Tsuruta'. 일본어 이름이 확인되면 영어 원어로 두지 않는 규칙에 따라 ja 원어로 전환",
+  "evidence": [
+    { "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=162858", "quote": "鶴田 真希", "tier": 2 },
+    { "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E7%94%B0%E7%9C%9F%E5%B8%8C", "quote": "異世界美少女受肉おじさんと（女性）", "tier": 2 },
+    { "url": "https://www.aoni.co.jp/search/tsuruta-maki.html", "quote": "つるた まき　/　Maki Tsuruta", "tier": 1 }
+  ],
+  "decided_by": "mediator"
+}

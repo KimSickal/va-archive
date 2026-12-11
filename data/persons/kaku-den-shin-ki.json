@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kaku-den-shin-ki",
+  "slug": "maki-tsuruta",
+  "name": {
+    "original_lang": "ja",
+    "original": "鶴田真希",
+    "latin": "Maki Tsuruta",
+    "aliases": {
+      "ja": [
+        "つるたまき"
+      ]
+    },
+    "translated": {
+      "ko": "츠루타 마키",
+      "en": "Maki Tsuruta"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "青二プロダクション",
+        "latin": "Aoni Production",
+        "translated": {
+          "ko": "아오니 프로덕션",
+          "en": "Aoni Production"
+        }
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E7%94%B0%E7%9C%9F%E5%B8%8C"
+  },
+  "links": [
+    {
+      "kind": "agency",
+      "url": "https://www.aoni.co.jp/search/tsuruta-maki.html"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=162858",
+      "title": "Maki Tsuruta - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E7%94%B0%E7%9C%9F%E5%B8%8C",
+      "title": "鶴田真希 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.aoni.co.jp/search/tsuruta-maki.html",
+      "title": "鶴田 真希 | 株式会社青二プロダクション",
+      "publisher": "agency",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
