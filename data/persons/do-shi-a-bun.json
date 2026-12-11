@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "do-shi-a-bun",
+  "slug": "afumi-hashi",
+  "name": {
+    "original_lang": "ja",
+    "original": "土師亜文",
+    "latin": "Afumi Hashi",
+    "aliases": {
+      "ja": [
+        "はしあふみ"
+      ]
+    },
+    "translated": {
+      "ko": "하시 아후미",
+      "en": "Afumi Hashi"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1990-05-09",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E5%B8%AB%E4%BA%9C%E6%96%87"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E5%B8%AB%E4%BA%9C%E6%96%87",
+      "title": "土師亜文",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "runway-de-waratte-mini-anime",
+  "franchise_id": "runway-de-waratte",
+  "type": "anime_ona",
+  "title": {
+    "original_lang": "ja",
+    "original": "ランウェイで笑って ミニアニメ",
+    "translated": {
+      "ko": "런웨이에서 웃어줘 미니 애니메이션",
+      "en": "Smile Down the Runway Mini Anime"
+    }
+  },
+  "order": 2,
+  "status": "finished",
+  "start_date": "2019-11-05",
+  "end_date": "2020-03-03",
+  "episodes": 35,
+  "note": {
+    "original_lang": "ja",
+    "original": "TVアニメ公式Twitterで公開されたミニアニメ（第1弾〜第35弾）。TVer・AbemaTV・GYAO!でも配信",
+    "translations": {
+      "ko": "TV 애니메이션 공식 트위터에 공개된 미니 애니메이션(제1탄~제35탄). TVer·AbemaTV·GYAO!에서도 배포",
+      "en": "Mini anime posted on the TV anime's official Twitter (parts 1–35); also streamed on TVer, AbemaTV and GYAO!"
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2019-11-05",
+      "last_release_date": "2020-03-03",
+      "credits": [],
+      "source_refs": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://runway-anime.com/minianime/",
+      "title": "MOVIE – TVアニメ『ランウェイで笑って』公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-12"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-hon-man-ta",
+  "slug": "manta-yamamoto",
+  "name": {
+    "original_lang": "ja",
+    "original": "山本満太",
+    "latin": "Manta Yamamoto",
+    "aliases": {
+      "ja": [
+        "やまもとまんた"
+      ]
+    },
+    "translated": {
+      "ko": "야마모토 만타",
+      "en": "Manta Yamamoto"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1962-07-07",
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "アクセント",
+        "latin": "Accent"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9C%AC%E6%BA%80%E5%A4%AA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9C%AC%E6%BA%80%E5%A4%AA",
+      "title": "山本満太 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
