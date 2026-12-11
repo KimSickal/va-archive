@@ -1,0 +1,1426 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "listeners",
+  "title": {
+    "original_lang": "ja",
+    "original": "LISTENERS リスナーズ",
+    "latin": "Listeners",
+    "official": {
+      "ko": "리스너즈",
+      "en": "Listeners"
+    },
+    "aliases": {
+      "ja": [
+        "リスナーズ",
+        "LISTENERS",
+        "りすなあず"
+      ]
+    }
+  },
+  "original_media": "anime_original",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/LISTENERS_%E3%83%AA%E3%82%B9%E3%83%8A%E3%83%BC%E3%82%BA",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%8A%A4%EB%84%88%EC%A6%88",
+    "en": "https://en.wikipedia.org/wiki/Listeners"
+  },
+  "characters": [
+    {
+      "id": "ekoo-rekku",
+      "name": {
+        "original_lang": "ja",
+        "original": "エコヲ・レック",
+        "latin": "Echo Rec",
+        "official": {
+          "en": "Echo Rec"
+        },
+        "translated": {
+          "ko": "에코 렉"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "myuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミュウ",
+        "latin": "Mu",
+        "official": {
+          "en": "Mu"
+        },
+        "aliases": {
+          "en": [
+            "μ"
+          ]
+        },
+        "translated": {
+          "ko": "뮤"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "niru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニル",
+        "latin": "Nir",
+        "official": {
+          "en": "Nir"
+        },
+        "aliases": {
+          "en": [
+            "Niru"
+          ]
+        },
+        "translated": {
+          "ko": "니르"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "rozu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロズ",
+        "latin": "Roz",
+        "official": {
+          "en": "Roz"
+        },
+        "aliases": {
+          "en": [
+            "Rozu"
+          ]
+        },
+        "translated": {
+          "ko": "로즈"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "ten-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "殿下",
+        "latin": "Denka",
+        "official": {
+          "en": "Denka"
+        },
+        "translated": {
+          "ko": "전하"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "ritchi",
+      "name": {
+        "original_lang": "ja",
+        "original": "リッチー",
+        "latin": "Ritchie",
+        "official": {
+          "en": "Ritchie"
+        },
+        "aliases": {
+          "en": [
+            "Richie"
+          ]
+        },
+        "translated": {
+          "ko": "리치"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "raido",
+      "name": {
+        "original_lang": "ja",
+        "original": "ライド",
+        "latin": "Lyde",
+        "official": {
+          "en": "Lyde"
+        },
+        "aliases": {
+          "en": [
+            "Ride"
+          ]
+        },
+        "translated": {
+          "ko": "라이드"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "janisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャニス",
+        "translated": {
+          "ko": "재니스",
+          "en": "Janis"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "robato",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロバート",
+        "translated": {
+          "ko": "로버트",
+          "en": "Robert"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "horu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ホール",
+        "translated": {
+          "ko": "홀",
+          "en": "Hall"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "kimu",
+      "name": {
+        "original_lang": "ja",
+        "original": "キム",
+        "latin": "Kim",
+        "official": {
+          "en": "Kim"
+        },
+        "translated": {
+          "ko": "킴"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "uendi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウェンディ",
+        "latin": "Wendy",
+        "official": {
+          "en": "Wendy"
+        },
+        "translated": {
+          "ko": "웬디"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "risa",
+      "name": {
+        "original_lang": "ja",
+        "original": "リサ",
+        "latin": "Lisa",
+        "official": {
+          "en": "Lisa"
+        },
+        "translated": {
+          "ko": "리사"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "reo-masharu",
+      "name": {
+        "original_lang": "ja",
+        "original": "レオ・マーシャル",
+        "latin": "Leo Marshall",
+        "official": {
+          "en": "Leo Marshall"
+        },
+        "translated": {
+          "ko": "레오 마셜"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "ain-noibauten",
+      "name": {
+        "original_lang": "ja",
+        "original": "アイン・ノイバウテン",
+        "latin": "Ein Neubauten",
+        "official": {
+          "en": "Ein Neubauten"
+        },
+        "translated": {
+          "ko": "아인 노이바우텐"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "shuteyuru-noibauten",
+      "name": {
+        "original_lang": "ja",
+        "original": "シュテュル・ノイバウテン",
+        "latin": "Stür Neubauten",
+        "official": {
+          "en": "Stür Neubauten"
+        },
+        "translated": {
+          "ko": "슈튈 노이바우텐"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "tsende-noibauten",
+      "name": {
+        "original_lang": "ja",
+        "original": "ツェンデ・ノイバウテン",
+        "latin": "Zende Neubauten",
+        "official": {
+          "en": "Zende Neubauten"
+        },
+        "translated": {
+          "ko": "첸데 노이바우텐"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "sueru-rekku",
+      "name": {
+        "original_lang": "ja",
+        "original": "スエル・レック",
+        "latin": "Swell Rec",
+        "official": {
+          "en": "Swell Rec"
+        },
+        "translated": {
+          "ko": "스웰 렉"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "maggi",
+      "name": {
+        "original_lang": "ja",
+        "original": "マッギィ",
+        "latin": "McGee",
+        "official": {
+          "en": "McGee"
+        },
+        "translated": {
+          "ko": "맥기"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "sari-shinpuson",
+      "name": {
+        "original_lang": "ja",
+        "original": "サリー・シンプソン",
+        "latin": "Sally Simpson",
+        "official": {
+          "en": "Sally Simpson"
+        },
+        "translated": {
+          "ko": "샐리 심프슨"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "tomi-uoka",
+      "name": {
+        "original_lang": "ja",
+        "original": "トミー・ウォーカー",
+        "latin": "Tommy Walker",
+        "official": {
+          "en": "Tommy Walker"
+        },
+        "translated": {
+          "ko": "토미 워커"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "esu-gen-sotsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "エース元帥",
+        "latin": "Field Marshall Ace",
+        "official": {
+          "en": "Field Marshall Ace"
+        },
+        "aliases": {
+          "en": [
+            "Field Marshal Ace"
+          ]
+        },
+        "translated": {
+          "ko": "에이스 원수"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "birin-varentain",
+      "name": {
+        "original_lang": "ja",
+        "original": "ビリン・ヴァレンタイン",
+        "latin": "Bilin Valentine",
+        "official": {
+          "en": "Bilin Valentine"
+        },
+        "aliases": {
+          "en": [
+            "Birin Valentine"
+          ]
+        },
+        "translated": {
+          "ko": "빌린 밸런타인"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "kevin-varentain",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケヴィン・ヴァレンタイン",
+        "latin": "Kevin Valentine",
+        "official": {
+          "en": "Kevin Valentine"
+        },
+        "translated": {
+          "ko": "케빈 밸런타인"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "jimi-sutonfuri",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジミ・ストーンフリー",
+        "latin": "Jimi Stonefree",
+        "official": {
+          "en": "Jimi Stonefree"
+        },
+        "translated": {
+          "ko": "지미 스톤프리"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "rezaboa",
+      "name": {
+        "original_lang": "ja",
+        "original": "レザボア",
+        "translated": {
+          "ko": "레저보어",
+          "en": "Reservoir"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "juu-min",
+      "name": {
+        "original_lang": "ja",
+        "original": "住民",
+        "translated": {
+          "ko": "주민",
+          "en": "Resident"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "toremoro-ai",
+      "name": {
+        "original_lang": "ja",
+        "original": "トレモロAI",
+        "translated": {
+          "ko": "트레몰로 AI",
+          "en": "Tremolo AI"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "rou-jin-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "老人A",
+        "translated": {
+          "ko": "노인 A",
+          "en": "Old Man A"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "marukomu",
+      "name": {
+        "original_lang": "ja",
+        "original": "マルコム",
+        "translated": {
+          "ko": "맬컴",
+          "en": "Malcolm"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "shu-ri-kan-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "取り巻き",
+        "translated": {
+          "ko": "추종자",
+          "en": "Follower"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sutibu",
+      "name": {
+        "original_lang": "ja",
+        "original": "スティーブ",
+        "translated": {
+          "ko": "스티브",
+          "en": "Steve"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "dan-shi-sei-to-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子生徒C",
+        "translated": {
+          "ko": "남학생 C",
+          "en": "Male Student C"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "vivian",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴィヴィアン",
+        "translated": {
+          "ko": "비비안",
+          "en": "Vivian"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "juu-jin-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "住人A",
+        "translated": {
+          "ko": "주민 A",
+          "en": "Resident A"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョー",
+        "translated": {
+          "ko": "조",
+          "en": "Joe"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "buruno",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブルーノ",
+        "translated": {
+          "ko": "브루노",
+          "en": "Bruno"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "saikobiri",
+      "name": {
+        "original_lang": "ja",
+        "original": "サイコビリー",
+        "translated": {
+          "ko": "사이코빌리",
+          "en": "Psychobilly"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-nen",
+      "name": {
+        "original_lang": "ja",
+        "original": "少年",
+        "translated": {
+          "ko": "소년",
+          "en": "Boy"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kaunshiru-bu-tai",
+      "name": {
+        "original_lang": "ja",
+        "original": "カウンシル部隊",
+        "translated": {
+          "ko": "카운슬 부대",
+          "en": "Council Squad"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "furanshisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "フランシス",
+        "translated": {
+          "ko": "프랜시스",
+          "en": "Francis"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "shi-kyou-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供C",
+        "translated": {
+          "ko": "아이 C",
+          "en": "Child C"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kaunshiru-bu-tai-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "カウンシル部隊 2",
+        "translated": {
+          "ko": "카운슬 부대 2",
+          "en": "Council Squad 2"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "moa",
+      "name": {
+        "original_lang": "ja",
+        "original": "モア",
+        "translated": {
+          "ko": "모어",
+          "en": "Moa"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "miminashino-shou-nen",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミミナシの少年",
+        "translated": {
+          "ko": "미미나시 소년",
+          "en": "Earless Boy"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kutsu-kyou-na-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "屈強な男",
+        "translated": {
+          "ko": "건장한 남자",
+          "en": "Burly Man"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rondiniumu-kei-ra-tai",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロンディニウム警邏隊",
+        "translated": {
+          "ko": "론디니움 경비대",
+          "en": "Londinium Patrol"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gin-ka-kyuu-ten-famiri-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "銀河宮殿ファミリーC",
+        "translated": {
+          "ko": "은하궁전 패밀리 C",
+          "en": "Galaxy Palace Family C"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "i-kei-miminashi",
+      "name": {
+        "original_lang": "ja",
+        "original": "異形ミミナシ",
+        "translated": {
+          "ko": "이형 미미나시",
+          "en": "Mutant Earless"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyou-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供A",
+        "translated": {
+          "ko": "아이 A",
+          "en": "Child A"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kaunshiru-bu-tai-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "カウンシル部隊 3",
+        "translated": {
+          "ko": "카운슬 부대 3",
+          "en": "Council Squad 3"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-shi-sei-to-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子生徒B",
+        "translated": {
+          "ko": "남학생 B",
+          "en": "Male Student B"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chi-gen-janku-oku",
+      "name": {
+        "original_lang": "ja",
+        "original": "地元ジャンク屋",
+        "translated": {
+          "ko": "동네 고물상",
+          "en": "Local Junk Dealer"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rou-jin-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "老人B",
+        "translated": {
+          "ko": "노인 B",
+          "en": "Old Man B"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-kyo-ri-un-ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "長距離運転手",
+        "translated": {
+          "ko": "장거리 운전사",
+          "en": "Long-haul Driver"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chou-kyo-ri-un-ten-shu-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "長距離運転手B",
+        "translated": {
+          "ko": "장거리 운전사 B",
+          "en": "Long-haul Driver B"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "guranji-anorakku-kei-tei",
+      "name": {
+        "original_lang": "ja",
+        "original": "グランジ&アノラック兄弟",
+        "translated": {
+          "ko": "그런지 & 아노락 형제",
+          "en": "Grunge & Anorak Brothers"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyou-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供D",
+        "translated": {
+          "ko": "아이 D",
+          "en": "Child D"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kaunshiru-bu-tai-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "カウンシル部隊 4",
+        "translated": {
+          "ko": "카운슬 부대 4",
+          "en": "Council Squad 4"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chi-gen-janku-oku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "地元ジャンク屋 2",
+        "translated": {
+          "ko": "동네 고물상 2",
+          "en": "Local Junk Dealer 2"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "miminashi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミミナシ",
+        "translated": {
+          "ko": "미미나시",
+          "en": "Earless"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kaku-sei-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "拡声器",
+        "translated": {
+          "ko": "확성기",
+          "en": "Loudspeaker"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "guranji-anorakku-kei-tei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "グランジ&アノラック兄弟 2",
+        "translated": {
+          "ko": "그런지 & 아노락 형제 2",
+          "en": "Grunge & Anorak Brothers 2"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "miminashino-shou-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミミナシの少女",
+        "translated": {
+          "ko": "미미나시 소녀",
+          "en": "Earless Girl"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gin-ka-kyuu-ten-famiri-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "銀河宮殿ファミリーA",
+        "translated": {
+          "ko": "은하궁전 패밀리 A",
+          "en": "Galaxy Palace Family A"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "maku",
+      "name": {
+        "original_lang": "ja",
+        "original": "マーク",
+        "translated": {
+          "ko": "마크",
+          "en": "Mark"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      }
+    },
+    {
+      "id": "juu-jin-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "住人B",
+        "translated": {
+          "ko": "주민 B",
+          "en": "Resident B"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "miminashi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミミナシ 2",
+        "translated": {
+          "ko": "미미나시 2",
+          "en": "Earless 2"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bun-bou-gu-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "文房具店員",
+        "translated": {
+          "ko": "문구점 점원",
+          "en": "Stationery Clerk"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kaunshiru-bu-tai-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "カウンシル部隊 5",
+        "translated": {
+          "ko": "카운슬 부대 5",
+          "en": "Council Squad 5"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kaunshiru-bu-tai-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "カウンシル部隊 6",
+        "translated": {
+          "ko": "카운슬 부대 6",
+          "en": "Council Squad 6"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-shi-sei-to-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子生徒A",
+        "translated": {
+          "ko": "남학생 A",
+          "en": "Male Student A"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "母親",
+        "translated": {
+          "ko": "어머니",
+          "en": "Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "nomuno-koku-no-juu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ノームの国の住人",
+        "translated": {
+          "ko": "노움의 나라 주민",
+          "en": "Resident of the Gnome Country"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "miminashi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミミナシ 3",
+        "translated": {
+          "ko": "미미나시 3",
+          "en": "Earless 3"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rondiniumuno-juu-jin-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロンディニウムの住人たち",
+        "translated": {
+          "ko": "론디니움 주민들",
+          "en": "Londinium Residents"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "uotchitawano-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウォッチタワーの人々",
+        "translated": {
+          "ko": "워치타워 사람들",
+          "en": "Watchtower People"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "miminashi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミミナシ 4",
+        "translated": {
+          "ko": "미미나시 4",
+          "en": "Earless 4"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chiagaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "チアガール",
+        "translated": {
+          "ko": "치어걸",
+          "en": "Cheerleader"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rondiniumuno-juu-jin-tachi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロンディニウムの住人たち 2",
+        "translated": {
+          "ko": "론디니움 주민들 2",
+          "en": "Londinium Residents 2"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "少女",
+        "translated": {
+          "ko": "소녀",
+          "en": "Girl"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chiagaru-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "チアガール 2",
+        "translated": {
+          "ko": "치어걸 2",
+          "en": "Cheerleader 2"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "miminashi-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミミナシ 5",
+        "translated": {
+          "ko": "미미나시 5",
+          "en": "Earless 5"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gin-ka-kyuu-ten-famiri-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "銀河宮殿ファミリーB",
+        "translated": {
+          "ko": "은하궁전 패밀리 B",
+          "en": "Galaxy Palace Family B"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-kyou-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供B",
+        "translated": {
+          "ko": "아이 B",
+          "en": "Child B"
+        }
+      },
+      "first_appearance": {
+        "work": "listeners"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://listeners.rocks/",
+      "title": "LISTENERS",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/LISTENERS_%E3%83%AA%E3%82%B9%E3%83%8A%E3%83%BC%E3%82%BA",
+      "title": "LISTENERS リスナーズ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23008",
+      "title": "Listeners (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s4",
+      "url": "https://watcha.com/contents/tPDOXD4",
+      "title": "리스너즈 | 왓챠",
+      "publisher": "other",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s5",
+      "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%8A%A4%EB%84%88%EC%A6%88",
+      "title": "리스너즈",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s6",
+      "url": "https://en.wikipedia.org/wiki/Listeners",
+      "title": "Listeners",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

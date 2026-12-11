@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kou-den-ka-sui",
+  "slug": "kaho-koda",
+  "name": {
+    "original_lang": "ja",
+    "original": "幸田夏穂",
+    "latin": "Kaho Koda",
+    "aliases": {
+      "ja": [
+        "こうだかほ"
+      ]
+    },
+    "translated": {
+      "ko": "고다 가호",
+      "en": "Kaho Koda"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1967-07-08",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B9%B8%E7%94%B0%E5%A4%8F%E7%A9%82"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B9%B8%E7%94%B0%E5%A4%8F%E7%A9%82",
+      "title": "幸田夏穂",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

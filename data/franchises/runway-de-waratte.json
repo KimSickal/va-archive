@@ -1,0 +1,1093 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "runway-de-waratte",
+  "title": {
+    "original_lang": "ja",
+    "original": "ランウェイで笑って",
+    "latin": "Runway de Waratte",
+    "official": {
+      "ko": "런웨이에서 웃어줘",
+      "en": "Smile Down the Runway"
+    },
+    "aliases": {
+      "ja": [
+        "らんうぇいでわらって"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%B3%E3%82%A6%E3%82%A7%E3%82%A4%E3%81%A7%E7%AC%91%E3%81%A3%E3%81%A6",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%9F%B0%EC%9B%A8%EC%9D%B4%EC%97%90%EC%84%9C_%EC%9B%83%EC%96%B4%EC%A4%98",
+    "en": "https://en.wikipedia.org/wiki/Smile_Down_the_Runway"
+  },
+  "characters": [
+    {
+      "id": "to-son-iku-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "都村育人",
+        "latin": "Ikuto Tsumura",
+        "official": {
+          "en": "Ikuto Tsumura"
+        },
+        "aliases": {
+          "ja": [
+            "つむらいくと"
+          ]
+        },
+        "translated": {
+          "ko": "쓰무라 이쿠토"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte-cm-vol8"
+      }
+    },
+    {
+      "id": "tou-ko-sen-setsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "藤戸千雪",
+        "latin": "Chiyuki Fujito",
+        "official": {
+          "en": "Chiyuki Fujito"
+        },
+        "aliases": {
+          "ja": [
+            "ふじとちゆき"
+          ]
+        },
+        "translated": {
+          "ko": "후지토 지유키"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte-cm-vol8"
+      }
+    },
+    {
+      "id": "chou-koku-sen-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "長谷川心",
+        "latin": "Kokoro Hasegawa",
+        "official": {
+          "en": "Kokoro Hasegawa"
+        },
+        "aliases": {
+          "ja": [
+            "はせがわこころ"
+          ]
+        },
+        "translated": {
+          "ko": "하세가와 고코로"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "ryuu-den-ichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "柳田一",
+        "latin": "Hajime Yanagida",
+        "official": {
+          "en": "Hajime Yanagida"
+        },
+        "aliases": {
+          "ja": [
+            "やなぎだはじめ"
+          ],
+          "en": [
+            "Hazime Yanagida"
+          ]
+        },
+        "translated": {
+          "ko": "야나기다 하지메"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "ryou-ya-en",
+      "name": {
+        "original_lang": "ja",
+        "original": "綾野遠",
+        "latin": "Toh Ayano",
+        "official": {
+          "en": "Toh Ayano"
+        },
+        "aliases": {
+          "ja": [
+            "あやのとお"
+          ]
+        },
+        "translated": {
+          "ko": "아야노 도"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "to-son-honoka",
+      "name": {
+        "original_lang": "ja",
+        "original": "都村ほのか",
+        "latin": "Honoka Tsumura",
+        "official": {
+          "en": "Honoka Tsumura"
+        },
+        "translated": {
+          "ko": "쓰무라 호노카"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "to-son-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "都村葵",
+        "latin": "Aoi Tsumura",
+        "official": {
+          "en": "Aoi Tsumura"
+        },
+        "translated": {
+          "ko": "쓰무라 아오이"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "to-son-ichi-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "都村いち花",
+        "latin": "Ichika Tsumura",
+        "official": {
+          "en": "Ichika Tsumura"
+        },
+        "translated": {
+          "ko": "쓰무라 이치카"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte-mini-anime"
+      }
+    },
+    {
+      "id": "seira",
+      "name": {
+        "original_lang": "ja",
+        "original": "セイラ",
+        "latin": "Seira",
+        "official": {
+          "en": "Seira"
+        },
+        "translated": {
+          "ko": "세이라"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "boku-ki-kou-ryuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "木崎香留",
+        "latin": "Kaoru Kizaki",
+        "official": {
+          "en": "Kaoru Kizaki"
+        },
+        "translated": {
+          "ko": "기자키 가오루"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "kou-den-ryuu-shi-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "江田龍之介",
+        "latin": "Ryunosuke Eda",
+        "official": {
+          "en": "Ryunosuke Eda"
+        },
+        "translated": {
+          "ko": "에다 류노스케"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "kou-kou-shou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "高岡祥子",
+        "latin": "Yoko Takaoka",
+        "official": {
+          "en": "Yoko Takaoka"
+        },
+        "translated": {
+          "ko": "다카오카 요코"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "ryou-ya-ma-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "綾野麻衣",
+        "latin": "Mai Ayano",
+        "official": {
+          "en": "Mai Ayano"
+        },
+        "aliases": {
+          "ja": [
+            "あやのまい"
+          ]
+        },
+        "translated": {
+          "ko": "아야노 마이"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "to-son-hyaku-gou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "都村百合子",
+        "latin": "Yuriko Tsumura",
+        "official": {
+          "en": "Yuriko Tsumura"
+        },
+        "translated": {
+          "ko": "쓰무라 유리코"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "tou-ko-ken-ni",
+      "name": {
+        "original_lang": "ja",
+        "original": "藤戸研二",
+        "latin": "Kenji Fujito",
+        "aliases": {
+          "ja": [
+            "ふじとけんじ"
+          ]
+        },
+        "translated": {
+          "ko": "후지토 겐지",
+          "en": "Kenji Fujito"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "sei-kou-da",
+      "name": {
+        "original_lang": "ja",
+        "original": "成岡雫",
+        "latin": "Shizuku Naruoka",
+        "aliases": {
+          "ja": [
+            "なるおかしずく"
+          ]
+        },
+        "translated": {
+          "ko": "나루오카 시즈쿠",
+          "en": "Shizuku Naruoka"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "go-juu-ran-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "五十嵐優",
+        "latin": "Yu Igarashi",
+        "official": {
+          "en": "Yu Igarashi"
+        },
+        "aliases": {
+          "ja": [
+            "いがらしゆう"
+          ]
+        },
+        "translated": {
+          "ko": "이가라시 유"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "shu-tou-sei-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "須東晴香",
+        "latin": "Haruka Sudo",
+        "aliases": {
+          "ja": [
+            "すどうはるか"
+          ]
+        },
+        "translated": {
+          "ko": "스도 하루카",
+          "en": "Haruka Sudo"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "kou-gen-ka-na-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "高原可奈子",
+        "translated": {
+          "ko": "다카하라 가나코",
+          "en": "Kanako Takahara"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "ojiisan",
+      "name": {
+        "original_lang": "ja",
+        "original": "おじいさん",
+        "translated": {
+          "ko": "할아버지",
+          "en": "Old Man"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "haku-gen-shi-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "柏原史郎",
+        "translated": {
+          "ko": "가시와바라 시로",
+          "en": "Shiro Kashiwabara"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "nichi-kou-bi-wa-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "日高美和子",
+        "translated": {
+          "ko": "히다카 미와코",
+          "en": "Miwako Hidaka"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "shi-kyo-ken",
+      "name": {
+        "original_lang": "ja",
+        "original": "紙居絹",
+        "translated": {
+          "ko": "가미이 기누",
+          "en": "Kinu Kamii"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "kyuu-hon-shun",
+      "name": {
+        "original_lang": "ja",
+        "original": "宮本純",
+        "translated": {
+          "ko": "미야모토 준",
+          "en": "Jun Miyamoto"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "kameraman",
+      "name": {
+        "original_lang": "ja",
+        "original": "カメラマン",
+        "translated": {
+          "ko": "카메라맨",
+          "en": "Cameraman"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "矢上",
+        "translated": {
+          "ko": "야가미",
+          "en": "Yagami"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "shin-san-kyuu-bi",
+      "name": {
+        "original_lang": "ja",
+        "original": "森山久美",
+        "translated": {
+          "ko": "모리야마 구미",
+          "en": "Kumi Moriyama"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "shou-ritsu-sou-bi",
+      "name": {
+        "original_lang": "ja",
+        "original": "小栗奏美",
+        "translated": {
+          "ko": "오구리 가나미",
+          "en": "Kanami Oguri"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "kan-go-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "看護師",
+        "translated": {
+          "ko": "간호사",
+          "en": "Nurse"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "moderu-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "モデルB",
+        "translated": {
+          "ko": "모델 B",
+          "en": "Model B"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shuu-bou-ichi-sai",
+      "name": {
+        "original_lang": "ja",
+        "original": "周防一哉",
+        "translated": {
+          "ko": "스오 가즈야",
+          "en": "Kazuya Suo"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "shin-shou-bun-se",
+      "name": {
+        "original_lang": "ja",
+        "original": "新沼文世",
+        "translated": {
+          "ko": "니이누마 후미요",
+          "en": "Fumiyo Niinuma"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "shi-gen-ri-bi",
+      "name": {
+        "original_lang": "ja",
+        "original": "市原里美",
+        "translated": {
+          "ko": "이치하라 사토미",
+          "en": "Satomi Ichihara"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "furansuno-jo-sei-shin-sa-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "フランスの女性審査員",
+        "translated": {
+          "ko": "프랑스 여성 심사위원",
+          "en": "French Female Judge"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性客",
+        "translated": {
+          "ko": "여성 손님",
+          "en": "Female Customer"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "翔子",
+        "translated": {
+          "ko": "쇼코",
+          "en": "Shoko"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "moderu-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "モデルA",
+        "translated": {
+          "ko": "모델 A",
+          "en": "Model A"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "moderu",
+      "name": {
+        "original_lang": "ja",
+        "original": "モデル",
+        "translated": {
+          "ko": "모델",
+          "en": "Model"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bi-wa",
+      "name": {
+        "original_lang": "ja",
+        "original": "美和",
+        "translated": {
+          "ko": "미와",
+          "en": "Miwa"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "bi-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "美加",
+        "translated": {
+          "ko": "미카",
+          "en": "Mika"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "en-nopatanna-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "遠のパタンナーB",
+        "translated": {
+          "ko": "도의 패터너 B",
+          "en": "Toh's Patternmaker B"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "教師",
+        "translated": {
+          "ko": "교사",
+          "en": "Teacher"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ad",
+      "name": {
+        "original_lang": "ja",
+        "original": "AD",
+        "translated": {
+          "ko": "AD",
+          "en": "AD"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ho-iku-en-no-sen-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "保育園の先生",
+        "translated": {
+          "ko": "보육원 선생님",
+          "en": "Nursery Teacher"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sutaffu-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "スタッフB",
+        "translated": {
+          "ko": "스태프 B",
+          "en": "Staff B"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kou-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "高橋",
+        "translated": {
+          "ko": "다카하시",
+          "en": "Takahashi"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "kai-gai-no-chi-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "海外の知人",
+        "translated": {
+          "ko": "해외 지인",
+          "en": "Acquaintance from Abroad"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "i-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "医師",
+        "translated": {
+          "ko": "의사",
+          "en": "Doctor"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "moderu-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "モデル 2",
+        "translated": {
+          "ko": "모델 2",
+          "en": "Model 2"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "moderu-b-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "モデルB 2",
+        "translated": {
+          "ko": "모델 B 2",
+          "en": "Model B 2"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sutaffu-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "スタッフA",
+        "translated": {
+          "ko": "스태프 A",
+          "en": "Staff A"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-tou-a-yuu-bi",
+      "name": {
+        "original_lang": "ja",
+        "original": "矢島亜由美",
+        "translated": {
+          "ko": "야지마 아유미",
+          "en": "Ayumi Yajima"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "moderu-a-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "モデルA 2",
+        "translated": {
+          "ko": "모델 A 2",
+          "en": "Model A 2"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei-sutaffu-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性スタッフB",
+        "translated": {
+          "ko": "남성 스태프 B",
+          "en": "Male Staff B"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei-sutaffu-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性スタッフA",
+        "translated": {
+          "ko": "여성 스태프 A",
+          "en": "Female Staff A"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei-sutaffu",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性スタッフ",
+        "translated": {
+          "ko": "남성 스태프",
+          "en": "Male Staff"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-shi-sei-to-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子生徒A",
+        "translated": {
+          "ko": "남학생 A",
+          "en": "Male Student A"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "han-den",
+      "name": {
+        "original_lang": "ja",
+        "original": "飯田",
+        "translated": {
+          "ko": "이이다",
+          "en": "Iida"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "heameiku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヘアメイク",
+        "translated": {
+          "ko": "헤어 메이크업",
+          "en": "Hair and Makeup Artist"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "seki-han",
+      "name": {
+        "original_lang": "ja",
+        "original": "赤坂",
+        "translated": {
+          "ko": "아카사카",
+          "en": "Akasaka"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      }
+    },
+    {
+      "id": "dan-shi-sei-to-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子生徒B",
+        "translated": {
+          "ko": "남학생 B",
+          "en": "Male Student B"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "en-nopatanna-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "遠のパタンナーA",
+        "translated": {
+          "ko": "도의 패터너 A",
+          "en": "Toh's Patternmaker A"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-sei-sutaffu-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性スタッフA",
+        "translated": {
+          "ko": "남성 스태프 A",
+          "en": "Male Staff A"
+        }
+      },
+      "first_appearance": {
+        "work": "runway-de-waratte"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://runway-anime.com/staffcast/",
+      "title": "STAFF / CAST – TVアニメ『ランウェイで笑って』公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%B3%E3%82%A6%E3%82%A7%E3%82%A4%E3%81%A7%E7%AC%91%E3%81%A3%E3%81%A6",
+      "title": "ランウェイで笑って",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22516",
+      "title": "Smile Down the Runway (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s4",
+      "url": "https://watcha.com/contents/tRbqBd9",
+      "title": "런웨이에서 웃어줘 | 왓챠",
+      "publisher": "other",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s5",
+      "url": "https://ko.wikipedia.org/wiki/%EB%9F%B0%EC%9B%A8%EC%9D%B4%EC%97%90%EC%84%9C_%EC%9B%83%EC%96%B4%EC%A4%98",
+      "title": "런웨이에서 웃어줘",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s6",
+      "url": "https://en.wikipedia.org/wiki/Smile_Down_the_Runway",
+      "title": "Smile Down the Runway",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

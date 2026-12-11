@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-hon-ka-setsu",
+  "slug": "kayuki-matsumoto",
+  "name": {
+    "original_lang": "ja",
+    "original": "松本花雪",
+    "latin": "Kayuki Matsumoto",
+    "aliases": {
+      "ja": [
+        "まつもとかゆき"
+      ]
+    },
+    "translated": {
+      "ko": "마쓰모토 가유키",
+      "en": "Kayuki Matsumoto"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E8%8A%B1%E9%9B%AA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E8%8A%B1%E9%9B%AA",
+      "title": "松本花雪",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "nichi-ya-yuu-bi",
+  "slug": "yumi-hino",
+  "name": {
+    "original_lang": "ja",
+    "original": "日野佑美",
+    "latin": "Yumi Hino",
+    "aliases": {
+      "ja": [
+        "ひのゆみ"
+      ]
+    },
+    "translated": {
+      "ko": "히노 유미",
+      "en": "Yumi Hino"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%87%8E%E4%BD%91%E7%BE%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%87%8E%E4%BD%91%E7%BE%8E",
+      "title": "日野佑美",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "rei-boku-ka-yuu",
+  "slug": "kayu-suzuki",
+  "name": {
+    "original_lang": "ja",
+    "original": "鈴木佳由",
+    "latin": "Kayu Suzuki",
+    "aliases": {
+      "ja": [
+        "すずきかゆ"
+      ]
+    },
+    "translated": {
+      "ko": "스즈키 가유",
+      "en": "Kayu Suzuki"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1974-03-13",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E4%BD%B3%E7%94%B1"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E4%BD%B3%E7%94%B1",
+      "title": "鈴木佳由",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

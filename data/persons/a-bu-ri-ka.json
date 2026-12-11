@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "a-bu-ri-ka",
+  "slug": "rika-abe",
+  "name": {
+    "original_lang": "ja",
+    "original": "阿部里果",
+    "latin": "Rika Abe",
+    "aliases": {
+      "ja": [
+        "あべりか"
+      ]
+    },
+    "translated": {
+      "ko": "아베 리카",
+      "en": "Rika Abe"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%98%BF%E9%83%A8%E9%87%8C%E6%9E%9C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E9%83%A8%E9%87%8C%E6%9E%9C",
+      "title": "阿部里果",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "den-chuu-bun-sai",
+  "slug": "fumiya-tanaka",
+  "name": {
+    "original_lang": "ja",
+    "original": "田中文哉",
+    "latin": "Fumiya Tanaka",
+    "aliases": {
+      "ja": [
+        "たなかふみや"
+      ]
+    },
+    "translated": {
+      "ko": "다나카 후미야",
+      "en": "Fumiya Tanaka"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E6%96%87%E5%93%89"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E6%96%87%E5%93%89",
+      "title": "田中文哉",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
