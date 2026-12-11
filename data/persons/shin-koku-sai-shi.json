@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shin-koku-sai-shi",
+  "slug": "saiko-moriya",
+  "name": {
+    "original_lang": "ja",
+    "original": "森谷彩子",
+    "latin": "Saiko Moriya",
+    "aliases": {
+      "ja": [
+        "もりやさいこ"
+      ]
+    },
+    "translated": {
+      "ko": "모리야 사이코",
+      "en": "Saiko Moriya"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "賢プロダクション",
+        "translated": {
+          "ko": "켄 프로덕션",
+          "en": "Ken Production"
+        }
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E8%B0%B7%E5%BD%A9%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E8%B0%B7%E5%BD%A9%E5%AD%90",
+      "title": "森谷彩子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,739 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "urasekai-picnic-tv",
+  "franchise_id": "urasekai-picnic",
+  "title": {
+    "original_lang": "ja",
+    "original": "裏世界ピクニック",
+    "latin": "Ura Sekai Pikunikku",
+    "official": {
+      "ko": "이세계 피크닉",
+      "en": "Otherside Picnic"
+    },
+    "aliases": {
+      "ja": [
+        "うらせかいぴくにっく"
+      ]
+    }
+  },
+  "type": "anime_tv",
+  "order": 1,
+  "status": "finished",
+  "start_date": "2021-01-04",
+  "end_date": "2021-03-22",
+  "episodes": 12,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "ライデンフィルム",
+      "official": {
+        "en": "LIDENFILMS"
+      },
+      "translated": {
+        "ko": "라이덴필름"
+      }
+    },
+    {
+      "original_lang": "ja",
+      "original": "FelixFilm",
+      "translated": {
+        "ko": "펠릭스필름"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%A3%8F%E4%B8%96%E7%95%8C%E3%83%94%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF",
+    "ko": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%84%B8%EA%B3%84_%ED%94%BC%ED%81%AC%EB%8B%89",
+    "en": "https://en.wikipedia.org/wiki/Otherside_Picnic"
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2021-01-04",
+      "source_refs": [
+        "s1",
+        "s2",
+        "s6"
+      ],
+      "credits": [
+        {
+          "character": "shi-etsu-kuu-gyo",
+          "person": "ka-shu-yumiri",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "jin-ka-chou-shi",
+          "person": "bou-ya-ai-i",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s8"
+          ]
+        },
+        {
+          "character": "shou-ou",
+          "person": "nichi-kou-ri-sai",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s9"
+          ]
+        },
+        {
+          "character": "rai-ko-sen-ri",
+          "person": "fu-den-bi-yuu",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s10"
+          ]
+        },
+        {
+          "character": "shi-sen-ka-hi",
+          "person": "tou-tai-bi-yuu-ri",
+          "role": "supporting",
+          "note": {
+            "original_lang": "ja",
+            "original": "クレジット表記は「市川夏紀」",
+            "translations": {
+              "ko": "크레딧 표기는 \"市川夏紀\"",
+              "en": "Credited as \"市川夏紀\""
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          },
+          "source_refs": [
+            "s1",
+            "s11"
+          ]
+        },
+        {
+          "character": "roku-ko",
+          "person": "ji-tou-taku-toku",
+          "role": "minor",
+          "source_refs": [
+            "s12"
+          ]
+        },
+        {
+          "character": "ji-kuu-noossan",
+          "person": "son-rai-ho",
+          "role": "minor",
+          "source_refs": [
+            "s13"
+          ]
+        },
+        {
+          "character": "uiru-doreiku",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "supporting",
+          "note": {
+            "original_lang": "ja",
+            "original": "ウィル・ドレイク中尉",
+            "translations": {
+              "ko": "윌 드레이크 중위",
+              "en": "Lieutenant Will Drake"
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          },
+          "source_refs": [
+            "s14"
+          ]
+        },
+        {
+          "character": "gureggu",
+          "person": "shou-ya-yuu-ju",
+          "role": "minor",
+          "note": {
+            "original_lang": "ja",
+            "original": "グレッグ曹長",
+            "translations": {
+              "ko": "그레그 상사",
+              "en": "Sergeant Greg"
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          },
+          "source_refs": [
+            "s15"
+          ]
+        },
+        {
+          "character": "rei-baruka",
+          "person": "zou-gen-taku-ya",
+          "role": "minor",
+          "note": {
+            "original_lang": "ja",
+            "original": "レイ・バルカー少佐",
+            "translations": {
+              "ko": "레이 발커 소령",
+              "en": "Major Ray Barker"
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          },
+          "source_refs": [
+            "s16"
+          ]
+        },
+        {
+          "character": "sannukikano",
+          "person": "chiku-kou-an-gei-shi",
+          "role": "minor",
+          "source_refs": [
+            "s17"
+          ]
+        },
+        {
+          "character": "kankandara",
+          "person": "i-tou-sei",
+          "role": "minor",
+          "source_refs": [
+            "s18"
+          ]
+        },
+        {
+          "character": "byou-no-nin-sha",
+          "person": "rin-tai-chi",
+          "role": "minor",
+          "source_refs": [
+            "s19"
+          ]
+        },
+        {
+          "character": "ryoku-no-shi-kyou",
+          "person": "shou-den-ri-go",
+          "role": "minor",
+          "source_refs": [
+            "s20"
+          ]
+        },
+        {
+          "character": "shou-nen-a",
+          "person": "han-sei-eki-choku",
+          "role": "minor",
+          "source_refs": [
+            "s21"
+          ]
+        },
+        {
+          "character": "kafe-ten-in",
+          "person": "zen-sen-ryou-shi",
+          "role": "minor",
+          "source_refs": [
+            "s22"
+          ]
+        },
+        {
+          "character": "kyo-shu-oku-kafe-ten-in",
+          "person": "ri-kon-ken-ta-rou",
+          "role": "minor",
+          "source_refs": [
+            "s23"
+          ]
+        },
+        {
+          "character": "obasan",
+          "person": "shin-koku-sai-shi",
+          "role": "minor",
+          "source_refs": [
+            "s24"
+          ]
+        },
+        {
+          "character": "hai-tatsu-in",
+          "person": "kutsu-sei-cha-to",
+          "role": "minor",
+          "source_refs": [
+            "s25"
+          ]
+        },
+        {
+          "character": "gorugondoraiba",
+          "person": "gyoku-sei-yuu-ki",
+          "role": "minor",
+          "source_refs": [
+            "s26"
+          ]
+        },
+        {
+          "character": "kai-hei-tai-in",
+          "person": "ri-kon-ken-ta-rou",
+          "role": "minor",
+          "source_refs": [
+            "s23"
+          ]
+        },
+        {
+          "character": "kai-hei-tai-in-2",
+          "person": "shuu-ichi-ki",
+          "role": "minor",
+          "source_refs": [
+            "s27"
+          ]
+        },
+        {
+          "character": "kai-hei-tai-in-3",
+          "person": "gyoku-sei-yuu-ki",
+          "role": "minor",
+          "source_refs": [
+            "s26"
+          ]
+        },
+        {
+          "character": "gaku-sei",
+          "person": "kutsu-sei-cha-to",
+          "role": "minor",
+          "source_refs": [
+            "s25"
+          ]
+        },
+        {
+          "character": "gaku-sei-2",
+          "person": "haku-sa-sa-han",
+          "role": "minor",
+          "source_refs": [
+            "s28"
+          ]
+        },
+        {
+          "character": "gaku-sei-3",
+          "person": "kan-gen-shin-kai",
+          "role": "minor",
+          "source_refs": [
+            "s29"
+          ]
+        },
+        {
+          "character": "gaku-sei-4",
+          "person": "ryuu-kou-hei",
+          "role": "minor",
+          "source_refs": [
+            "s30"
+          ]
+        },
+        {
+          "character": "gaku-sei-5",
+          "person": "shou-den-sai-on",
+          "role": "minor",
+          "source_refs": [
+            "s31"
+          ]
+        },
+        {
+          "character": "gai-no-jin-tachi",
+          "person": "kutsu-sei-cha-to",
+          "role": "minor",
+          "source_refs": [
+            "s25"
+          ]
+        },
+        {
+          "character": "gai-no-jin-tachi-2",
+          "person": "haku-sa-sa-han",
+          "role": "minor",
+          "source_refs": [
+            "s28"
+          ]
+        },
+        {
+          "character": "gai-no-jin-tachi-3",
+          "person": "kan-gen-shin-kai",
+          "role": "minor",
+          "source_refs": [
+            "s29"
+          ]
+        },
+        {
+          "character": "gai-no-jin-tachi-4",
+          "person": "ryuu-kou-hei",
+          "role": "minor",
+          "source_refs": [
+            "s30"
+          ]
+        },
+        {
+          "character": "gai-no-jin-tachi-5",
+          "person": "shou-den-sai-on",
+          "role": "minor",
+          "source_refs": [
+            "s31"
+          ]
+        },
+        {
+          "character": "shi-kyou-tachi",
+          "person": "chuu-son-ou",
+          "role": "minor",
+          "source_refs": [
+            "s32"
+          ]
+        },
+        {
+          "character": "shi-kyou-tachi-2",
+          "person": "shou-den-satsu-sui",
+          "role": "minor",
+          "source_refs": [
+            "s33"
+          ]
+        },
+        {
+          "character": "shi-kyou-tachi-3",
+          "person": "kiku-chi-sa-shi-kou",
+          "role": "minor",
+          "source_refs": [
+            "s34"
+          ]
+        },
+        {
+          "character": "han-guretachi",
+          "person": "kou-tou-ga-kyuu",
+          "role": "minor",
+          "source_refs": [
+            "s35"
+          ]
+        },
+        {
+          "character": "han-guretachi-2",
+          "person": "shaku-sei-ryuu-shi",
+          "role": "minor",
+          "source_refs": [
+            "s36"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A3%8F%E4%B8%96%E7%95%8C%E3%83%94%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF",
+      "title": "裏世界ピクニック",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.othersidepicnic.com/staffcast/",
+      "title": "STAFF＆CAST | TVアニメ「裏世界ピクニック」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23073",
+      "title": "Otherside Picnic (TV)",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://laftel.net/item/40169",
+      "title": "이세계 피크닉",
+      "publisher": "broadcaster",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s5",
+      "url": "https://en.wikipedia.org/wiki/Otherside_Picnic",
+      "title": "Otherside Picnic",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s6",
+      "url": "https://www.othersidepicnic.com/onair/",
+      "title": "ON AIR | TVアニメ「裏世界ピクニック」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s7",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E5%AE%88%E3%82%86%E3%81%BF%E3%82%8A",
+      "title": "花守ゆみり",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s8",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8C%85%E9%87%8E%E6%84%9B%E8%A1%A3",
+      "title": "茅野愛衣",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s9",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%AB%98%E9%87%8C%E8%8F%9C",
+      "title": "日高里菜",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s10",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E7%94%B0%E7%BE%8E%E6%86%82",
+      "title": "富田美憂",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s11",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E8%A2%8B%E7%BE%8E%E7%94%B1%E5%88%A9",
+      "title": "島袋美由利",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s12",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AF%BA%E5%B3%B6%E6%8B%93%E7%AF%A4",
+      "title": "寺島拓篤",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s13",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E7%80%AC%E6%AD%A9",
+      "title": "村瀬歩",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s14",
+      "url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E9%83%A8%E9%A0%86%E4%B8%80",
+      "title": "諏訪部順一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s15",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E5%8F%8B%E6%A8%B9",
+      "title": "小野友樹",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s16",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A2%97%E5%85%83%E6%8B%93%E4%B9%9F",
+      "title": "増元拓也",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s17",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%8F%A3%E5%AE%89%E8%8A%B8%E5%AD%90",
+      "title": "竹口安芸子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s18",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%97%A4%E9%9D%99",
+      "title": "伊藤静",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s19",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9E%97%E5%A4%A7%E5%9C%B0_%28%E5%A3%B0%E5%84%AA%29",
+      "title": "林大地 (声優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s20",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E7%94%B0%E5%88%A9%E5%86%B4",
+      "title": "松田利冴",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s21",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9D%82%E4%BA%95%E6%98%93%E7%9B%B4",
+      "title": "坂井易直",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s22",
+      "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E5%B7%9D%E6%B6%BC%E5%AD%90",
+      "title": "前川涼子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s23",
+      "url": "https://ja.wikipedia.org/wiki/%E5%88%A9%E6%A0%B9%E5%81%A5%E5%A4%AA%E6%9C%97",
+      "title": "利根健太朗",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s24",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E8%B0%B7%E5%BD%A9%E5%AD%90",
+      "title": "森谷彩子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s25",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E4%BA%95%E8%8C%B6%E6%B8%A1",
+      "title": "堀井茶渡",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s26",
+      "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E4%BA%95%E5%8B%87%E8%BC%9D",
+      "title": "玉井勇輝",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s27",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9F%8A%E4%B8%80%E5%B8%8C",
+      "title": "柊一希",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s28",
+      "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%A0%82%E6%B2%99%E5%B8%86",
+      "title": "白砂沙帆",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s29",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8F%85%E5%8E%9F%E6%85%8E%E4%BB%8B",
+      "title": "菅原慎介",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s30",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9F%B3%E6%99%83%E5%B9%B3",
+      "title": "柳晃平",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s31",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E7%94%B0%E5%BD%A9%E9%9F%B3",
+      "title": "松田彩音",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s32",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9D%91%E6%A1%9C",
+      "title": "中村桜",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s33",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E7%94%B0%E9%A2%AF%E6%B0%B4",
+      "title": "松田颯水",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s34",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E7%B4%97%E7%9F%A2%E9%A6%99",
+      "title": "菊池紗矢香",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s35",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B7%A5%E8%97%A4%E9%9B%85%E4%B9%85",
+      "title": "工藤雅久",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s36",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E4%BA%95%E9%9A%86%E4%B9%8B_%28%E5%A3%B0%E5%84%AA%29",
+      "title": "石井隆之 (声優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-11"
+    },
+    "skill_version": "0.10.0"
+  }
+}

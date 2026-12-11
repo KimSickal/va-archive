@@ -1,0 +1,934 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "kaibyoi-ramune",
+  "title": {
+    "original_lang": "ja",
+    "original": "怪病医ラムネ",
+    "latin": "Kaibyoi Ramune",
+    "official": {
+      "ko": "괴병의 라무네",
+      "en": "Dr. Ramune: Mysterious Disease Specialist"
+    },
+    "aliases": {
+      "ja": [
+        "かいびょういらむね"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%80%AA%E7%97%85%E5%8C%BB%E3%83%A9%E3%83%A0%E3%83%8D",
+    "ko": "https://ko.wikipedia.org/wiki/%EA%B4%B4%EB%B3%91%EC%9D%98_%EB%9D%BC%EB%AC%B4%EB%84%A4",
+    "en": "https://en.wikipedia.org/wiki/Dr._Ramune:_Mysterious_Disease_Specialist"
+  },
+  "characters": [
+    {
+      "id": "ramune",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラムネ",
+        "latin": "Ramune",
+        "official": {
+          "en": "Ramune"
+        },
+        "translated": {
+          "ko": "라무네"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      },
+      "image": {
+        "url": "https://ramune-anime.com/images/character/img_chara_01.png",
+        "page_url": "https://ramune-anime.com/character/",
+        "source_ref": "s7",
+        "license": "official_promotional",
+        "credit": "© 阿呆トロ・講談社／「怪病医ラムネ」製作委員会"
+      }
+    },
+    {
+      "id": "kuro",
+      "name": {
+        "original_lang": "ja",
+        "original": "クロ",
+        "latin": "Kuro",
+        "official": {
+          "en": "Kuro"
+        },
+        "translated": {
+          "ko": "쿠로"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      },
+      "image": {
+        "url": "https://ramune-anime.com/images/character/img_chara_02.png",
+        "page_url": "https://ramune-anime.com/character/",
+        "source_ref": "s7",
+        "license": "official_promotional",
+        "credit": "© 阿呆トロ・講談社／「怪病医ラムネ」製作委員会"
+      }
+    },
+    {
+      "id": "sai-ga",
+      "name": {
+        "original_lang": "ja",
+        "original": "彩芽",
+        "latin": "Ayame",
+        "official": {
+          "en": "Ayame"
+        },
+        "aliases": {
+          "ja": [
+            "あやめ"
+          ]
+        },
+        "translated": {
+          "ko": "아야메"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      },
+      "image": {
+        "url": "https://ramune-anime.com/images/character/img_chara_03.png",
+        "page_url": "https://ramune-anime.com/character/",
+        "source_ref": "s7",
+        "license": "official_promotional",
+        "credit": "© 阿呆トロ・講談社／「怪病医ラムネ」製作委員会"
+      }
+    },
+    {
+      "id": "tan-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "丹己",
+        "latin": "Nico",
+        "official": {
+          "en": "Nico"
+        },
+        "aliases": {
+          "ja": [
+            "にこ"
+          ]
+        },
+        "translated": {
+          "ko": "니코"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      },
+      "image": {
+        "url": "https://ramune-anime.com/images/character/img_chara_04.png",
+        "page_url": "https://ramune-anime.com/character/",
+        "source_ref": "s7",
+        "license": "official_promotional",
+        "credit": "© 阿呆トロ・講談社／「怪病医ラムネ」製作委員会"
+      }
+    },
+    {
+      "id": "ku-you",
+      "name": {
+        "original_lang": "ja",
+        "original": "紅葉",
+        "latin": "Momiji",
+        "official": {
+          "en": "Momiji"
+        },
+        "aliases": {
+          "ja": [
+            "もみじ"
+          ]
+        },
+        "translated": {
+          "ko": "모미지"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      },
+      "image": {
+        "url": "https://ramune-anime.com/images/character/img_chara_05.png",
+        "page_url": "https://ramune-anime.com/character/",
+        "source_ref": "s7",
+        "license": "official_promotional",
+        "credit": "© 阿呆トロ・講談社／「怪病医ラムネ」製作委員会"
+      }
+    },
+    {
+      "id": "haku-boku-kin",
+      "name": {
+        "original_lang": "ja",
+        "original": "柏木琴",
+        "latin": "Koto Kashiwagi",
+        "aliases": {
+          "ja": [
+            "かしわぎこと"
+          ]
+        },
+        "translated": {
+          "ko": "카시와기 코토",
+          "en": "Koto Kashiwagi"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "kin-no-bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "琴の母親",
+        "translated": {
+          "ko": "코토의 어머니",
+          "en": "Koto's mother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "shou-yuu-ken-go",
+      "name": {
+        "original_lang": "ja",
+        "original": "勝又健吾",
+        "latin": "Kengo Katsumata",
+        "aliases": {
+          "ja": [
+            "かつまたけんご"
+          ]
+        },
+        "translated": {
+          "ko": "카츠마타 켄고",
+          "en": "Kengo Katsumata"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "yuu-bi",
+      "name": {
+        "original_lang": "ja",
+        "original": "由美",
+        "translated": {
+          "ko": "유미",
+          "en": "Yumi"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "kou-shoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "香織",
+        "translated": {
+          "ko": "카오리",
+          "en": "Kaori"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "tou-den-shi-ho-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "藤田志保子",
+        "translated": {
+          "ko": "후지타 시호코",
+          "en": "Shihoko Fujita"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "tai-yuu-ryuu-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "大友隆晴",
+        "latin": "Takaharu Otomo",
+        "aliases": {
+          "ja": [
+            "おおともたかはる"
+          ]
+        },
+        "translated": {
+          "ko": "오토모 타카하루",
+          "en": "Takaharu Otomo"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "hou-go-tatsu-ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "豊後達也",
+        "translated": {
+          "ko": "분고 타츠야",
+          "en": "Tatsuya Bungo"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "ri-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "理央",
+        "latin": "Rio",
+        "aliases": {
+          "ja": [
+            "りお"
+          ]
+        },
+        "translated": {
+          "ko": "리오",
+          "en": "Rio"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "ri-ou-no-bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "理央の母親",
+        "translated": {
+          "ko": "리오의 어머니",
+          "en": "Rio's mother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "優",
+        "translated": {
+          "ko": "유",
+          "en": "Yu"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "sei-sai-shun",
+      "name": {
+        "original_lang": "ja",
+        "original": "青菜春",
+        "latin": "Shun Aona",
+        "aliases": {
+          "ja": [
+            "あおなしゅん"
+          ]
+        },
+        "translated": {
+          "ko": "아오나 슌",
+          "en": "Shun Aona"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "shun-no-fu-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "春の父親",
+        "translated": {
+          "ko": "슌의 아버지",
+          "en": "Shun's father"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "shun-no-bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "春の母親",
+        "translated": {
+          "ko": "슌의 어머니",
+          "en": "Shun's mother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "renetto",
+      "name": {
+        "original_lang": "ja",
+        "original": "レネット",
+        "translated": {
+          "ko": "레네트",
+          "en": "Reinette"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "kurono-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "クロの父",
+        "translated": {
+          "ko": "쿠로의 아버지",
+          "en": "Kuro's father"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "kurono-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "クロの母",
+        "translated": {
+          "ko": "쿠로의 어머니",
+          "en": "Kuro's mother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "ka-jun",
+      "name": {
+        "original_lang": "ja",
+        "original": "火楯",
+        "aliases": {
+          "ja": [
+            "ほたて"
+          ]
+        },
+        "translated": {
+          "ko": "호타테",
+          "en": "Hotate"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "sui-getsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "水月",
+        "aliases": {
+          "ja": [
+            "くらげ"
+          ]
+        },
+        "translated": {
+          "ko": "쿠라게",
+          "en": "Kurage"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "rai",
+      "name": {
+        "original_lang": "ja",
+        "original": "雷",
+        "aliases": {
+          "ja": [
+            "あずま"
+          ]
+        },
+        "translated": {
+          "ko": "아즈마",
+          "en": "Azuma"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "hyou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "氷詩",
+        "aliases": {
+          "ja": [
+            "つらら"
+          ]
+        },
+        "translated": {
+          "ko": "츠라라",
+          "en": "Tsurara"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "kuu-ki-sou",
+      "name": {
+        "original_lang": "ja",
+        "original": "空き巣",
+        "translated": {
+          "ko": "빈집털이",
+          "en": "Burglar"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "gan-ka-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "眼科医",
+        "translated": {
+          "ko": "안과 의사",
+          "en": "Ophthalmologist"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "kyou-so",
+      "name": {
+        "original_lang": "ja",
+        "original": "教祖",
+        "translated": {
+          "ko": "교주",
+          "en": "Cult leader"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "kan-go-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "看護師",
+        "translated": {
+          "ko": "간호사",
+          "en": "Nurse"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "ken-go-no-yuu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "健吾の友人",
+        "translated": {
+          "ko": "켄고의 친구",
+          "en": "Kengo's friend"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "tan-nin",
+      "name": {
+        "original_lang": "ja",
+        "original": "担任",
+        "translated": {
+          "ko": "담임",
+          "en": "Homeroom teacher"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "ki-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "記者",
+        "translated": {
+          "ko": "기자",
+          "en": "Reporter"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "dan-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子",
+        "translated": {
+          "ko": "남학생",
+          "en": "Boy"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "dan-shi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子",
+        "translated": {
+          "ko": "남학생",
+          "en": "Boy"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "aku-tou-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "悪党1",
+        "translated": {
+          "ko": "악당 1",
+          "en": "Thug 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "父",
+        "translated": {
+          "ko": "아버지",
+          "en": "Father"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "kameraman",
+      "name": {
+        "original_lang": "ja",
+        "original": "カメラマン",
+        "translated": {
+          "ko": "카메라맨",
+          "en": "Cameraman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "dan-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子2",
+        "translated": {
+          "ko": "남학생 2",
+          "en": "Boy 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "tei-iku-kyou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "体育教師",
+        "translated": {
+          "ko": "체육 교사",
+          "en": "P.E. teacher"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "aku-tou-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "悪党2",
+        "translated": {
+          "ko": "악당 2",
+          "en": "Thug 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "mon-ka-sei-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "門下生1",
+        "translated": {
+          "ko": "문하생 1",
+          "en": "Disciple 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "ripota",
+      "name": {
+        "original_lang": "ja",
+        "original": "リポーター",
+        "translated": {
+          "ko": "리포터",
+          "en": "Reporter"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "sen-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "千晴",
+        "translated": {
+          "ko": "치하루",
+          "en": "Chiharu"
+        }
+      },
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "rin-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "隣人",
+        "translated": {
+          "ko": "이웃",
+          "en": "Neighbor"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "sutaffu",
+      "name": {
+        "original_lang": "ja",
+        "original": "スタッフ",
+        "translated": {
+          "ko": "스태프",
+          "en": "Staff member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "dan-shi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子1",
+        "translated": {
+          "ko": "남학생 1",
+          "en": "Boy 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "kan-dai-hou-sou",
+      "name": {
+        "original_lang": "ja",
+        "original": "館内放送",
+        "translated": {
+          "ko": "관내 방송",
+          "en": "PA announcement"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "jo-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子",
+        "translated": {
+          "ko": "여학생",
+          "en": "Girl"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "nyusukyasuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニュースキャスター",
+        "translated": {
+          "ko": "뉴스캐스터",
+          "en": "Newscaster"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    },
+    {
+      "id": "an-dai",
+      "name": {
+        "original_lang": "ja",
+        "original": "案内",
+        "translated": {
+          "ko": "안내",
+          "en": "Guide"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "kaibyoi-ramune-tv"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%80%AA%E7%97%85%E5%8C%BB%E3%83%A9%E3%83%A0%E3%83%8D",
+      "title": "怪病医ラムネ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23788",
+      "title": "Dr. Ramune: Mysterious Disease Specialist (TV)",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://laftel.net/item/40165",
+      "title": "괴병의 라무네",
+      "publisher": "broadcaster",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s5",
+      "url": "https://en.wikipedia.org/wiki/Dr._Ramune:_Mysterious_Disease_Specialist",
+      "title": "Dr. Ramune: Mysterious Disease Specialist",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s7",
+      "url": "https://ramune-anime.com/character/",
+      "title": "キャラクター｜TVアニメ「怪病医ラムネ」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

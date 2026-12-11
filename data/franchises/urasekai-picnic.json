@@ -1,0 +1,703 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "urasekai-picnic",
+  "title": {
+    "original_lang": "ja",
+    "original": "裏世界ピクニック",
+    "latin": "Ura Sekai Pikunikku",
+    "official": {
+      "ko": "이세계 피크닉",
+      "en": "Otherside Picnic"
+    },
+    "aliases": {
+      "ja": [
+        "うらせかいぴくにっく"
+      ]
+    }
+  },
+  "original_media": "light_novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%A3%8F%E4%B8%96%E7%95%8C%E3%83%94%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF",
+    "ko": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%84%B8%EA%B3%84_%ED%94%BC%ED%81%AC%EB%8B%89",
+    "en": "https://en.wikipedia.org/wiki/Otherside_Picnic"
+  },
+  "characters": [
+    {
+      "id": "shi-etsu-kuu-gyo",
+      "name": {
+        "original_lang": "ja",
+        "original": "紙越空魚",
+        "latin": "Sorawo Kamikoshi",
+        "official": {
+          "ko": "카미코시 소라오",
+          "en": "Sorawo Kamikoshi"
+        },
+        "aliases": {
+          "ja": [
+            "かみこしそらを"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      },
+      "image": {
+        "url": "https://www.othersidepicnic.com/cms/wp-content/themes/othersidepicnic/images/character/sorao.png",
+        "page_url": "https://www.othersidepicnic.com/character/",
+        "source_ref": "s7",
+        "license": "official_promotional",
+        "credit": "©宮澤伊織・早川書房／ DS研"
+      }
+    },
+    {
+      "id": "jin-ka-chou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "仁科鳥子",
+        "latin": "Toriko Nishina",
+        "official": {
+          "ko": "니시나 토리코",
+          "en": "Toriko Nishina"
+        },
+        "aliases": {
+          "ja": [
+            "にしなとりこ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      },
+      "image": {
+        "url": "https://www.othersidepicnic.com/cms/wp-content/themes/othersidepicnic/images/character/toriko.png",
+        "page_url": "https://www.othersidepicnic.com/character/",
+        "source_ref": "s7",
+        "license": "official_promotional",
+        "credit": "©宮澤伊織・早川書房／ DS研"
+      }
+    },
+    {
+      "id": "shou-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "小桜",
+        "latin": "Kozakura",
+        "official": {
+          "en": "Kozakura"
+        },
+        "aliases": {
+          "ja": [
+            "こざくら"
+          ]
+        },
+        "translated": {
+          "ko": "코자쿠라"
+        }
+      },
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      },
+      "image": {
+        "url": "https://www.othersidepicnic.com/cms/wp-content/themes/othersidepicnic/images/character/kozakura.png",
+        "page_url": "https://www.othersidepicnic.com/character/",
+        "source_ref": "s7",
+        "license": "official_promotional",
+        "credit": "©宮澤伊織・早川書房／ DS研"
+      }
+    },
+    {
+      "id": "rai-ko-sen-ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "瀬戸茜理",
+        "latin": "Akari Seto",
+        "official": {
+          "en": "Akari Seto"
+        },
+        "aliases": {
+          "ja": [
+            "せとあかり"
+          ]
+        },
+        "translated": {
+          "ko": "세토 아카리"
+        }
+      },
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      },
+      "image": {
+        "url": "https://www.othersidepicnic.com/cms/wp-content/themes/othersidepicnic/images/character/akari.png",
+        "page_url": "https://www.othersidepicnic.com/character/",
+        "source_ref": "s7",
+        "license": "official_promotional",
+        "credit": "©宮澤伊織・早川書房／ DS研"
+      }
+    },
+    {
+      "id": "shi-sen-ka-hi",
+      "name": {
+        "original_lang": "ja",
+        "original": "市川夏妃",
+        "latin": "Natsumi Ichikawa",
+        "official": {
+          "en": "Natsumi Ichikawa"
+        },
+        "aliases": {
+          "ja": [
+            "いちかわなつみ"
+          ]
+        },
+        "translated": {
+          "ko": "이치카와 나츠미"
+        }
+      },
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "roku-ko",
+      "name": {
+        "original_lang": "ja",
+        "original": "肋戸",
+        "aliases": {
+          "ja": [
+            "あばらと"
+          ]
+        },
+        "translated": {
+          "ko": "아바라토",
+          "en": "Abarato"
+        }
+      },
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "ji-kuu-noossan",
+      "name": {
+        "original_lang": "ja",
+        "original": "時空のおっさん",
+        "translated": {
+          "ko": "시공의 아저씨",
+          "en": "Old man of space-time"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "uiru-doreiku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウィル・ドレイク",
+        "translated": {
+          "ko": "윌 드레이크",
+          "en": "Will Drake"
+        }
+      },
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "gureggu",
+      "name": {
+        "original_lang": "ja",
+        "original": "グレッグ",
+        "translated": {
+          "ko": "그레그",
+          "en": "Greg"
+        }
+      },
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "rei-baruka",
+      "name": {
+        "original_lang": "ja",
+        "original": "レイ・バルカー",
+        "translated": {
+          "ko": "레이 발커",
+          "en": "Ray Barker"
+        }
+      },
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "sannukikano",
+      "name": {
+        "original_lang": "ja",
+        "original": "サンヌキカノ",
+        "translated": {
+          "ko": "산누키카노",
+          "en": "Sannukikano"
+        }
+      },
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "kankandara",
+      "name": {
+        "original_lang": "ja",
+        "original": "カンカンダラ",
+        "translated": {
+          "ko": "칸칸다라",
+          "en": "Kankandara"
+        }
+      },
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "byou-no-nin-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "猫の忍者",
+        "translated": {
+          "ko": "고양이 닌자",
+          "en": "Cat ninja"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "ryoku-no-shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "緑の子供",
+        "translated": {
+          "ko": "초록 아이",
+          "en": "Green child"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "shou-nen-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "少年A",
+        "translated": {
+          "ko": "소년 A",
+          "en": "Boy A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "kafe-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "カフェ店員",
+        "translated": {
+          "ko": "카페 점원",
+          "en": "Cafe clerk"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "kyo-shu-oku-kafe-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "居酒屋カフェ店員",
+        "translated": {
+          "ko": "이자카야 카페 점원",
+          "en": "Izakaya cafe clerk"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "obasan",
+      "name": {
+        "original_lang": "ja",
+        "original": "おばさん",
+        "translated": {
+          "ko": "아주머니",
+          "en": "Middle-aged woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "hai-tatsu-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "配達員",
+        "translated": {
+          "ko": "배달원",
+          "en": "Delivery person"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "gorugondoraiba",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴルゴンドライバー",
+        "translated": {
+          "ko": "고르곤 드라이버",
+          "en": "Gorgon driver"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "kai-hei-tai-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "海兵隊員",
+        "translated": {
+          "ko": "해병대원",
+          "en": "Marine"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "kai-hei-tai-in-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "海兵隊員",
+        "translated": {
+          "ko": "해병대원",
+          "en": "Marine"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "kai-hei-tai-in-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "海兵隊員",
+        "translated": {
+          "ko": "해병대원",
+          "en": "Marine"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "gaku-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "学生",
+        "translated": {
+          "ko": "학생",
+          "en": "Student"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "gaku-sei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "学生",
+        "translated": {
+          "ko": "학생",
+          "en": "Student"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "gaku-sei-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "学生",
+        "translated": {
+          "ko": "학생",
+          "en": "Student"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "gaku-sei-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "学生",
+        "translated": {
+          "ko": "학생",
+          "en": "Student"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "gaku-sei-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "学生",
+        "translated": {
+          "ko": "학생",
+          "en": "Student"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "gai-no-jin-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人たち",
+        "translated": {
+          "ko": "거리의 사람들",
+          "en": "Townspeople"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "gai-no-jin-tachi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人たち",
+        "translated": {
+          "ko": "거리의 사람들",
+          "en": "Townspeople"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "gai-no-jin-tachi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人たち",
+        "translated": {
+          "ko": "거리의 사람들",
+          "en": "Townspeople"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "gai-no-jin-tachi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人たち",
+        "translated": {
+          "ko": "거리의 사람들",
+          "en": "Townspeople"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "gai-no-jin-tachi-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "街の人たち",
+        "translated": {
+          "ko": "거리의 사람들",
+          "en": "Townspeople"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "shi-kyou-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供たち",
+        "translated": {
+          "ko": "아이들",
+          "en": "Children"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "shi-kyou-tachi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供たち",
+        "translated": {
+          "ko": "아이들",
+          "en": "Children"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "shi-kyou-tachi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供たち",
+        "translated": {
+          "ko": "아이들",
+          "en": "Children"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "han-guretachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "半グレたち",
+        "translated": {
+          "ko": "한구레들",
+          "en": "Hangure gang members"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    },
+    {
+      "id": "han-guretachi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "半グレたち",
+        "translated": {
+          "ko": "한구레들",
+          "en": "Hangure gang members"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "urasekai-picnic-tv"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A3%8F%E4%B8%96%E7%95%8C%E3%83%94%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF",
+      "title": "裏世界ピクニック",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23073",
+      "title": "Otherside Picnic (TV)",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://laftel.net/item/40169",
+      "title": "이세계 피크닉",
+      "publisher": "broadcaster",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s5",
+      "url": "https://en.wikipedia.org/wiki/Otherside_Picnic",
+      "title": "Otherside Picnic",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s7",
+      "url": "https://www.othersidepicnic.com/character/",
+      "title": "CHARACTER | TVアニメ「裏世界ピクニック」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
