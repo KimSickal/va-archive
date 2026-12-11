@@ -1,0 +1,169 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "ragnador-pachinko",
+  "franchise_id": "ragnador",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "eラグナドール 妖しき皇帝と終焉の夜叉姫",
+    "translated": {
+      "ko": "e라그나돌: 사라진 야차공주",
+      "en": "e Ragnador: The Bewitching Emperor and the Yasha Princess of the End"
+    }
+  },
+  "order": 2,
+  "status": "released",
+  "start_date": "2026-04-06",
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "メーシー",
+      "translated": {
+        "ko": "메시",
+        "en": "Macy"
+      }
+    }
+  ],
+  "platforms": [
+    "other"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "メーシー",
+      "translated": {
+        "ko": "메시",
+        "en": "Macy"
+      }
+    }
+  ],
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2026-04-06",
+      "source_refs": [
+        "s2"
+      ],
+      "credits": [
+        {
+          "character": "chou",
+          "person": "ka-wai-a-i",
+          "role": "supporting",
+          "assumption": "continued_cast",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "mou-shou-ki",
+          "person": "dai-den-shin-rei",
+          "role": "supporting",
+          "assumption": "continued_cast",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "izuna",
+          "person": "nichi-ryuu-you-shi",
+          "role": "main",
+          "assumption": "continued_cast",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "za-fu-warashi",
+          "person": "tai-shin-nichi-ga",
+          "role": "supporting",
+          "assumption": "continued_cast",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "keukegen",
+          "person": "ka-shu-yumiri",
+          "role": "supporting",
+          "assumption": "continued_cast",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "nopperabou",
+          "person": "ka-taku-kou-sai",
+          "role": "main",
+          "assumption": "continued_cast",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "nurikabe",
+          "person": "sui-rai-inori",
+          "role": "main",
+          "assumption": "continued_cast",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B0%E3%83%8A%E3%83%89%E3%83%BC%E3%83%AB_%E5%A6%96%E3%81%97%E3%81%8D%E7%9A%87%E5%B8%9D%E3%81%A8%E7%B5%82%E7%84%89%E3%81%AE%E5%A4%9C%E5%8F%89%E5%A7%AB",
+      "title": "ラグナドール 妖しき皇帝と終焉の夜叉姫",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://pachiseven.jp/machines/7336/cutout/17",
+      "title": "eラグナドール 妖しき皇帝と終焉の夜叉姫｜演出法則&信頼度",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://pachiseven.jp/machines/7336/cutout/5",
+      "title": "eラグナドール 妖しき皇帝と終焉の夜叉姫",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-12"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shoku-den-kei-fu",
+  "slug": "keisuke-ueda",
+  "name": {
+    "original_lang": "ja",
+    "original": "植田圭輔",
+    "latin": "Keisuke Ueda",
+    "aliases": {
+      "ja": [
+        "うえだけいすけ"
+      ],
+      "ko": [
+        "우에다 케이스케"
+      ]
+    },
+    "translated": {
+      "en": "Keisuke Ueda"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1989-09-05",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A4%8D%E7%94%B0%E5%9C%AD%E8%BC%94"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A4%8D%E7%94%B0%E5%9C%AD%E8%BC%94",
+      "title": "植田圭輔",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

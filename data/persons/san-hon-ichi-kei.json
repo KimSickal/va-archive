@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-hon-ichi-kei",
+  "slug": "ikkei-yamamoto",
+  "name": {
+    "original_lang": "ja",
+    "original": "山本一慶",
+    "latin": "Ikkei Yamamoto",
+    "aliases": {
+      "ja": [
+        "やまもといっけい"
+      ],
+      "ko": [
+        "야마모토 잇케이"
+      ]
+    },
+    "translated": {
+      "en": "Ikkei Yamamoto"
+    }
+  },
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1989-06-01",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9C%AC%E4%B8%80%E6%85%B6"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9C%AC%E4%B8%80%E6%85%B6",
+      "title": "山本一慶",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
