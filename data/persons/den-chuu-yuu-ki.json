@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "den-chuu-yuu-ki",
+  "slug": "yuki-tanaka",
+  "name": {
+    "original_lang": "ja",
+    "original": "田中有紀",
+    "latin": "Yuki Tanaka",
+    "aliases": {
+      "ja": [
+        "たなかゆき"
+      ]
+    },
+    "translated": {
+      "ko": "다나카 유키",
+      "en": "Yuki Tanaka"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1998-06-26",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E6%9C%89%E7%B4%80"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E6%9C%89%E7%B4%80",
+      "title": "田中有紀",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

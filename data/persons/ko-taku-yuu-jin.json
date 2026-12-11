@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ko-taku-yuu-jin",
+  "slug": "hayato-furusawa",
+  "name": {
+    "original_lang": "ja",
+    "original": "古沢勇人",
+    "latin": "Hayato Furusawa",
+    "aliases": {
+      "ja": [
+        "ふるさわはやと"
+      ]
+    },
+    "translated": {
+      "ko": "후루사와 하야토",
+      "en": "Hayato Furusawa"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1999-08-26",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E6%B2%A2%E5%8B%87%E4%BA%BA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E6%B2%A2%E5%8B%87%E4%BA%BA",
+      "title": "古沢勇人",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-12-tsukasa-kaoru-same-person",
+  "date": "2026-12-12",
+  "kind": "same_person",
+  "subjects": [
+    { "kind": "person", "id": "kaoru-tsukasa" },
+    { "kind": "person", "id": "shi-kun" }
+  ],
+  "decision": "啄木鳥探偵處 女中·女中ミルクホール의 司薫와 기존 en 인물 kaoru-tsukasa(ばいばい、アース 司祭)는 같은 사람. docs/03 '로마자로만 알려진 일본 출연자 … 일본어 이름을 찾으면 합친다'에 따라 원어를 ja 司薫로 바꾸고 내부 ID를 person-id.ts 기본형 shi-kun으로 이전(kaoru-tsukasa 삭제). latin Kaoru Tsukasa(소속사 공식 표기)라 slug kaoru-tsukasa 유지 → 기존 URL은 slug로 그대로 해석되며, 이전 id가 현재 slug와 같아 redirects.persons 항목은 두지 않는다(검증 규칙상 불가·불필요). 성별 female·국적 JP·aliases.ja つかさかおる 추가, 출생은 연도 미상(2월 22일)이라 PartialDate로 쓸 수 없어 비움. 참조 3건(bye-bye-earth-s1 1, kitsutsuki-tanteidokoro 2) 갱신",
+  "rationale": "ANN people 198982(native name 司 薫)이 Bye Bye, Earth의 Priest와 Woodpecker Detective's Office의 Maid/Maid in Brothel을 한 인물의 출연작으로 묶는다. ja.wikipedia 司薫(大沢事務所 소속, 性別 女性, 出身 千葉県)도 啄木鳥探偵處 女中ミルクホール·女中를 싣는다. 소속사 프로필이 'Kaoru Tsukasa'를 공식 로마자로 표기. 2026-12-10 阿部太樹 결정과 같은 ID 이전 방식",
+  "evidence": [
+    { "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=198982", "quote": "司 薫 / Bye Bye, Earth: Priest / Woodpecker Detective's Office: Maid; Maid in Brothel", "tier": 2 },
+    { "url": "https://ja.wikipedia.org/wiki/%E5%8F%B8%E8%96%AB", "quote": "司 薫（つかさ かおる、2月22日 - ）は、日本の女優、声優", "tier": 2 },
+    { "url": "https://osawa-inc.co.jp/jun/tsukasakaoru/", "quote": "司 薫（つかさ かおる）- Kaoru Tsukasa -", "tier": 1 }
+  ],
+  "decided_by": "mediator"
+}

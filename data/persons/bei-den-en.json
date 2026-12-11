@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "bei-den-en",
+  "slug": "en-yoneda",
+  "name": {
+    "original_lang": "ja",
+    "original": "米田えん",
+    "latin": "En Yoneda",
+    "aliases": {
+      "ja": [
+        "よねだえん"
+      ]
+    },
+    "translated": {
+      "ko": "요네다 엔",
+      "en": "En Yoneda"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E7%94%B0%E3%81%88%E3%82%93"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E7%94%B0%E3%81%88%E3%82%93",
+      "title": "米田えん",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

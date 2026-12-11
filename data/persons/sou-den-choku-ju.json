@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sou-den-choku-ju",
+  "slug": "naoki-kuwata",
+  "name": {
+    "original_lang": "ja",
+    "original": "桑田直樹",
+    "latin": "Naoki Kuwata",
+    "aliases": {
+      "ja": [
+        "くわたなおき"
+      ]
+    },
+    "translated": {
+      "ko": "구와타 나오키",
+      "en": "Naoki Kuwata"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1999-09-15",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A1%91%E7%94%B0%E7%9B%B4%E6%A8%B9"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A1%91%E7%94%B0%E7%9B%B4%E6%A8%B9",
+      "title": "桑田直樹",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

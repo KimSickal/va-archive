@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sou-sen-ki",
+  "slug": "takeshi-hayakawa",
+  "name": {
+    "original_lang": "ja",
+    "original": "早川毅",
+    "latin": "Takeshi Hayakawa",
+    "aliases": {
+      "ja": [
+        "はやかわたけし"
+      ]
+    },
+    "translated": {
+      "ko": "하야카와 다케시",
+      "en": "Takeshi Hayakawa"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1974-02-18",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%97%A9%E5%B7%9D%E6%AF%85_(%E5%A3%B0%E5%84%AA)"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A9%E5%B7%9D%E6%AF%85_(%E5%A3%B0%E5%84%AA)",
+      "title": "早川毅 (声優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

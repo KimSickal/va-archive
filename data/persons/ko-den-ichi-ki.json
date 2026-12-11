@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ko-den-ichi-ki",
+  "slug": "kazuki-furuta",
+  "name": {
+    "original_lang": "ja",
+    "original": "古田一紀",
+    "latin": "Kazuki Furuta",
+    "aliases": {
+      "ja": [
+        "ふるたかずき"
+      ]
+    },
+    "translated": {
+      "ko": "후루타 가즈키",
+      "en": "Kazuki Furuta"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1995-11-29",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E7%94%B0%E4%B8%80%E7%B4%80"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E7%94%B0%E4%B8%80%E7%B4%80",
+      "title": "古田一紀",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
