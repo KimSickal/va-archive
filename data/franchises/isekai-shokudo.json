@@ -1,0 +1,2198 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "isekai-shokudo",
+  "title": {
+    "original_lang": "ja",
+    "original": "異世界食堂",
+    "latin": "Isekai Shokudo",
+    "official": {
+      "ko": "이세계 식당",
+      "en": "Restaurant to Another World"
+    },
+    "aliases": {
+      "ja": [
+        "いせかいしょくどう"
+      ]
+    }
+  },
+  "original_media": "web_novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%95%B0%E4%B8%96%E7%95%8C%E9%A3%9F%E5%A0%82",
+    "ko": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%84%B8%EA%B3%84_%EC%8B%9D%EB%8B%B9",
+    "en": "https://en.wikipedia.org/wiki/Restaurant_to_Another_World"
+  },
+  "characters": [
+    {
+      "id": "ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "店主",
+        "latin": "Master",
+        "official": {
+          "en": "Master"
+        },
+        "translated": {
+          "ko": "점주"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/02/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "aretta",
+      "name": {
+        "original_lang": "ja",
+        "original": "アレッタ",
+        "latin": "Aletta",
+        "official": {
+          "en": "Aletta"
+        },
+        "translated": {
+          "ko": "아레타"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/01/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "kuro",
+      "name": {
+        "original_lang": "ja",
+        "original": "クロ",
+        "latin": "Kuro",
+        "official": {
+          "en": "Kuro"
+        },
+        "translated": {
+          "ko": "쿠로"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/03/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "san-hou-tai-ju",
+      "name": {
+        "original_lang": "ja",
+        "original": "山方大樹",
+        "aliases": {
+          "ja": [
+            "やまがただいき",
+            "ダイキ",
+            "先代店主"
+          ]
+        },
+        "translated": {
+          "ko": "야마가타 다이키",
+          "en": "Daiki Yamagata"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "yomi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヨミ",
+        "latin": "Yomi",
+        "official": {
+          "en": "Yomi"
+        },
+        "aliases": {
+          "ja": [
+            "山方暦",
+            "やまがたこよみ"
+          ]
+        },
+        "translated": {
+          "ko": "요미"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/42.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "tomasu-arufeido",
+      "name": {
+        "original_lang": "ja",
+        "original": "トマス・アルフェイド",
+        "aliases": {
+          "ja": [
+            "トマス"
+          ]
+        },
+        "translated": {
+          "ko": "토마스 알페이드",
+          "en": "Thomas Alfade"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/10/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "tatsugorou",
+      "name": {
+        "original_lang": "ja",
+        "original": "タツゴロウ",
+        "latin": "Tatsugoro",
+        "official": {
+          "en": "Tatsugoro"
+        },
+        "translated": {
+          "ko": "타츠고로"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/07/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "arufonsu-furyugeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルフォンス・フリューゲル",
+        "aliases": {
+          "ja": [
+            "アルフォンス"
+          ],
+          "en": [
+            "Alphonse"
+          ]
+        },
+        "translated": {
+          "ko": "알폰스 프뤼겔",
+          "en": "Alphonse Flugel"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/16/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "giremu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギレム",
+        "translated": {
+          "ko": "기렘",
+          "en": "Guillem"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/21/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "garudo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガルド",
+        "translated": {
+          "ko": "가르드",
+          "en": "Gard"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/20/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "shiriusu-arufeido",
+      "name": {
+        "original_lang": "ja",
+        "original": "シリウス・アルフェイド",
+        "aliases": {
+          "ja": [
+            "シリウス"
+          ],
+          "en": [
+            "Sirius"
+          ]
+        },
+        "translated": {
+          "ko": "시리우스 알페이드",
+          "en": "Sirius Alfade"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/11/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "raioneru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ライオネル",
+        "translated": {
+          "ko": "라이오넬",
+          "en": "Lionel"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/14/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "vikutoria-samanaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴィクトリア・サマナーク",
+        "aliases": {
+          "ja": [
+            "ヴィクトリア"
+          ],
+          "en": [
+            "Victoria"
+          ]
+        },
+        "translated": {
+          "ko": "빅토리아 사마나크",
+          "en": "Victoria Samanark"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/15/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "sara-gorudo",
+      "name": {
+        "original_lang": "ja",
+        "original": "サラ・ゴールド",
+        "aliases": {
+          "ja": [
+            "サラ"
+          ],
+          "en": [
+            "Sarah"
+          ]
+        },
+        "translated": {
+          "ko": "사라 골드",
+          "en": "Sarah Gold"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/04/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "hiruda",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒルダ",
+        "latin": "Hilda",
+        "official": {
+          "en": "Hilda"
+        },
+        "translated": {
+          "ko": "힐다"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/5.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "irisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "イリス",
+        "translated": {
+          "ko": "이리스",
+          "en": "Iris"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/26/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "farudania",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファルダニア",
+        "latin": "Fardania",
+        "official": {
+          "en": "Fardania"
+        },
+        "translated": {
+          "ko": "팔다니아"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/13/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "aderuhaido",
+      "name": {
+        "original_lang": "ja",
+        "original": "アーデルハイド",
+        "latin": "Adelheid",
+        "official": {
+          "en": "Adelheid"
+        },
+        "translated": {
+          "ko": "아델하이드"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/09/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "rana",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラナー",
+        "latin": "Renner",
+        "official": {
+          "en": "Renner"
+        },
+        "translated": {
+          "ko": "라나"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/22/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "ereanoru",
+      "name": {
+        "original_lang": "ja",
+        "original": "エレアノール",
+        "aliases": {
+          "ja": [
+            "エレノアール"
+          ]
+        },
+        "translated": {
+          "ko": "엘레아노르",
+          "en": "Eleanor"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      }
+    },
+    {
+      "id": "shou-shi-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "召使い",
+        "translated": {
+          "ko": "하인",
+          "en": "Servant"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "arutoriusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルトリウス",
+        "latin": "Artorius",
+        "official": {
+          "en": "Artorius"
+        },
+        "translated": {
+          "ko": "알트리우스"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/06/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "kou-ou-no-sai",
+      "name": {
+        "original_lang": "ja",
+        "original": "公王の妻",
+        "translated": {
+          "ko": "공왕의 아내",
+          "en": "The Duke's wife"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "marugarete",
+      "name": {
+        "original_lang": "ja",
+        "original": "マルガレーテ",
+        "latin": "Margarette",
+        "official": {
+          "en": "Margarette"
+        },
+        "translated": {
+          "ko": "마르가레테"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/22.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "hanna",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハンナ",
+        "translated": {
+          "ko": "한나",
+          "en": "Hanna"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "gaganpo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガガンポ",
+        "translated": {
+          "ko": "가간포",
+          "en": "Gaganpo"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/12/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "sharifu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャリーフ",
+        "latin": "Shareef",
+        "official": {
+          "en": "Shareef"
+        },
+        "translated": {
+          "ko": "샤리프"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/23/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "hainrihi-zereman",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハインリヒ・ゼーレマン",
+        "aliases": {
+          "ja": [
+            "ハインリヒ"
+          ],
+          "en": [
+            "Heinrich"
+          ]
+        },
+        "translated": {
+          "ko": "하인리히 젤레만",
+          "en": "Heinrich Seleman"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/08/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "seki-no-jo-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "赤の女王",
+        "translated": {
+          "ko": "붉은 여왕",
+          "en": "The Red Queen"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/05/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "kurisutian",
+      "name": {
+        "original_lang": "ja",
+        "original": "クリスティアン",
+        "translated": {
+          "ko": "크리스티안",
+          "en": "Christian"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/24/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "viruheimu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴィルヘイム",
+        "aliases": {
+          "ja": [
+            "ヴィルヘルム"
+          ]
+        },
+        "translated": {
+          "ko": "빌헤임",
+          "en": "Wilheim"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "roukei",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロウケイ",
+        "translated": {
+          "ko": "로케이",
+          "en": "Rokei"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/17/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "edomondo",
+      "name": {
+        "original_lang": "ja",
+        "original": "エドモンド",
+        "translated": {
+          "ko": "에드먼드",
+          "en": "Edmond"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "shia-gorudo",
+      "name": {
+        "original_lang": "ja",
+        "original": "シア・ゴールド",
+        "aliases": {
+          "ja": [
+            "シア"
+          ]
+        },
+        "translated": {
+          "ko": "시아 골드",
+          "en": "Shia Gold"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/19/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "arute",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルテ",
+        "translated": {
+          "ko": "아르테",
+          "en": "Arte"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/18/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "tiana-shirubario-16-se",
+      "name": {
+        "original_lang": "ja",
+        "original": "ティアナ・シルバリオ16世",
+        "aliases": {
+          "ja": [
+            "ティアナ"
+          ]
+        },
+        "translated": {
+          "ko": "티아나 실바리오 16세",
+          "en": "Tiana Silvario XVI"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "barurogu",
+      "name": {
+        "original_lang": "ja",
+        "original": "バルログ",
+        "translated": {
+          "ko": "발로그",
+          "en": "Balrog"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "kou-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "公王",
+        "translated": {
+          "ko": "공왕",
+          "en": "The Duke"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "gerupa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲルパ",
+        "translated": {
+          "ko": "게르파",
+          "en": "Gerupa"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "ariusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アーリウス",
+        "translated": {
+          "ko": "아리우스",
+          "en": "Arius"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/25/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "arekusanderu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アレクサンデル",
+        "translated": {
+          "ko": "알렉산데르",
+          "en": "Alexander"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo.com/assets/img/in_character/27/img_main.png",
+        "page_url": "https://isekai-shokudo.com/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友社／「異世界食堂」製作委員会"
+      }
+    },
+    {
+      "id": "arufureddo",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルフレッド",
+        "latin": "Alfred",
+        "official": {
+          "en": "Alfred"
+        },
+        "translated": {
+          "ko": "알프레드"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/21.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "ma-jutsu-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔術師",
+        "translated": {
+          "ko": "마술사",
+          "en": "Magician"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "ma-jutsu-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔術師 2",
+        "translated": {
+          "ko": "마술사 2",
+          "en": "Magician 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "ma-jutsu-shi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔術師 3",
+        "translated": {
+          "ko": "마술사 3",
+          "en": "Magician 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "ma-jutsu-shi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔術師 4",
+        "translated": {
+          "ko": "마술사 4",
+          "en": "Magician 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "ma-jutsu-shi-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔術師 5",
+        "translated": {
+          "ko": "마술사 5",
+          "en": "Magician 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "ma-jutsu-shi-dan-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔術師団長",
+        "translated": {
+          "ko": "마술사단장",
+          "en": "Head of the magicians"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "shitsu-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "執事",
+        "translated": {
+          "ko": "집사",
+          "en": "Butler"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "seki-gan-no-se-wa-yaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "隻眼の世話役",
+        "translated": {
+          "ko": "외눈의 관리인",
+          "en": "One-eyed caretaker"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "dan-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性",
+        "translated": {
+          "ko": "남성",
+          "en": "Man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "chou-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "長老",
+        "translated": {
+          "ko": "장로",
+          "en": "Elder"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "ki-zoku-shi-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "貴族士官",
+        "translated": {
+          "ko": "귀족 사관",
+          "en": "Noble officer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "shuku-no-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "宿の主",
+        "translated": {
+          "ko": "여관 주인",
+          "en": "Innkeeper"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "jo-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性",
+        "translated": {
+          "ko": "여성",
+          "en": "Woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "ko": "아이",
+          "en": "Child"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "shi-kyou-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供 2",
+        "translated": {
+          "ko": "아이 2",
+          "en": "Child 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "ueitoresu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウェイトレス",
+        "translated": {
+          "ko": "웨이트리스",
+          "en": "Waitress"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "goburin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴブリン",
+        "translated": {
+          "ko": "고블린",
+          "en": "Goblin"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "son-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人",
+        "translated": {
+          "ko": "마을 사람",
+          "en": "Villager"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "son-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 2",
+        "translated": {
+          "ko": "마을 사람 2",
+          "en": "Villager 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "ei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "衛士",
+        "translated": {
+          "ko": "위사",
+          "en": "Guard"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "shou-nen",
+      "name": {
+        "original_lang": "ja",
+        "original": "少年",
+        "translated": {
+          "ko": "소년",
+          "en": "Boy"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-tv"
+      }
+    },
+    {
+      "id": "rushia",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルシア",
+        "latin": "Lucia",
+        "official": {
+          "en": "Lucia"
+        },
+        "translated": {
+          "ko": "루시아"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/25.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "vorufugangu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴォルフガング",
+        "latin": "Wolfgang",
+        "official": {
+          "en": "Wolfgang"
+        },
+        "aliases": {
+          "ja": [
+            "現皇帝"
+          ]
+        },
+        "translated": {
+          "ko": "볼프강"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/41.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "rauri",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラウリ",
+        "translated": {
+          "ko": "라우리",
+          "en": "Lauri"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      }
+    },
+    {
+      "id": "rasutina",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラスティーナ",
+        "latin": "Lastina",
+        "official": {
+          "en": "Lastina"
+        },
+        "translated": {
+          "ko": "라스티나"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/39.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "souemon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ソウエモン",
+        "latin": "Souemon",
+        "official": {
+          "en": "Souemon"
+        },
+        "translated": {
+          "ko": "소에몬"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/30.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "rorona",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロロナ",
+        "latin": "Rorona",
+        "official": {
+          "en": "Rorona"
+        },
+        "aliases": {
+          "ja": [
+            "ロロア"
+          ]
+        },
+        "translated": {
+          "ko": "로로나"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/33.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "kamira",
+      "name": {
+        "original_lang": "ja",
+        "original": "カミラ",
+        "latin": "Camilla",
+        "official": {
+          "en": "Camilla"
+        },
+        "translated": {
+          "ko": "카밀라"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/38.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "maira",
+      "name": {
+        "original_lang": "ja",
+        "original": "マイラ",
+        "latin": "Myra",
+        "official": {
+          "en": "Myra"
+        },
+        "translated": {
+          "ko": "마이라"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/36.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "ranija",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラニージャ",
+        "latin": "Ranija",
+        "official": {
+          "en": "Ranija"
+        },
+        "translated": {
+          "ko": "라니자"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/35.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "iruzeganto",
+      "name": {
+        "original_lang": "ja",
+        "original": "イルゼガント",
+        "latin": "Ilzegant",
+        "official": {
+          "en": "Ilzegant"
+        },
+        "translated": {
+          "ko": "일제간트"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/32.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "edomon",
+      "name": {
+        "original_lang": "ja",
+        "original": "エドモン",
+        "latin": "Edmon",
+        "official": {
+          "en": "Edmon"
+        },
+        "translated": {
+          "ko": "에드몽"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/40.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "doushun",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドウシュン",
+        "latin": "Doushun",
+        "official": {
+          "en": "Doushun"
+        },
+        "translated": {
+          "ko": "도슌"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/31.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "tomasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "トーマス",
+        "latin": "Thomas",
+        "official": {
+          "en": "Thomas"
+        },
+        "translated": {
+          "ko": "토마스"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/27.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "pikke",
+      "name": {
+        "original_lang": "ja",
+        "original": "ピッケ",
+        "latin": "Pikke",
+        "official": {
+          "en": "Pikke"
+        },
+        "translated": {
+          "ko": "피케"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/23.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "pakke",
+      "name": {
+        "original_lang": "ja",
+        "original": "パッケ",
+        "latin": "Pakke",
+        "official": {
+          "en": "Pakke"
+        },
+        "translated": {
+          "ko": "파케"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/24.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "romero",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロメロ",
+        "latin": "Romero",
+        "official": {
+          "en": "Romero"
+        },
+        "translated": {
+          "ko": "로메로"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/16.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "jurietta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジュリエッタ",
+        "latin": "Julietta",
+        "official": {
+          "en": "Julietta"
+        },
+        "translated": {
+          "ko": "줄리에타"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/17.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "emirio",
+      "name": {
+        "original_lang": "ja",
+        "original": "エミリオ",
+        "latin": "Emilio",
+        "official": {
+          "en": "Emilio"
+        },
+        "translated": {
+          "ko": "에밀리오"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/26.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "teri",
+      "name": {
+        "original_lang": "ja",
+        "original": "テリー",
+        "latin": "Terry",
+        "official": {
+          "en": "Terry"
+        },
+        "translated": {
+          "ko": "테리"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/20.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "kento",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケント",
+        "latin": "Kento",
+        "official": {
+          "en": "Kento"
+        },
+        "translated": {
+          "ko": "켄트"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/19.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "jakku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャック",
+        "latin": "Jack",
+        "official": {
+          "en": "Jack"
+        },
+        "translated": {
+          "ko": "잭"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/18.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "yohan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヨハン",
+        "latin": "Johan",
+        "official": {
+          "en": "Johan"
+        },
+        "translated": {
+          "ko": "요한"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/37.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "arishia",
+      "name": {
+        "original_lang": "ja",
+        "original": "アリシア",
+        "latin": "Alicia",
+        "official": {
+          "en": "Alicia"
+        },
+        "translated": {
+          "ko": "알리시아"
+        },
+        "aliases": {
+          "ja": [
+            "セシリア"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/34.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "arisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アリス",
+        "latin": "Alice",
+        "official": {
+          "en": "Alice"
+        },
+        "translated": {
+          "ko": "앨리스"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/28.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "rumia",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルーミア",
+        "translated": {
+          "ko": "루미아",
+          "en": "Lumia"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      }
+    },
+    {
+      "id": "jonasan-uinzubagu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョナサン・ウィーンズバーグ",
+        "aliases": {
+          "ja": [
+            "ジョナサン"
+          ],
+          "en": [
+            "Jonathan"
+          ]
+        },
+        "translated": {
+          "ko": "조나단 윈즈버그",
+          "en": "Jonathan Wiensburg"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      },
+      "image": {
+        "url": "https://isekai-shokudo2.com/assets/character/c/29.png",
+        "page_url": "https://isekai-shokudo2.com/character.html",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©犬塚惇平・主婦の友インフォス／「異世界食堂２」製作委員会"
+      }
+    },
+    {
+      "id": "ten-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "店長",
+        "aliases": {
+          "ja": [
+            "フライングパピー店長"
+          ]
+        },
+        "translated": {
+          "ko": "점장",
+          "en": "Store manager"
+        }
+      },
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      }
+    },
+    {
+      "id": "ramia",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラミア",
+        "translated": {
+          "ko": "라미아",
+          "en": "Lamia"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      }
+    },
+    {
+      "id": "soku-kin",
+      "name": {
+        "original_lang": "ja",
+        "original": "側近",
+        "translated": {
+          "ko": "측근",
+          "en": "Aide"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      }
+    },
+    {
+      "id": "shou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "商人",
+        "translated": {
+          "ko": "상인",
+          "en": "Merchant"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      }
+    },
+    {
+      "id": "shou-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "商人 2",
+        "translated": {
+          "ko": "상인 2",
+          "en": "Merchant 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      }
+    },
+    {
+      "id": "shou-jin-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "商人 3",
+        "translated": {
+          "ko": "상인 3",
+          "en": "Merchant 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      }
+    },
+    {
+      "id": "tsui-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "追手",
+        "translated": {
+          "ko": "추격자",
+          "en": "Pursuer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      }
+    },
+    {
+      "id": "tsui-shu-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "追手 2",
+        "translated": {
+          "ko": "추격자 2",
+          "en": "Pursuer 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      }
+    },
+    {
+      "id": "mitsu-tei",
+      "name": {
+        "original_lang": "ja",
+        "original": "密偵",
+        "translated": {
+          "ko": "밀정",
+          "en": "Spy"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      }
+    },
+    {
+      "id": "nou-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "農夫",
+        "translated": {
+          "ko": "농부",
+          "en": "Farmer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      }
+    },
+    {
+      "id": "chou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "町人",
+        "translated": {
+          "ko": "마을 주민",
+          "en": "Townsperson"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      }
+    },
+    {
+      "id": "chou-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "町人 2",
+        "translated": {
+          "ko": "마을 주민 2",
+          "en": "Townsperson 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      }
+    },
+    {
+      "id": "chou-jin-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "町人 3",
+        "translated": {
+          "ko": "마을 주민 3",
+          "en": "Townsperson 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      }
+    },
+    {
+      "id": "you-hei-dan-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "傭兵団長",
+        "translated": {
+          "ko": "용병단장",
+          "en": "Mercenary captain"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      }
+    },
+    {
+      "id": "bu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "部下",
+        "translated": {
+          "ko": "부하",
+          "en": "Subordinate"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "translated": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "isekai-shokudo-2"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%95%B0%E4%B8%96%E7%95%8C%E9%A3%9F%E5%A0%82",
+      "title": "異世界食堂",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://isekai-shokudo.com/character/",
+      "title": "キャラクター | TVアニメ「異世界食堂」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://isekai-shokudo2.com/character.html",
+      "title": "CHARACTER｜TVアニメ「異世界食堂２」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/List_of_Restaurant_to_Another_World_characters",
+      "title": "List of Restaurant to Another World characters",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s5",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%84%B8%EA%B3%84_%EC%8B%9D%EB%8B%B9",
+      "title": "이세계 식당",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

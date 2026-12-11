@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "mo-en-shuu-hei",
+  "slug": "shuhei-mogaki",
+  "name": {
+    "original_lang": "ja",
+    "original": "茂垣周平",
+    "latin": "Shuhei Mogaki",
+    "aliases": {
+      "ja": [
+        "もがきしゅうへい"
+      ],
+      "en": [
+        "Mogaki Shuhei"
+      ]
+    },
+    "translated": {
+      "ko": "모가키 슈헤이"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1989-09-26",
+  "death": "2023-10-01",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%8C%82%E5%9E%A3%E5%91%A8%E5%B9%B3"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8C%82%E5%9E%A3%E5%91%A8%E5%B9%B3",
+      "title": "茂垣周平",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
