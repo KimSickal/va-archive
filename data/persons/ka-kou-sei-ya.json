@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ka-kou-sei-ya",
+  "slug": "seiya-hanaoka",
+  "name": {
+    "original_lang": "ja",
+    "original": "花岡星也",
+    "latin": "Seiya Hanaoka",
+    "aliases": {
+      "ja": [
+        "はなおかせいや"
+      ]
+    },
+    "translated": {
+      "ko": "하나오카 세이야",
+      "en": "Seiya Hanaoka"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1997-01-09",
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "テクノライズ合同会社",
+        "translated": {
+          "ko": "테크노라이즈",
+          "en": "Technorise"
+        }
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E5%B2%A1%E6%98%9F%E4%B9%9F"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E5%B2%A1%E6%98%9F%E4%B9%9F",
+      "title": "花岡星也",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=211271",
+      "title": "Seiya Hanaoka - Anime News Network:W",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-11",
+      "id": "s2"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

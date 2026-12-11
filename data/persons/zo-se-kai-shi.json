@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "zo-se-kai-shi",
+  "slug": "kaiji-soze",
+  "name": {
+    "original_lang": "ja",
+    "original": "曽世海司",
+    "latin": "Kaiji Soze",
+    "aliases": {
+      "ja": [
+        "そぜかいじ"
+      ]
+    },
+    "translated": {
+      "ko": "소제 카이지",
+      "en": "Kaiji Soze"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "ドルチェスター",
+        "translated": {
+          "ko": "돌체스터",
+          "en": "Dolchester"
+        }
+      }
+    },
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "Studio Life",
+        "translated": {
+          "ko": "스튜디오 라이프"
+        }
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9B%BD%E4%B8%96%E6%B5%B7%E5%8F%B8"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9B%BD%E4%B8%96%E6%B5%B7%E5%8F%B8",
+      "title": "曽世海司",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

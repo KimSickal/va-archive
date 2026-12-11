@@ -1,0 +1,2182 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "ultraman",
+  "title": {
+    "original_lang": "ja",
+    "original": "ULTRAMAN",
+    "latin": "Ultraman",
+    "official": {
+      "ko": "울트라맨",
+      "en": "Ultraman"
+    },
+    "aliases": {
+      "ja": [
+        "ウルトラマン"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/ULTRAMAN_(%E6%BC%AB%E7%94%BB)",
+    "en": "https://en.wikipedia.org/wiki/Ultraman_(manga)"
+  },
+  "characters": [
+    {
+      "id": "sou-den-shin-ji-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "早田進次郎",
+        "latin": "Shinjiro Hayata",
+        "official": {
+          "en": "Shinjiro Hayata"
+        },
+        "aliases": {
+          "ja": [
+            "はやたしんじろう"
+          ]
+        },
+        "translated": {
+          "ko": "하야타 신지로"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "早田進の息子。ウルトラマンスーツを着て戦う高校生。",
+        "translations": {
+          "ko": "하야타 신의 아들. 울트라맨 슈트를 입고 싸우는 고등학생.",
+          "en": "Shin Hayata's son, a high schooler who fights in the Ultraman suit."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "sou-den-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "早田進",
+        "latin": "Shin Hayata",
+        "official": {
+          "en": "Shin Hayata"
+        },
+        "aliases": {
+          "ja": [
+            "はやたしん"
+          ]
+        },
+        "translated": {
+          "ko": "하야타 신"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "かつてウルトラマンと一体化していた元科学特捜隊員。進次郎の父。",
+        "translations": {
+          "ko": "과거 울트라맨과 일체화했던 전 과학특수대원. 신지로의 아버지.",
+          "en": "Former Science Patrol member once merged with Ultraman; Shinjiro's father."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "sei-shu-kou-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "井手光弘",
+        "latin": "Mitsuhiro Ide",
+        "official": {
+          "en": "Mitsuhiro Ide"
+        },
+        "aliases": {
+          "ja": [
+            "いでみつひろ"
+          ]
+        },
+        "translated": {
+          "ko": "이데 미쓰히로"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "科学特捜隊の責任者で、ウルトラマンスーツの開発者。",
+        "translations": {
+          "ko": "과학특수대의 책임자이자 울트라맨 슈트 개발자.",
+          "en": "Head of the Science Patrol and developer of the Ultraman suits."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "edo",
+      "name": {
+        "original_lang": "ja",
+        "original": "エド",
+        "latin": "Edo",
+        "official": {
+          "en": "Edo"
+        },
+        "aliases": {
+          "ja": [
+            "ゼットン星人・エド"
+          ]
+        },
+        "translated": {
+          "ko": "에드"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "科学特捜隊と協力するゼットン星人。",
+        "translations": {
+          "ko": "과학특수대에 협력하는 제톤 성인.",
+          "en": "A Zetton alien who cooperates with the Science Patrol."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "sho-sei-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "諸星弾",
+        "latin": "Dan Moroboshi",
+        "official": {
+          "en": "Dan Moroboshi"
+        },
+        "aliases": {
+          "ja": [
+            "もろぼしだん"
+          ]
+        },
+        "translated": {
+          "ko": "모로보시 단"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "SEVENスーツを装着する科特隊員。",
+        "translations": {
+          "ko": "SEVEN 슈트를 착용하는 과학특수대원.",
+          "en": "Science Patrol member who wears the SEVEN suit."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "jakku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャック",
+        "latin": "Jack",
+        "official": {
+          "en": "Jack"
+        },
+        "translated": {
+          "ko": "잭"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "hoku-to-sei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "北斗星司",
+        "latin": "Seiji Hokuto",
+        "official": {
+          "en": "Seiji Hokuto"
+        },
+        "aliases": {
+          "ja": [
+            "ほくとせいじ"
+          ]
+        },
+        "translated": {
+          "ko": "호쿠토 세이지"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "ACEスーツを装着する少年。",
+        "translations": {
+          "ko": "ACE 슈트를 착용하는 소년.",
+          "en": "A youth who wears the ACE suit."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "yapuru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤプール",
+        "translated": {
+          "ko": "야플",
+          "en": "Yapool"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "tou-kou-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "東光太郎",
+        "latin": "Kotaro Higashi",
+        "official": {
+          "en": "Kotaro Higashi"
+        },
+        "aliases": {
+          "ja": [
+            "ひがしこうたろう"
+          ]
+        },
+        "translated": {
+          "ko": "히가시 고타로"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "TAROスーツを装着する青年。",
+        "translations": {
+          "ko": "TARO 슈트를 착용하는 청년.",
+          "en": "A young man who wears the TARO suit."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      }
+    },
+    {
+      "id": "sa-san-rena",
+      "name": {
+        "original_lang": "ja",
+        "original": "佐山レナ",
+        "latin": "Rena Sayama",
+        "official": {
+          "en": "Rena Sayama"
+        },
+        "aliases": {
+          "ja": [
+            "さやまれな"
+          ]
+        },
+        "translated": {
+          "ko": "사야마 레나"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "進次郎の同級生で人気アイドル。",
+        "translations": {
+          "ko": "신지로의 동급생이자 인기 아이돌.",
+          "en": "Shinjiro's classmate and a popular idol."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "en-tou-you-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "遠藤庸介",
+        "latin": "Yosuke Endo",
+        "official": {
+          "en": "Yosuke Endo"
+        },
+        "aliases": {
+          "ja": [
+            "えんどうようすけ"
+          ]
+        },
+        "translated": {
+          "ko": "엔도 요스케"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "sou-den",
+      "name": {
+        "original_lang": "ja",
+        "original": "倉田",
+        "latin": "Kurata",
+        "official": {
+          "en": "Kurata"
+        },
+        "aliases": {
+          "ja": [
+            "くらた"
+          ]
+        },
+        "translated": {
+          "ko": "구라타"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "izumi",
+      "name": {
+        "original_lang": "ja",
+        "original": "イズミ",
+        "latin": "Izumi",
+        "official": {
+          "en": "Izumi"
+        },
+        "translated": {
+          "ko": "이즈미"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      }
+    },
+    {
+      "id": "ran-tai-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "嵐大介",
+        "latin": "Daisuke Arashi",
+        "official": {
+          "en": "Daisuke Arashi"
+        },
+        "aliases": {
+          "ja": [
+            "あらしだいすけ"
+          ]
+        },
+        "translated": {
+          "ko": "아라시 다이스케"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      }
+    },
+    {
+      "id": "sou-den-yuu-ri-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "早田由利子",
+        "aliases": {
+          "ja": [
+            "はやたゆりこ"
+          ]
+        },
+        "translated": {
+          "ko": "하야타 유리코",
+          "en": "Yuriko Hayata"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      }
+    },
+    {
+      "id": "adado",
+      "name": {
+        "original_lang": "ja",
+        "original": "アダド",
+        "latin": "Adad",
+        "official": {
+          "en": "Adad"
+        },
+        "aliases": {
+          "ja": [
+            "スクルーダ星人・アダド"
+          ]
+        },
+        "translated": {
+          "ko": "아다드"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "mefisuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "メフィスト",
+        "latin": "Mephisto",
+        "official": {
+          "en": "Mephisto"
+        },
+        "aliases": {
+          "ja": [
+            "メフィスト大使"
+          ]
+        },
+        "translated": {
+          "ko": "메피스토"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      }
+    },
+    {
+      "id": "esukira",
+      "name": {
+        "original_lang": "ja",
+        "original": "エースキラー",
+        "latin": "Ace Killer",
+        "official": {
+          "en": "Ace Killer"
+        },
+        "translated": {
+          "ko": "에이스킬러"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "nepentesu-sei-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネペンテス星人",
+        "latin": "Alien Nepentesu",
+        "official": {
+          "en": "Alien Nepentesu"
+        },
+        "translated": {
+          "ko": "네펜테스 성인"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "zaravi-chou-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ザラヴィー長男",
+        "translated": {
+          "ko": "자라비 장남",
+          "en": "Zaravi (eldest brother)"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      }
+    },
+    {
+      "id": "zaravi-ji-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ザラヴィー次男",
+        "translated": {
+          "ko": "자라비 차남",
+          "en": "Zaravi (second brother)"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      }
+    },
+    {
+      "id": "zaravi-san-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ザラヴィー三男",
+        "translated": {
+          "ko": "자라비 삼남",
+          "en": "Zaravi (third brother)"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      }
+    },
+    {
+      "id": "barukyua",
+      "name": {
+        "original_lang": "ja",
+        "original": "バルキュア",
+        "latin": "Valcure",
+        "official": {
+          "en": "Valcure"
+        },
+        "aliases": {
+          "ja": [
+            "バルキー"
+          ]
+        },
+        "translated": {
+          "ko": "발큐어"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      }
+    },
+    {
+      "id": "pedanto-sei-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ペダント星人",
+        "latin": "Pedant",
+        "official": {
+          "en": "Pedant"
+        },
+        "aliases": {
+          "ja": [
+            "ペダン星人"
+          ]
+        },
+        "translated": {
+          "ko": "페단트 성인"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "「暗黒の星」の首魁。",
+        "translations": {
+          "ko": "'암흑의 별'의 수괴.",
+          "en": "Leader of the \"Star of Darkness\"."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      }
+    },
+    {
+      "id": "wadoran-sei-jin-maya",
+      "name": {
+        "original_lang": "ja",
+        "original": "ワドラン星人マーヤ",
+        "latin": "Alien Wadoran: Maaya",
+        "official": {
+          "en": "Alien Wadoran: Maaya"
+        },
+        "aliases": {
+          "ja": [
+            "マーヤ"
+          ]
+        },
+        "translated": {
+          "ko": "와드란 성인 마야"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      }
+    },
+    {
+      "id": "rubikku-sei-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルビック星人",
+        "translated": {
+          "ko": "루빅 성인",
+          "en": "Alien Rubikk"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      }
+    },
+    {
+      "id": "dira-sei-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディラー星人",
+        "translated": {
+          "ko": "딜러 성인",
+          "en": "Alien Dilar"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      }
+    },
+    {
+      "id": "rebu-sei-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "レブ星人",
+        "translated": {
+          "ko": "레브 성인",
+          "en": "Alien Reb"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      }
+    },
+    {
+      "id": "bemura",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベムラー",
+        "latin": "Bemular",
+        "official": {
+          "en": "Bemular"
+        },
+        "translated": {
+          "ko": "베무라"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "eidashiku-sei-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "エイダシク星人",
+        "translated": {
+          "ko": "에이다시쿠 성인",
+          "en": "Alien Eidashiku"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "igaru-sei-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "イガル星人",
+        "aliases": {
+          "ja": [
+            "ピグモン",
+            "イガル星人・ピグモン"
+          ]
+        },
+        "translated": {
+          "ko": "이가루 성인",
+          "en": "Alien Igaru"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "bi-nou",
+      "name": {
+        "original_lang": "ja",
+        "original": "美濃",
+        "aliases": {
+          "ja": [
+            "みの"
+          ]
+        },
+        "translated": {
+          "ko": "미노",
+          "en": "Mino"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "sa-haku",
+      "name": {
+        "original_lang": "ja",
+        "original": "佐伯",
+        "aliases": {
+          "ja": [
+            "さえき"
+          ]
+        },
+        "translated": {
+          "ko": "사에키",
+          "en": "Saeki"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "an-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "安藤",
+        "aliases": {
+          "ja": [
+            "あんどう"
+          ]
+        },
+        "translated": {
+          "ko": "안도",
+          "en": "Ando"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "burakkukingu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブラックキング",
+        "translated": {
+          "ko": "블랙킹",
+          "en": "Black King"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "robuton-sei-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロブトン星人",
+        "translated": {
+          "ko": "로브톤 성인",
+          "en": "Alien Robuton"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "kadda-sei-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "カッダー星人",
+        "translated": {
+          "ko": "캇더 성인",
+          "en": "Alien Kaddar"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "burisu-sei-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブリス星人",
+        "translated": {
+          "ko": "브리스 성인",
+          "en": "Alien Bliss"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "mochigon",
+      "name": {
+        "original_lang": "ja",
+        "original": "モチゴン",
+        "translated": {
+          "ko": "모치곤",
+          "en": "Mochigon"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      }
+    },
+    {
+      "id": "adorosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アドロス",
+        "translated": {
+          "ko": "아드로스",
+          "en": "Adros"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      }
+    },
+    {
+      "id": "zetton",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゼットン",
+        "translated": {
+          "ko": "제톤",
+          "en": "Zetton"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      }
+    },
+    {
+      "id": "haku-shaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "白石",
+        "latin": "Shiraishi",
+        "official": {
+          "en": "Shiraishi"
+        },
+        "translated": {
+          "ko": "시라이시"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "go-jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "五条",
+        "aliases": {
+          "ja": [
+            "五条隊員"
+          ]
+        },
+        "translated": {
+          "ko": "고조",
+          "en": "Gojo"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      }
+    },
+    {
+      "id": "koku-fuku",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒服",
+        "translated": {
+          "ko": "검은 옷",
+          "en": "Man in black"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gun-shuu-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "群衆男",
+        "translated": {
+          "ko": "군중 남자",
+          "en": "Man in crowd"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gun-shuu-dan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "群衆男 2",
+        "translated": {
+          "ko": "군중 남자 2",
+          "en": "Man in crowd 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "you-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "傭兵",
+        "translated": {
+          "ko": "용병",
+          "en": "Mercenary"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "you-hei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "傭兵 2",
+        "translated": {
+          "ko": "용병 2",
+          "en": "Mercenary 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "you-hei-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "傭兵 3",
+        "translated": {
+          "ko": "용병 3",
+          "en": "Mercenary 3"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "you-hei-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "傭兵 4",
+        "translated": {
+          "ko": "용병 4",
+          "en": "Mercenary 4"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ichi-nen-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "一年生",
+        "translated": {
+          "ko": "1학년",
+          "en": "First-year student"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官",
+        "translated": {
+          "ko": "경관",
+          "en": "Police officer"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-kan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官 2",
+        "translated": {
+          "ko": "경관 2",
+          "en": "Police officer 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-kou-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "西高生",
+        "translated": {
+          "ko": "니시고 학생",
+          "en": "Nishi High student"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ka-toku-tai-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "科特隊員",
+        "translated": {
+          "ko": "과특대원",
+          "en": "Science Patrol member"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sarariman",
+      "name": {
+        "original_lang": "ja",
+        "original": "サラリーマン",
+        "translated": {
+          "ko": "회사원",
+          "en": "Office worker"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-dai-on-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "館内音声",
+        "translated": {
+          "ko": "관내 방송",
+          "en": "Facility announcement voice"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "opereta",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター",
+        "translated": {
+          "ko": "오퍼레이터",
+          "en": "Operator"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "母",
+        "translated": {
+          "ko": "어머니",
+          "en": "Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bo-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "母 2",
+        "translated": {
+          "ko": "어머니 2",
+          "en": "Mother 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "repota",
+      "name": {
+        "original_lang": "ja",
+        "original": "レポーター",
+        "translated": {
+          "ko": "리포터",
+          "en": "Reporter"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-kou-sei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "西高生 2",
+        "translated": {
+          "ko": "니시고 학생 2",
+          "en": "Nishi High student 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gi-jutsu-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "技術員",
+        "translated": {
+          "ko": "기술원",
+          "en": "Technician"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gi-jutsu-in-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "技術員 2",
+        "translated": {
+          "ko": "기술원 2",
+          "en": "Technician 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyasuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "キャスター",
+        "translated": {
+          "ko": "캐스터",
+          "en": "Newscaster"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyasuta-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "キャスター 2",
+        "translated": {
+          "ko": "캐스터 2",
+          "en": "Newscaster 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ka-toku-tai-in-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "科特隊員 2",
+        "translated": {
+          "ko": "과특대원 2",
+          "en": "Science Patrol member 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ka-toku-tai-in-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "科特隊員 3",
+        "translated": {
+          "ko": "과특대원 3",
+          "en": "Science Patrol member 3"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ka-toku-tai-in-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "科特隊員 4",
+        "translated": {
+          "ko": "과특대원 4",
+          "en": "Science Patrol member 4"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ka-toku-tai-in-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "科特隊員 5",
+        "translated": {
+          "ko": "과특대원 5",
+          "en": "Science Patrol member 5"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ka-toku-tai-in-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "科特隊員A",
+        "translated": {
+          "ko": "과특대원 A",
+          "en": "Science Patrol member A"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "係員",
+        "translated": {
+          "ko": "직원",
+          "en": "Staff member"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "toriasu-sei-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "トリアス星人",
+        "translated": {
+          "ko": "트리아스 성인",
+          "en": "Alien Trias"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "toriasu-sei-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "トリアス星人 2",
+        "translated": {
+          "ko": "트리아스 성인 2",
+          "en": "Alien Trias 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "toriasu-sei-jin-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "トリアス星人 3",
+        "translated": {
+          "ko": "트리아스 성인 3",
+          "en": "Alien Trias 3"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "you-i-shou-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "幼い少女",
+        "translated": {
+          "ko": "어린 소녀",
+          "en": "Little girl"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ueitoresu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウェイトレス",
+        "translated": {
+          "ko": "웨이트리스",
+          "en": "Waitress"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tsuu-kou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "通行人",
+        "translated": {
+          "ko": "행인",
+          "en": "Passerby"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yuu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "友人",
+        "translated": {
+          "ko": "친구",
+          "en": "Friend"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yuu-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "友人 2",
+        "translated": {
+          "ko": "친구 2",
+          "en": "Friend 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客",
+        "translated": {
+          "ko": "관객",
+          "en": "Audience member"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-kyaku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客 2",
+        "translated": {
+          "ko": "관객 2",
+          "en": "Audience member 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-kyaku-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客 3",
+        "translated": {
+          "ko": "관객 3",
+          "en": "Audience member 3"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒",
+        "translated": {
+          "ko": "학생",
+          "en": "Student"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒 2",
+        "translated": {
+          "ko": "학생 2",
+          "en": "Student 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-kan-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官 3",
+        "translated": {
+          "ko": "경관 3",
+          "en": "Police officer 3"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "you-hei-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "傭兵 5",
+        "translated": {
+          "ko": "용병 5",
+          "en": "Mercenary 5"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "女",
+        "translated": {
+          "ko": "여자",
+          "en": "Woman"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gan-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "丸さん",
+        "translated": {
+          "ko": "마루 씨",
+          "en": "Mr. Maru"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      }
+    },
+    {
+      "id": "staff",
+      "name": {
+        "original_lang": "en",
+        "original": "Staff",
+        "translated": {
+          "ja": "スタッフ",
+          "ko": "스태프"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "audience",
+      "name": {
+        "original_lang": "en",
+        "original": "Audience",
+        "translated": {
+          "ja": "観客",
+          "ko": "관객"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "student",
+      "name": {
+        "original_lang": "en",
+        "original": "Student",
+        "translated": {
+          "ja": "生徒",
+          "ko": "학생"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tetsu-rin",
+      "name": {
+        "original_lang": "ja",
+        "original": "鉄輪",
+        "translated": {
+          "ko": "가나와",
+          "en": "Kanawa"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      }
+    },
+    {
+      "id": "do-chi-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "土蜘蛛",
+        "translated": {
+          "ko": "쓰치구모",
+          "en": "Tsuchigumo"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      }
+    },
+    {
+      "id": "rai-den",
+      "name": {
+        "original_lang": "ja",
+        "original": "雷電",
+        "translated": {
+          "ko": "라이덴",
+          "en": "Raiden"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      }
+    },
+    {
+      "id": "teki-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "敵A",
+        "translated": {
+          "ko": "적 A",
+          "en": "Enemy A"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "opereta-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 2",
+        "translated": {
+          "ko": "오퍼레이터 2",
+          "en": "Operator 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "opereta-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 3",
+        "translated": {
+          "ko": "오퍼레이터 3",
+          "en": "Operator 3"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "opereta-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーター 4",
+        "translated": {
+          "ko": "오퍼레이터 4",
+          "en": "Operator 4"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ka-toku-tai-in-a-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "科特隊員A 2",
+        "translated": {
+          "ko": "과특대원 A 2",
+          "en": "Science Patrol member A 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ka-toku-tai-in-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "科特隊員 6",
+        "translated": {
+          "ko": "과특대원 6",
+          "en": "Science Patrol member 6"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ka-toku-tai-in-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "科特隊員 7",
+        "translated": {
+          "ko": "과특대원 7",
+          "en": "Science Patrol member 7"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tsuu-kou-jin-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "通行人C",
+        "translated": {
+          "ko": "행인 C",
+          "en": "Passerby C"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-kan-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官B",
+        "translated": {
+          "ko": "경관 B",
+          "en": "Police officer B"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-kan-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官 4",
+        "translated": {
+          "ko": "경관 4",
+          "en": "Police officer 4"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ka-toku-tai-in-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "科特隊員B",
+        "translated": {
+          "ko": "과특대원 B",
+          "en": "Science Patrol member B"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "translated": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "san-chuu-anaunsa",
+      "name": {
+        "original_lang": "ja",
+        "original": "山中アナウンサー",
+        "translated": {
+          "ko": "야마나카 아나운서",
+          "en": "Announcer Yamanaka"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-1-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "translated": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "translated": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      },
+      "nameless": true
+    },
+    {
+      "id": "apartment-tenant",
+      "name": {
+        "original_lang": "en",
+        "original": "Apartment Tenant",
+        "translated": {
+          "ja": "アパートの住人",
+          "ko": "아파트 주민"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      },
+      "nameless": true
+    },
+    {
+      "id": "alien",
+      "name": {
+        "original_lang": "en",
+        "original": "Alien",
+        "translated": {
+          "ja": "宇宙人",
+          "ko": "외계인"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      },
+      "nameless": true
+    },
+    {
+      "id": "masatsugu-otani",
+      "name": {
+        "original_lang": "en",
+        "original": "Masatsugu Ōtani",
+        "translated": {
+          "ja": "オオタニ・マサツグ",
+          "ko": "오타니 마사쓰구"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      }
+    },
+    {
+      "id": "staff-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Staff 2",
+        "translated": {
+          "ja": "スタッフ 2",
+          "ko": "스태프 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      },
+      "nameless": true
+    },
+    {
+      "id": "heli-pilot",
+      "name": {
+        "original_lang": "en",
+        "original": "Heli Pilot",
+        "translated": {
+          "ja": "ヘリパイロット",
+          "ko": "헬기 조종사"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      },
+      "nameless": true
+    },
+    {
+      "id": "alien-boy",
+      "name": {
+        "original_lang": "en",
+        "original": "Alien Boy",
+        "translated": {
+          "ja": "宇宙人の少年",
+          "ko": "외계인 소년"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      },
+      "nameless": true
+    },
+    {
+      "id": "reporter",
+      "name": {
+        "original_lang": "en",
+        "original": "Reporter",
+        "translated": {
+          "ja": "リポーター",
+          "ko": "리포터"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      },
+      "nameless": true
+    },
+    {
+      "id": "heli-operator",
+      "name": {
+        "original_lang": "en",
+        "original": "Heli Operator",
+        "translated": {
+          "ja": "ヘリオペレーター",
+          "ko": "헬기 오퍼레이터"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hoshiyama",
+      "name": {
+        "original_lang": "en",
+        "original": "Hoshiyama",
+        "translated": {
+          "ja": "ホシヤマ",
+          "ko": "호시야마"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      }
+    },
+    {
+      "id": "nurse-wakame",
+      "name": {
+        "original_lang": "en",
+        "original": "Nurse Wakame",
+        "translated": {
+          "ja": "看護師ワカメ",
+          "ko": "간호사 와카메"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      }
+    },
+    {
+      "id": "doctor",
+      "name": {
+        "original_lang": "en",
+        "original": "Doctor",
+        "translated": {
+          "ja": "医師",
+          "ko": "의사"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-final-season"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tsuu-kou-jin-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "通行人B",
+        "translated": {
+          "ko": "행인 B",
+          "en": "Passerby B"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kei-kan-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官A",
+        "translated": {
+          "ko": "경관 A",
+          "en": "Police officer A"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "teki-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "敵B",
+        "translated": {
+          "ko": "적 B",
+          "en": "Enemy B"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "opereta-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "オペレーターA",
+        "translated": {
+          "ko": "오퍼레이터 A",
+          "en": "Operator A"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-2"
+      },
+      "nameless": true
+    },
+    {
+      "id": "audience-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Audience 2",
+        "translated": {
+          "ja": "観客 2",
+          "ko": "관객 2"
+        }
+      },
+      "first_appearance": {
+        "work": "ultraman-season-1"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/ULTRAMAN_(%E6%BC%AB%E7%94%BB)",
+      "title": "ULTRAMAN (漫画)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://anime.heros-ultraman.com/staff_cast/",
+      "title": "STAFF&CAST | ULTRAMANアニメ公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.netflix.com/kr/title/80231373",
+      "title": "울트라맨 | 넷플릭스 공식 사이트",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
