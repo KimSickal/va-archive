@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hoku-son-kou-ichi",
+  "slug": "hoku-son-kou-ichi",
+  "name": {
+    "original_lang": "ja",
+    "original": "北村弘一",
+    "aliases": {
+      "ja": [
+        "きたむらこういち"
+      ]
+    },
+    "translated": {
+      "ko": "키타무라 코이치",
+      "en": "Koichi Kitamura"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1931-12-18",
+  "death": "2007-10-02",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%9D%91%E5%BC%98%E4%B8%80"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%9D%91%E5%BC%98%E4%B8%80",
+      "title": "北村弘一 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

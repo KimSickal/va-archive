@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-bi-gin-san",
+  "slug": "shou-bi-gin-san",
+  "name": {
+    "original_lang": "ja",
+    "original": "松尾銀三",
+    "aliases": {
+      "ja": [
+        "まつおぎんぞう"
+      ]
+    },
+    "translated": {
+      "ko": "마츠오 긴조",
+      "en": "Ginzo Matsuo"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1951-12-26",
+  "death": "2001-08-25",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B0%BE%E9%8A%80%E4%B8%89"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B0%BE%E9%8A%80%E4%B8%89",
+      "title": "松尾銀三 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

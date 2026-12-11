@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "chuu-san-sara",
+  "slug": "chuu-san-sara",
+  "name": {
+    "original_lang": "ja",
+    "original": "中山さら",
+    "aliases": {
+      "ja": [
+        "なかやまさら",
+        "中山真奈美",
+        "なかやままなみ"
+      ]
+    },
+    "translated": {
+      "ko": "나카야마 사라",
+      "en": "Sara Nakayama"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1974-01-29",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E3%81%95%E3%82%89"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E3%81%95%E3%82%89",
+      "title": "中山さら - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

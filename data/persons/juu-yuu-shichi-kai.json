@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "juu-yuu-shichi-kai",
+  "slug": "juu-yuu-shichi-kai",
+  "name": {
+    "original_lang": "ja",
+    "original": "住友七絵",
+    "aliases": {
+      "ja": [
+        "すみともななえ"
+      ]
+    },
+    "translated": {
+      "ko": "스미토모 나나에",
+      "en": "Nanae Sumitomo"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%8F%8B%E4%B8%83%E7%B5%B5"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%8F%8B%E4%B8%83%E7%B5%B5",
+      "title": "住友七絵 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
