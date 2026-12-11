@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-den-setsu-sen",
+  "slug": "akane-odagiri",
+  "name": {
+    "original_lang": "ja",
+    "original": "小田切茜",
+    "latin": "Akane Odagiri",
+    "aliases": {
+      "ja": [
+        "おだぎりあかね"
+      ]
+    },
+    "translated": {
+      "ko": "오다기리 아카네",
+      "en": "Akane Odagiri"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1992-04-03",
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "尾木プロ THE NEXT",
+        "translated": {
+          "ko": "오기 프로 THE NEXT",
+          "en": "Ogi Pro THE NEXT"
+        }
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E5%88%87%E8%8C%9C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E5%88%87%E8%8C%9C",
+      "title": "小田切茜",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

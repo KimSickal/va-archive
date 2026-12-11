@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kichi-kou-matsu-yuu",
+  "slug": "mayu-yoshioka",
+  "name": {
+    "original_lang": "ja",
+    "original": "吉岡茉祐",
+    "latin": "Mayu Yoshioka",
+    "aliases": {
+      "ja": [
+        "よしおかまゆ"
+      ]
+    },
+    "translated": {
+      "ko": "요시오카 마유",
+      "en": "Mayu Yoshioka"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1995-11-07",
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "81プロデュース",
+        "latin": "81 Produce",
+        "official": {
+          "en": "81 Produce"
+        },
+        "translated": {
+          "ko": "81 프로듀스"
+        }
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%B2%A1%E8%8C%89%E7%A5%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%B2%A1%E8%8C%89%E7%A5%90",
+      "title": "吉岡茉祐",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
