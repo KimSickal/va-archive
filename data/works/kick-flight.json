@@ -1,0 +1,333 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "kick-flight",
+  "franchise_id": "kick-flight",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "Kick-Flight",
+    "latin": "Kick-Flight",
+    "official": {
+      "en": "Kick-Flight"
+    },
+    "aliases": {
+      "ja": [
+        "キックフライト"
+      ]
+    },
+    "translated": {
+      "ko": "킥플라이트"
+    }
+  },
+  "order": 1,
+  "status": "ended_service",
+  "start_date": "2020-02-13",
+  "end_date": "2021-03-22",
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "グレンジ",
+      "official": {
+        "en": "Grenge"
+      },
+      "translated": {
+        "ko": "그렌지"
+      }
+    }
+  ],
+  "platforms": [
+    "ios",
+    "android"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "グレンジ",
+      "official": {
+        "en": "Grenge"
+      },
+      "translated": {
+        "ko": "그렌지"
+      }
+    }
+  ],
+  "note": {
+    "original_lang": "ja",
+    "original": "130以上の国と地域で同時配信。2021年3月22日サービス終了。",
+    "translations": {
+      "ko": "130개 이상의 국가·지역에서 동시 배포. 2021년 3월 22일 서비스 종료.",
+      "en": "Released simultaneously in over 130 countries and regions. Service ended on March 22, 2021."
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2020-02-13",
+      "source_refs": [
+        "s3"
+      ],
+      "credits": [
+        {
+          "character": "tsubame",
+          "person": "dai-den-yuu-ba",
+          "role": "main",
+          "source_refs": [
+            "s11"
+          ]
+        },
+        {
+          "character": "ruriha",
+          "person": "ritsu-ka-ri-kou",
+          "role": "main",
+          "source_refs": [
+            "s12"
+          ]
+        },
+        {
+          "character": "koko-guamureru",
+          "person": "sou-gen-yuu-ki",
+          "role": "main",
+          "source_refs": [
+            "s13"
+          ]
+        },
+        {
+          "character": "kaito",
+          "person": "shaku-sen-kai-jin",
+          "role": "main",
+          "source_refs": [
+            "s14"
+          ]
+        },
+        {
+          "character": "auruberuto",
+          "person": "shou-kou-tei-shou",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "pitofi",
+          "person": "shou-rin-yuu",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "anna-sutarin",
+          "person": "i-tou-sei",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "diatoriusu",
+          "person": "an-gen-you-ki",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "gurenhoku",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "main",
+          "source_refs": [
+            "s2",
+            "s7",
+            "s3"
+          ]
+        },
+        {
+          "character": "yuien",
+          "person": "den-son-yukari",
+          "role": "main",
+          "source_refs": [
+            "s2",
+            "s8",
+            "s3"
+          ]
+        },
+        {
+          "character": "jei",
+          "person": "kichi-ya-yuu-kou",
+          "role": "main",
+          "source_refs": [
+            "s2",
+            "s9",
+            "s3"
+          ]
+        },
+        {
+          "character": "baji-biggu",
+          "person": "boku-son-bou",
+          "role": "main",
+          "source_refs": [
+            "s2",
+            "s10",
+            "s3"
+          ]
+        },
+        {
+          "character": "hitagi",
+          "person": "dai-den-shin-rei",
+          "role": "main",
+          "source_refs": [
+            "s4"
+          ]
+        },
+        {
+          "character": "shido",
+          "person": "shin-kyuu-ho-shou-ta-rou",
+          "role": "main",
+          "source_refs": [
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gamebiz.jp/news/229678",
+      "title": "グレンジ、『Kick-Flight（キックフライト）』のCV第2弾を公開…松岡禎丞さん、小林ゆうさん、伊藤静さん、安元洋貴さんの起用を決定",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://gamebiz.jp/news/230212",
+      "title": "グレンジ、『Kick-Flight(キックフライト)』のCV第3弾を公開…諏訪部順一さん、田村ゆかりさん、吉野裕行さん、木村昴さんの起用を決定",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.4gamer.net/games/435/G043516/20200213040/",
+      "title": "空中を舞台にしたリアルタイム対戦を楽しめる「Kick-Flight」が本日サービスイン。事前登録特典の配付や記念キャンペーンの実施もあり",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s4",
+      "url": "https://gamebiz.jp/news/270211",
+      "title": "グレンジ、『キックフライト』にて新キッカー「ヒタギ(CV.内田真礼)」が登場! バトル勝利でディスク30枚が手に入る記念CPも",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.4gamer.net/games/435/G043516/20201124061/",
+      "title": "「Kick-Flight」に新キッカー・シド（CV：森久保祥太郎）が登場。記念キャンペーンも開催",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s6",
+      "url": "https://gamebiz.jp/news/286957",
+      "title": "サービス終了記事まとめ(1月18日～22日)…『甲鉄城のカバネリ -乱-』『Kick-Flight（キックフライト）』",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s7",
+      "url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E9%83%A8%E9%A0%86%E4%B8%80",
+      "title": "諏訪部順一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s8",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E6%9D%91%E3%82%86%E3%81%8B%E3%82%8A",
+      "title": "田村ゆかり",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s9",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E9%87%8E%E8%A3%95%E8%A1%8C",
+      "title": "吉野裕行",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s10",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9D%91%E6%98%B4",
+      "title": "木村昴",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s11",
+      "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E7%94%B0%E9%9B%84%E9%A6%AC",
+      "title": "内田雄馬",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s12",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%8B%E8%8A%B1%E7%90%86%E9%A6%99",
+      "title": "立花理香",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s13",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A1%91%E5%8E%9F%E7%94%B1%E6%B0%97",
+      "title": "桑原由気",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s14",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B7%9D%E7%95%8C%E4%BA%BA",
+      "title": "石川界人",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-12"
+    },
+    "skill_version": "0.10.0"
+  }
+}

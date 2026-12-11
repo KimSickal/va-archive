@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "son-jou-sou",
+  "slug": "satoru-murakami",
+  "name": {
+    "original_lang": "ja",
+    "original": "村上聡",
+    "latin": "Satoru Murakami",
+    "aliases": {
+      "ja": [
+        "むらかみさとる"
+      ],
+      "ko": [
+        "무라카미 사토루"
+      ]
+    },
+    "translated": {
+      "en": "Satoru Murakami"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1994-12-06",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9D%91%E4%B8%8A%E8%81%A1"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E4%B8%8A%E8%81%A1",
+      "title": "村上聡",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

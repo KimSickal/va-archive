@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "to-hen-taku-kai",
+  "slug": "takumi-watanabe",
+  "name": {
+    "original_lang": "ja",
+    "original": "渡辺拓海",
+    "latin": "Takumi Watanabe",
+    "aliases": {
+      "ja": [
+        "わたなべたくみ"
+      ],
+      "ko": [
+        "와타나베 타쿠미"
+      ]
+    },
+    "translated": {
+      "en": "Takumi Watanabe"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1990-10-01",
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "アーツビジョン",
+        "translated": {
+          "en": "Arts Vision",
+          "ko": "아츠비전"
+        }
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E8%BE%BA%E6%8B%93%E6%B5%B7"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E8%BE%BA%E6%8B%93%E6%B5%B7",
+      "title": "渡辺拓海",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

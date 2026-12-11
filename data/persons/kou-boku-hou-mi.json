@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kou-boku-hou-mi",
+  "slug": "tomoya-takagi",
+  "name": {
+    "original_lang": "ja",
+    "original": "髙木朋弥",
+    "latin": "Tomoya Takagi",
+    "aliases": {
+      "ja": [
+        "たかぎともや"
+      ],
+      "ko": [
+        "타카기 토모야"
+      ]
+    },
+    "translated": {
+      "en": "Tomoya Takagi"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%AB%99%E6%9C%A8%E6%9C%8B%E5%BC%A5"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%99%E6%9C%A8%E6%9C%8B%E5%BC%A5",
+      "title": "髙木朋弥",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
