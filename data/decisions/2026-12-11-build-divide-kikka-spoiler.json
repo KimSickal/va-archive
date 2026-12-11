@@ -1,0 +1,17 @@
+{
+  "$schema": "../schema/decision.schema.json",
+  "id": "2026-12-11-build-divide-kikka-spoiler",
+  "date": "2026-12-11",
+  "kind": "field_value",
+  "subjects": [
+    { "kind": "character", "id": "build-divide/kikka", "field": "/spoiler" }
+  ],
+  "decision": "キッカ(build-divide/kikka)는 Character.spoiler true. 2기 공식명 蔵部菊花·くらべきっか·Kikka Kurabe는 aliases로 유지(캐릭터와 함께 가려짐). 캐릭터를 나누지 않고, Credit.spoiler는 붙이지 않는다(성우는 1기 방송 전부터 공개)",
+  "rationale": "キッカ는 #000000 -コードブラック- 초반부터 나오는 '王'이다. 그가 주인공 照人의 (쌍둥이) 여동생 蔵部菊花라는 정체는 전 12화 중 8화 「埋められた追憶」에서 기억 회복과 지인 증언으로 밝혀지는 반전이다(후반부). docs/03 §5 '초반부터 나오는 캐릭터는 정체가 후반에 반전으로 밝혀지는 경우만 spoiler' 기준에 해당하며, 주인공과의 혈연 반전을 spoiler로 본 kamonohashi 결정(2026-12-09)과 같다. 중반 이전 판명이라 spoiler가 아니었던 프리룬·메로론 결정(2026-12-04)과는 판명 시점이 다르다. 성우(芹澤優)는 2021-06 캐스트 발표부터 공개되어 Credit.spoiler 근거는 없다",
+  "evidence": [
+    { "url": "https://ja.wikipedia.org/wiki/ビルディバイド", "quote": "キッカ（菊花）が自身の妹であり", "tier": 2 },
+    { "url": "https://www.thetvdb.com/series/build-divide-code-black/episodes/8766045", "quote": "S1 #8 埋められた追憶: 두 사람이 사이 좋은 남매였다는 이야기", "tier": 3 },
+    { "url": "https://anime.build-divide.com/character/", "quote": "蔵部菊花 照人の双子の妹", "tier": 1 }
+  ],
+  "decided_by": "mediator"
+}

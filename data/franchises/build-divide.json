@@ -1,0 +1,1243 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "build-divide",
+  "title": {
+    "original_lang": "ja",
+    "original": "ビルディバイド",
+    "latin": "BUILD DIVIDE",
+    "official": {
+      "ko": "빌디바이드",
+      "en": "Build Divide"
+    }
+  },
+  "original_media": "game",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%90%E3%82%A4%E3%83%89",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%B9%8C%EB%94%94%EB%B0%94%EC%9D%B4%EB%93%9C",
+    "en": "https://en.wikipedia.org/wiki/Build_Divide"
+  },
+  "characters": [
+    {
+      "id": "zou-bu-shou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "蔵部照人",
+        "latin": "Teruto Kurabe",
+        "aliases": {
+          "ja": [
+            "くらべてると"
+          ]
+        },
+        "translated": {
+          "ko": "쿠라베 테루토",
+          "en": "Teruto Kurabe"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "image": {
+        "url": "https://anime.build-divide.com/black/assets/img/cast/img_cha_1.png",
+        "page_url": "https://anime.build-divide.com/black/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©build-divide project"
+      }
+    },
+    {
+      "id": "ban-ka-ou-ryou",
+      "name": {
+        "original_lang": "ja",
+        "original": "晩華桜良",
+        "latin": "Sakura Banka",
+        "aliases": {
+          "ja": [
+            "ばんかさくら"
+          ]
+        },
+        "translated": {
+          "ko": "반카 사쿠라",
+          "en": "Sakura Banka"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "image": {
+        "url": "https://anime.build-divide.com/black/assets/img/cast/img_cha02.png",
+        "page_url": "https://anime.build-divide.com/black/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©build-divide project"
+      }
+    },
+    {
+      "id": "tou-ri-hiyori",
+      "name": {
+        "original_lang": "ja",
+        "original": "棟梨ひより",
+        "latin": "Hiyori Munenashi",
+        "aliases": {
+          "ja": [
+            "むねなしひより"
+          ]
+        },
+        "translated": {
+          "ko": "무네나시 히요리",
+          "en": "Hiyori Munenashi"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "image": {
+        "url": "https://anime.build-divide.com/black/assets/img/cast/img_cha03.png",
+        "page_url": "https://anime.build-divide.com/black/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©build-divide project"
+      }
+    },
+    {
+      "id": "kikka",
+      "name": {
+        "original_lang": "ja",
+        "original": "キッカ",
+        "latin": "Kikka",
+        "translated": {
+          "ko": "킷카",
+          "en": "Kikka"
+        },
+        "aliases": {
+          "ja": [
+            "蔵部菊花",
+            "くらべきっか"
+          ],
+          "en": [
+            "Kikka Kurabe"
+          ]
+        }
+      },
+      "spoiler": true,
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "image": {
+        "url": "https://anime.build-divide.com/black/assets/img/cast/img_cha04.png",
+        "page_url": "https://anime.build-divide.com/black/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©build-divide project"
+      }
+    },
+    {
+      "id": "en-jou-choku-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "円城直光",
+        "latin": "Naomitsu Enjo",
+        "aliases": {
+          "ja": [
+            "えんじょうなおみつ"
+          ]
+        },
+        "translated": {
+          "ko": "엔조 나오미츠",
+          "en": "Naomitsu Enjo"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "image": {
+        "url": "https://anime.build-divide.com/black/assets/img/cast/img_cha05.png",
+        "page_url": "https://anime.build-divide.com/black/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©build-divide project"
+      }
+    },
+    {
+      "id": "tou-yuu-man-ri-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "樋熊万里生",
+        "latin": "Mario Higuma",
+        "translated": {
+          "ko": "히구마 마리오",
+          "en": "Mario Higuma"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "image": {
+        "url": "https://anime.build-divide.com/black/assets/img/cast/img_cha06.png",
+        "page_url": "https://anime.build-divide.com/black/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©build-divide project"
+      }
+    },
+    {
+      "id": "shaku-dai-moku-son",
+      "name": {
+        "original_lang": "ja",
+        "original": "石乃目巽",
+        "latin": "Tatsumi Ishinome",
+        "translated": {
+          "ko": "이시노메 타츠미",
+          "en": "Tatsumi Ishinome"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "image": {
+        "url": "https://anime.build-divide.com/black/assets/img/cast/img_cha07.png",
+        "page_url": "https://anime.build-divide.com/black/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©build-divide project"
+      }
+    },
+    {
+      "id": "kyou-boku-rin-fuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "叶木凛風",
+        "translated": {
+          "ko": "카노키 린푸",
+          "en": "Rinpu Kanoki"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "image": {
+        "url": "https://anime.build-divide.com/black/assets/img/cast/img_cha08.png",
+        "page_url": "https://anime.build-divide.com/black/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©build-divide project"
+      }
+    },
+    {
+      "id": "kai-kou-amane",
+      "name": {
+        "original_lang": "ja",
+        "original": "皆口あまね",
+        "translated": {
+          "ko": "미나구치 아마네",
+          "en": "Amane Minaguchi"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "image": {
+        "url": "https://anime.build-divide.com/black/assets/img/cast/img_cha09.png",
+        "page_url": "https://anime.build-divide.com/black/character/",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "©build-divide project"
+      }
+    },
+    {
+      "id": "daguraku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダグラーク",
+        "translated": {
+          "ko": "다글라크",
+          "en": "Daglark"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      }
+    },
+    {
+      "id": "aiora",
+      "name": {
+        "original_lang": "ja",
+        "original": "アイオラ",
+        "translated": {
+          "ko": "아이오라",
+          "en": "Iora"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      }
+    },
+    {
+      "id": "magyurisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "マーギュリス",
+        "translated": {
+          "ko": "마귤리스",
+          "en": "Margulis"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      }
+    },
+    {
+      "id": "kei-sen-tai-ro",
+      "name": {
+        "original_lang": "ja",
+        "original": "桂川大路",
+        "translated": {
+          "ko": "카츠라가와 오지",
+          "en": "Oji Katsuragawa"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      }
+    },
+    {
+      "id": "raioneru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ライオネル",
+        "translated": {
+          "ko": "라이오넬",
+          "en": "Lionel"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      }
+    },
+    {
+      "id": "dikapurio",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディカプリオ",
+        "translated": {
+          "ko": "디카프리오",
+          "en": "DiCaprio"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      }
+    },
+    {
+      "id": "kuu-boku-ai",
+      "name": {
+        "original_lang": "ja",
+        "original": "空木愛",
+        "translated": {
+          "ko": "우츠기 아이",
+          "en": "Ai Utsugi"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      }
+    },
+    {
+      "id": "burumu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブルーム",
+        "translated": {
+          "ko": "블룸",
+          "en": "Bloom"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      }
+    },
+    {
+      "id": "san-sou-shu-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "三草守胤",
+        "translated": {
+          "ko": "미쿠사 모리타네",
+          "en": "Moritane Mikusa"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      }
+    },
+    {
+      "id": "marugurea",
+      "name": {
+        "original_lang": "ja",
+        "original": "マルグレア",
+        "translated": {
+          "ko": "마르그레아",
+          "en": "Marglare"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      }
+    },
+    {
+      "id": "ka-shu-nagu",
+      "name": {
+        "original_lang": "ja",
+        "original": "河撞凪",
+        "translated": {
+          "ko": "카와츠키 나기",
+          "en": "Nagi Kawatsuki"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      }
+    },
+    {
+      "id": "rebekka",
+      "name": {
+        "original_lang": "ja",
+        "original": "レベッカ",
+        "translated": {
+          "ko": "레베카",
+          "en": "Rebecca"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      }
+    },
+    {
+      "id": "kuu-boku-komugi",
+      "name": {
+        "original_lang": "ja",
+        "original": "空木コムギ",
+        "translated": {
+          "ko": "우츠기 코무기",
+          "en": "Komugi Utsugi"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      }
+    },
+    {
+      "id": "chi-yuu-shin-setsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "置有深雪",
+        "translated": {
+          "ko": "오키아리 미유키",
+          "en": "Miyuki Okiari"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      }
+    },
+    {
+      "id": "kuu-boku-azuma",
+      "name": {
+        "original_lang": "ja",
+        "original": "空木アズマ",
+        "translated": {
+          "ko": "우츠기 아즈마",
+          "en": "Azuma Utsugi"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      }
+    },
+    {
+      "id": "berutiga",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベルティガ",
+        "translated": {
+          "ko": "베르티가",
+          "en": "Bertiga"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      }
+    },
+    {
+      "id": "sei-boku-mihairu",
+      "name": {
+        "original_lang": "ja",
+        "original": "斉木ミハイル",
+        "translated": {
+          "ko": "사이키 미하일",
+          "en": "Mikhail Saiki"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      }
+    },
+    {
+      "id": "ekurea",
+      "name": {
+        "original_lang": "ja",
+        "original": "エクレア",
+        "translated": {
+          "ko": "에클레어",
+          "en": "Eclair"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      }
+    },
+    {
+      "id": "shi-shun-pea",
+      "name": {
+        "original_lang": "ja",
+        "original": "巳春ぺあ",
+        "translated": {
+          "ko": "미하루 페아",
+          "en": "Pea Miharu"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      }
+    },
+    {
+      "id": "kyou-boku-rei-rai",
+      "name": {
+        "original_lang": "ja",
+        "original": "叶木麗雷",
+        "translated": {
+          "ko": "카노키 레이라",
+          "en": "Reira Kanoki"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      }
+    },
+    {
+      "id": "diramashin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディーラーマシン",
+        "translated": {
+          "ko": "딜러 머신",
+          "en": "Dealer machine"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sukautorenzu-ai",
+      "name": {
+        "original_lang": "ja",
+        "original": "スカウトレンズAI",
+        "translated": {
+          "ko": "스카우트 렌즈 AI",
+          "en": "Scout lens AI"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ai-on-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "AI音声",
+        "translated": {
+          "ko": "AI 음성",
+          "en": "AI voice"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "anaunsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナウンス",
+        "translated": {
+          "ko": "안내 방송",
+          "en": "Announcement"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kafe-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "カフェ店員",
+        "translated": {
+          "ko": "카페 점원",
+          "en": "Café clerk"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "doru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドール",
+        "translated": {
+          "ko": "인형",
+          "en": "Doll"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chinpira",
+      "name": {
+        "original_lang": "ja",
+        "original": "チンピラ",
+        "translated": {
+          "ko": "양아치",
+          "en": "Thug"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "demo-tai",
+      "name": {
+        "original_lang": "ja",
+        "original": "デモ隊",
+        "translated": {
+          "ko": "시위대",
+          "en": "Protester"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "demo-tai-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "デモ隊",
+        "translated": {
+          "ko": "시위대",
+          "en": "Protester"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "demo-tai-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "デモ隊",
+        "translated": {
+          "ko": "시위대",
+          "en": "Protester"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "demo-tai-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "デモ隊",
+        "translated": {
+          "ko": "시위대",
+          "en": "Protester"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-min",
+      "name": {
+        "original_lang": "ja",
+        "original": "市民",
+        "translated": {
+          "ko": "시민",
+          "en": "Citizen"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-min-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "市民",
+        "translated": {
+          "ko": "시민",
+          "en": "Citizen"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客",
+        "translated": {
+          "ko": "관객",
+          "en": "Spectator"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-kyaku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客",
+        "translated": {
+          "ko": "관객",
+          "en": "Spectator"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒",
+        "translated": {
+          "ko": "학생",
+          "en": "Pupil"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒",
+        "translated": {
+          "ko": "학생",
+          "en": "Pupil"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-to-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "生徒",
+        "translated": {
+          "ko": "학생",
+          "en": "Pupil"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gaku-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "学生",
+        "translated": {
+          "ko": "학생",
+          "en": "Student"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gaku-sei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "学生",
+        "translated": {
+          "ko": "학생",
+          "en": "Student"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gaku-sei-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "学生",
+        "translated": {
+          "ko": "학생",
+          "en": "Student"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "fan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファン",
+        "translated": {
+          "ko": "팬",
+          "en": "Fan"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "fan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファン",
+        "translated": {
+          "ko": "팬",
+          "en": "Fan"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "menba",
+      "name": {
+        "original_lang": "ja",
+        "original": "メンバー",
+        "translated": {
+          "ko": "멤버",
+          "en": "Member"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "aidoru",
+      "name": {
+        "original_lang": "ja",
+        "original": "アイドル",
+        "translated": {
+          "ko": "아이돌",
+          "en": "Idol"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "aidoru-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "アイドル",
+        "translated": {
+          "ko": "아이돌",
+          "en": "Idol"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-black"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-min-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "市民",
+        "translated": {
+          "ko": "시민",
+          "en": "Citizen"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      },
+      "nameless": true
+    },
+    {
+      "id": "menba-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "メンバー",
+        "translated": {
+          "ko": "멤버",
+          "en": "Member"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      },
+      "nameless": true
+    },
+    {
+      "id": "menba-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "メンバー",
+        "translated": {
+          "ko": "멤버",
+          "en": "Member"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-nen",
+      "name": {
+        "original_lang": "ja",
+        "original": "青年",
+        "translated": {
+          "ko": "청년",
+          "en": "Young man"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "translated": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      },
+      "nameless": true
+    },
+    {
+      "id": "u-gan-shou-shou-fumi-ma",
+      "name": {
+        "original_lang": "ja",
+        "original": "烏丸少将 フミ磨",
+        "translated": {
+          "ko": "카라스마 소장 후미마로",
+          "en": "Major General Fumimaro Karasuma"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      }
+    },
+    {
+      "id": "ichi-jou-ta-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "一条太夫",
+        "translated": {
+          "ko": "이치조 다유",
+          "en": "Ichijo Tayu"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      }
+    },
+    {
+      "id": "reparudasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "レパルダス",
+        "translated": {
+          "ko": "레파르다스",
+          "en": "Leopardus"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      }
+    },
+    {
+      "id": "neferukusesu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネフェルクセス",
+        "translated": {
+          "ko": "네페르크세스",
+          "en": "Neferxes"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      }
+    },
+    {
+      "id": "diofiria",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディオフィリア",
+        "translated": {
+          "ko": "디오필리아",
+          "en": "Diophilia"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      }
+    },
+    {
+      "id": "airisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アイリス",
+        "translated": {
+          "ko": "아이리스",
+          "en": "Iris"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      }
+    },
+    {
+      "id": "paruhadora",
+      "name": {
+        "original_lang": "ja",
+        "original": "パルハドーラ",
+        "translated": {
+          "ko": "팔하도라",
+          "en": "Palhadora"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      }
+    },
+    {
+      "id": "kamiria",
+      "name": {
+        "original_lang": "ja",
+        "original": "カミーリア",
+        "translated": {
+          "ko": "카밀리아",
+          "en": "Camellia"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      }
+    },
+    {
+      "id": "arukerudo",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルケルード",
+        "translated": {
+          "ko": "아르케루드",
+          "en": "Alkerude"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      }
+    },
+    {
+      "id": "kyuu-da-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "鳩打柑",
+        "translated": {
+          "ko": "하토우치 칸",
+          "en": "Kan Hatouchi"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      }
+    },
+    {
+      "id": "ishutarute",
+      "name": {
+        "original_lang": "ja",
+        "original": "イシュタルテ",
+        "translated": {
+          "ko": "이슈타르테",
+          "en": "Ishtarte"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      }
+    },
+    {
+      "id": "merissa",
+      "name": {
+        "original_lang": "ja",
+        "original": "メリッサ",
+        "translated": {
+          "ko": "멜리사",
+          "en": "Melissa"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      }
+    },
+    {
+      "id": "kyuu-da-hou",
+      "name": {
+        "original_lang": "ja",
+        "original": "鳩打蓬",
+        "translated": {
+          "ko": "하토우치 요모기",
+          "en": "Yomogi Hatouchi"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      }
+    },
+    {
+      "id": "tai-zou-ryou-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "大蔵良雄",
+        "translated": {
+          "ko": "오쿠라 요시오",
+          "en": "Yoshio Okura"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      }
+    },
+    {
+      "id": "kyuu-da-chin",
+      "name": {
+        "original_lang": "ja",
+        "original": "鳩打椿",
+        "translated": {
+          "ko": "하토우치 츠바키",
+          "en": "Tsubaki Hatouchi"
+        }
+      },
+      "first_appearance": {
+        "work": "build-divide-code-white"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%90%E3%82%A4%E3%83%89",
+      "title": "ビルディバイド",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://anime.build-divide.com/black/character/",
+      "title": "CAST/CHARACTER | ビルディバイド -#000000-(コードブラック)",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://laftel.net/item/40517",
+      "title": "빌디바이드 CODE : BLACK",
+      "publisher": "broadcaster",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/Build_Divide",
+      "title": "Build Divide",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
