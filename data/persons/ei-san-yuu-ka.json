@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ei-san-yuu-ka",
+  "slug": "yuka-kageyama",
+  "name": {
+    "original_lang": "ja",
+    "original": "影山優佳",
+    "latin": "Yuka Kageyama",
+    "aliases": {
+      "ja": [
+        "かげやまゆうか"
+      ]
+    },
+    "translated": {
+      "ko": "카게야마 유카",
+      "en": "Yuka Kageyama"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "2001",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%BD%B1%E5%B1%B1%E5%84%AA%E4%BD%B3"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BD%B1%E5%B1%B1%E5%84%AA%E4%BD%B3",
+      "title": "影山優佳",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

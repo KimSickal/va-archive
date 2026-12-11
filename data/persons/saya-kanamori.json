@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "saya-kanamori",
+  "slug": "saya-kanamori",
+  "name": {
+    "original_lang": "en",
+    "original": "Saya Kanamori",
+    "translated": {
+      "ja": "カナモリ・サヤ",
+      "ko": "카나모리 사야"
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24031",
+      "title": "Oshiete Hokusai!: The Animation (ONA) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

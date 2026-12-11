@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-rin-ai-kou",
+  "slug": "aika-kobayashi",
+  "name": {
+    "original_lang": "ja",
+    "original": "小林愛香",
+    "latin": "Aika Kobayashi",
+    "aliases": {
+      "ja": [
+        "こばやしあいか"
+      ]
+    },
+    "translated": {
+      "ko": "코바야시 아이카",
+      "en": "Aika Kobayashi"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1993",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E6%84%9B%E9%A6%99"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E6%84%9B%E9%A6%99",
+      "title": "小林愛香",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

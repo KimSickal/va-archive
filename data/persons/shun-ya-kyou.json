@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shun-ya-kyou",
+  "slug": "anzu-haruno",
+  "name": {
+    "original_lang": "ja",
+    "original": "春野杏",
+    "latin": "Anzu Haruno",
+    "aliases": {
+      "ja": [
+        "はるのあんず"
+      ]
+    },
+    "translated": {
+      "ko": "하루노 안즈",
+      "en": "Anzu Haruno"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1994",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%98%A5%E9%87%8E%E6%9D%8F"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E9%87%8E%E6%9D%8F",
+      "title": "春野杏",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
