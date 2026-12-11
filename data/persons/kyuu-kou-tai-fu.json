@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kyuu-kou-tai-fu",
+  "slug": "daisuke-hatooka",
+  "name": {
+    "original_lang": "ja",
+    "original": "鳩岡大輔",
+    "latin": "Daisuke Hatooka",
+    "aliases": {
+      "ja": [
+        "はとおかだいすけ"
+      ]
+    },
+    "translated": {
+      "ko": "하토오카 다이스케",
+      "en": "Daisuke Hatooka"
+    }
+  },
+  "gender": "male",
+  "birth": "1980-04-11",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%B3%A9%E5%B2%A1%E5%A4%A7%E8%BC%94"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%B3%A9%E5%B2%A1%E5%A4%A7%E8%BC%94",
+      "title": "鳩岡大輔 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
