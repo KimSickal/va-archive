@@ -1,0 +1,144 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "oni-no-hanayome-wa-taberaretai-ona",
+  "franchise_id": "oni-no-hanayome-wa-taberaretai",
+  "type": "anime_ona",
+  "title": {
+    "original_lang": "ja",
+    "original": "鬼の花嫁は喰べられたい",
+    "latin": "Oni no Hanayome wa Taberaretai",
+    "official": {
+      "ko": "오니의 신부는 먹히고 싶어"
+    },
+    "aliases": {
+      "ja": [
+        "おにのはなよめはたべられたい",
+        "鬼の花嫁は喰べられたい 前編",
+        "鬼の花嫁は喰べられたい 後編"
+      ],
+      "en": [
+        "Oni no Hanayome wa Taberaretai"
+      ]
+    },
+    "translated": {
+      "en": "The Demon's Bride Wants to Be Eaten"
+    }
+  },
+  "order": 0,
+  "status": "finished",
+  "start_date": "2021-12-20",
+  "end_date": "2021-12-27",
+  "episodes": 2,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "MAGIA",
+      "official": {
+        "en": "Magia"
+      },
+      "translated": {
+        "ko": "마기아"
+      }
+    }
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "白泉社",
+      "official": {
+        "en": "Hakusensha"
+      },
+      "translated": {
+        "ko": "하쿠센샤"
+      }
+    }
+  ],
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2021-12-20",
+      "source_refs": [
+        "s1",
+        "s2"
+      ],
+      "credits": [
+        {
+          "character": "shu-don-dou-shi",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "shin-haku",
+          "person": "dai-den-shin-rei",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.youtube.com/watch?v=LYoG1YPPNl0",
+      "title": "【アニメ】【CV:諏訪部順一】鬼の花嫁は喰べられたい 前編【CV:内田真礼】【恋愛漫画】｜はくせんアニメちゃんねる",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.youtube.com/watch?v=Crv8UVXkkIE",
+      "title": "【アニメ】【CV:諏訪部順一】鬼の花嫁は喰べられたい 後編【CV:内田真礼】【恋愛漫画】｜はくせんアニメちゃんねる",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.animenewsnetwork.com/news/2021-12-20/oni-no-hanayome-wa-taberaretai-manga-gets-net-anime/.180814",
+      "title": "Oni no Hanayome wa Taberaretai Manga Gets Net Anime",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/Oni_no_Hanayome_wa_Taberaretai",
+      "title": "Oni no Hanayome wa Taberaretai",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-11"
+    },
+    "skill_version": "0.10.0"
+  }
+}

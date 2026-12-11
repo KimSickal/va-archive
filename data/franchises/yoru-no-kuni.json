@@ -1,0 +1,246 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "yoru-no-kuni",
+  "title": {
+    "original_lang": "ja",
+    "original": "夜の国",
+    "aliases": {
+      "ja": [
+        "よるのくに"
+      ]
+    },
+    "translated": {
+      "ko": "밤의 나라",
+      "en": "Land of Night"
+    }
+  },
+  "original_media": "anime_original",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%A4%9C%E3%81%AE%E5%9B%BD"
+  },
+  "characters": [
+    {
+      "id": "yoru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヨル",
+        "translated": {
+          "ko": "요루",
+          "en": "Yoru"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "夜の国に住む大きな鳥のような姿の案内人",
+        "translations": {
+          "ko": "밤의 나라에 사는 커다란 새 모습의 안내인",
+          "en": "A large bird-like guide who lives in the Land of Night"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "yoru-no-kuni"
+      },
+      "image": {
+        "url": "https://www.yorunokuni.com/assets/img/top/chara1_full.png",
+        "page_url": "https://www.yorunokuni.com/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "© night world"
+      }
+    },
+    {
+      "id": "sen-ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "千夜",
+        "translated": {
+          "ko": "치요",
+          "en": "Chiyo"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "第1夜の主人公",
+        "translations": {
+          "ko": "제1야의 주인공",
+          "en": "Protagonist of the first night"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "yoru-no-kuni"
+      },
+      "image": {
+        "url": "https://www.yorunokuni.com/assets/img/top/chara2_full.png",
+        "page_url": "https://www.yorunokuni.com/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "© night world"
+      }
+    },
+    {
+      "id": "sen-ya-no-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "千夜の母",
+        "translated": {
+          "ko": "치요의 어머니",
+          "en": "Chiyo's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "yoru-no-kuni"
+      }
+    },
+    {
+      "id": "sen-ya-no-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "千夜の父",
+        "translated": {
+          "ko": "치요의 아버지",
+          "en": "Chiyo's father"
+        }
+      },
+      "first_appearance": {
+        "work": "yoru-no-kuni"
+      }
+    },
+    {
+      "id": "daru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダル",
+        "translated": {
+          "ko": "다루",
+          "en": "Daru"
+        }
+      },
+      "first_appearance": {
+        "work": "yoru-no-kuni"
+      }
+    },
+    {
+      "id": "chuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "紬",
+        "aliases": {
+          "ja": [
+            "つむぎ"
+          ]
+        },
+        "translated": {
+          "ko": "츠무기",
+          "en": "Tsumugi"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "第2夜の主人公",
+        "translations": {
+          "ko": "제2야의 주인공",
+          "en": "Protagonist of the second night"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "yoru-no-kuni"
+      },
+      "image": {
+        "url": "https://www.yorunokuni.com/assets/img/top/chara3_full.png",
+        "page_url": "https://www.yorunokuni.com/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "© night world"
+      }
+    },
+    {
+      "id": "you-sai",
+      "name": {
+        "original_lang": "ja",
+        "original": "陽菜",
+        "aliases": {
+          "ja": [
+            "ひな"
+          ]
+        },
+        "translated": {
+          "ko": "히나",
+          "en": "Hina"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "紬の親友",
+        "translations": {
+          "ko": "츠무기의 단짝 친구",
+          "en": "Tsumugi's best friend"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "yoru-no-kuni"
+      },
+      "image": {
+        "url": "https://www.yorunokuni.com/assets/img/top/chara4_full.png",
+        "page_url": "https://www.yorunokuni.com/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "© night world"
+      }
+    },
+    {
+      "id": "kin-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "琴子",
+        "translated": {
+          "ko": "코토코",
+          "en": "Kotoko"
+        }
+      },
+      "first_appearance": {
+        "work": "yoru-no-kuni"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.yorunokuni.com/",
+      "title": "夜ふかしのためのアニメーション「夜の国」",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%9C%E3%81%AE%E5%9B%BD",
+      "title": "夜の国",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
