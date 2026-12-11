@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hei-boku-sakura",
+  "slug": "sakura-namiki",
+  "name": {
+    "original_lang": "ja",
+    "original": "並木さくら",
+    "latin": "Sakura Namiki",
+    "aliases": {
+      "ja": [
+        "なみきさくら"
+      ],
+      "en": [
+        "Namiki Sakura"
+      ]
+    },
+    "translated": {
+      "ko": "나미키 사쿠라"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%A6%E6%9C%A8%E3%81%95%E3%81%8F%E3%82%89"
+  },
+  "sources": [
+    {
+      "url": "https://times.abema.tv/articles/-/10092853",
+      "title": "アニメ『葬送のフリーレン』声優一覧｜1・2期の全キャスト113人を網羅",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-11",
+      "id": "s1"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%A6%E6%9C%A8%E3%81%95%E3%81%8F%E3%82%89",
+      "title": "並木さくら",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

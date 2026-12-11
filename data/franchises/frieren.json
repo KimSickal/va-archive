@@ -1,0 +1,2283 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "frieren",
+  "title": {
+    "original_lang": "ja",
+    "original": "葬送のフリーレン",
+    "latin": "Soso no Frieren",
+    "official": {
+      "ko": "장송의 프리렌",
+      "en": "Frieren: Beyond Journey's End"
+    },
+    "aliases": {
+      "ja": [
+        "そうそうのフリーレン"
+      ],
+      "en": [
+        "Frieren"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%91%AC%E9%80%81%E3%81%AE%E3%83%95%E3%83%AA%E3%83%BC%E3%83%AC%E3%83%B3",
+    "ko": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%86%A1%EC%9D%98_%ED%94%84%EB%A6%AC%EB%A0%8C",
+    "en": "https://en.wikipedia.org/wiki/Frieren"
+  },
+  "characters": [
+    {
+      "id": "furiren",
+      "name": {
+        "original_lang": "ja",
+        "original": "フリーレン",
+        "official": {
+          "ko": "프리렌",
+          "en": "Frieren"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      },
+      "wikipedia": {
+        "ja": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AA%E3%83%BC%E3%83%AC%E3%83%B3",
+        "ko": "https://ko.wikipedia.org/wiki/%ED%94%84%EB%A6%AC%EB%A0%8C"
+      }
+    },
+    {
+      "id": "ferun",
+      "name": {
+        "original_lang": "ja",
+        "original": "フェルン",
+        "official": {
+          "ko": "페른",
+          "en": "Fern"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      },
+      "wikipedia": {
+        "ja": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%B3"
+      }
+    },
+    {
+      "id": "shutaruku",
+      "name": {
+        "original_lang": "ja",
+        "original": "シュタルク",
+        "official": {
+          "ko": "슈타르크",
+          "en": "Stark"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      },
+      "wikipedia": {
+        "ja": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%82%BF%E3%83%AB%E3%82%AF_%28%E8%91%AC%E9%80%81%E3%81%AE%E3%83%95%E3%83%AA%E3%83%BC%E3%83%AC%E3%83%B3%29"
+      }
+    },
+    {
+      "id": "zain",
+      "name": {
+        "original_lang": "ja",
+        "original": "ザイン",
+        "official": {
+          "ko": "자인",
+          "en": "Sein"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "hinmeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒンメル",
+        "official": {
+          "ko": "힘멜",
+          "en": "Himmel"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "haita",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハイター",
+        "official": {
+          "ko": "하이터",
+          "en": "Heiter"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "aizen",
+      "name": {
+        "original_lang": "ja",
+        "original": "アイゼン",
+        "official": {
+          "ko": "아이젠",
+          "en": "Eisen"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "furanme",
+      "name": {
+        "original_lang": "ja",
+        "original": "フランメ",
+        "official": {
+          "ko": "플람메",
+          "en": "Flamme"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "zerie",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゼーリエ",
+        "official": {
+          "ko": "제리에",
+          "en": "Serie"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "kanne",
+      "name": {
+        "original_lang": "ja",
+        "original": "カンネ",
+        "official": {
+          "ko": "칸네",
+          "en": "Kanne"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ravine",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラヴィーネ",
+        "official": {
+          "ko": "라비네",
+          "en": "Lawine"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "yuberu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユーベル",
+        "official": {
+          "ko": "위벨",
+          "en": "Übel"
+        },
+        "aliases": {
+          "en": [
+            "Ubel"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "zenze",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゼンゼ",
+        "official": {
+          "ko": "젠제",
+          "en": "Sense"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "genau",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲナウ",
+        "official": {
+          "ko": "게나우",
+          "en": "Genau"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "viaberu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴィアベル",
+        "official": {
+          "ko": "비어벨",
+          "en": "Wirbel"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "denken",
+      "name": {
+        "original_lang": "ja",
+        "original": "デンケン",
+        "official": {
+          "ko": "뎅켄",
+          "en": "Denken"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "rihita",
+      "name": {
+        "original_lang": "ja",
+        "original": "リヒター",
+        "official": {
+          "ko": "리히터",
+          "en": "Richter"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "raofen",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラオフェン",
+        "official": {
+          "ko": "라우펜",
+          "en": "Laufen"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ranto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラント",
+        "official": {
+          "ko": "란트",
+          "en": "Land"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ederu",
+      "name": {
+        "original_lang": "ja",
+        "original": "エーデル",
+        "official": {
+          "ko": "에델",
+          "en": "Edel"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "burai",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブライ",
+        "official": {
+          "ko": "브라이",
+          "en": "Blei"
+        },
+        "aliases": {
+          "ko": [
+            "블라이"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "dunsuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドゥンスト",
+        "official": {
+          "ko": "둔스트",
+          "en": "Dünste"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "sharufu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャルフ",
+        "official": {
+          "ko": "샬프",
+          "en": "Scharf"
+        },
+        "aliases": {
+          "ko": [
+            "샤르프"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ere",
+      "name": {
+        "original_lang": "ja",
+        "original": "エーレ",
+        "official": {
+          "ko": "예레",
+          "en": "Ehre"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "metode",
+      "name": {
+        "original_lang": "ja",
+        "original": "メトーデ",
+        "official": {
+          "ko": "메토데",
+          "en": "Methode"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ton",
+      "name": {
+        "original_lang": "ja",
+        "original": "トーン",
+        "official": {
+          "ko": "톤",
+          "en": "Ton"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "farushu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファルシュ",
+        "official": {
+          "ko": "팔슈",
+          "en": "Falsch"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "rerunen",
+      "name": {
+        "original_lang": "ja",
+        "original": "レルネン",
+        "official": {
+          "ko": "레르넨",
+          "en": "Lernen"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "kuvaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "クヴァール",
+        "official": {
+          "ko": "크발",
+          "en": "Qual"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "aura",
+      "name": {
+        "original_lang": "ja",
+        "original": "アウラ",
+        "official": {
+          "en": "Aura"
+        },
+        "aliases": {
+          "ja": [
+            "断頭台のアウラ"
+          ],
+          "ko": [
+            "단두대의 아우라"
+          ]
+        },
+        "translated": {
+          "ko": "아우라"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ryuguna",
+      "name": {
+        "original_lang": "ja",
+        "original": "リュグナー",
+        "official": {
+          "ko": "류그너",
+          "en": "Lügner"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "rinie",
+      "name": {
+        "original_lang": "ja",
+        "original": "リーニエ",
+        "official": {
+          "ko": "리니에",
+          "en": "Linie"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "dorato",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドラート",
+        "official": {
+          "ko": "드라트",
+          "en": "Draht"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "revorute",
+      "name": {
+        "original_lang": "ja",
+        "original": "レヴォルテ",
+        "official": {
+          "en": "Revolte"
+        },
+        "aliases": {
+          "ja": [
+            "神技のレヴォルテ"
+          ],
+          "ko": [
+            "신기의 레볼테"
+          ]
+        },
+        "translated": {
+          "ko": "레볼테"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "hemon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヘモン",
+        "official": {
+          "ko": "헤몬",
+          "en": "Hemmung"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "zorida",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゾリーダ",
+        "official": {
+          "ko": "조리데",
+          "en": "Solide"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "yun",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユン",
+        "official": {
+          "ko": "융",
+          "en": "Jung"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "ou-you",
+      "name": {
+        "original_lang": "ja",
+        "original": "王様",
+        "translated": {
+          "ko": "왕",
+          "en": "King"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ma-hou-ten-ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔法店店主",
+        "translated": {
+          "ko": "마법 가게 주인",
+          "en": "Magic shop owner"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "san-retsu-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "参列者",
+        "translated": {
+          "ko": "참석자",
+          "en": "Mourner"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "san-retsu-sha-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "参列者 2",
+        "translated": {
+          "ko": "참석자 2",
+          "en": "Mourner 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "san-retsu-sha-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "参列者 3",
+        "translated": {
+          "ko": "참석자 3",
+          "en": "Mourner 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "yaku-sou-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "薬草家",
+        "translated": {
+          "ko": "약초상",
+          "en": "Herbalist"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "yaku-sou-ka-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "薬草家 2",
+        "translated": {
+          "ko": "약초상 2",
+          "en": "Herbalist 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "nou-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "農夫",
+        "translated": {
+          "ko": "농부",
+          "en": "Farmer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "rou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "老人",
+        "translated": {
+          "ko": "노인",
+          "en": "Old man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "neko",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネコ",
+        "translated": {
+          "ko": "고양이",
+          "en": "Cat"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "chou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "町人",
+        "translated": {
+          "ko": "마을 사람",
+          "en": "Townsperson"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "kou-kure-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "荒くれ者",
+        "translated": {
+          "ko": "불량배",
+          "en": "Ruffian"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "kou-kure-sha-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "荒くれ者 2",
+        "translated": {
+          "ko": "불량배 2",
+          "en": "Ruffian 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "son-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "村長",
+        "translated": {
+          "ko": "촌장",
+          "en": "Village chief"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "pan-oku-ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "パン屋店主",
+        "translated": {
+          "ko": "빵집 주인",
+          "en": "Bakery owner"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ba-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "婆さん",
+        "translated": {
+          "ko": "할머니",
+          "en": "Old woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "店主",
+        "translated": {
+          "ko": "가게 주인",
+          "en": "Shopkeeper"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "son-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人",
+        "translated": {
+          "ko": "마을 주민",
+          "en": "Villager"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "son-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 2",
+        "translated": {
+          "ko": "마을 주민 2",
+          "en": "Villager 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "son-jin-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 3",
+        "translated": {
+          "ko": "마을 주민 3",
+          "en": "Villager 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "ko": "아이",
+          "en": "Child"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ei-hei-tai-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "衛兵隊長",
+        "translated": {
+          "ko": "경비대장",
+          "en": "Guard captain"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ei-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "衛兵",
+        "translated": {
+          "ko": "경비병",
+          "en": "Guard"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "masuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "マスター",
+        "translated": {
+          "ko": "마스터",
+          "en": "Master"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "jou-dai",
+      "name": {
+        "original_lang": "ja",
+        "original": "城代",
+        "translated": {
+          "ko": "성대",
+          "en": "Castellan"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "guranato-haku-shaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "グラナト伯爵",
+        "official": {
+          "ko": "그라나트 백작"
+        },
+        "aliases": {
+          "en": [
+            "Granat"
+          ]
+        },
+        "translated": {
+          "en": "Count Granat"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ryo-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "旅人",
+        "translated": {
+          "ko": "나그네",
+          "en": "Traveler"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ei-hei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "衛兵 2",
+        "translated": {
+          "ko": "경비병 2",
+          "en": "Guard 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "母親",
+        "translated": {
+          "ko": "어머니",
+          "en": "Mother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ma-zoku-no-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔族の子",
+        "translated": {
+          "ko": "마족 아이",
+          "en": "Demon child"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "son-chou-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "村長 2",
+        "translated": {
+          "ko": "촌장 2",
+          "en": "Village chief 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "shin-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "神父",
+        "translated": {
+          "ko": "신부",
+          "en": "Priest"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ma-zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔族",
+        "translated": {
+          "ko": "마족",
+          "en": "Demon"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "kurafuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "クラフト",
+        "official": {
+          "ko": "크라프트",
+          "en": "Kraft"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "soku-kin",
+      "name": {
+        "original_lang": "ja",
+        "original": "側近",
+        "translated": {
+          "ko": "측근",
+          "en": "Aide"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "soku-kin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "側近 2",
+        "translated": {
+          "ko": "측근 2",
+          "en": "Aide 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "shutarukuno-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シュタルクの父",
+        "translated": {
+          "ko": "슈타르크의 아버지",
+          "en": "Stark's father"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "shutorutsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シュトルツ",
+        "official": {
+          "ko": "슈톨츠",
+          "en": "Stoltz"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ken-no-ri-no-ri-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣の里の里長",
+        "official": {
+          "en": "Sword Village Chief"
+        },
+        "aliases": {
+          "ja": [
+            "つるぎのさとのさとおさ",
+            "里長"
+          ],
+          "ko": [
+            "검의 마을의 이장",
+            "촌장"
+          ]
+        },
+        "translated": {
+          "ko": "검의 마을의 촌장"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "chou-jin-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "町人 2",
+        "translated": {
+          "ko": "마을 사람 2",
+          "en": "Townsperson 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "shou-nen",
+      "name": {
+        "original_lang": "ja",
+        "original": "少年",
+        "translated": {
+          "ko": "소년",
+          "en": "Boy"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "shi-kyou-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供 2",
+        "translated": {
+          "ko": "아이 2",
+          "en": "Child 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "nou-fu-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "農夫 2",
+        "translated": {
+          "ko": "농부 2",
+          "en": "Farmer 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "zainno-kei",
+      "name": {
+        "original_lang": "ja",
+        "original": "ザインの兄",
+        "translated": {
+          "ko": "자인의 형",
+          "en": "Sein's older brother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "sen-shi-gorira",
+      "name": {
+        "original_lang": "ja",
+        "original": "戦士ゴリラ",
+        "official": {
+          "en": "Gorilla Warrior"
+        },
+        "translated": {
+          "ko": "전사 고릴라"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "shou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "商人",
+        "translated": {
+          "ko": "상인",
+          "en": "Merchant"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ryou-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "領主",
+        "translated": {
+          "ko": "영주",
+          "en": "Lord"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "oruden-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "オルデン卿",
+        "official": {
+          "ko": "올덴 경"
+        },
+        "aliases": {
+          "en": [
+            "Orden"
+          ]
+        },
+        "translated": {
+          "en": "Lord Orden"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "gaberu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガーベル",
+        "translated": {
+          "ko": "가벨",
+          "en": "Gabel"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "foru-ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "フォル爺",
+        "official": {
+          "ko": "폴"
+        },
+        "aliases": {
+          "en": [
+            "Voll"
+          ]
+        },
+        "translated": {
+          "en": "Old Man Voll"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "gan-ko-ba-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "頑固婆さん",
+        "translated": {
+          "ko": "고집쟁이 할머니",
+          "en": "Stubborn old woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "son-jin-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 4",
+        "translated": {
+          "ko": "마을 주민 4",
+          "en": "Villager 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "son-jin-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 5",
+        "translated": {
+          "ko": "마을 주민 5",
+          "en": "Villager 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "shou-oku-no-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "小屋の主",
+        "translated": {
+          "ko": "오두막 주인",
+          "en": "Hut owner"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "son-jin-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 6",
+        "translated": {
+          "ko": "마을 주민 6",
+          "en": "Villager 6"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "tou-zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "盗賊",
+        "translated": {
+          "ko": "도적",
+          "en": "Bandit"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "tou-zoku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "盗賊 2",
+        "translated": {
+          "ko": "도적 2",
+          "en": "Bandit 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ufu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウーフ",
+        "translated": {
+          "ko": "우프",
+          "en": "Uf"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ju-ken-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "受験者",
+        "translated": {
+          "ko": "수험자",
+          "en": "Examinee"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "ju-ken-sha-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "受験者 2",
+        "translated": {
+          "ko": "수험자 2",
+          "en": "Examinee 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "bu-noojiisan",
+      "name": {
+        "original_lang": "ja",
+        "original": "武のおじいさん",
+        "aliases": {
+          "ko": [
+            "타케의 할아버지"
+          ]
+        },
+        "translated": {
+          "ko": "무술 할아버지",
+          "en": "Old martial artist"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "rekka",
+      "name": {
+        "original_lang": "ja",
+        "original": "レッカー",
+        "official": {
+          "ko": "레카",
+          "en": "Lecker"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "rou-fu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "老婦人",
+        "translated": {
+          "ko": "노부인",
+          "en": "Old lady"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "jaku-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "若者",
+        "translated": {
+          "ko": "젊은이",
+          "en": "Young man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s1"
+      }
+    },
+    {
+      "id": "gyo-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "御者",
+        "translated": {
+          "ko": "마부",
+          "en": "Coachman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "nan-no-yuu-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "南の勇者",
+        "official": {
+          "ko": "남부의 용사",
+          "en": "Hero of the South"
+        },
+        "aliases": {
+          "ja": [
+            "みなみのゆうしゃ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "dahha-haku-shaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダッハ伯爵",
+        "official": {
+          "ko": "다흐 백작"
+        },
+        "translated": {
+          "en": "Count Dach"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "shitsu-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "執事",
+        "translated": {
+          "ko": "집사",
+          "en": "Butler"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "dahha-haku-shaku-no-so-so-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダッハ伯爵の曾祖父",
+        "translated": {
+          "ko": "다흐 백작의 증조부",
+          "en": "Count Dach's great-grandfather"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "ken-no-ma-zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣の魔族",
+        "translated": {
+          "ko": "검의 마족",
+          "en": "Sword demon"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "son-jin-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 7",
+        "translated": {
+          "ko": "마을 주민 7",
+          "en": "Villager 7"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "shi-kyou-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供 3",
+        "translated": {
+          "ko": "아이 3",
+          "en": "Child 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "shi-kyou-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供 4",
+        "translated": {
+          "ko": "아이 4",
+          "en": "Child 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "shi-kyou-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供 5",
+        "translated": {
+          "ko": "아이 5",
+          "en": "Child 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "shou-oku-no-shu-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "小屋の主 2",
+        "translated": {
+          "ko": "오두막 주인 2",
+          "en": "Hut owner 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "soku-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "息子",
+        "translated": {
+          "ko": "아들",
+          "en": "Son"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "soku-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "息子 2",
+        "translated": {
+          "ko": "아들 2",
+          "en": "Son 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "on-sen-noobaasan",
+      "name": {
+        "original_lang": "ja",
+        "original": "温泉のおばあさん",
+        "translated": {
+          "ko": "온천 할머니",
+          "en": "Hot spring old woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "son-jin-8",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 8",
+        "translated": {
+          "ko": "마을 주민 8",
+          "en": "Villager 8"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "son-jin-9",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 9",
+        "translated": {
+          "ko": "마을 주민 9",
+          "en": "Villager 9"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "son-jin-10",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 10",
+        "translated": {
+          "ko": "마을 주민 10",
+          "en": "Villager 10"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "ei-hei-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "衛兵 3",
+        "translated": {
+          "ko": "경비병 3",
+          "en": "Guard 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "shuu-raku-no-juu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "集落の住人",
+        "translated": {
+          "ko": "취락 주민",
+          "en": "Settlement resident"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "fasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファス",
+        "official": {
+          "ko": "파스",
+          "en": "Fass"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "miriarude",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミリアルデ",
+        "official": {
+          "ko": "미리알데",
+          "en": "Milliarde"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "norumu-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ノルム卿",
+        "official": {
+          "ko": "노름 경"
+        },
+        "aliases": {
+          "ja": [
+            "ノルム商会長"
+          ]
+        },
+        "translated": {
+          "en": "Lord Norm"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "son-jin-11",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 11",
+        "translated": {
+          "ko": "마을 주민 11",
+          "en": "Villager 11"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "son-jin-12",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 12",
+        "translated": {
+          "ko": "마을 주민 12",
+          "en": "Villager 12"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "ju-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "受付",
+        "translated": {
+          "ko": "접수원",
+          "en": "Receptionist"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "shin-hou",
+      "name": {
+        "original_lang": "ja",
+        "original": "親方",
+        "translated": {
+          "ko": "십장",
+          "en": "Foreman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "kou-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "鉱夫",
+        "translated": {
+          "ko": "광부",
+          "en": "Miner"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "genauno-you-shun-sen",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲナウの幼馴染",
+        "translated": {
+          "ko": "게나우의 소꿉친구",
+          "en": "Genau's childhood friend"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "shi-kyou-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供 6",
+        "translated": {
+          "ko": "아이 6",
+          "en": "Child 6"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "ki-shi-dan-tai-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "騎士団隊長",
+        "translated": {
+          "ko": "기사단 대장",
+          "en": "Knight captain"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "ki-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "騎士",
+        "translated": {
+          "ko": "기사",
+          "en": "Knight"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "ma-zoku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔族 2",
+        "translated": {
+          "ko": "마족 2",
+          "en": "Demon 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "genauno-gen-shou-bou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲナウの元相棒",
+        "translated": {
+          "ko": "게나우의 전 파트너",
+          "en": "Genau's former partner"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "ki-shi-dan-tai-chou-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "騎士団隊長 2",
+        "translated": {
+          "ko": "기사단 대장 2",
+          "en": "Knight captain 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "son-chou-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "村長 3",
+        "translated": {
+          "ko": "촌장 3",
+          "en": "Village chief 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "son-jin-13",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 13",
+        "translated": {
+          "ko": "마을 주민 13",
+          "en": "Villager 13"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "sen-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "船長",
+        "translated": {
+          "ko": "선장",
+          "en": "Ship captain"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "geen",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲーエン",
+        "official": {
+          "ko": "게엔",
+          "en": "Gehen"
+        }
+      },
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "bou-ken-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "冒険者",
+        "translated": {
+          "ko": "모험가",
+          "en": "Adventurer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "ki-shi-dan-tai-chou-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "騎士団隊長 3",
+        "translated": {
+          "ko": "기사단 대장 3",
+          "en": "Knight captain 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "son-jin-14",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 14",
+        "translated": {
+          "ko": "마을 주민 14",
+          "en": "Villager 14"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "son-jin-15",
+      "name": {
+        "original_lang": "ja",
+        "original": "村人 15",
+        "translated": {
+          "ko": "마을 주민 15",
+          "en": "Villager 15"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    },
+    {
+      "id": "sai-kutsu-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "採掘者",
+        "translated": {
+          "ko": "채굴자",
+          "en": "Digger"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "frieren-s2"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%91%AC%E9%80%81%E3%81%AE%E3%83%95%E3%83%AA%E3%83%BC%E3%83%AC%E3%83%B3",
+      "title": "葬送のフリーレン",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E8%91%AC%E9%80%81%E3%81%AE%E3%83%95%E3%83%AA%E3%83%BC%E3%83%AC%E3%83%B3_%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
+      "title": "葬送のフリーレン (アニメ)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%86%A1%EC%9D%98_%ED%94%84%EB%A6%AC%EB%A0%8C",
+      "title": "장송의 프리렌",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/List_of_Frieren_characters",
+      "title": "List of Frieren characters",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s5",
+      "url": "https://times.abema.tv/articles/-/10092853",
+      "title": "アニメ『葬送のフリーレン』声優一覧｜1・2期の全キャスト113人を網羅",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
