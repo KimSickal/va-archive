@@ -1,0 +1,152 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "maojo-de-oyasumi-mini-anime",
+  "franchise_id": "maojo-de-oyasumi",
+  "type": "anime_ona",
+  "title": {
+    "original_lang": "ja",
+    "original": "魔王城でおやすみ ミニアニメ",
+    "translated": {
+      "ko": "마왕성에서 잘 자요 미니 애니메이션",
+      "en": "Sleepy Princess in the Demon Castle Mini Anime"
+    }
+  },
+  "order": 2,
+  "status": "finished",
+  "start_date": "2020-10-08",
+  "end_date": "2020-12-24",
+  "episodes": 12,
+  "note": {
+    "original_lang": "ja",
+    "original": "TVアニメ公式Twitterで公開されたミニアニメ",
+    "translations": {
+      "ko": "TV 애니메이션 공식 트위터에 공개된 미니 애니메이션",
+      "en": "Mini anime posted on the TV anime's official Twitter"
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2020-10-08",
+      "credits": [
+        {
+          "character": "ma-ou-tasogare",
+          "person": "shou-kou-tei-shou",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "character": "akumashuudoushi",
+          "person": "shaku-sen-kai-jin",
+          "role": "main",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "reddoshiberian-kai",
+          "person": "shou-rin-shin-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "shizamajishan",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B2%A1%E7%A6%8E%E4%B8%9E",
+      "title": "松岡禎丞",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B7%9D%E7%95%8C%E4%BA%BA",
+      "title": "石川界人",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E8%A6%AA%E5%BC%98",
+      "title": "小林親弘",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E9%83%A8%E9%A0%86%E4%B8%80",
+      "title": "諏訪部順一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/Web%E3%82%A2%E3%83%8B%E3%83%A1",
+      "title": "Webアニメ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s6",
+      "url": "https://twitter.com/maoujo_anime/status/1314128399560921088",
+      "title": "TVアニメ『魔王城でおやすみ』公式 (@maoujo_anime) 2020年10月8日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s7",
+      "url": "https://www.thetvdb.com/series/sleepy-princess-in-the-demon-castle/seasons/official/0",
+      "title": "Sleepy Princess in the Demon Castle - Specials - TheTVDB",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-12"
+    },
+    "skill_version": "0.10.0"
+  }
+}

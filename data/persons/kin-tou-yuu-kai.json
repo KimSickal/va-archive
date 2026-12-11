@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kin-tou-yuu-kai",
+  "slug": "yusuke-kondo",
+  "name": {
+    "original_lang": "ja",
+    "original": "近藤雄介",
+    "latin": "Yusuke Kondo",
+    "aliases": {
+      "ja": [
+        "こんどうゆうすけ"
+      ]
+    },
+    "translated": {
+      "ko": "콘도 유스케",
+      "en": "Yusuke Kondo"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1992-10-11",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%BF%91%E8%97%A4%E9%9B%84%E4%BB%8B_%28%E4%BF%B3%E5%84%AA%29"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E8%97%A4%E9%9B%84%E4%BB%8B_%28%E4%BF%B3%E5%84%AA%29",
+      "title": "近藤雄介 (俳優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

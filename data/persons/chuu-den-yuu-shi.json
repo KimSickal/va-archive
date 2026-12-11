@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "chuu-den-yuu-shi",
+  "slug": "yuya-nakada",
+  "name": {
+    "original_lang": "ja",
+    "original": "中田祐矢",
+    "latin": "Yuya Nakada",
+    "aliases": {
+      "ja": [
+        "なかだゆうや"
+      ]
+    },
+    "translated": {
+      "ko": "나카다 유야",
+      "en": "Yuya Nakada"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1986-05-31",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E7%94%B0%E7%A5%90%E7%9F%A2"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E7%94%B0%E7%A5%90%E7%9F%A2",
+      "title": "中田祐矢",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
