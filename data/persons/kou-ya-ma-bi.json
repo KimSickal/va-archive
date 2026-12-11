@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kou-ya-ma-bi",
+  "slug": "asami-takano",
+  "name": {
+    "original_lang": "ja",
+    "original": "髙野麻美",
+    "latin": "Asami Takano",
+    "aliases": {
+      "ja": [
+        "たかのあさみ"
+      ]
+    },
+    "translated": {
+      "ko": "다카노 아사미",
+      "en": "Asami Takano"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1988-10-25",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%AB%99%E9%87%8E%E9%BA%BB%E7%BE%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%99%E9%87%8E%E9%BA%BB%E7%BE%8E",
+      "title": "髙野麻美",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

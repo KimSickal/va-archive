@@ -1,0 +1,779 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "sankaku-mado-no-sotogawa-wa-yoru",
+  "title": {
+    "original_lang": "ja",
+    "original": "さんかく窓の外側は夜",
+    "latin": "Sankaku Mado no Sotogawa wa Yoru",
+    "official": {
+      "ko": "삼각창의 밖은 밤",
+      "en": "The Night Beyond the Tricornered Window"
+    },
+    "aliases": {
+      "ja": [
+        "さんかくまどのそとがわはよる"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%82%93%E3%81%8B%E3%81%8F%E7%AA%93%E3%81%AE%E5%A4%96%E5%81%B4%E3%81%AF%E5%A4%9C",
+    "en": "https://en.wikipedia.org/wiki/The_Night_Beyond_the_Tricornered_Window"
+  },
+  "characters": [
+    {
+      "id": "san-kaku-kou-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "三角康介",
+        "latin": "Kosuke Mikado",
+        "translated": {
+          "ko": "미카도 코스케",
+          "en": "Kosuke Mikado"
+        },
+        "aliases": {
+          "ja": [
+            "みかどこうすけ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      }
+    },
+    {
+      "id": "rei-sen-ri-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "冷川理人",
+        "latin": "Rihito Hiyakawa",
+        "translated": {
+          "ko": "히야카와 리히토",
+          "en": "Rihito Hiyakawa"
+        },
+        "aliases": {
+          "ja": [
+            "ひやかわりひと"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      }
+    },
+    {
+      "id": "hi-ho-ei-chi-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "非浦英莉可",
+        "latin": "Erika Hiura",
+        "translated": {
+          "ko": "히우라 에리카",
+          "en": "Erika Hiura"
+        },
+        "aliases": {
+          "ja": [
+            "ひうらえりか"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      }
+    },
+    {
+      "id": "han-taku-nichi-ro-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "半澤日路輝",
+        "latin": "Hiroki Hanzawa",
+        "translated": {
+          "ko": "한자와 히로키",
+          "en": "Hiroki Hanzawa"
+        },
+        "aliases": {
+          "ja": [
+            "はんざわひろき"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      }
+    },
+    {
+      "id": "gei-kei-ta",
+      "name": {
+        "original_lang": "ja",
+        "original": "迎系多",
+        "latin": "Keita Mukae",
+        "translated": {
+          "ko": "무카에 케이타",
+          "en": "Keita Mukae"
+        },
+        "aliases": {
+          "ja": [
+            "むかえけいた"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      }
+    },
+    {
+      "id": "gyaku-boku-ichi-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "逆木一臣",
+        "latin": "Kazuomi Sakaki",
+        "translated": {
+          "ko": "사카키 카즈오미",
+          "en": "Kazuomi Sakaki"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      }
+    },
+    {
+      "id": "sen-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "先生",
+        "translated": {
+          "ko": "선생님",
+          "en": "Sensei"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      }
+    },
+    {
+      "id": "ki-dai-saori",
+      "name": {
+        "original_lang": "ja",
+        "original": "鬼内さおり",
+        "latin": "Saori Oniuchi",
+        "translated": {
+          "ko": "오니우치 사오리",
+          "en": "Saori Oniuchi"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      }
+    },
+    {
+      "id": "san-kaku-no-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "三角の母",
+        "translated": {
+          "ko": "미카도의 어머니",
+          "en": "Mikado's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kana",
+      "name": {
+        "original_lang": "ja",
+        "original": "カナ",
+        "translated": {
+          "ko": "카나",
+          "en": "Kana"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      }
+    },
+    {
+      "id": "ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "店員",
+        "translated": {
+          "ko": "점원",
+          "en": "Clerk"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kai-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "会員",
+        "translated": {
+          "ko": "회원",
+          "en": "Member"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sho-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "書店員",
+        "translated": {
+          "ko": "서점 직원",
+          "en": "Bookstore clerk"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sho-ten-in-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "書店員 2",
+        "translated": {
+          "ko": "서점 직원 2",
+          "en": "Bookstore clerk 2"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "o-se-wa-yaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "お世話役",
+        "translated": {
+          "ko": "돌보미",
+          "en": "Caretaker"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-kyuu-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "研究員",
+        "translated": {
+          "ko": "연구원",
+          "en": "Researcher"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-sei-ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性店員",
+        "translated": {
+          "ko": "여성 점원",
+          "en": "Female clerk"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "教師",
+        "translated": {
+          "ko": "교사",
+          "en": "Teacher"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ten-in-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "店員 2",
+        "translated": {
+          "ko": "점원 2",
+          "en": "Clerk 2"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-ri-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "管理人",
+        "translated": {
+          "ko": "관리인",
+          "en": "Manager"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-shi-sei-to-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子生徒B",
+        "translated": {
+          "ko": "남학생 B",
+          "en": "Male student B"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "森",
+        "latin": "Mori",
+        "translated": {
+          "ko": "모리",
+          "en": "Mori"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      }
+    },
+    {
+      "id": "shou-ken-soku-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "松見息子",
+        "translated": {
+          "ko": "마쓰미의 아들",
+          "en": "Matsumi's son"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tv-shi-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "TV司会",
+        "translated": {
+          "ko": "TV 사회자",
+          "en": "TV host"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kyuu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "宮下",
+        "latin": "Miyashita",
+        "translated": {
+          "ko": "미야시타",
+          "en": "Miyashita"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      }
+    },
+    {
+      "id": "dan-shi-sei-to-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "男子生徒A",
+        "translated": {
+          "ko": "남학생 A",
+          "en": "Male student A"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "rei-sen-tou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "冷川塔子",
+        "latin": "Touko Hiyakawa",
+        "translated": {
+          "ko": "히야카와 토코",
+          "en": "Touko Hiyakawa"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      }
+    },
+    {
+      "id": "ko-juu",
+      "name": {
+        "original_lang": "ja",
+        "original": "古住",
+        "latin": "Kozumi",
+        "translated": {
+          "ko": "코즈미",
+          "en": "Kozumi"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      }
+    },
+    {
+      "id": "kyuu-sen-yuri-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "宮川ゆり子",
+        "latin": "Yuriko Miyagawa",
+        "translated": {
+          "ko": "미야가와 유리코",
+          "en": "Yuriko Miyagawa"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      }
+    },
+    {
+      "id": "shou-ken-sai",
+      "name": {
+        "original_lang": "ja",
+        "original": "松見妻",
+        "translated": {
+          "ko": "마쓰미의 아내",
+          "en": "Matsumi's wife"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "han-taku-go-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "半澤冴子",
+        "latin": "Saeko Hanzawa",
+        "translated": {
+          "ko": "한자와 사에코",
+          "en": "Saeko Hanzawa"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      }
+    },
+    {
+      "id": "aidoru",
+      "name": {
+        "original_lang": "ja",
+        "original": "アイドル",
+        "translated": {
+          "ko": "아이돌",
+          "en": "Idol"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "hi-ho-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "非浦母",
+        "translated": {
+          "ko": "히우라의 어머니",
+          "en": "Hiura's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tsuu-kou-jin-jo-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "通行人女性",
+        "translated": {
+          "ko": "행인 여성",
+          "en": "Passerby woman"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-kyo",
+      "name": {
+        "original_lang": "ja",
+        "original": "松居",
+        "latin": "Matsui",
+        "translated": {
+          "ko": "마쓰이",
+          "en": "Matsui"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      }
+    },
+    {
+      "id": "ten-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "店長",
+        "translated": {
+          "ko": "점장",
+          "en": "Store manager"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tsuu-kou-jin-dan-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "通行人男性",
+        "translated": {
+          "ko": "행인 남성",
+          "en": "Passerby man"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kan-bu",
+      "name": {
+        "original_lang": "ja",
+        "original": "幹部",
+        "translated": {
+          "ko": "간부",
+          "en": "Executive"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gi-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "議員",
+        "translated": {
+          "ko": "의원",
+          "en": "Congressman"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-ken",
+      "name": {
+        "original_lang": "ja",
+        "original": "松見",
+        "latin": "Matsumi",
+        "translated": {
+          "ko": "마쓰미",
+          "en": "Matsumi"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      }
+    },
+    {
+      "id": "hi-ho-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "非浦父",
+        "translated": {
+          "ko": "히우라의 아버지",
+          "en": "Hiura's father"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ki-en-mo-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "磯垣茂男",
+        "latin": "Shigeo Isogaki",
+        "translated": {
+          "ko": "이소가키 시게오",
+          "en": "Shigeo Isogaki"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      }
+    },
+    {
+      "id": "bi-setsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "美雪",
+        "latin": "Miyuki",
+        "translated": {
+          "ko": "미유키",
+          "en": "Miyuki"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      }
+    },
+    {
+      "id": "dou-ryou",
+      "name": {
+        "original_lang": "ja",
+        "original": "同僚",
+        "translated": {
+          "ko": "동료",
+          "en": "Colleague"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-shi-sei-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子生徒",
+        "translated": {
+          "ko": "여학생",
+          "en": "Schoolgirl"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "bi-setsu-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "美雪母",
+        "translated": {
+          "ko": "미유키의 어머니",
+          "en": "Miyuki's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "sankaku-mado-no-sotogawa-wa-yoru-tv"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%82%93%E3%81%8B%E3%81%8F%E7%AA%93%E3%81%AE%E5%A4%96%E5%81%B4%E3%81%AF%E5%A4%9C",
+      "title": "さんかく窓の外側は夜 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/The_Night_Beyond_the_Tricornered_Window",
+      "title": "The Night Beyond the Tricornered Window - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://sankakumado-anime.com/",
+      "title": "TVアニメ「さんかく窓の外側は夜」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23838",
+      "title": "The Night Beyond the Tricornered Window (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

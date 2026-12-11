@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ten-ki-kanon",
+  "slug": "kanon-amane",
+  "name": {
+    "original_lang": "ja",
+    "original": "天希かのん",
+    "latin": "Kanon Amane",
+    "aliases": {
+      "ja": [
+        "あまねかのん",
+        "小畑かのん",
+        "おばたかのん"
+      ]
+    },
+    "translated": {
+      "ko": "아마네 카논",
+      "en": "Kanon Amane"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E5%B8%8C%E3%81%8B%E3%81%AE%E3%82%93"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E5%B8%8C%E3%81%8B%E3%81%AE%E3%82%93",
+      "title": "天希かのん",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "go-mi-kou-ichi",
+  "slug": "koichi-gomi",
+  "name": {
+    "original_lang": "ja",
+    "original": "五味洸一",
+    "latin": "Koichi Gomi",
+    "aliases": {
+      "ja": [
+        "ごみこういち"
+      ]
+    },
+    "translated": {
+      "ko": "고미 고이치",
+      "en": "Koichi Gomi"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BA%94%E5%91%B3%E6%B4%B8%E4%B8%80"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E5%91%B3%E6%B4%B8%E4%B8%80",
+      "title": "五味洸一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

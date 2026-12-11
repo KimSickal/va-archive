@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ou-tou-sen",
+  "slug": "wataru-yokojima",
+  "name": {
+    "original_lang": "ja",
+    "original": "横島亘",
+    "latin": "Wataru Yokojima",
+    "aliases": {
+      "ja": [
+        "よこじまわたる"
+      ]
+    },
+    "translated": {
+      "ko": "요코지마 와타루",
+      "en": "Wataru Yokojima"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1958-08-21",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E5%B3%B6%E4%BA%98"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E5%B3%B6%E4%BA%98",
+      "title": "横島亘",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

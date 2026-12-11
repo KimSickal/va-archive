@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ha-kei-i",
+  "slug": "kei-tomoe",
+  "name": {
+    "original_lang": "ja",
+    "original": "巴奎依",
+    "latin": "Kei Tomoe",
+    "aliases": {
+      "ja": [
+        "ともえけい"
+      ]
+    },
+    "translated": {
+      "ko": "도모에 케이",
+      "en": "Kei Tomoe"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1996-01-05",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B7%B4%E5%A5%8E%E4%BE%9D"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B7%B4%E5%A5%8E%E4%BE%9D",
+      "title": "巴奎依",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

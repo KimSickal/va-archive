@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "boku-son-shin-yuu",
+  "slug": "mayu-kimura",
+  "name": {
+    "original_lang": "ja",
+    "original": "木村真悠",
+    "latin": "Mayu Kimura",
+    "aliases": {
+      "ja": [
+        "きむらまゆ"
+      ]
+    },
+    "translated": {
+      "ko": "기무라 마유",
+      "en": "Mayu Kimura"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9D%91%E7%9C%9F%E6%82%A0"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9D%91%E7%9C%9F%E6%82%A0",
+      "title": "木村真悠",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
