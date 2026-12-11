@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "dotama",
+  "slug": "dotama",
+  "name": {
+    "original_lang": "ja",
+    "original": "DOTAMA",
+    "latin": "DOTAMA",
+    "aliases": {
+      "ja": [
+        "どたま"
+      ]
+    },
+    "translated": {
+      "ko": "도타마",
+      "en": "DOTAMA"
+    }
+  },
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1984-11-19",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/DOTAMA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/DOTAMA",
+      "title": "DOTAMA",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

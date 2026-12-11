@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "koume-ta-fu",
+  "slug": "koume-dayu",
+  "name": {
+    "original_lang": "ja",
+    "original": "コウメ太夫",
+    "latin": "Koume Dayu",
+    "aliases": {
+      "ja": [
+        "こうめだゆう"
+      ]
+    },
+    "translated": {
+      "ko": "코우메 다유",
+      "en": "Koume Dayu"
+    }
+  },
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1972-04-20",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A6%E3%83%A1%E5%A4%AA%E5%A4%AB"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A6%E3%83%A1%E5%A4%AA%E5%A4%AB",
+      "title": "コウメ太夫",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

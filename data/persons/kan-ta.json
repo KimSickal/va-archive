@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kan-ta",
+  "slug": "futoshi-seki",
+  "name": {
+    "original_lang": "ja",
+    "original": "関太",
+    "latin": "Futoshi Seki",
+    "aliases": {
+      "ja": [
+        "せきふとし"
+      ]
+    },
+    "translated": {
+      "ko": "세키 후토시",
+      "en": "Futoshi Seki"
+    }
+  },
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1979-08-05",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%9E%E3%82%B7%E3%83%BC%E3%83%B33%E5%8F%B7",
+      "title": "タイムマシーン3号",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

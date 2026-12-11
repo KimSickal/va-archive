@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "tou-bukuro",
+  "slug": "higashi-bukuro",
+  "name": {
+    "original_lang": "ja",
+    "original": "東ブクロ",
+    "latin": "Higashi Bukuro",
+    "aliases": {
+      "ja": [
+        "ひがしぶくろ"
+      ]
+    },
+    "translated": {
+      "ko": "히가시 부쿠로",
+      "en": "Higashi Bukuro"
+    }
+  },
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1985-10-06",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E3%83%96%E3%82%AF%E3%83%AD"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E3%83%96%E3%82%AF%E3%83%AD",
+      "title": "東ブクロ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

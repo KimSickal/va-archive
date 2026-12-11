@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "fukura-p",
+  "slug": "fukura-p",
+  "name": {
+    "original_lang": "ja",
+    "original": "ふくらP",
+    "latin": "Fukura P",
+    "aliases": {
+      "ja": [
+        "ふくらぴー"
+      ]
+    },
+    "translated": {
+      "ko": "후쿠라 P",
+      "en": "Fukura P"
+    }
+  },
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1993-08-07",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%81%B5%E3%81%8F%E3%82%89P"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%B5%E3%81%8F%E3%82%89P",
+      "title": "ふくらP",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

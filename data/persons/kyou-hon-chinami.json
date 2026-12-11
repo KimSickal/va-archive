@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kyou-hon-chinami",
+  "slug": "chinami-hashimoto",
+  "name": {
+    "original_lang": "ja",
+    "original": "橋本ちなみ",
+    "latin": "Chinami Hashimoto",
+    "aliases": {
+      "ja": [
+        "はしもとちなみ"
+      ]
+    },
+    "translated": {
+      "ko": "하시모토 치나미",
+      "en": "Chinami Hashimoto"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1992-07-17",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A9%8B%E6%9C%AC%E3%81%A1%E3%81%AA%E3%81%BF"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A9%8B%E6%9C%AC%E3%81%A1%E3%81%AA%E3%81%BF",
+      "title": "橋本ちなみ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

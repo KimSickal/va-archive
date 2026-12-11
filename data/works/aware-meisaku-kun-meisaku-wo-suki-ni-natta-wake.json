@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "aware-meisaku-kun-meisaku-wo-suki-ni-natta-wake",
+  "franchise_id": "aware-meisaku-kun",
+  "type": "anime_ova",
+  "title": {
+    "original_lang": "ja",
+    "original": "名作を好きになったわけ",
+    "translated": {
+      "ko": "명작을 좋아하게 된 이유",
+      "en": "Why I Came to Love Masterpieces"
+    }
+  },
+  "order": 10,
+  "status": "finished",
+  "start_date": "2017-05-24",
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "Pie in the sky",
+      "latin": "Pie in the sky"
+    }
+  ],
+  "note": {
+    "original_lang": "ja",
+    "original": "DVD第1巻（2017年5月24日発売）の特典映像",
+    "translations": {
+      "ko": "DVD 제1권(2017년 5월 24일 발매) 특전 영상",
+      "en": "Bonus video on DVD volume 1 (released 2017-05-24)"
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2017-05-24",
+      "credits": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%AF%E3%82%8C%21%E5%90%8D%E4%BD%9C%E3%81%8F%E3%82%93",
+      "title": "あはれ!名作くん",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%80%89%E7%B6%BE%E9%9F%B3",
+      "title": "佐倉綾音",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-12"
+    },
+    "skill_version": "0.10.0"
+  }
+}

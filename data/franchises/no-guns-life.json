@@ -1,0 +1,1670 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "no-guns-life",
+  "title": {
+    "original_lang": "ja",
+    "original": "ノー・ガンズ・ライフ",
+    "latin": "No Guns Life",
+    "official": {
+      "ko": "노 건즈 라이프",
+      "en": "No Guns Life"
+    },
+    "aliases": {
+      "ja": [
+        "NO GUNS LIFE"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%8E%E3%83%BC%E3%83%BB%E3%82%AC%E3%83%B3%E3%82%BA%E3%83%BB%E3%83%A9%E3%82%A4%E3%83%95",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%85%B8_%EA%B1%B4%EC%A6%88_%EB%9D%BC%EC%9D%B4%ED%94%84",
+    "en": "https://en.wikipedia.org/wiki/No_Guns_Life"
+  },
+  "characters": [
+    {
+      "id": "kan-juu-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "乾十三",
+        "official": {
+          "en": "Juzo Inui"
+        },
+        "translated": {
+          "ko": "이누이 쥬조"
+        },
+        "aliases": {
+          "ja": [
+            "いぬいじゅうぞう"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "kou-to-tetsu-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "荒吐鉄朗",
+        "official": {
+          "en": "Tetsuro Arahabaki"
+        },
+        "translated": {
+          "ko": "아라하바키 테츠로"
+        },
+        "aliases": {
+          "ja": [
+            "あらはばきてつろう"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "meari-shutainberugu",
+      "name": {
+        "original_lang": "ja",
+        "original": "メアリー・シュタインベルグ",
+        "official": {
+          "en": "Mary Steinberg"
+        },
+        "translated": {
+          "ko": "메리 슈타인베르크"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "oribie-fandeberume",
+      "name": {
+        "original_lang": "ja",
+        "original": "オリビエ・ファンデベルメ",
+        "official": {
+          "en": "Olivier Vandeberme"
+        },
+        "translated": {
+          "ko": "올리비에 판데베르메"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "kuronen-fon-vorufu",
+      "name": {
+        "original_lang": "ja",
+        "original": "クローネン・フォン・ヴォルフ",
+        "official": {
+          "en": "Kronen von Wolf"
+        },
+        "translated": {
+          "ko": "크로넨 폰 볼프"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "avi-kobo",
+      "name": {
+        "original_lang": "ja",
+        "original": "アヴィ・コーボ",
+        "official": {
+          "en": "Avi Kobo"
+        },
+        "translated": {
+          "ko": "아비 코보"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "karen",
+      "name": {
+        "original_lang": "ja",
+        "original": "カレン",
+        "official": {
+          "en": "Karen"
+        },
+        "translated": {
+          "ko": "카렌"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "hyu-kaningamu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒュー・カニンガム",
+        "official": {
+          "en": "Hugh Cunningham"
+        },
+        "translated": {
+          "ko": "휴 커닝햄"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "an",
+      "name": {
+        "original_lang": "ja",
+        "original": "アン",
+        "official": {
+          "en": "Anne"
+        },
+        "translated": {
+          "ko": "앤"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "ende",
+      "name": {
+        "original_lang": "ja",
+        "original": "エンデ",
+        "official": {
+          "en": "Ende"
+        },
+        "translated": {
+          "ko": "엔데"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "peppa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ペッパー",
+        "official": {
+          "en": "Pepper"
+        },
+        "translated": {
+          "ko": "페퍼"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "sebun",
+      "name": {
+        "original_lang": "ja",
+        "original": "セブン",
+        "official": {
+          "en": "Seven"
+        },
+        "translated": {
+          "ko": "세븐"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "machiruda",
+      "name": {
+        "original_lang": "ja",
+        "original": "マチルダ",
+        "official": {
+          "en": "Matilda"
+        },
+        "translated": {
+          "ko": "마틸다"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "imeruda",
+      "name": {
+        "original_lang": "ja",
+        "original": "イメルダ",
+        "official": {
+          "en": "Imelda"
+        },
+        "translated": {
+          "ko": "이멜다"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "onesuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "オネスト",
+        "official": {
+          "en": "Honest"
+        },
+        "translated": {
+          "ko": "어니스트"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "sutorenji",
+      "name": {
+        "original_lang": "ja",
+        "original": "ストレンジ",
+        "official": {
+          "en": "Strange"
+        },
+        "translated": {
+          "ko": "스트레인지"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "dorimi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドリーミー",
+        "official": {
+          "en": "Dreamy"
+        },
+        "translated": {
+          "ko": "드리미"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "timiddo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ティミッド",
+        "official": {
+          "en": "Timid"
+        },
+        "translated": {
+          "ko": "티미드"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "kou-to-sui-so",
+      "name": {
+        "original_lang": "ja",
+        "original": "荒吐水素",
+        "translated": {
+          "ko": "아라하바키 스이소",
+          "en": "Suiso Arahabaki"
+        },
+        "aliases": {
+          "ja": [
+            "あらはばきすいそ"
+          ]
+        }
+      },
+      "spoiler": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "tuerubu",
+      "name": {
+        "original_lang": "ja",
+        "original": "トゥエルブ",
+        "official": {
+          "en": "Twelve"
+        },
+        "translated": {
+          "ko": "트웰브"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "faibu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファイブ",
+        "official": {
+          "en": "Five"
+        },
+        "translated": {
+          "ko": "파이브"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "heiden-gondori",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヘイデン・ゴンドリー",
+        "translated": {
+          "ko": "헤이든 곤드리",
+          "en": "Hayden Gondry"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "megaamudo-sai-ji-tei",
+      "name": {
+        "original_lang": "ja",
+        "original": "メガアームド斎時定",
+        "translated": {
+          "ko": "메가 암드 사이 토키사다",
+          "en": "Mega-Armed Tokisada"
+        },
+        "aliases": {
+          "ja": [
+            "めかあーむどさいときさだ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "koruto",
+      "name": {
+        "original_lang": "ja",
+        "original": "コルト",
+        "official": {
+          "en": "Colt"
+        },
+        "translated": {
+          "ko": "콜트"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "vikuta-shutainberugu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴィクター・シュタインベルグ",
+        "official": {
+          "en": "Victor Steinberg"
+        },
+        "translated": {
+          "ko": "빅터 슈타인베르크"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "jon-poddopai",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョン・ポッドパイ",
+        "official": {
+          "en": "John Podpie"
+        },
+        "translated": {
+          "ko": "존 포드파이"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "edomunto-beka",
+      "name": {
+        "original_lang": "ja",
+        "original": "エドムント・ベーカー",
+        "official": {
+          "en": "Edmund Baker"
+        },
+        "translated": {
+          "ko": "에드문트 베이커"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "kou-to-rin-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "荒吐凛子",
+        "translated": {
+          "ko": "아라하바키 린코",
+          "en": "Rinko Arahabaki"
+        },
+        "aliases": {
+          "ja": [
+            "あらはばきりんこ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "andi-uoshausuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンディ・ウォシャウスキー",
+        "official": {
+          "en": "Andy Wachowski"
+        },
+        "translated": {
+          "ko": "앤디 워쇼스키"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "kou-boku",
+      "name": {
+        "original_lang": "ja",
+        "original": "功木",
+        "official": {
+          "en": "Kunugi"
+        },
+        "translated": {
+          "ko": "쿠누기"
+        },
+        "aliases": {
+          "ja": [
+            "くぬぎ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "tou-shin-sui-ran",
+      "name": {
+        "original_lang": "ja",
+        "original": "島津翠嵐",
+        "translated": {
+          "ko": "시마즈 스이란",
+          "en": "Suiran Shimazu"
+        },
+        "aliases": {
+          "ja": [
+            "しまづすいらん"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "sarishagan",
+      "name": {
+        "original_lang": "ja",
+        "original": "サリシャガン",
+        "official": {
+          "en": "Saryshagan"
+        },
+        "translated": {
+          "ko": "사리샤간"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "kurisutina-shou-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "クリスティーナ松崎",
+        "official": {
+          "en": "Christina Matsuzaki"
+        },
+        "translated": {
+          "ko": "크리스티나 마츠자키"
+        },
+        "aliases": {
+          "ja": [
+            "くりすてぃーなまつざき"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "sukaretto-gozuringu",
+      "name": {
+        "original_lang": "ja",
+        "original": "スカーレット・ゴズリング",
+        "official": {
+          "en": "Scarlett Gosling"
+        },
+        "translated": {
+          "ko": "스칼렛 고슬링"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "dani-yo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダニー・ヨー",
+        "translated": {
+          "ko": "대니 요",
+          "en": "Danny Yo"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "rosa-makumahon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ローサ・マクマホン",
+        "official": {
+          "en": "Rosa McMahon"
+        },
+        "translated": {
+          "ko": "로사 맥마흔"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "ema-kurutsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "エマ・クルツ",
+        "official": {
+          "en": "Emma Kurtz"
+        },
+        "translated": {
+          "ko": "엠마 쿠르츠"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "hoan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ホアン",
+        "official": {
+          "en": "Huang"
+        },
+        "translated": {
+          "ko": "황"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "andoreasu-gozuringu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンドレアス・ゴズリング",
+        "official": {
+          "en": "Andreas Gosling"
+        },
+        "translated": {
+          "ko": "안드레아스 고슬링"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "buromuueru-rosso",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブロムウェル・ロッソ",
+        "official": {
+          "en": "Rosso Bromwell"
+        },
+        "translated": {
+          "ko": "브롬웰 로소"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "chuu-virunuvu",
+      "name": {
+        "original_lang": "ja",
+        "original": "紬・ヴィルヌーヴ",
+        "translated": {
+          "ko": "츠무기 빌뇌브",
+          "en": "Tsumugi Villeneuve"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "hagu-bea",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハグ・ベア",
+        "official": {
+          "en": "Hug Bear"
+        },
+        "translated": {
+          "ko": "허그 베어"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "fuku-kyou-chou-kou-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "復興庁高官",
+        "translated": {
+          "ko": "부흥청 고관",
+          "en": "Reconstruction Agency Senior Official"
+        },
+        "aliases": {
+          "ja": [
+            "ふっこうちょうこうかん"
+          ]
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "shou-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "少女",
+        "translated": {
+          "ko": "소녀",
+          "en": "Girl"
+        },
+        "aliases": {
+          "ja": [
+            "しょうじょ"
+          ]
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "shou-jo-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "少女 2",
+        "translated": {
+          "ko": "소녀 2",
+          "en": "Girl 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "ko": "아이",
+          "en": "Child"
+        },
+        "aliases": {
+          "ja": [
+            "こども"
+          ]
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "shi-kyou-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供 2",
+        "translated": {
+          "ko": "아이 2",
+          "en": "Child 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "korutono-mai",
+      "name": {
+        "original_lang": "ja",
+        "original": "コルトの妹",
+        "official": {
+          "en": "Colt's Sister"
+        },
+        "translated": {
+          "ko": "콜트의 여동생"
+        },
+        "aliases": {
+          "ja": [
+            "こるとのいもうと"
+          ]
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "korutono-mai-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "コルトの妹 2",
+        "translated": {
+          "ko": "콜트의 여동생 2",
+          "en": "Colt's Sister 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "anaunsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナウンス",
+        "official": {
+          "en": "Announcement"
+        },
+        "translated": {
+          "ko": "안내 방송"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "hei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "兵士",
+        "translated": {
+          "ko": "병사",
+          "en": "Soldier"
+        },
+        "aliases": {
+          "ja": [
+            "へいし"
+          ]
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "娘",
+        "official": {
+          "en": "Daughter"
+        },
+        "translated": {
+          "ko": "딸"
+        },
+        "aliases": {
+          "ja": [
+            "むすめ"
+          ]
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "shou-nen",
+      "name": {
+        "original_lang": "ja",
+        "original": "少年",
+        "translated": {
+          "ko": "소년",
+          "en": "Boy"
+        },
+        "aliases": {
+          "ja": [
+            "しょうねん"
+          ]
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "chinpira",
+      "name": {
+        "original_lang": "ja",
+        "original": "チンピラ",
+        "translated": {
+          "ko": "양아치",
+          "en": "Thug"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "ten-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "店員",
+        "translated": {
+          "ko": "점원",
+          "en": "Clerk"
+        },
+        "aliases": {
+          "ja": [
+            "てんいん"
+          ]
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "yuu-ben-hai-tatsu-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "郵便配達員",
+        "official": {
+          "en": "Mailman"
+        },
+        "translated": {
+          "ko": "우편배달부"
+        },
+        "aliases": {
+          "ja": [
+            "ゆうびんはいたついん"
+          ]
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "oribieno-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "オリビエの父",
+        "official": {
+          "en": "Olivier's Dad"
+        },
+        "translated": {
+          "ko": "올리비에의 아버지"
+        },
+        "aliases": {
+          "ja": [
+            "おりびえのちち"
+          ]
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "shi-bun",
+      "name": {
+        "original_lang": "ja",
+        "original": "子分",
+        "official": {
+          "en": "Lackey"
+        },
+        "translated": {
+          "ko": "부하"
+        },
+        "aliases": {
+          "ja": [
+            "こぶん"
+          ]
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "bu-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "部下",
+        "official": {
+          "en": "Subordinate"
+        },
+        "translated": {
+          "ko": "부하 직원"
+        },
+        "aliases": {
+          "ja": [
+            "ぶか"
+          ]
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "bu-ka-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "部下 2",
+        "translated": {
+          "ko": "부하 직원 2",
+          "en": "Subordinate 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "sei-fu-kou-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "政府高官",
+        "translated": {
+          "ko": "정부 고관",
+          "en": "Government Official"
+        },
+        "aliases": {
+          "ja": [
+            "せいふこうかん"
+          ]
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "shi-ki-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "指揮官",
+        "translated": {
+          "ko": "지휘관",
+          "en": "Commander"
+        },
+        "aliases": {
+          "ja": [
+            "しきかん"
+          ]
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "kyasuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "キャスター",
+        "official": {
+          "en": "Newscaster"
+        },
+        "translated": {
+          "ko": "캐스터"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "ems-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "EMS兵",
+        "translated": {
+          "ko": "EMS 병사",
+          "en": "EMS Soldier"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "rorensu-uoshausuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "ローレンス・ウォシャウスキー",
+        "official": {
+          "en": "Lawrence Wachowski"
+        },
+        "translated": {
+          "ko": "로렌스 워쇼스키"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "anaunsa",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナウンサー",
+        "translated": {
+          "ko": "아나운서",
+          "en": "Announcer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "oyaji",
+      "name": {
+        "original_lang": "ja",
+        "original": "オヤジ",
+        "translated": {
+          "ko": "아저씨",
+          "en": "Old Man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "父",
+        "official": {
+          "en": "Father"
+        },
+        "translated": {
+          "ko": "아버지"
+        },
+        "aliases": {
+          "ja": [
+            "ちち"
+          ]
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "sutaffu",
+      "name": {
+        "original_lang": "ja",
+        "original": "スタッフ",
+        "translated": {
+          "ko": "스태프",
+          "en": "Staff"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "jan-kurodo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャン・クロード",
+        "official": {
+          "en": "Jean Claude"
+        },
+        "translated": {
+          "ko": "장 클로드"
+        }
+      },
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "店主",
+        "official": {
+          "en": "Store Owner"
+        },
+        "translated": {
+          "ko": "가게 주인"
+        },
+        "aliases": {
+          "ja": [
+            "てんしゅ"
+          ]
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "ju-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "受付",
+        "official": {
+          "en": "Front Desk"
+        },
+        "translated": {
+          "ko": "접수처"
+        },
+        "aliases": {
+          "ja": [
+            "うけつけ"
+          ]
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "official": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "ems-armed-soldier",
+      "name": {
+        "original_lang": "en",
+        "original": "EMS Armed Soldier",
+        "translated": {
+          "ko": "EMS 무장 병사",
+          "ja": "EMS武装兵"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "crowd",
+      "name": {
+        "original_lang": "en",
+        "original": "Crowd",
+        "translated": {
+          "ko": "군중",
+          "ja": "群衆"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "crowd-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Crowd 2",
+        "translated": {
+          "ko": "군중 2",
+          "ja": "群衆 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "crowd-3",
+      "name": {
+        "original_lang": "en",
+        "original": "Crowd 3",
+        "translated": {
+          "ko": "군중 3",
+          "ja": "群衆 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "crowd-4",
+      "name": {
+        "original_lang": "en",
+        "original": "Crowd 4",
+        "translated": {
+          "ko": "군중 4",
+          "ja": "群衆 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "crowd-5",
+      "name": {
+        "original_lang": "en",
+        "original": "Crowd 5",
+        "translated": {
+          "ko": "군중 5",
+          "ja": "群衆 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "crowd-6",
+      "name": {
+        "original_lang": "en",
+        "original": "Crowd 6",
+        "translated": {
+          "ko": "군중 6",
+          "ja": "群衆 6"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "crowd-7",
+      "name": {
+        "original_lang": "en",
+        "original": "Crowd 7",
+        "translated": {
+          "ko": "군중 7",
+          "ja": "群衆 7"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "crowd-8",
+      "name": {
+        "original_lang": "en",
+        "original": "Crowd 8",
+        "translated": {
+          "ko": "군중 8",
+          "ja": "群衆 8"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "crowd-9",
+      "name": {
+        "original_lang": "en",
+        "original": "Crowd 9",
+        "translated": {
+          "ko": "군중 9",
+          "ja": "群衆 9"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "crowd-10",
+      "name": {
+        "original_lang": "en",
+        "original": "Crowd 10",
+        "translated": {
+          "ko": "군중 10",
+          "ja": "群衆 10"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "crowd-11",
+      "name": {
+        "original_lang": "en",
+        "original": "Crowd 11",
+        "translated": {
+          "ko": "군중 11",
+          "ja": "群衆 11"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "crowd-12",
+      "name": {
+        "original_lang": "en",
+        "original": "Crowd 12",
+        "translated": {
+          "ko": "군중 12",
+          "ja": "群衆 12"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "crowd-13",
+      "name": {
+        "original_lang": "en",
+        "original": "Crowd 13",
+        "translated": {
+          "ko": "군중 13",
+          "ja": "群衆 13"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "crowd-14",
+      "name": {
+        "original_lang": "en",
+        "original": "Crowd 14",
+        "translated": {
+          "ko": "군중 14",
+          "ja": "群衆 14"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "crowd-15",
+      "name": {
+        "original_lang": "en",
+        "original": "Crowd 15",
+        "translated": {
+          "ko": "군중 15",
+          "ja": "群衆 15"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s1"
+      }
+    },
+    {
+      "id": "child",
+      "name": {
+        "original_lang": "en",
+        "original": "Child",
+        "translated": {
+          "ko": "아이(영문 크레딧)",
+          "ja": "子供（英語クレジット）"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "child-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Child 2",
+        "translated": {
+          "ko": "아이(영문 크레딧) 2",
+          "ja": "子供（英語クレジット） 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "child-3",
+      "name": {
+        "original_lang": "en",
+        "original": "Child 3",
+        "translated": {
+          "ko": "아이(영문 크레딧) 3",
+          "ja": "子供（英語クレジット） 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "child-4",
+      "name": {
+        "original_lang": "en",
+        "original": "Child 4",
+        "translated": {
+          "ko": "아이(영문 크레딧) 4",
+          "ja": "子供（英語クレジット） 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    },
+    {
+      "id": "child-5",
+      "name": {
+        "original_lang": "en",
+        "original": "Child 5",
+        "translated": {
+          "ko": "아이(영문 크레딧) 5",
+          "ja": "子供（英語クレジット） 5"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "no-guns-life-s2"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8E%E3%83%BC%E3%83%BB%E3%82%AC%E3%83%B3%E3%82%BA%E3%83%BB%E3%83%A9%E3%82%A4%E3%83%95",
+      "title": "ノー・ガンズ・ライフ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21978",
+      "title": "No Guns Life (TV) - Anime News Network:W",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://ko.wikipedia.org/wiki/%EB%85%B8_%EA%B1%B4%EC%A6%88_%EB%9D%BC%EC%9D%B4%ED%94%84",
+      "title": "노 건즈 라이프",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/No_Guns_Life",
+      "title": "No Guns Life",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

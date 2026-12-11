@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-fuku-tei-cha-kou",
+  "slug": "shofukutei-sako",
+  "name": {
+    "original_lang": "ja",
+    "original": "笑福亭茶光",
+    "latin": "Shofukutei Sako",
+    "aliases": {
+      "ja": [
+        "しょうふくていさこう"
+      ]
+    },
+    "translated": {
+      "ko": "쇼후쿠테이 사코",
+      "en": "Shofukutei Sako"
+    }
+  },
+  "birth": "1980-05-29",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%AC%91%E7%A6%8F%E4%BA%AD%E8%8C%B6%E5%85%89"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AC%91%E7%A6%8F%E4%BA%AD%E8%8C%B6%E5%85%89",
+      "title": "笑福亭茶光",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

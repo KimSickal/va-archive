@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shu-sei-ken-ta",
+  "slug": "kenta-sakai",
+  "name": {
+    "original_lang": "ja",
+    "original": "酒井健太",
+    "latin": "Kenta Sakai",
+    "aliases": {
+      "ja": [
+        "さかいけんた"
+      ]
+    },
+    "translated": {
+      "ko": "사카이 켄타",
+      "en": "Kenta Sakai"
+    }
+  },
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1983-10-29",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%85%92%E4%BA%95%E5%81%A5%E5%A4%AA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%85%92%E4%BA%95%E5%81%A5%E5%A4%AA",
+      "title": "酒井健太",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
