@@ -1,0 +1,131 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "oni-no-hanayome-wa-taberaretai",
+  "title": {
+    "original_lang": "ja",
+    "original": "鬼の花嫁は喰べられたい",
+    "latin": "Oni no Hanayome wa Taberaretai",
+    "official": {
+      "ko": "오니의 신부는 먹히고 싶어"
+    },
+    "aliases": {
+      "ja": [
+        "おにのはなよめはたべられたい",
+        "鬼喰べ"
+      ],
+      "en": [
+        "Oni no Hanayome wa Taberaretai"
+      ]
+    },
+    "translated": {
+      "en": "The Demon's Bride Wants to Be Eaten"
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Oni_no_Hanayome_wa_Taberaretai"
+  },
+  "characters": [
+    {
+      "id": "shu-don-dou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "酒呑童子",
+        "aliases": {
+          "ja": [
+            "しゅてんどうじ"
+          ],
+          "en": [
+            "Shuten-doji"
+          ]
+        },
+        "translated": {
+          "ko": "슈텐도지",
+          "en": "Shuten-doji"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "あやかしの頭領である鬼。真白の夫",
+        "translations": {
+          "ko": "요괴들의 우두머리인 오니. 마시로의 남편",
+          "en": "A demon who leads the ayakashi; Mashiro's husband"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "oni-no-hanayome-wa-taberaretai-ona"
+      }
+    },
+    {
+      "id": "shin-haku",
+      "name": {
+        "original_lang": "ja",
+        "original": "真白",
+        "aliases": {
+          "ja": [
+            "ましろ"
+          ],
+          "en": [
+            "Mashiro"
+          ]
+        },
+        "translated": {
+          "ko": "마시로",
+          "en": "Mashiro"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "酒呑童子に嫁いだ人間の少女",
+        "translations": {
+          "ko": "슈텐도지에게 시집간 인간 소녀",
+          "en": "A human girl who married Shuten-doji"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "oni-no-hanayome-wa-taberaretai-ona"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/Oni_no_Hanayome_wa_Taberaretai",
+      "title": "Oni no Hanayome wa Taberaretai",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s5",
+      "url": "https://ridibooks.com/books/111142930",
+      "title": "오니의 신부는 먹히고 싶어 - 만화 e북 - 만화는 리디",
+      "publisher": "other",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://natalie.mu/comic/news/462390",
+      "title": "「鬼喰べ」諏訪部順一＆内田真礼のボイスドラマが花ゆめに、「スキビ」20周年企画も",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-rin-ka-ki",
+  "slug": "natsuki-miwa",
+  "name": {
+    "original_lang": "ja",
+    "original": "三輪夏紀",
+    "latin": "Natsuki Miwa",
+    "aliases": {
+      "ja": [
+        "みわなつき"
+      ]
+    },
+    "translated": {
+      "ko": "미와 나츠키",
+      "en": "Natsuki Miwa"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "リマックス",
+        "translated": {
+          "ko": "리맥스",
+          "en": "Remax"
+        }
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%BC%AA%E5%A4%8F%E7%B4%80"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%BC%AA%E5%A4%8F%E7%B4%80",
+      "title": "三輪夏紀",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
