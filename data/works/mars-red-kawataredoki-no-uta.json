@@ -1,0 +1,169 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "mars-red-kawataredoki-no-uta",
+  "franchise_id": "mars-red",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "MARS RED 〜彼ハ誰時ノ詩〜",
+    "official": {
+      "en": "MARS RED: Edge of the Nightmare"
+    },
+    "aliases": {
+      "ja": [
+        "MARS RED ～彼ハ誰時ノ詩～",
+        "マズトキ"
+      ]
+    },
+    "translated": {
+      "ko": "MARS RED ~새벽녘의 노래~"
+    }
+  },
+  "order": 3,
+  "status": "ended_service",
+  "start_date": "2021-05-20",
+  "end_date": "2022-01-31",
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "ディ・テクノ",
+      "latin": "D-techno",
+      "aliases": {
+        "ja": [
+          "株式会社ディ・テクノ"
+        ]
+      },
+      "translated": {
+        "ko": "디테크노",
+        "en": "D-techno"
+      }
+    }
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "ディ・テクノ",
+      "latin": "D-techno",
+      "aliases": {
+        "ja": [
+          "株式会社ディ・テクノ"
+        ]
+      },
+      "translated": {
+        "ko": "디테크노",
+        "en": "D-techno"
+      }
+    }
+  ],
+  "platforms": [
+    "ios",
+    "android"
+  ],
+  "cast_follows_anime": true,
+  "note": {
+    "original_lang": "ja",
+    "original": "2022年1月31日サービス終了",
+    "translations": {
+      "ko": "2022년 1월 31일 서비스 종료",
+      "en": "Service ended on January 31, 2022"
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2021-05-20",
+      "source_refs": [
+        "s2",
+        "s4"
+      ],
+      "credits": [
+        {
+          "character": "ketsu-jou-hachi-bou",
+          "person": "chuu-son-yuu-ichi",
+          "role": "main",
+          "source_refs": [
+            "s2",
+            "s4",
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/MARS_RED",
+      "title": "MARS RED",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://web.archive.org/web/20220628070504/https://marsred-game.net/",
+      "title": "MARS RED ～彼ハ誰時ノ詩～（マズトキ）：公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://web.archive.org/web/20220123145834/https://marsred-game.net/archive01/",
+      "title": "MARS RED ～彼ハ誰時ノ詩～（マズトキ）：公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://dengekionline.com/articles/80610/",
+      "title": "アプリ『MARS RED～彼ハ誰時ノ詩～』配信開始！ ストーリーは原作者・藤沢文翁書き下ろしの完全オリジナル",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9D%91%E6%82%A0%E4%B8%80",
+      "title": "中村悠一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s6",
+      "url": "https://web.archive.org/web/20220106133848/https://marsred-game.net/en/20211220en",
+      "title": "MARS RED: Edge of the Nightmare Official Site",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-11"
+    },
+    "skill_version": "0.10.0"
+  }
+}

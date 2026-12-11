@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "mars-red-zerokikan-nippo",
+  "franchise_id": "mars-red",
+  "type": "anime_ona",
+  "title": {
+    "original_lang": "ja",
+    "original": "ぜろきかん日報",
+    "aliases": {
+      "ja": [
+        "MARS RED ミニアニメ ぜろきかん日報"
+      ]
+    },
+    "translated": {
+      "ko": "MARS RED 미니 애니메이션 제로 기관 일보",
+      "en": "MARS RED Mini Anime: Zero Kikan Daily Report"
+    }
+  },
+  "order": 1,
+  "status": "finished",
+  "start_date": "2020-11-24",
+  "end_date": "2021-03-23",
+  "episodes": 5,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2020-11-24",
+      "source_refs": [
+        "s1",
+        "s2"
+      ],
+      "credits": [
+        {
+          "character": "zen-den-gi-shin",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "san-jou-toku-ichi",
+          "person": "san-ji-kou-ichi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "ritsu-sei-shuu-ta-rou",
+          "person": "hata-chuu-yuu",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "suwa",
+          "person": "rei-son-ken-ichi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "takeuchi",
+          "person": "shaku-den-shou",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/MARS_RED",
+      "title": "MARS RED",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animatetimes.com/news/details.php?id=1606222782",
+      "title": "春アニメ『MARS RED』のミニアニメ「ぜろきかん日報」が配信開始！　全5話が放送直前まで毎月第4週の火曜日に更新！",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-11"
+    },
+    "skill_version": "0.10.0"
+  }
+}
