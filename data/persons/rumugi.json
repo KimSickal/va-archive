@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "rumugi",
+  "slug": "rumugi",
+  "name": {
+    "original_lang": "en",
+    "original": "Rumugi",
+    "translated": {
+      "ja": "ルムギ",
+      "ko": "루무기"
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23925",
+      "title": "Farewell, My Dear Cramer (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

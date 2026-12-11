@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-rin-to",
+  "slug": "miyako-kobayashi",
+  "name": {
+    "original_lang": "ja",
+    "original": "小林都",
+    "latin": "Miyako Kobayashi",
+    "aliases": {
+      "ja": [
+        "こばやしみやこ"
+      ]
+    },
+    "translated": {
+      "ko": "코바야시 미야코",
+      "en": "Miyako Kobayashi"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E9%83%BD"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E9%83%BD",
+      "title": "小林都",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

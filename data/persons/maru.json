@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "maru",
+  "slug": "maru",
+  "name": {
+    "original_lang": "ja",
+    "original": "MARU",
+    "aliases": {
+      "ja": [
+        "まる",
+        "弓原健史",
+        "ゆみはらたけふみ"
+      ]
+    },
+    "translated": {
+      "ko": "마루",
+      "en": "MARU"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/MARU_%28%E5%A3%B0%E5%84%AA%29"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/MARU_%28%E5%A3%B0%E5%84%AA%29",
+      "title": "MARU (声優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,848 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "oshiete-hokusai",
+  "title": {
+    "original_lang": "ja",
+    "original": "おしえて北斎!",
+    "latin": "Oshiete Hokusai!",
+    "official": {
+      "en": "Teach Me, Hokusai!"
+    },
+    "aliases": {
+      "ja": [
+        "おしえてほくさい",
+        "夢をかなえる爆笑! 日本美術マンガ おしえて北斎!"
+      ]
+    },
+    "translated": {
+      "ko": "가르쳐 줘, 호쿠사이!"
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%A4%A2%E3%82%92%E3%81%8B%E3%81%AA%E3%81%88%E3%82%8B%E7%88%86%E7%AC%91%21_%E6%97%A5%E6%9C%AC%E7%BE%8E%E8%A1%93%E3%83%9E%E3%83%B3%E3%82%AC_%E3%81%8A%E3%81%97%E3%81%88%E3%81%A6%E5%8C%97%E6%96%8E%21",
+    "en": "https://en.wikipedia.org/wiki/Teach_Me%2C_Hokusai%21"
+  },
+  "characters": [
+    {
+      "id": "kou-sou-tenkorin",
+      "name": {
+        "original_lang": "ja",
+        "original": "岡倉てんこりん",
+        "latin": "Tenkorin Okakura",
+        "aliases": {
+          "ja": [
+            "おかくらてんこりん"
+          ]
+        },
+        "translated": {
+          "ko": "오카쿠라 텐코린",
+          "en": "Tenkorin Okakura"
+        }
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "ritorutenkorin",
+      "name": {
+        "original_lang": "ja",
+        "original": "リトルてんこりん",
+        "translated": {
+          "ko": "리틀 텐코린",
+          "en": "Little Tenkorin"
+        }
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "ritorukanon",
+      "name": {
+        "original_lang": "ja",
+        "original": "リトルカノン",
+        "translated": {
+          "ko": "리틀 카논",
+          "en": "Little Kanon"
+        }
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "rai-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "雷神",
+        "latin": "Raijin",
+        "aliases": {
+          "ja": [
+            "らいじん"
+          ]
+        },
+        "translated": {
+          "ko": "뇌신",
+          "en": "Raijin"
+        }
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "shu-ya-kanon",
+      "name": {
+        "original_lang": "ja",
+        "original": "狩野カノン",
+        "latin": "Kanon Kano",
+        "aliases": {
+          "ja": [
+            "かのかのん"
+          ]
+        },
+        "translated": {
+          "ko": "카노 카논",
+          "en": "Kanon Kano"
+        }
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "fuu-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "風神",
+        "latin": "Fujin",
+        "aliases": {
+          "ja": [
+            "ふうじん"
+          ]
+        },
+        "translated": {
+          "ko": "풍신",
+          "en": "Fujin"
+        }
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "ou-san-taiko",
+      "name": {
+        "original_lang": "ja",
+        "original": "横山たいこ",
+        "latin": "Taiko Yokoyama",
+        "aliases": {
+          "ja": [
+            "よこやまたいこ"
+          ]
+        },
+        "translated": {
+          "ko": "요코야마 타이코",
+          "en": "Taiko Yokoyama"
+        }
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "ryou-den-shunko",
+      "name": {
+        "original_lang": "ja",
+        "original": "菱田しゅんこ",
+        "latin": "Shunko Hishita",
+        "aliases": {
+          "ja": [
+            "ひしたしゅんこ"
+          ]
+        },
+        "translated": {
+          "ko": "히시타 슌코",
+          "en": "Shunko Hishita"
+        }
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "ka-son-kanko",
+      "name": {
+        "original_lang": "ja",
+        "original": "下村かんこ",
+        "latin": "Kanko Shimomura",
+        "aliases": {
+          "ja": [
+            "しもむらかんこ"
+          ]
+        },
+        "translated": {
+          "ko": "시모무라 칸코",
+          "en": "Kanko Shimomura"
+        }
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "chou-koku-sen-tou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "長谷川等子",
+        "latin": "Toko Hasegawa",
+        "aliases": {
+          "ja": [
+            "はせがわとうこ"
+          ]
+        },
+        "translated": {
+          "ko": "하세가와 토코",
+          "en": "Toko Hasegawa"
+        }
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "bi-kei-kou-rin",
+      "name": {
+        "original_lang": "ja",
+        "original": "尾形光琳",
+        "latin": "Korin Ogata",
+        "aliases": {
+          "ja": [
+            "おがたこうりん"
+          ]
+        },
+        "translated": {
+          "ko": "오가타 고린",
+          "en": "Korin Ogata"
+        }
+      },
+      "wikipedia": {
+        "ja": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E5%BD%A2%E5%85%89%E7%90%B3"
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "kou-kyou-yuu-ichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "高橋由一",
+        "latin": "Yuichi Takahashi",
+        "aliases": {
+          "ja": [
+            "たかはしゆいち"
+          ]
+        },
+        "translated": {
+          "ko": "다카하시 유이치",
+          "en": "Yuichi Takahashi"
+        }
+      },
+      "wikipedia": {
+        "ja": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A9%8B%E7%94%B1%E4%B8%80"
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "shu-ya-ei-toku",
+      "name": {
+        "original_lang": "ja",
+        "original": "狩野永徳",
+        "latin": "Eitoku Kano",
+        "aliases": {
+          "ja": [
+            "かのうえいとく"
+          ]
+        },
+        "translated": {
+          "ko": "가노 에이토쿠",
+          "en": "Eitoku Kano"
+        }
+      },
+      "wikipedia": {
+        "ja": "https://ja.wikipedia.org/wiki/%E7%8B%A9%E9%87%8E%E6%B0%B8%E5%BE%B3"
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "haku-in-kei-kaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "白隠慧鶴",
+        "latin": "Hakuin Ekaku",
+        "aliases": {
+          "ja": [
+            "はくいんえかく"
+          ]
+        },
+        "translated": {
+          "ko": "하쿠인 에카쿠",
+          "en": "Hakuin Ekaku"
+        }
+      },
+      "wikipedia": {
+        "ja": "https://ja.wikipedia.org/wiki/%E7%99%BD%E9%9A%A0%E6%85%A7%E9%B6%B4"
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "ka-sen-koku-hou",
+      "name": {
+        "original_lang": "ja",
+        "original": "歌川国芳",
+        "latin": "Kuniyoshi Utagawa",
+        "aliases": {
+          "ja": [
+            "うたがわくによし"
+          ]
+        },
+        "translated": {
+          "ko": "우타가와 구니요시",
+          "en": "Kuniyoshi Utagawa"
+        }
+      },
+      "wikipedia": {
+        "ja": "https://ja.wikipedia.org/wiki/%E6%AD%8C%E5%B7%9D%E5%9B%BD%E8%8A%B3"
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "gan-den-ru-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "岸田劉生",
+        "latin": "Ryusei Kishida",
+        "aliases": {
+          "ja": [
+            "きしだりゅうせい"
+          ]
+        },
+        "translated": {
+          "ko": "기시다 류세이",
+          "en": "Ryusei Kishida"
+        }
+      },
+      "wikipedia": {
+        "ja": "https://ja.wikipedia.org/wiki/%E5%B2%B8%E7%94%B0%E5%8A%89%E7%94%9F"
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "rei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "麗子",
+        "translated": {
+          "ko": "레이코",
+          "en": "Reiko"
+        }
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "jou-son-shou-en",
+      "name": {
+        "original_lang": "ja",
+        "original": "上村松園",
+        "latin": "Shoen Uemura",
+        "aliases": {
+          "ja": [
+            "うえむらしょうえん"
+          ]
+        },
+        "translated": {
+          "ko": "우에무라 쇼엔",
+          "en": "Shoen Uemura"
+        }
+      },
+      "wikipedia": {
+        "ja": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E6%9D%91%E6%9D%BE%E5%9C%92"
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "koku-den-sei-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒田清輝",
+        "latin": "Seiki Kuroda",
+        "aliases": {
+          "ja": [
+            "くろだせいき"
+          ]
+        },
+        "translated": {
+          "ko": "구로다 세이키",
+          "en": "Seiki Kuroda"
+        }
+      },
+      "wikipedia": {
+        "ja": "https://ja.wikipedia.org/wiki/%E9%BB%92%E7%94%B0%E6%B8%85%E8%BC%9D"
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "tenkorinnomama",
+      "name": {
+        "original_lang": "ja",
+        "original": "てんこりんのママ",
+        "translated": {
+          "ko": "텐코린의 엄마",
+          "en": "Tenkorin's mom"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "ki-sha-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "記者A",
+        "translated": {
+          "ko": "기자 A",
+          "en": "Reporter A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "ki-sha-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "記者B",
+        "translated": {
+          "ko": "기자 B",
+          "en": "Reporter B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "ki-sha-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "記者C",
+        "translated": {
+          "ko": "기자 C",
+          "en": "Reporter C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "hai-tatsu-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "配達員",
+        "translated": {
+          "ko": "배달원",
+          "en": "Delivery man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "dan-sei-saku-ka-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "男性作家A",
+        "translated": {
+          "ko": "남성 작가 A",
+          "en": "Male writer A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "yuu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "友人",
+        "translated": {
+          "ko": "친구",
+          "en": "Friend"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "kyuu-bei",
+      "name": {
+        "original_lang": "ja",
+        "original": "久米",
+        "latin": "Kume",
+        "translated": {
+          "ko": "구메",
+          "en": "Kume"
+        }
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "chairman",
+      "name": {
+        "original_lang": "en",
+        "original": "Chairman",
+        "translated": {
+          "ja": "議長",
+          "ko": "의장"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "commentator",
+      "name": {
+        "original_lang": "en",
+        "original": "Commentator",
+        "translated": {
+          "ja": "解説者",
+          "ko": "해설자"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "jitsu-kou-i-in-c-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "実行委員C男",
+        "translated": {
+          "ko": "실행위원 C (남)",
+          "en": "Executive committee member C (male)"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "kyaku-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "客A",
+        "translated": {
+          "ko": "손님 A",
+          "en": "Customer A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "tai-kai-no-ju-shou-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "大会の受賞者",
+        "translated": {
+          "ko": "대회 수상자",
+          "en": "Competition winner"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "shin-han",
+      "name": {
+        "original_lang": "ja",
+        "original": "審判",
+        "translated": {
+          "ko": "심판",
+          "en": "Referee"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "anaunsa",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナウンサー",
+        "translated": {
+          "ko": "아나운서",
+          "en": "Announcer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "tv-noanaunsa",
+      "name": {
+        "original_lang": "ja",
+        "original": "TVのアナウンサー",
+        "translated": {
+          "ko": "TV 아나운서",
+          "en": "TV announcer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "jitsu-kou-i-in-e-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "実行委員E男",
+        "translated": {
+          "ko": "실행위원 E (남)",
+          "en": "Executive committee member E (male)"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "o-rin-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "お隣さん",
+        "translated": {
+          "ko": "이웃",
+          "en": "Neighbor"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "executive-committee-female-member-a",
+      "name": {
+        "original_lang": "en",
+        "original": "Executive Committee Female Member A",
+        "translated": {
+          "ja": "実行委員女性A",
+          "ko": "실행위원 여성 A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "executive-committee-female-member-b",
+      "name": {
+        "original_lang": "en",
+        "original": "Executive Committee Female Member B",
+        "translated": {
+          "ja": "実行委員女性B",
+          "ko": "실행위원 여성 B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "toko-s-entourage-1",
+      "name": {
+        "original_lang": "en",
+        "original": "Toko's Entourage 1",
+        "translated": {
+          "ja": "等子の取り巻き1",
+          "ko": "토코의 패거리 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "toko-s-entourage-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Toko's Entourage 2",
+        "translated": {
+          "ja": "等子の取り巻き2",
+          "ko": "토코의 패거리 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "kana",
+      "name": {
+        "original_lang": "ja",
+        "original": "KANA",
+        "translated": {
+          "ko": "카나",
+          "en": "KANA"
+        }
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "mana",
+      "name": {
+        "original_lang": "ja",
+        "original": "MANA",
+        "translated": {
+          "ko": "마나",
+          "en": "MANA"
+        }
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "yuna",
+      "name": {
+        "original_lang": "ja",
+        "original": "YUNA",
+        "translated": {
+          "ko": "유나",
+          "en": "YUNA"
+        }
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    },
+    {
+      "id": "yuuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "YUUKI",
+        "translated": {
+          "ko": "유우키",
+          "en": "YUUKI"
+        }
+      },
+      "first_appearance": {
+        "work": "oshiete-hokusai-ona"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A2%E3%82%92%E3%81%8B%E3%81%AA%E3%81%88%E3%82%8B%E7%88%86%E7%AC%91%21_%E6%97%A5%E6%9C%AC%E7%BE%8E%E8%A1%93%E3%83%9E%E3%83%B3%E3%82%AC_%E3%81%8A%E3%81%97%E3%81%88%E3%81%A6%E5%8C%97%E6%96%8E%21",
+      "title": "夢をかなえる爆笑! 日本美術マンガ おしえて北斎!",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.hokusai-anime.jp/cast_staff.html",
+      "title": "『おしえて北斎！ -THE ANIMATION-』公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/Teach_Me%2C_Hokusai%21",
+      "title": "Teach Me, Hokusai!",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,706 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "oshiete-hokusai-ona",
+  "franchise_id": "oshiete-hokusai",
+  "type": "anime_ona",
+  "title": {
+    "original_lang": "ja",
+    "original": "おしえて北斎! -THE ANIMATION-",
+    "latin": "Oshiete Hokusai! The Animation",
+    "official": {
+      "en": "Teach Me, Hokusai!"
+    },
+    "aliases": {
+      "ja": [
+        "おしえてほくさい ざ あにめーしょん"
+      ]
+    },
+    "translated": {
+      "ko": "가르쳐 줘, 호쿠사이! -THE ANIMATION-"
+    }
+  },
+  "order": 1,
+  "status": "finished",
+  "start_date": "2021-03-07",
+  "episodes": 10,
+  "runtime_min": 10,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "コミックス・ウェーブ・フィルム",
+      "official": {
+        "en": "CoMix Wave Films"
+      },
+      "translated": {
+        "ko": "코믹스 웨이브 필름"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%A4%A2%E3%82%92%E3%81%8B%E3%81%AA%E3%81%88%E3%82%8B%E7%88%86%E7%AC%91%21_%E6%97%A5%E6%9C%AC%E7%BE%8E%E8%A1%93%E3%83%9E%E3%83%B3%E3%82%AC_%E3%81%8A%E3%81%97%E3%81%88%E3%81%A6%E5%8C%97%E6%96%8E%21",
+    "en": "https://en.wikipedia.org/wiki/Teach_Me%2C_Hokusai%21"
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "en",
+          "ko"
+        ]
+      },
+      "distributor": {
+        "original_lang": "ja",
+        "original": "ABEMA",
+        "translated": {
+          "ko": "ABEMA",
+          "en": "ABEMA"
+        }
+      },
+      "release_date": "2021-03-07",
+      "credits": [
+        {
+          "character": "kou-sou-tenkorin",
+          "person": "wa-ki-azu-mi",
+          "role": "main",
+          "source_refs": [
+            "s2",
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "character": "ritorutenkorin",
+          "person": "wa-ki-azu-mi",
+          "role": "supporting",
+          "source_refs": [
+            "s6"
+          ]
+        },
+        {
+          "character": "rai-shin",
+          "person": "shou-sei-koku-kou",
+          "role": "main",
+          "source_refs": [
+            "s2",
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "character": "shu-ya-kanon",
+          "person": "jaku-sei-yuu-ki",
+          "role": "main",
+          "source_refs": [
+            "s2",
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "character": "ritorukanon",
+          "person": "jaku-sei-yuu-ki",
+          "role": "supporting",
+          "source_refs": [
+            "s7"
+          ]
+        },
+        {
+          "character": "fuu-shin",
+          "person": "shou-sei-koku-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "character": "ou-san-taiko",
+          "person": "shi-no-rai-ka-da",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "character": "ryou-den-shunko",
+          "person": "sen-hon-boku-sai-ka",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "character": "ka-son-kanko",
+          "person": "shou-sou-yui",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "character": "chou-koku-sen-tou-shi",
+          "person": "shou-sou-yui",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "character": "bi-kei-kou-rin",
+          "person": "kenn",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s3",
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "character": "kou-kyou-yuu-ichi",
+          "person": "kou-kyou-ei-soku",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s3",
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "character": "shu-ya-ei-toku",
+          "person": "hei-sen-tai-fu",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s3",
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "character": "haku-in-kei-kaku",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s3",
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "character": "ka-sen-koku-hou",
+          "person": "rin-yuu",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s3",
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "character": "gan-den-ru-sei",
+          "person": "shou-ya-tai-fu",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s3",
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "character": "rei-shi",
+          "person": "shi-no-rai-ka-da",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s9"
+          ]
+        },
+        {
+          "character": "jou-son-shou-en",
+          "person": "haku-shaku-ryou-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s3",
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "character": "koku-den-sei-ki",
+          "person": "son-rai-ho",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s3",
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "character": "tenkorinnomama",
+          "person": "gi-bu-yuu-shi",
+          "role": "minor",
+          "source_refs": [
+            "s10",
+            "s4"
+          ]
+        },
+        {
+          "character": "nareshon",
+          "person": "shou-sei-koku-kou",
+          "role": "minor",
+          "source_refs": [
+            "s8",
+            "s4"
+          ]
+        },
+        {
+          "character": "ki-sha-a",
+          "person": "son-rai-ho",
+          "role": "minor",
+          "source_refs": [
+            "s11",
+            "s4"
+          ]
+        },
+        {
+          "character": "ki-sha-b",
+          "person": "shou-rin-to",
+          "role": "minor",
+          "source_refs": [
+            "s12",
+            "s4"
+          ]
+        },
+        {
+          "character": "ki-sha-c",
+          "person": "ko-tou-ki-mei",
+          "role": "minor",
+          "source_refs": [
+            "s13",
+            "s4"
+          ]
+        },
+        {
+          "character": "hai-tatsu-in",
+          "person": "ko-tou-ki-mei",
+          "role": "minor",
+          "source_refs": [
+            "s13",
+            "s4"
+          ]
+        },
+        {
+          "character": "dan-sei-saku-ka-a",
+          "person": "ko-tou-ki-mei",
+          "role": "minor",
+          "source_refs": [
+            "s13",
+            "s4"
+          ]
+        },
+        {
+          "character": "yuu-jin",
+          "person": "ko-tou-ki-mei",
+          "role": "minor",
+          "source_refs": [
+            "s13",
+            "s4"
+          ]
+        },
+        {
+          "character": "kyuu-bei",
+          "person": "ko-tou-ki-mei",
+          "role": "minor",
+          "source_refs": [
+            "s13",
+            "s4"
+          ]
+        },
+        {
+          "character": "chairman",
+          "person": "ko-tou-ki-mei",
+          "role": "minor",
+          "source_refs": [
+            "s4"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "commentator",
+          "person": "ko-tou-ki-mei",
+          "role": "minor",
+          "source_refs": [
+            "s4"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "jitsu-kou-i-in-c-dan",
+          "person": "fuku-gen-katsumi",
+          "role": "minor",
+          "source_refs": [
+            "s14",
+            "s4"
+          ]
+        },
+        {
+          "character": "kyaku-a",
+          "person": "fuku-gen-katsumi",
+          "role": "minor",
+          "source_refs": [
+            "s14",
+            "s4"
+          ]
+        },
+        {
+          "character": "tai-kai-no-ju-shou-sha",
+          "person": "shin-yuu-ju",
+          "role": "minor",
+          "source_refs": [
+            "s15",
+            "s4"
+          ]
+        },
+        {
+          "character": "shin-han",
+          "person": "shin-yuu-ju",
+          "role": "minor",
+          "source_refs": [
+            "s15",
+            "s4"
+          ]
+        },
+        {
+          "character": "anaunsa",
+          "person": "tan-u-sei-jin",
+          "role": "minor",
+          "source_refs": [
+            "s16",
+            "s4"
+          ]
+        },
+        {
+          "character": "tv-noanaunsa",
+          "person": "tan-u-sei-jin",
+          "role": "minor",
+          "source_refs": [
+            "s16",
+            "s4"
+          ]
+        },
+        {
+          "character": "jitsu-kou-i-in-e-dan",
+          "person": "bai-den-shuu-ichi-rou",
+          "role": "minor",
+          "source_refs": [
+            "s17",
+            "s4"
+          ]
+        },
+        {
+          "character": "o-rin-san",
+          "person": "tai-nan-yuu-ki",
+          "role": "minor",
+          "source_refs": [
+            "s18",
+            "s4"
+          ]
+        },
+        {
+          "character": "executive-committee-female-member-a",
+          "person": "saya-kanamori",
+          "role": "minor",
+          "source_refs": [
+            "s4"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "toko-s-entourage-1",
+          "person": "saya-kanamori",
+          "role": "minor",
+          "source_refs": [
+            "s4"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "executive-committee-female-member-b",
+          "person": "shou-hata-sui-na-bi",
+          "role": "minor",
+          "source_refs": [
+            "s4"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "toko-s-entourage-2",
+          "person": "shou-hata-sui-na-bi",
+          "role": "minor",
+          "source_refs": [
+            "s4"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "kana",
+          "person": "kana",
+          "role": "minor",
+          "note": {
+            "original_lang": "ja",
+            "original": "本人役（CHAI）",
+            "translations": {
+              "ko": "본인 역 (CHAI)",
+              "en": "As herself (CHAI)"
+            },
+            "translated": [
+              "en",
+              "ko"
+            ]
+          },
+          "source_refs": [
+            "s4"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "mana",
+          "person": "mana",
+          "role": "minor",
+          "note": {
+            "original_lang": "ja",
+            "original": "本人役（CHAI）",
+            "translations": {
+              "ko": "본인 역 (CHAI)",
+              "en": "As herself (CHAI)"
+            },
+            "translated": [
+              "en",
+              "ko"
+            ]
+          },
+          "source_refs": [
+            "s4"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "yuna",
+          "person": "yuna",
+          "role": "minor",
+          "note": {
+            "original_lang": "ja",
+            "original": "本人役（CHAI）",
+            "translations": {
+              "ko": "본인 역 (CHAI)",
+              "en": "As herself (CHAI)"
+            },
+            "translated": [
+              "en",
+              "ko"
+            ]
+          },
+          "source_refs": [
+            "s4"
+          ],
+          "verification": "unverified"
+        },
+        {
+          "character": "yuuki",
+          "person": "yuuki",
+          "role": "minor",
+          "note": {
+            "original_lang": "ja",
+            "original": "本人役（CHAI）",
+            "translations": {
+              "ko": "본인 역 (CHAI)",
+              "en": "As herself (CHAI)"
+            },
+            "translated": [
+              "en",
+              "ko"
+            ]
+          },
+          "source_refs": [
+            "s4"
+          ],
+          "verification": "unverified"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A2%E3%82%92%E3%81%8B%E3%81%AA%E3%81%88%E3%82%8B%E7%88%86%E7%AC%91%21_%E6%97%A5%E6%9C%AC%E7%BE%8E%E8%A1%93%E3%83%9E%E3%83%B3%E3%82%AC_%E3%81%8A%E3%81%97%E3%81%88%E3%81%A6%E5%8C%97%E6%96%8E%21",
+      "title": "夢をかなえる爆笑! 日本美術マンガ おしえて北斎!",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.hokusai-anime.jp/cast_staff.html",
+      "title": "『おしえて北斎！ -THE ANIMATION-』公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://natalie.mu/comic/news/417563",
+      "title": "「おしえて北斎！」尾形光琳ほかスター絵師役にKENNら8人、ボイス聴ける予告編も（動画あり / コメントあり）",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24031",
+      "title": "Oshiete Hokusai!: The Animation (ONA) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s5",
+      "url": "https://en.wikipedia.org/wiki/Teach_Me%2C_Hokusai%21",
+      "title": "Teach Me, Hokusai!",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s6",
+      "url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%B0%A3%E3%81%82%E3%81%9A%E6%9C%AA",
+      "title": "和氣あず未",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s7",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E4%BA%95%E5%8F%8B%E5%B8%8C",
+      "title": "若井友希",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s8",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%A5%BF%E5%85%8B%E5%B9%B8",
+      "title": "小西克幸",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s9",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B8%82%E3%83%8E%E7%80%AC%E5%8A%A0%E9%82%A3",
+      "title": "市ノ瀬加那",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s10",
+      "url": "https://ja.wikipedia.org/wiki/%E5%84%80%E6%AD%A6%E3%82%86%E3%81%86%E5%AD%90",
+      "title": "儀武ゆう子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s11",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E7%80%AC%E6%AD%A9",
+      "title": "村瀬歩",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s12",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E9%83%BD",
+      "title": "小林都",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s13",
+      "url": "https://ja.wikipedia.org/wiki/%E8%99%8E%E5%B3%B6%E8%B2%B4%E6%98%8E",
+      "title": "虎島貴明",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s14",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%8E%9F%E3%81%8B%E3%81%A4%E3%81%BF",
+      "title": "福原かつみ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s15",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E7%A5%90%E6%A8%B9",
+      "title": "新祐樹",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s16",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E7%BE%BD%E6%AD%A3%E4%BA%BA",
+      "title": "丹羽正人",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s17",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E7%94%B0%E4%BF%AE%E4%B8%80%E6%9C%97",
+      "title": "梅田修一朗",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s18",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%8D%97%E5%8F%8B%E5%B8%8C",
+      "title": "大南友希",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-11"
+    },
+    "skill_version": "0.10.0"
+  }
+}

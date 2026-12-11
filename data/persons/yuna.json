@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "yuna",
+  "slug": "yuna",
+  "name": {
+    "original_lang": "ja",
+    "original": "YUNA",
+    "aliases": {
+      "ja": [
+        "ユナ"
+      ]
+    },
+    "translated": {
+      "ko": "유나",
+      "en": "YUNA"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/CHAI_%28%E3%83%90%E3%83%B3%E3%83%89%29"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24031",
+      "title": "Oshiete Hokusai!: The Animation (ONA) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/CHAI_%28%E3%83%90%E3%83%B3%E3%83%89%29",
+      "title": "CHAI (バンド)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
