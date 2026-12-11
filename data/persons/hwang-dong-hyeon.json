@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hwang-dong-hyeon",
+  "slug": "hwang-dong-hyeon",
+  "name": {
+    "original_lang": "ko",
+    "original": "황동현",
+    "translated": {
+      "ja": "ファン・ドンヒョン",
+      "en": "Hwang Dong-hyeon"
+    }
+  },
+  "birth": "1991-11-18",
+  "nationality": [
+    "KR"
+  ],
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%ED%99%A9%EB%8F%99%ED%98%84_%28%EC%84%B1%EC%9A%B0%29"
+  },
+  "sources": [
+    {
+      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%86%A1%EC%9D%98_%ED%94%84%EB%A6%AC%EB%A0%8C",
+      "title": "장송의 프리렌",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11",
+      "id": "s1"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/%ED%99%A9%EB%8F%99%ED%98%84_%28%EC%84%B1%EC%9A%B0%29",
+      "title": "황동현 (성우)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
