@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shuu-ichi-ki",
+  "slug": "kazuki-hiiragi",
+  "name": {
+    "original_lang": "ja",
+    "original": "柊一希",
+    "latin": "Kazuki Hiiragi",
+    "aliases": {
+      "ja": [
+        "ひいらぎかずき"
+      ]
+    },
+    "translated": {
+      "ko": "히이라기 카즈키",
+      "en": "Kazuki Hiiragi"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "ぷろだくしょんバオバブ",
+        "translated": {
+          "ko": "프로덕션 바오바브",
+          "en": "Production Baobab"
+        }
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9F%8A%E4%B8%80%E5%B8%8C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9F%8A%E4%B8%80%E5%B8%8C",
+      "title": "柊一希",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

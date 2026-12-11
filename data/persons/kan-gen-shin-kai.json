@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kan-gen-shin-kai",
+  "slug": "shinsuke-sugawara",
+  "name": {
+    "original_lang": "ja",
+    "original": "菅原慎介",
+    "latin": "Shinsuke Sugawara",
+    "aliases": {
+      "ja": [
+        "すがわらしんすけ"
+      ]
+    },
+    "translated": {
+      "ko": "스가와라 신스케",
+      "en": "Shinsuke Sugawara"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "シグマ・セブンe",
+        "translated": {
+          "ko": "시그마 세븐 e",
+          "en": "Sigma Seven e"
+        }
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%8F%85%E5%8E%9F%E6%85%8E%E4%BB%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8F%85%E5%8E%9F%E6%85%8E%E4%BB%8B",
+      "title": "菅原慎介",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

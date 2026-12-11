@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "zen-sen-ryou-shi",
+  "slug": "ryoko-maekawa",
+  "name": {
+    "original_lang": "ja",
+    "original": "前川涼子",
+    "latin": "Ryoko Maekawa",
+    "aliases": {
+      "ja": [
+        "まえかわりょうこ"
+      ]
+    },
+    "translated": {
+      "ko": "마에카와 료코",
+      "en": "Ryoko Maekawa"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "アスレーベン",
+        "translated": {
+          "ko": "아스레벤",
+          "en": "Asleben"
+        }
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%89%8D%E5%B7%9D%E6%B6%BC%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E5%B7%9D%E6%B6%BC%E5%AD%90",
+      "title": "前川涼子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
