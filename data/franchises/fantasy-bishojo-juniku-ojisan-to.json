@@ -1,0 +1,947 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "fantasy-bishojo-juniku-ojisan-to",
+  "title": {
+    "original_lang": "ja",
+    "original": "異世界美少女受肉おじさんと",
+    "latin": "Fantasy Bishojo Juniku Ojisan to",
+    "official": {
+      "ko": "이세계 미소녀 수육 아저씨와",
+      "en": "Life with an Ordinary Guy Who Reincarnated into a Total Fantasy Knockout"
+    },
+    "aliases": {
+      "ja": [
+        "ふぁんたじーびしょうじょじゅにくおじさんと",
+        "ファ美肉おじさん"
+      ],
+      "en": [
+        "Fabiniku"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%95%B0%E4%B8%96%E7%95%8C%E7%BE%8E%E5%B0%91%E5%A5%B3%E5%8F%97%E8%82%89%E3%81%8A%E3%81%98%E3%81%95%E3%82%93%E3%81%A8",
+    "ko": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%84%B8%EA%B3%84_%EB%AF%B8%EC%86%8C%EB%85%80_%EC%88%98%EC%9C%A1_%EC%95%84%EC%A0%80%EC%94%A8%EC%99%80",
+    "en": "https://en.wikipedia.org/wiki/Life_with_an_Ordinary_Guy_Who_Reincarnated_into_a_Total_Fantasy_Knockout"
+  },
+  "characters": [
+    {
+      "id": "kitsu-nichi-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "橘日向",
+        "latin": "Hinata Tachibana",
+        "aliases": {
+          "ja": [
+            "たちばなひなた"
+          ],
+          "ko": [
+            "타치바나 히나타"
+          ]
+        },
+        "translated": {
+          "en": "Hinata Tachibana"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "32歳の会社員。女神により金髪の美少女の姿で異世界に転移させられる。",
+        "translations": {
+          "ko": "32세 회사원. 여신에 의해 금발 미소녀의 모습으로 이세계에 전이된다.",
+          "en": "A 32-year-old office worker sent to another world by a goddess in the body of a blonde beauty."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "shin-kyuu-ji-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "神宮寺司",
+        "latin": "Tsukasa Jinguji",
+        "aliases": {
+          "ja": [
+            "じんぐうじつかさ"
+          ],
+          "ko": [
+            "진구지 츠카사"
+          ]
+        },
+        "translated": {
+          "en": "Tsukasa Jinguji"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "日向の幼馴染で完璧超人のイケメン。日向と共に異世界へ転移する。",
+        "translations": {
+          "ko": "히나타의 소꿉친구로 완벽한 미남. 히나타와 함께 이세계로 전이된다.",
+          "en": "Hinata's handsome, flawless childhood friend who is transported to the other world with him."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "ai-to-bi-no-jo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "愛と美の女神",
+        "aliases": {
+          "ko": [
+            "사랑과 미의 여신"
+          ]
+        },
+        "translated": {
+          "en": "Goddess of Love and Beauty"
+        }
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "ya-no-jo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "夜の女神",
+        "translated": {
+          "ko": "밤의 여신",
+          "en": "Goddess of Night"
+        }
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "shubarutsu-fon-rihitenshutain-roenguramu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シュバルツ・フォン・リヒテンシュタイン・ローエングラム",
+        "latin": "Schwarz von Liechtenstein Lohengramm",
+        "aliases": {
+          "ko": [
+            "슈바르츠 폰 리히텐슈타인 로엔그람"
+          ]
+        },
+        "translated": {
+          "en": "Schwarz von Liechtenstein Lohengramm"
+        }
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "tiroriro-ririri-ru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ティロリロ・リリリ・ルー",
+        "latin": "Telolilo Lilili Lu",
+        "aliases": {
+          "ko": [
+            "티로리로 리리리 루"
+          ]
+        },
+        "translated": {
+          "en": "Telolilo Lilili Lu"
+        }
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "sateina",
+      "name": {
+        "original_lang": "ja",
+        "original": "サテイナ",
+        "aliases": {
+          "ko": [
+            "사테이나"
+          ],
+          "en": [
+            "Satina"
+          ]
+        },
+        "translated": {
+          "en": "Sateina"
+        }
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "urutina",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウルティナ",
+        "aliases": {
+          "ko": [
+            "울티나"
+          ]
+        },
+        "translated": {
+          "en": "Ultina"
+        }
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "rushiusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルシウス",
+        "latin": "Lucius",
+        "aliases": {
+          "ko": [
+            "루시우스"
+          ]
+        },
+        "translated": {
+          "en": "Lucius"
+        }
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "shen",
+      "name": {
+        "original_lang": "ja",
+        "original": "シェン",
+        "latin": "Shen",
+        "translated": {
+          "ko": "셴",
+          "en": "Shen"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "神宮寺に同行する商人。実は王国の諜報員。",
+        "translations": {
+          "ko": "진구지와 동행하는 상인. 실은 왕국의 첩보원.",
+          "en": "A merchant who travels with Jinguji; actually a spy for the kingdom."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "muria",
+      "name": {
+        "original_lang": "ja",
+        "original": "ムリア",
+        "aliases": {
+          "en": [
+            "Mouria"
+          ]
+        },
+        "translated": {
+          "ko": "무리아",
+          "en": "Muria"
+        }
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "yugurein",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユグレイン",
+        "aliases": {
+          "en": [
+            "Ugraine"
+          ]
+        },
+        "translated": {
+          "ko": "유그레인",
+          "en": "Ygraine"
+        }
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "vandamu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴァンダム",
+        "translated": {
+          "ko": "반담"
+        },
+        "aliases": {
+          "en": [
+            "Van Damme"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "ユグレインの父である国王",
+        "translations": {
+          "ko": "유그레인의 아버지인 국왕",
+          "en": "The king, Ygraine's father"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      }
+    },
+    {
+      "id": "vizudo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴィズド",
+        "aliases": {
+          "ko": [
+            "비즈도"
+          ],
+          "en": [
+            "Vizzd"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "kamu",
+      "name": {
+        "original_lang": "ja",
+        "original": "カーム",
+        "aliases": {
+          "ko": [
+            "캄"
+          ],
+          "en": [
+            "Kalm"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "meido-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "メイド長",
+        "translated": {
+          "ko": "메이드장",
+          "en": "Head maid"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "shin-to",
+      "name": {
+        "original_lang": "ja",
+        "original": "信徒",
+        "translated": {
+          "ko": "신도",
+          "en": "Believer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "ko": "아이",
+          "en": "Child"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "jeison",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジェイソン",
+        "aliases": {
+          "en": [
+            "Jason"
+          ]
+        },
+        "translated": {
+          "ko": "제이슨"
+        }
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "chakku",
+      "name": {
+        "original_lang": "ja",
+        "original": "チャック",
+        "aliases": {
+          "en": [
+            "Chuck"
+          ]
+        },
+        "translated": {
+          "ko": "척"
+        }
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "hagura",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハグラー",
+        "aliases": {
+          "en": [
+            "Haglar"
+          ]
+        },
+        "translated": {
+          "ko": "하글러"
+        }
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "hidari",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒダリー",
+        "aliases": {
+          "en": [
+            "Hidary"
+          ]
+        },
+        "translated": {
+          "ko": "히다리"
+        }
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "migi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミギー",
+        "aliases": {
+          "en": [
+            "Miggy"
+          ]
+        },
+        "translated": {
+          "ko": "미기"
+        }
+      },
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "shin-to-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "信徒 2",
+        "translated": {
+          "ko": "신도 2",
+          "en": "Believer 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "kaku-ryou",
+      "name": {
+        "original_lang": "ja",
+        "original": "閣僚",
+        "translated": {
+          "ko": "각료",
+          "en": "Minister"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "han-ran-gun",
+      "name": {
+        "original_lang": "ja",
+        "original": "反乱軍",
+        "translated": {
+          "ko": "반란군",
+          "en": "Rebel"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "shin-to-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "信徒 3",
+        "translated": {
+          "ko": "신도 3",
+          "en": "Believer 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "kaku-ryou-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "閣僚 2",
+        "translated": {
+          "ko": "각료 2",
+          "en": "Minister 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "han-ran-gun-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "反乱軍 2",
+        "translated": {
+          "ko": "반란군 2",
+          "en": "Rebel 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "shin-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "神官",
+        "translated": {
+          "ko": "신관",
+          "en": "Priestess"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "shin-no-shu-go-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "森の守護者",
+        "translated": {
+          "ko": "숲의 수호자",
+          "en": "Guardian of the Forest"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "son-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "村長",
+        "translated": {
+          "ko": "촌장",
+          "en": "Village chief"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "店主",
+        "translated": {
+          "ko": "가게 주인",
+          "en": "Shopkeeper"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "ika-tou-kin",
+      "name": {
+        "original_lang": "ja",
+        "original": "イカ頭巾",
+        "translated": {
+          "ko": "오징어 두건",
+          "en": "Man in squid hood"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "shin-to-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "信徒 4",
+        "translated": {
+          "ko": "신도 4",
+          "en": "Believer 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "jo-shi-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子たち",
+        "translated": {
+          "ko": "여자들",
+          "en": "Girls"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "jo-shi-tachi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子たち 2",
+        "translated": {
+          "ko": "여자들 2",
+          "en": "Girls 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "jo-shi-tachi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "女子たち 3",
+        "translated": {
+          "ko": "여자들 3",
+          "en": "Girls 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "jo-sei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性 2",
+        "translated": {
+          "ko": "여성 2",
+          "en": "Woman 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "kyo-tai-ika",
+      "name": {
+        "original_lang": "ja",
+        "original": "巨大イカ",
+        "translated": {
+          "ko": "거대 오징어",
+          "en": "Giant squid"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "jo-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "女性",
+        "translated": {
+          "ko": "여성",
+          "en": "Woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "ya-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "野盗",
+        "translated": {
+          "ko": "도적",
+          "en": "Bandit"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "minister",
+      "name": {
+        "original_lang": "en",
+        "original": "Minister",
+        "translated": {
+          "ja": "閣僚",
+          "ko": "각료"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "rebel",
+      "name": {
+        "original_lang": "en",
+        "original": "Rebel",
+        "translated": {
+          "ja": "反乱軍",
+          "ko": "반란군"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "woman",
+      "name": {
+        "original_lang": "en",
+        "original": "Woman",
+        "translated": {
+          "ja": "女性",
+          "ko": "여성"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "friend",
+      "name": {
+        "original_lang": "en",
+        "original": "Friend",
+        "translated": {
+          "ja": "友人",
+          "ko": "친구"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "village-man",
+      "name": {
+        "original_lang": "en",
+        "original": "Village man",
+        "translated": {
+          "ja": "村の男",
+          "ko": "마을 남자"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    },
+    {
+      "id": "bandit",
+      "name": {
+        "original_lang": "en",
+        "original": "Bandit",
+        "translated": {
+          "ja": "野盗",
+          "ko": "도적"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "fantasy-bishojo-juniku-ojisan-to-tv"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%95%B0%E4%B8%96%E7%95%8C%E7%BE%8E%E5%B0%91%E5%A5%B3%E5%8F%97%E8%82%89%E3%81%8A%E3%81%98%E3%81%95%E3%82%93%E3%81%A8",
+      "title": "異世界美少女受肉おじさんと",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://web.archive.org/web/20220312110752/https://fabiniku.com/character/",
+      "title": "CHARACTER｜ TVアニメ「異世界美少女受肉おじさんと」（ファ美肉おじさん）公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24376",
+      "title": "Fantasy Bishōjo Juniku Ojisan to (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://thetv.jp/program/0001008933/cast/",
+      "title": "異世界美少女受肉おじさんと(アニメ)の出演者・キャスト・声優一覧 | WEBザテレビジョン",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s5",
+      "url": "https://en.wikipedia.org/wiki/Life_with_an_Ordinary_Guy_Who_Reincarnated_into_a_Total_Fantasy_Knockout",
+      "title": "Life with an Ordinary Guy Who Reincarnated into a Total Fantasy Knockout",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s6",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%84%B8%EA%B3%84_%EB%AF%B8%EC%86%8C%EB%85%80_%EC%88%98%EC%9C%A1_%EC%95%84%EC%A0%80%EC%94%A8%EC%99%80",
+      "title": "이세계 미소녀 수육 아저씨와",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s7",
+      "url": "https://laftel.net/item/40693",
+      "title": "이세계 미소녀 수육 아저씨와 - 라프텔",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

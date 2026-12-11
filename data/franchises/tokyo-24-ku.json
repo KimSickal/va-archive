@@ -1,0 +1,1194 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "tokyo-24-ku",
+  "title": {
+    "original_lang": "ja",
+    "original": "東京24区",
+    "latin": "Tokyo 24-ku",
+    "official": {
+      "ko": "도쿄 24구",
+      "en": "Tokyo 24th Ward"
+    },
+    "aliases": {
+      "ja": [
+        "とうきょうにじゅうよんく"
+      ],
+      "en": [
+        "Tokyo Twenty Fourth Ward"
+      ]
+    }
+  },
+  "original_media": "anime_original",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC24%E5%8C%BA_%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%8F%84%EC%BF%84_24%EA%B5%AC",
+    "en": "https://en.wikipedia.org/wiki/Tokyo_24th_Ward"
+  },
+  "characters": [
+    {
+      "id": "sou-sei-shuuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "蒼生シュウタ",
+        "latin": "Shuta Aoi",
+        "aliases": {
+          "ja": [
+            "あおいしゅうた"
+          ]
+        },
+        "translated": {
+          "ko": "아오이 슈타",
+          "en": "Shuta Aoi"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "24区のパン屋「蒼生ベーカリー」の息子。かつてヒーロー\"Mr.24\"として活動していた。",
+        "translations": {
+          "ko": "24구의 빵집 '아오이 베이커리'의 아들. 한때 히어로 'Mr.24'로 활동했다.",
+          "en": "Son of the Aoi Bakery in the 24th Ward who once acted as the hero \"Mr.24\"."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "shu-jou-ran",
+      "name": {
+        "original_lang": "ja",
+        "original": "朱城ラン",
+        "latin": "Ran Akagi",
+        "aliases": {
+          "ja": [
+            "あかぎらん"
+          ]
+        },
+        "translated": {
+          "ko": "아카기 란",
+          "en": "Ran Akagi"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "アーティスト集団「DoRed」のリーダー。",
+        "translations": {
+          "ko": "아티스트 집단 'DoRed'의 리더.",
+          "en": "Leader of the artist collective DoRed."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "sui-dou-kouki",
+      "name": {
+        "original_lang": "ja",
+        "original": "翠堂コウキ",
+        "latin": "Koki Suido",
+        "aliases": {
+          "ja": [
+            "すいどうこうき"
+          ]
+        },
+        "translated": {
+          "ko": "스이도 코키",
+          "en": "Koki Suido"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "24区の名家「翠堂財閥」の跡取り息子。",
+        "translations": {
+          "ko": "24구의 명가 '스이도 재벌'의 후계자.",
+          "en": "Heir to the Suido conglomerate, a prominent family of the 24th Ward."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "ou-boku-mari",
+      "name": {
+        "original_lang": "ja",
+        "original": "櫻木まり",
+        "latin": "Mari Sakuragi",
+        "aliases": {
+          "ja": [
+            "さくらぎまり"
+          ]
+        },
+        "translated": {
+          "ko": "사쿠라기 마리",
+          "en": "Mari Sakuragi"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "お好み焼き屋「いただき」の看板娘で、シュウタたちの幼馴染。",
+        "translations": {
+          "ko": "오코노미야키 가게 '이타다키'의 간판 딸로, 슈타 일행의 소꿉친구.",
+          "en": "Daughter of the okonomiyaki shop Itadaki and childhood friend of Shuta and the others."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "sui-dou-asumi",
+      "name": {
+        "original_lang": "ja",
+        "original": "翠堂アスミ",
+        "latin": "Asumi Suido",
+        "aliases": {
+          "ja": [
+            "すいどうあすみ"
+          ]
+        },
+        "translated": {
+          "ko": "스이도 아스미",
+          "en": "Asumi Suido"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "コウキの妹。1年前の宝小学校火災事件で死亡している。",
+        "translations": {
+          "ko": "코키의 여동생. 1년 전 다카라 초등학교 화재 사건으로 사망했다.",
+          "en": "Koki's younger sister, who died in the Takara Elementary School fire a year earlier."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "sui-dou-gou-ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "翠堂豪理",
+        "latin": "Gori Suido",
+        "aliases": {
+          "ja": [
+            "すいどうごうり"
+          ]
+        },
+        "translated": {
+          "ko": "스이도 고리",
+          "en": "Gori Suido"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "sui-dou-kou-byou",
+      "name": {
+        "original_lang": "ja",
+        "original": "翠堂香苗",
+        "latin": "Kanae Suido",
+        "aliases": {
+          "ja": [
+            "すいどうかなえ"
+          ]
+        },
+        "translated": {
+          "ko": "스이도 카나에",
+          "en": "Kanae Suido"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "koku-katsu-sen-sou-ki-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒葛川早紀子",
+        "latin": "Sakiko Tsuzuragawa",
+        "aliases": {
+          "ja": [
+            "つづらがわさきこ"
+          ]
+        },
+        "translated": {
+          "ko": "츠즈라가와 사키코",
+          "en": "Sakiko Tsuzuragawa"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "kinako",
+      "name": {
+        "original_lang": "ja",
+        "original": "きなこ",
+        "latin": "Kinako",
+        "translated": {
+          "ko": "키나코",
+          "en": "Kinako"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "kunai",
+      "name": {
+        "original_lang": "ja",
+        "original": "クナイ",
+        "latin": "Kunai",
+        "translated": {
+          "ko": "쿠나이",
+          "en": "Kunai"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "yamamori",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤマモリ",
+        "latin": "Yamamori",
+        "translated": {
+          "ko": "야마모리",
+          "en": "Yamamori"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "rakki",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラッキー",
+        "latin": "Lucky",
+        "translated": {
+          "ko": "럭키",
+          "en": "Lucky"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "sou-sei-dou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "蒼生桐子",
+        "latin": "Kiriko Aoi",
+        "aliases": {
+          "ja": [
+            "あおいきりこ"
+          ]
+        },
+        "translated": {
+          "ko": "아오이 키리코",
+          "en": "Kiriko Aoi"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "sou-sei-ryuu-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "蒼生留衣",
+        "latin": "Rui Aoi",
+        "aliases": {
+          "ja": [
+            "あおいるい"
+          ]
+        },
+        "translated": {
+          "ko": "아오이 루이",
+          "en": "Rui Aoi"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "ou-boku-shou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "櫻木松子",
+        "latin": "Matsuko Sakuragi",
+        "aliases": {
+          "ja": [
+            "さくらぎまつこ"
+          ]
+        },
+        "translated": {
+          "ko": "사쿠라기 마츠코",
+          "en": "Matsuko Sakuragi"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "ou-boku-bai",
+      "name": {
+        "original_lang": "ja",
+        "original": "櫻木梅",
+        "translated": {
+          "ko": "사쿠라기 우메"
+        },
+        "latin": "Ume Sakuragi",
+        "aliases": {
+          "en": [
+            "Ume Sakuragi"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "deiji",
+      "name": {
+        "original_lang": "ja",
+        "original": "デイジー",
+        "latin": "Daisy",
+        "translated": {
+          "ko": "데이지",
+          "en": "Daisy"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "chiku-shi-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "筑紫渉",
+        "latin": "Wataru Chikushi",
+        "aliases": {
+          "ja": [
+            "ちくしわたる"
+          ],
+          "en": [
+            "Wataru Tsukushi"
+          ]
+        },
+        "translated": {
+          "ko": "치쿠시 와타루",
+          "en": "Wataru Chikushi"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "niku-ko-ka-na",
+      "name": {
+        "original_lang": "ja",
+        "original": "宍戸花奈",
+        "latin": "Hana Shishido",
+        "aliases": {
+          "ja": [
+            "ししどはな"
+          ]
+        },
+        "translated": {
+          "ko": "시시도 하나",
+          "en": "Hana Shishido"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "shin-tou-kun",
+      "name": {
+        "original_lang": "ja",
+        "original": "進藤薫",
+        "latin": "Kaoru Shindo",
+        "aliases": {
+          "ja": [
+            "しんどうかおる"
+          ]
+        },
+        "translated": {
+          "ko": "신도 카오루",
+          "en": "Kaoru Shindo"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "haku-ka-kou-ju",
+      "name": {
+        "original_lang": "ja",
+        "original": "白樺広樹",
+        "latin": "Hiroki Shirakaba",
+        "aliases": {
+          "ja": [
+            "しらかばひろき"
+          ]
+        },
+        "translated": {
+          "ko": "시라카바 히로키",
+          "en": "Hiroki Shirakaba"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "haku-ka-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "白樺梢",
+        "latin": "Kozue Shirakaba",
+        "aliases": {
+          "ja": [
+            "しらかばこずえ"
+          ]
+        },
+        "translated": {
+          "ko": "시라카바 코즈에",
+          "en": "Kozue Shirakaba"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "haku-ka-bi-ya-ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "白樺美野里",
+        "translated": {
+          "ko": "시라카바 미노리",
+          "en": "Minori Shirakaba"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "zerosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゼロス",
+        "latin": "Zerosu",
+        "aliases": {
+          "en": [
+            "0th"
+          ]
+        },
+        "translated": {
+          "ko": "제로스",
+          "en": "Zerosu"
+        }
+      },
+      "description": {
+        "original_lang": "ja",
+        "original": "24区出身の正体不明の世界的グラフィックアーティスト。ランとクナイの師匠的存在。",
+        "translations": {
+          "ko": "24구 출신의 정체불명의 세계적 그래픽 아티스트. 란과 쿠나이의 스승 같은 존재.",
+          "en": "A mysterious world-famous graphic artist from the 24th Ward, a mentor figure to Ran and Kunai."
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "taki",
+      "name": {
+        "original_lang": "ja",
+        "original": "ターキー",
+        "translated": {
+          "ko": "터키"
+        },
+        "aliases": {
+          "en": [
+            "Tarki"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "gyo-ichi-ban-sai",
+      "name": {
+        "original_lang": "ja",
+        "original": "魚壱番妻",
+        "translated": {
+          "ko": "우오이치방 아내",
+          "en": "Uoichiban's wife"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "anaunsa",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナウンサー",
+        "translated": {
+          "ko": "아나운서",
+          "en": "Announcer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "niku-no-man-rai-sai",
+      "name": {
+        "original_lang": "ja",
+        "original": "肉の万来妻",
+        "translated": {
+          "ko": "니쿠노반라이 아내",
+          "en": "Niku no Banrai's wife"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "ripota",
+      "name": {
+        "original_lang": "ja",
+        "original": "リポーター",
+        "translated": {
+          "ko": "리포터",
+          "en": "Reporter"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "jou-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "乗客",
+        "translated": {
+          "ko": "승객",
+          "en": "Passenger"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "o-shi-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "お姉さん",
+        "translated": {
+          "ko": "언니",
+          "en": "Young woman"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "choppu",
+      "name": {
+        "original_lang": "ja",
+        "original": "チョップ",
+        "aliases": {
+          "en": [
+            "Chop"
+          ]
+        },
+        "translated": {
+          "ko": "촙"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "gata",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガーター",
+        "aliases": {
+          "en": [
+            "Garter"
+          ]
+        },
+        "translated": {
+          "ko": "가터"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "hawado",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハワード",
+        "aliases": {
+          "en": [
+            "Howard"
+          ]
+        },
+        "translated": {
+          "ko": "하워드"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "kodaken",
+      "name": {
+        "original_lang": "ja",
+        "original": "コダケン",
+        "aliases": {
+          "en": [
+            "Kodaken"
+          ]
+        },
+        "translated": {
+          "ko": "코다켄"
+        }
+      },
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "niku-no-man-rai",
+      "name": {
+        "original_lang": "ja",
+        "original": "肉の万来",
+        "translated": {
+          "ko": "니쿠노반라이",
+          "en": "Niku no Banrai (butcher)"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "nyusukyasuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニュースキャスター",
+        "translated": {
+          "ko": "뉴스캐스터",
+          "en": "Newscaster"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "ki-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "記者",
+        "translated": {
+          "ko": "기자",
+          "en": "Reporter"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "sen-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "船長",
+        "translated": {
+          "ko": "선장",
+          "en": "Captain"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "gaikei",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガイケイ",
+        "translated": {
+          "ko": "가이케이",
+          "en": "Gaikei"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "nan-jou-sei-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "南場青果",
+        "translated": {
+          "ko": "난바 청과",
+          "en": "Nanba Greengrocer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "o-kou-mi-shou-ki-oku",
+      "name": {
+        "original_lang": "ja",
+        "original": "お好み焼き屋",
+        "translated": {
+          "ko": "오코노미야키 가게 주인",
+          "en": "Okonomiyaki seller"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "ripota-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "リポーター 2",
+        "translated": {
+          "ko": "리포터 2",
+          "en": "Reporter 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "en-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "園長",
+        "translated": {
+          "ko": "원장",
+          "en": "Director"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "jaku-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "若者",
+        "translated": {
+          "ko": "젊은이",
+          "en": "Young man"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "demo-tai",
+      "name": {
+        "original_lang": "ja",
+        "original": "デモ隊",
+        "translated": {
+          "ko": "시위대",
+          "en": "Protesters"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "demo-tai-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "デモ隊 2",
+        "translated": {
+          "ko": "시위대 2",
+          "en": "Protesters 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "gyo-ichi-ban",
+      "name": {
+        "original_lang": "ja",
+        "original": "魚壱番",
+        "translated": {
+          "ko": "우오이치방",
+          "en": "Uoichiban (fish seller)"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "ken-kyuu-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "研究員",
+        "translated": {
+          "ko": "연구원",
+          "en": "Researcher"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "kunai-so-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "クナイ祖母",
+        "translated": {
+          "ko": "쿠나이 할머니",
+          "en": "Kunai's grandmother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "nan-jou-sei-ka-sai",
+      "name": {
+        "original_lang": "ja",
+        "original": "南場青果妻",
+        "translated": {
+          "ko": "난바 청과 아내",
+          "en": "Nanba Greengrocer's wife"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "ko": "아이",
+          "en": "Child"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "客",
+        "translated": {
+          "ko": "손님",
+          "en": "Customer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "mi-shou-nen",
+      "name": {
+        "original_lang": "ja",
+        "original": "味少年",
+        "translated": {
+          "ko": "맛 소년",
+          "en": "Taste boy"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "headmaster",
+      "name": {
+        "original_lang": "en",
+        "original": "Headmaster",
+        "translated": {
+          "ja": "校長",
+          "ko": "교장"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "researcher",
+      "name": {
+        "original_lang": "en",
+        "original": "Researcher",
+        "translated": {
+          "ja": "研究者",
+          "ko": "연구자"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "resident",
+      "name": {
+        "original_lang": "en",
+        "original": "Resident",
+        "translated": {
+          "ja": "住民",
+          "ko": "주민"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "gaikei-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Gaikei",
+        "translated": {
+          "ja": "ガイケイ隊員",
+          "ko": "가이케이 대원"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "protester",
+      "name": {
+        "original_lang": "en",
+        "original": "Protester",
+        "translated": {
+          "ja": "抗議者",
+          "ko": "시위자"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "resident-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Resident 2",
+        "translated": {
+          "ja": "住民 2",
+          "ko": "주민 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "secretary",
+      "name": {
+        "original_lang": "en",
+        "original": "Secretary",
+        "translated": {
+          "ja": "秘書",
+          "ko": "비서"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    },
+    {
+      "id": "reporter",
+      "name": {
+        "original_lang": "en",
+        "original": "Reporter",
+        "translated": {
+          "ja": "リポーター",
+          "ko": "리포터"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "tokyo-24-ku-tv"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC24%E5%8C%BA_%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
+      "title": "東京24区 (アニメ)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://tokyo24project.com/character/",
+      "title": "CHARACTER |｜オリジナルTVアニメーション「東京24区」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24898",
+      "title": "Tokyo 24th Ward (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/Tokyo_24th_Ward",
+      "title": "Tokyo 24th Ward",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s5",
+      "url": "https://ko.wikipedia.org/wiki/%EB%8F%84%EC%BF%84_24%EA%B5%AC",
+      "title": "도쿄 24구",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s6",
+      "url": "https://laftel.net/item/40699",
+      "title": "도쿄 24구 - 라프텔",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

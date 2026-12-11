@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "san-kou-ryou-ta-rou",
+  "slug": "ryotaro-yamaguchi",
+  "name": {
+    "original_lang": "ja",
+    "original": "山口諒太郎",
+    "latin": "Ryotaro Yamaguchi",
+    "aliases": {
+      "ja": [
+        "やまぐちりょうたろう"
+      ]
+    },
+    "translated": {
+      "ko": "야마구치 료타로",
+      "en": "Ryotaro Yamaguchi"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1998-06-13",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E8%AB%92%E5%A4%AA%E9%83%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E8%AB%92%E5%A4%AA%E9%83%8E",
+      "title": "山口諒太郎",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
