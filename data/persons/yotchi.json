@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "yotchi",
+  "slug": "yotchi",
+  "name": {
+    "original_lang": "ja",
+    "original": "よっち",
+    "translated": {
+      "ko": "욧치",
+      "en": "Yotchi"
+    }
+  },
+  "nationality": [
+    "JP"
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%B3%E3%83%9C%E3%83%B3TV",
+      "title": "ボンボンTV",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

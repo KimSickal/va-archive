@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kin-shi-gaku",
+  "slug": "manabu-kaneko",
+  "name": {
+    "original_lang": "ja",
+    "original": "金子学",
+    "latin": "Manabu Kaneko",
+    "aliases": {
+      "ja": [
+        "かねこまなぶ"
+      ]
+    },
+    "translated": {
+      "ko": "카네코 마나부",
+      "en": "Manabu Kaneko"
+    }
+  },
+  "birth": "1981-03-25",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%97%E3%82%8D%E3%82%B7%E3%83%86%E3%82%A3",
+      "title": "うしろシティ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

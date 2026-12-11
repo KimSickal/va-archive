@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "aware-meisaku-kun-ryugu-sho-kara-no-sotsugyo",
+  "franchise_id": "aware-meisaku-kun",
+  "type": "anime_ova",
+  "title": {
+    "original_lang": "ja",
+    "original": "竜宮小からの卒業",
+    "translated": {
+      "ko": "류구 초등학교 졸업",
+      "en": "Graduation from Ryugu Elementary"
+    }
+  },
+  "order": 7,
+  "status": "finished",
+  "start_date": "2022-05-25",
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "Pie in the sky",
+      "latin": "Pie in the sky"
+    }
+  ],
+  "note": {
+    "original_lang": "ja",
+    "original": "DVD第12巻（2022年5月25日発売）収録のオリジナルエピソード",
+    "translations": {
+      "ko": "DVD 제12권(2022년 5월 25일 발매) 수록 오리지널 에피소드",
+      "en": "Original episode included on DVD volume 12 (released 2022-05-25)"
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2022-05-25",
+      "credits": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%AF%E3%82%8C%21%E5%90%8D%E4%BD%9C%E3%81%8F%E3%82%93",
+      "title": "あはれ!名作くん",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://meisakukun.com/news/",
+      "title": "ニュース ｜ あはれ！名作くん 公式ウェブサイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-12"
+    },
+    "skill_version": "0.10.0"
+  }
+}

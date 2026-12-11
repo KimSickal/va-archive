@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "to-hen-tetsu",
+  "slug": "toru-watanabe",
+  "name": {
+    "original_lang": "ja",
+    "original": "渡辺徹",
+    "latin": "Toru Watanabe",
+    "aliases": {
+      "ja": [
+        "わたなべとおる"
+      ]
+    },
+    "translated": {
+      "ko": "와타나베 토루",
+      "en": "Toru Watanabe"
+    }
+  },
+  "birth": "1961-05-12",
+  "death": "2022-11-28",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E8%BE%BA%E5%BE%B9_(%E4%BF%B3%E5%84%AA)"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E8%BE%BA%E5%BE%B9_(%E4%BF%B3%E5%84%AA)",
+      "title": "渡辺徹 (俳優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

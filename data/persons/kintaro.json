@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kintaro",
+  "slug": "kintaro",
+  "name": {
+    "original_lang": "ja",
+    "original": "キンタロー。",
+    "translated": {
+      "ko": "킨타로.",
+      "en": "Kintaro."
+    }
+  },
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1981-10-24",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%B3%E3%82%BF%E3%83%AD%E3%83%BC%E3%80%82"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%B3%E3%82%BF%E3%83%AD%E3%83%BC%E3%80%82",
+      "title": "キンタロー。",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kanta",
+  "slug": "kanta",
+  "name": {
+    "original_lang": "ja",
+    "original": "カンタ",
+    "translated": {
+      "ko": "칸타",
+      "en": "Kanta"
+    }
+  },
+  "nationality": [
+    "JP"
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%BA%9C%E3%82%8A%E3%83%9C%E3%83%B3%E3%83%89",
+      "title": "水溜りボンド",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
