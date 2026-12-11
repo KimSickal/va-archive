@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ku-kei-yuu-ri",
+  "slug": "yuri-komagata",
+  "name": {
+    "original_lang": "ja",
+    "original": "駒形友梨",
+    "latin": "Yuri Komagata",
+    "aliases": {
+      "ja": [
+        "こまがたゆり"
+      ],
+      "ko": [
+        "코마가타 유리"
+      ]
+    },
+    "translated": {
+      "en": "Yuri Komagata"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1991-08-25",
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "ボイスキット",
+        "translated": {
+          "ko": "보이스 키트",
+          "en": "Voice Kit"
+        }
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%A7%92%E5%BD%A2%E5%8F%8B%E6%A2%A8"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%A7%92%E5%BD%A2%E5%8F%8B%E6%A2%A8",
+      "title": "駒形友梨",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
