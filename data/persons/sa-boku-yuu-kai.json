@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sa-boku-yuu-kai",
+  "slug": "yusuke-sasaki",
+  "name": {
+    "original_lang": "ja",
+    "original": "佐々木祐介",
+    "latin": "Yusuke Sasaki",
+    "aliases": {
+      "ja": [
+        "ささきゆうすけ"
+      ],
+      "ko": [
+        "사사키 유스케"
+      ]
+    },
+    "translated": {
+      "en": "Yusuke Sasaki"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1986-06-20",
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "リマックス",
+        "translated": {
+          "en": "Remax",
+          "ko": "리맥스"
+        }
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%BD%90%E3%80%85%E6%9C%A8%E7%A5%90%E4%BB%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E3%80%85%E6%9C%A8%E7%A5%90%E4%BB%8B",
+      "title": "佐々木祐介",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

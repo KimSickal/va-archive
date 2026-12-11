@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kou-tou-kyou-ta-rou",
+  "slug": "gotaro-tsunashima",
+  "name": {
+    "original_lang": "ja",
+    "original": "綱島郷太郎",
+    "latin": "Gotaro Tsunashima",
+    "aliases": {
+      "ja": [
+        "つなしまごうたろう"
+      ],
+      "ko": [
+        "츠나시마 고타로"
+      ]
+    },
+    "translated": {
+      "en": "Gotaro Tsunashima"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1973-05-16",
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "劇団青年座",
+        "translated": {
+          "en": "Gekidan Seinenza",
+          "ko": "극단 청년좌"
+        }
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%B6%B1%E5%B3%B6%E9%83%B7%E5%A4%AA%E9%83%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B6%B1%E5%B3%B6%E9%83%B7%E5%A4%AA%E9%83%8E",
+      "title": "綱島郷太郎",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,3063 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "bungo-to-alchemist",
+  "title": {
+    "original_lang": "ja",
+    "original": "文豪とアルケミスト",
+    "latin": "Bungo to Alchemist",
+    "official": {
+      "en": "Bungo and Alchemist"
+    },
+    "aliases": {
+      "ja": [
+        "ぶんごうとあるけみすと",
+        "文アル"
+      ],
+      "ko": [
+        "문호와 알케미스트"
+      ]
+    }
+  },
+  "original_media": "game",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%96%87%E8%B1%AA%E3%81%A8%E3%82%A2%E3%83%AB%E3%82%B1%E3%83%9F%E3%82%B9%E3%83%88",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%98%B8%EC%99%80_%EC%95%8C%EC%BC%80%EB%AF%B8%EC%8A%A4%ED%8A%B8",
+    "en": "https://en.wikipedia.org/wiki/Bungo_and_Alchemist"
+  },
+  "characters": [
+    {
+      "id": "kai-sen-ryuu-shi-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "芥川龍之介",
+        "aliases": {
+          "ja": [
+            "あくたがわりゅうのすけ"
+          ]
+        },
+        "translated": {
+          "ko": "아쿠타가와 류노스케",
+          "en": "Ryunosuke Akutagawa"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/001_akutagawa_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/001/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "ta-sai-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "太宰治",
+        "aliases": {
+          "ja": [
+            "だざいおさむ"
+          ]
+        },
+        "translated": {
+          "ko": "다자이 오사무",
+          "en": "Osamu Dazai"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/002_dazai_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/002/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "shuu-gen-saku-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "萩原朔太郎",
+        "aliases": {
+          "ja": [
+            "はぎわらさくたろう"
+          ]
+        },
+        "translated": {
+          "ko": "하기와라 사쿠타로",
+          "en": "Sakutaro Hagiwara"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/003_hagiwara_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/003/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "chuu-gen-chuu-ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "中原中也",
+        "aliases": {
+          "ja": [
+            "なかはらちゅうや"
+          ]
+        },
+        "translated": {
+          "ko": "나카하라 추야",
+          "en": "Chuya Nakahara"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/004_nakahara_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/004/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "sen-kyou-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "泉鏡花",
+        "aliases": {
+          "ja": [
+            "いずみきょうか"
+          ]
+        },
+        "translated": {
+          "ko": "이즈미 쿄카",
+          "en": "Kyoka Izumi"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/005_izumi_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/005/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "ka-moku-sou-shaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "夏目漱石",
+        "aliases": {
+          "ja": [
+            "なつめそうせき"
+          ]
+        },
+        "translated": {
+          "ko": "나츠메 소세키",
+          "en": "Soseki Natsume"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/006_natume_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/006/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "kyuu-taku-ken-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "宮沢賢治",
+        "aliases": {
+          "ja": [
+            "みやざわけんじ"
+          ]
+        },
+        "translated": {
+          "ko": "미야자와 켄지",
+          "en": "Kenji Miyazawa"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/007_miyazawa_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/007/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "koku-ki-jun-ichi-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "谷崎潤一郎",
+        "aliases": {
+          "ja": [
+            "たにざきじゅんいちろう"
+          ]
+        },
+        "translated": {
+          "ko": "타니자키 준이치로",
+          "en": "Junichiro Tanizaki"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/008_tanizaki_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/008/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "ei-sei-ka-fuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "永井荷風",
+        "aliases": {
+          "ja": [
+            "ながいかふう"
+          ]
+        },
+        "translated": {
+          "ko": "나가이 카후",
+          "en": "Kafu Nagai"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/009_nagai_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/009/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "tou-ki-tou-son",
+      "name": {
+        "original_lang": "ja",
+        "original": "島崎藤村",
+        "aliases": {
+          "ja": [
+            "しまざきとうそん"
+          ]
+        },
+        "translated": {
+          "ko": "시마자키 토손",
+          "en": "Toson Shimazaki"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/010_shimazaki_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/010/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "den-san-ka-tai",
+      "name": {
+        "original_lang": "ja",
+        "original": "田山花袋",
+        "aliases": {
+          "ja": [
+            "たやまかたい"
+          ]
+        },
+        "translated": {
+          "ko": "타야마 카타이",
+          "en": "Katai Tayama"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/011_tayama_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/011/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "shi-ga-choku-sai",
+      "name": {
+        "original_lang": "ja",
+        "original": "志賀直哉",
+        "aliases": {
+          "ja": [
+            "しがなおや"
+          ]
+        },
+        "translated": {
+          "ko": "시가 나오야",
+          "en": "Naoya Shiga"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/012_shiga_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/012/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "shin-ou-gai",
+      "name": {
+        "original_lang": "ja",
+        "original": "森鷗外",
+        "aliases": {
+          "ja": [
+            "もりおうがい",
+            "森鴎外"
+          ]
+        },
+        "translated": {
+          "ko": "모리 오가이",
+          "en": "Ogai Mori"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/013_mori_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/013/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "sen-tan-kou-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "川端康成",
+        "aliases": {
+          "ja": [
+            "かわばたやすなり"
+          ]
+        },
+        "translated": {
+          "ko": "카와바타 야스나리",
+          "en": "Yasunari Kawabata"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/014_kawabata_nomal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/014/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "hoku-gen-haku-shuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "北原白秋",
+        "aliases": {
+          "ja": [
+            "きたはらはくしゅう"
+          ]
+        },
+        "translated": {
+          "ko": "키타하라 하쿠슈",
+          "en": "Hakushu Kitahara"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/015_kitahara_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/015/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "shitsu-sei-sei-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "室生犀星",
+        "aliases": {
+          "ja": [
+            "むろうさいせい"
+          ]
+        },
+        "translated": {
+          "ko": "무로 사이세이",
+          "en": "Saisei Muro"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/016_murou_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/016/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "bi-sei-ki-ji-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "梶井基次郎",
+        "aliases": {
+          "ja": [
+            "かじいもとじろう"
+          ]
+        },
+        "translated": {
+          "ko": "카지이 모토지로",
+          "en": "Motojiro Kajii"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/017_kajii_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/017/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "kou-shin-wa-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "広津和郎",
+        "aliases": {
+          "ja": [
+            "ひろつかずお"
+          ]
+        },
+        "translated": {
+          "ko": "히로츠 카즈오",
+          "en": "Kazuo Hirotsu"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/018_hirotsu_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/018/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "bu-sha-shou-ro-jitsu-toku",
+      "name": {
+        "original_lang": "ja",
+        "original": "武者小路実篤",
+        "aliases": {
+          "ja": [
+            "むしゃこうじさねあつ"
+          ]
+        },
+        "translated": {
+          "ko": "무샤코지 사네아츠",
+          "en": "Saneatsu Mushakoji"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/019_musyanokouji_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/019/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "bi-ki-ku-you",
+      "name": {
+        "original_lang": "ja",
+        "original": "尾崎紅葉",
+        "aliases": {
+          "ja": [
+            "おざきこうよう"
+          ]
+        },
+        "translated": {
+          "ko": "오자키 코요",
+          "en": "Koyo Ozaki"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/020_ozaki_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/020/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "han-kou-an-go",
+      "name": {
+        "original_lang": "ja",
+        "original": "坂口安吾",
+        "aliases": {
+          "ja": [
+            "さかぐちあんご"
+          ]
+        },
+        "translated": {
+          "ko": "사카구치 안고",
+          "en": "Ango Sakaguchi"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/021_sakaguchi_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/021/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "kou-ko-sen-ran-ho",
+      "name": {
+        "original_lang": "ja",
+        "original": "江戸川乱歩",
+        "aliases": {
+          "ja": [
+            "えどがわらんぽ"
+          ]
+        },
+        "translated": {
+          "ko": "에도가와 란포",
+          "en": "Ranpo Edogawa"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/022_edogawa_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/022/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "hei-dai-shou-you",
+      "name": {
+        "original_lang": "ja",
+        "original": "坪内逍遥",
+        "aliases": {
+          "ja": [
+            "つぼうちしょうよう"
+          ]
+        },
+        "translated": {
+          "ko": "츠보치 쇼요",
+          "en": "Shoyo Tsubochi"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/023_tsubouchi_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/023/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "ni-you-tei-shi-mei",
+      "name": {
+        "original_lang": "ja",
+        "original": "二葉亭四迷",
+        "aliases": {
+          "ja": [
+            "ふたばていしめい"
+          ]
+        },
+        "translated": {
+          "ko": "후타바테이 시메이",
+          "en": "Shimei Futabatei"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/024_futabatei_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/024/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "yuu-tou-bu-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "有島武郎",
+        "aliases": {
+          "ja": [
+            "ありしまたけお"
+          ]
+        },
+        "translated": {
+          "ko": "아리시마 타케오",
+          "en": "Takeo Arishima"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/025_arishima_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/025/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "sa-tou-shun-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "佐藤春夫",
+        "aliases": {
+          "ja": [
+            "さとうはるお"
+          ]
+        },
+        "translated": {
+          "ko": "사토 하루오",
+          "en": "Haruo Sato"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/026_satou_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/026/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "shou-rin-ta-ki-ni",
+      "name": {
+        "original_lang": "ja",
+        "original": "小林多喜二",
+        "aliases": {
+          "ja": [
+            "こばやしたきじ"
+          ]
+        },
+        "translated": {
+          "ko": "코바야시 타키지",
+          "en": "Takiji Kobayashi"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/027_kobayashi_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/027/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "sei-fuku-son-ni",
+      "name": {
+        "original_lang": "ja",
+        "original": "井伏鱒二",
+        "aliases": {
+          "ja": [
+            "いぶせますじ"
+          ]
+        },
+        "translated": {
+          "ko": "이부세 마스지",
+          "en": "Masuji Ibuse"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/028_ibuse_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/028/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "ou-kou-ri-ichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "横光利一",
+        "aliases": {
+          "ja": [
+            "よこみつりいち"
+          ]
+        },
+        "translated": {
+          "ko": "요코미츠 리이치",
+          "en": "Riichi Yokomitsu"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/029_yokomitsu_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/029/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "shoku-den-saku-shi-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "織田作之助",
+        "aliases": {
+          "ja": [
+            "おださくのすけ"
+          ]
+        },
+        "translated": {
+          "ko": "오다 사쿠노스케",
+          "en": "Sakunosuke Oda"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/030_oda_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/030/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "kutsu-shin-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "堀辰雄",
+        "aliases": {
+          "ja": [
+            "ほりたつお"
+          ]
+        },
+        "translated": {
+          "ko": "호리 타츠오",
+          "en": "Tatsuo Hori"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/031_hori_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/031/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "chuu-tou-ton",
+      "name": {
+        "original_lang": "ja",
+        "original": "中島敦",
+        "aliases": {
+          "ja": [
+            "なかじまあつし"
+          ]
+        },
+        "translated": {
+          "ko": "나카지마 아츠시",
+          "en": "Atsushi Nakajima"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/032_nakajima_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/032/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "shou-sen-hachi-un",
+      "name": {
+        "original_lang": "ja",
+        "original": "小泉八雲",
+        "aliases": {
+          "ja": [
+            "こいずみやくも"
+          ]
+        },
+        "translated": {
+          "ko": "코이즈미 야쿠모",
+          "en": "Yakumo Koizumi"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/033_koizumi_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/033/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "sei-kou-shi-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "正岡子規",
+        "aliases": {
+          "ja": [
+            "まさおかしき"
+          ]
+        },
+        "translated": {
+          "ko": "마사오카 시키",
+          "en": "Shiki Masaoka"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/034_masaoka_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/034/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "jaku-san-boku-sui",
+      "name": {
+        "original_lang": "ja",
+        "original": "若山牧水",
+        "aliases": {
+          "ja": [
+            "わかやまぼくすい"
+          ]
+        },
+        "translated": {
+          "ko": "와카야마 보쿠스이",
+          "en": "Bokusui Wakayama"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/035_wakayama_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/035/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "kou-son-kou-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "高村光太郎",
+        "aliases": {
+          "ja": [
+            "たかむらこうたろう"
+          ]
+        },
+        "translated": {
+          "ko": "타카무라 코타로",
+          "en": "Kotaro Takamura"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/036_takamura_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/036/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "shaku-sen-taku-boku",
+      "name": {
+        "original_lang": "ja",
+        "original": "石川啄木",
+        "aliases": {
+          "ja": [
+            "いしかわたくぼく"
+          ]
+        },
+        "translated": {
+          "ko": "이시카와 타쿠보쿠",
+          "en": "Takuboku Ishikawa"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/037_ishikawa_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/037/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "koku-boku-den-doku-ho",
+      "name": {
+        "original_lang": "ja",
+        "original": "国木田独歩",
+        "aliases": {
+          "ja": [
+            "くにきだどっぽ"
+          ]
+        },
+        "translated": {
+          "ko": "쿠니키다 돗포",
+          "en": "Doppo Kunikida"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/038_kunikida_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/038/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "kou-den-ro-han",
+      "name": {
+        "original_lang": "ja",
+        "original": "幸田露伴",
+        "aliases": {
+          "ja": [
+            "こうだろはん"
+          ]
+        },
+        "translated": {
+          "ko": "코다 로한",
+          "en": "Rohan Koda"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/039_kouda_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/039/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "shou-kou-jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "松岡譲",
+        "aliases": {
+          "ja": [
+            "まつおかゆずる"
+          ]
+        },
+        "translated": {
+          "ko": "마츠오카 유즈루",
+          "en": "Yuzuru Matsuoka"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/040_matsuoka_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/040/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "kichi-sen-ei-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "吉川英治",
+        "aliases": {
+          "ja": [
+            "よしかわえいじ"
+          ]
+        },
+        "translated": {
+          "ko": "요시카와 에이지",
+          "en": "Eiji Yoshikawa"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/041_yoshikawa_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/041/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "san-hon-yuu-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "山本有三",
+        "aliases": {
+          "ja": [
+            "やまもとゆうぞう"
+          ]
+        },
+        "translated": {
+          "ko": "야마모토 유조",
+          "en": "Yuzo Yamamoto"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/042_yamamoto_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/042/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "kyuu-bei-sei-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "久米正雄",
+        "aliases": {
+          "ja": [
+            "くめまさお"
+          ]
+        },
+        "translated": {
+          "ko": "쿠메 마사오",
+          "en": "Masao Kume"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/043_kume_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/043/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "toku-ei-choku",
+      "name": {
+        "original_lang": "ja",
+        "original": "徳永直",
+        "aliases": {
+          "ja": [
+            "とくながすなお"
+          ]
+        },
+        "translated": {
+          "ko": "토쿠나가 스나오",
+          "en": "Sunao Tokunaga"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/044_tokunaga_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/044/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "chuu-ya-chou-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "中野重治",
+        "aliases": {
+          "ja": [
+            "なかのしげはる"
+          ]
+        },
+        "translated": {
+          "ko": "나카노 시게하루",
+          "en": "Shigeharu Nakano"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/045_nakano_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/045/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "gan-ya-hou-mei",
+      "name": {
+        "original_lang": "ja",
+        "original": "岩野泡鳴",
+        "aliases": {
+          "ja": [
+            "いわのほうめい"
+          ]
+        },
+        "translated": {
+          "ko": "이와노 호메이",
+          "en": "Homei Iwano"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/046_iwano_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/046/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "sei-shuu-haku-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "正宗白鳥",
+        "aliases": {
+          "ja": [
+            "まさむねはくちょう"
+          ]
+        },
+        "translated": {
+          "ko": "마사무네 하쿠초",
+          "en": "Hakucho Masamune"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/047_masamune_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/047/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "toku-fu-ro-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "徳冨蘆花",
+        "aliases": {
+          "ja": [
+            "とくとみろか"
+          ]
+        },
+        "translated": {
+          "ko": "토쿠토미 로카",
+          "en": "Roka Tokutomi"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/048_tokutomi_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/048/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "choku-boku-san-juu-go",
+      "name": {
+        "original_lang": "ja",
+        "original": "直木三十五",
+        "aliases": {
+          "ja": [
+            "なおきさんじゅうご"
+          ]
+        },
+        "translated": {
+          "ko": "나오키 산주고",
+          "en": "Sanjugo Naoki"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/049_naoki_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/049/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "mu-ya-kyuu-saku",
+      "name": {
+        "original_lang": "ja",
+        "original": "夢野久作",
+        "aliases": {
+          "ja": [
+            "ゆめのきゅうさく"
+          ]
+        },
+        "translated": {
+          "ko": "유메노 큐사쿠",
+          "en": "Kyusaku Yumeno"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/050_yumeno_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/050/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "chuu-ri-kai-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "中里介山",
+        "aliases": {
+          "ja": [
+            "なかざとかいざん"
+          ]
+        },
+        "translated": {
+          "ko": "나카자토 카이잔",
+          "en": "Kaizan Nakazato"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/051_nakazato_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/051/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "kiku-chi-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "菊池寛",
+        "aliases": {
+          "ja": [
+            "きくちかん"
+          ]
+        },
+        "translated": {
+          "ko": "키쿠치 칸",
+          "en": "Kan Kikuchi"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/052_kikuchi_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/052/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "i-tou-sa-sen-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "伊藤左千夫",
+        "aliases": {
+          "ja": [
+            "いとうさちお"
+          ]
+        },
+        "translated": {
+          "ko": "이토 사치오",
+          "en": "Sachio Ito"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/053_itou_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/053/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "san-boku-ro-fuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "三木露風",
+        "aliases": {
+          "ja": [
+            "みきろふう"
+          ]
+        },
+        "translated": {
+          "ko": "미키 로후",
+          "en": "Rofu Miki"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/054_miki_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/054/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "san-kou-tatsu-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "三好達治",
+        "aliases": {
+          "ja": [
+            "みよしたつじ"
+          ]
+        },
+        "translated": {
+          "ko": "미요시 타츠지",
+          "en": "Tatsuji Miyoshi"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/055_miyoshi_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/055/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "shin-bi-nan-kichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "新美南吉",
+        "aliases": {
+          "ja": [
+            "にいみなんきち"
+          ]
+        },
+        "translated": {
+          "ko": "니이미 난키치",
+          "en": "Nankichi Niimi"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/056_niimi_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/056/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "shou-sen-mi-mei",
+      "name": {
+        "original_lang": "ja",
+        "original": "小川未明",
+        "aliases": {
+          "ja": [
+            "おがわみめい"
+          ]
+        },
+        "translated": {
+          "ko": "오가와 미메이",
+          "en": "Mimei Ogawa"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/057_ogawa_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/057/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "kichi-sei-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "吉井勇",
+        "aliases": {
+          "ja": [
+            "よしいいさむ"
+          ]
+        },
+        "translated": {
+          "ko": "요시이 이사무",
+          "en": "Isamu Yoshii"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/058_yoshii_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/058/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "shu-den-san-tou-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "種田山頭火",
+        "aliases": {
+          "ja": [
+            "たねださんとうか"
+          ]
+        },
+        "translated": {
+          "ko": "타네다 산토카",
+          "en": "Santoka Taneda"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/059_taneda_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/059/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "bi-ki-hou-sai",
+      "name": {
+        "original_lang": "ja",
+        "original": "尾崎放哉",
+        "aliases": {
+          "ja": [
+            "おざきほうさい"
+          ]
+        },
+        "translated": {
+          "ko": "오자키 호사이",
+          "en": "Hosai Ozaki"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/060_ozaki_housai_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/060/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "san-den-bi-myou",
+      "name": {
+        "original_lang": "ja",
+        "original": "山田美妙",
+        "aliases": {
+          "ja": [
+            "やまだびみょう"
+          ]
+        },
+        "translated": {
+          "ko": "야마다 비묘",
+          "en": "Bimyo Yamada"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/061_yamada_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/061/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "rei-boku-san-chou-kichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "鈴木三重吉",
+        "aliases": {
+          "ja": [
+            "すずきみえきち"
+          ]
+        },
+        "translated": {
+          "ko": "스즈키 미에키치",
+          "en": "Miekichi Suzuki"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/062_suzuki_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/062/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "dai-den-hyaku-xian",
+      "name": {
+        "original_lang": "ja",
+        "original": "内田百閒",
+        "aliases": {
+          "ja": [
+            "うちだひゃっけん"
+          ]
+        },
+        "translated": {
+          "ko": "우치다 햣켄",
+          "en": "Hyakken Uchida"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/063_uchida_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/063/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "ou-sen-shun-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "押川春浪",
+        "aliases": {
+          "ja": [
+            "おしかわしゅんろう"
+          ]
+        },
+        "translated": {
+          "ko": "오시카와 슌로",
+          "en": "Shunro Oshikawa"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2026/10/oshikawa_normal-scaled.png",
+        "page_url": "https://bungo.dmmgames.com/chara/押川春浪/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "sai-tou-mo-kichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "斎藤茂吉",
+        "aliases": {
+          "ja": [
+            "さいとうもきち"
+          ]
+        },
+        "translated": {
+          "ko": "사이토 모키치",
+          "en": "Mokichi Saito"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/065_saitou_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/065/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "sou-ya-shin-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "草野心平",
+        "aliases": {
+          "ja": [
+            "くさのしんぺい"
+          ]
+        },
+        "translated": {
+          "ko": "쿠사노 신페이",
+          "en": "Shinpei Kusano"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/066_kusano_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/066/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "kou-shin-ryuu-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "広津柳浪",
+        "aliases": {
+          "ja": [
+            "ひろつりゅうろう"
+          ]
+        },
+        "translated": {
+          "ko": "히로츠 류로",
+          "en": "Ryuro Hirotsu"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2026/10/hirotsu_ryurou_normal-scaled.png",
+        "page_url": "https://bungo.dmmgames.com/chara/広津柳浪/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "ri-ken-ton",
+      "name": {
+        "original_lang": "ja",
+        "original": "里見弴",
+        "aliases": {
+          "ja": [
+            "さとみとん"
+          ]
+        },
+        "translated": {
+          "ko": "사토미 톤",
+          "en": "Ton Satomi"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/068_satomi_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/068/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "tai-sen-koku-shaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "大泉黒石",
+        "aliases": {
+          "ja": [
+            "おおいずみこくせき"
+          ]
+        },
+        "translated": {
+          "ko": "오이즈미 코쿠세키",
+          "en": "Kokuseki Oizumi"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/069_oizumi_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/069/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "setsu-kou-shin-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "折口信夫",
+        "aliases": {
+          "ja": [
+            "おりくちしのぶ"
+          ]
+        },
+        "translated": {
+          "ko": "오리쿠치 시노부",
+          "en": "Shinobu Orikuchi"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/070_orikuchi_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/070/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "ryuu-den-koku-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "柳田國男",
+        "aliases": {
+          "ja": [
+            "やなぎたくにお"
+          ]
+        },
+        "translated": {
+          "ko": "야나기타 쿠니오",
+          "en": "Kunio Yanagita"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/071_yanagita_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/071/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "tou-den-sei-ji-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "島田清次郎",
+        "aliases": {
+          "ja": [
+            "しまだせいじろう"
+          ]
+        },
+        "translated": {
+          "ko": "시마다 세이지로",
+          "en": "Seijiro Shimada"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/072_shimada_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/072/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "tan-ichi-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "檀一雄",
+        "aliases": {
+          "ja": [
+            "だんかずお"
+          ]
+        },
+        "translated": {
+          "ko": "단 카즈오",
+          "en": "Kazuo Dan"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/073_dan_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/073/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "kou-hin-kyo-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "高浜虚子",
+        "aliases": {
+          "ja": [
+            "たかはまきょし"
+          ]
+        },
+        "translated": {
+          "ko": "타카하마 쿄시",
+          "en": "Kyoshi Takahama"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/074_takahama_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/074/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "ka-tou-heki-go-dou",
+      "name": {
+        "original_lang": "ja",
+        "original": "河東碧梧桐",
+        "aliases": {
+          "ja": [
+            "かわひがしへきごとう"
+          ]
+        },
+        "translated": {
+          "ko": "카와히가시 헤키고토",
+          "en": "Hekigoto Kawahigashi"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/075_kawahigasi_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/075/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "yo-sha-ya-tetsu-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "与謝野鉄幹",
+        "aliases": {
+          "ja": [
+            "よさのてっかん"
+          ]
+        },
+        "translated": {
+          "ko": "요사노 텟칸",
+          "en": "Tekkan Yosano"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2026/10/yosano_normal-scaled.png",
+        "page_url": "https://bungo.dmmgames.com/chara/与謝野鉄幹/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "hoku-son-tou-koku",
+      "name": {
+        "original_lang": "ja",
+        "original": "北村透谷",
+        "aliases": {
+          "ja": [
+            "きたむらとうこく"
+          ]
+        },
+        "translated": {
+          "ko": "키타무라 토코쿠",
+          "en": "Tokoku Kitamura"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/077_kitamura_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/077/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "toku-den-shuu-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "徳田秋声",
+        "aliases": {
+          "ja": [
+            "とくだしゅうせい"
+          ]
+        },
+        "translated": {
+          "ko": "토쿠다 슈세이",
+          "en": "Shusei Tokuda"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/078_tokuda_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/078/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "torusutoi",
+      "name": {
+        "original_lang": "ja",
+        "original": "トルストイ",
+        "translated": {
+          "ko": "톨스토이",
+          "en": "Tolstoy"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/079_tolstoy_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/079/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "dosutoefusuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドストエフスキー",
+        "translated": {
+          "ko": "도스토옙스키",
+          "en": "Dostoevsky"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/080_dostoevski_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/080/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "kafuka",
+      "name": {
+        "original_lang": "ja",
+        "original": "カフカ",
+        "translated": {
+          "ko": "카프카",
+          "en": "Kafka"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2026/10/Kafka_normal-scaled.png",
+        "page_url": "https://bungo.dmmgames.com/chara/カフカ/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "gete",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲーテ",
+        "translated": {
+          "ko": "괴테",
+          "en": "Goethe"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/082_Goethe_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/082/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "bodoreru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ボードレール",
+        "translated": {
+          "ko": "보들레르",
+          "en": "Baudelaire"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/083_baudelaire_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/083/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "ranbo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ランボー",
+        "translated": {
+          "ko": "랭보",
+          "en": "Rimbaud"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/084_Rimbaud_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/084/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "heminguuei",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヘミングウェイ",
+        "translated": {
+          "ko": "헤밍웨이",
+          "en": "Hemingway"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/085_Hemingway_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/085/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "fittsujerarudo",
+      "name": {
+        "original_lang": "ja",
+        "original": "フィッツジェラルド",
+        "translated": {
+          "ko": "피츠제럴드",
+          "en": "Fitzgerald"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/086_Fitzgerald_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/086/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "po",
+      "name": {
+        "original_lang": "ja",
+        "original": "ポー",
+        "translated": {
+          "ko": "포",
+          "en": "Poe"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/087_poe_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/087/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "ravukurafuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラヴクラフト",
+        "translated": {
+          "ko": "러브크래프트",
+          "en": "Lovecraft"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/088_lovecraft_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/088/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "konan-doiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "コナン・ドイル",
+        "translated": {
+          "ko": "코난 도일",
+          "en": "Conan Doyle"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/089_conandoyle_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/089/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "ruisu-kyaroru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルイス・キャロル",
+        "translated": {
+          "ko": "루이스 캐럴",
+          "en": "Lewis Carroll"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2025/04/090_LewisCarroll_normal.png",
+        "page_url": "https://bungo.dmmgames.com/chara/090/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "shou-ritsu-chuu-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "小栗虫太郎",
+        "aliases": {
+          "ja": [
+            "おぐりむしたろう"
+          ]
+        },
+        "translated": {
+          "ko": "오구리 무시타로",
+          "en": "Mushitaro Oguri"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2026/10/oguri_normal-scaled.png",
+        "page_url": "https://bungo.dmmgames.com/chara/小栗虫太郎/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "kai-ya-juu-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "海野十三",
+        "aliases": {
+          "ja": [
+            "うんのじゅうざ"
+          ]
+        },
+        "translated": {
+          "ko": "운노 주자",
+          "en": "Juza Unno"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2026/10/unno_normal-scaled.png",
+        "page_url": "https://bungo.dmmgames.com/chara/海野十三/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "ji-den-in-gen",
+      "name": {
+        "original_lang": "ja",
+        "original": "寺田寅彦",
+        "aliases": {
+          "ja": [
+            "てらだとらひこ"
+          ]
+        },
+        "translated": {
+          "ko": "테라다 토라히코",
+          "en": "Torahiko Terada"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2026/10/terada_normal-scaled.png",
+        "page_url": "https://bungo.dmmgames.com/chara/寺田寅彦/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "sheikusupia",
+      "name": {
+        "original_lang": "ja",
+        "original": "シェイクスピア",
+        "translated": {
+          "ko": "셰익스피어",
+          "en": "Shakespeare"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://bungo.dmmgames.com/wp-content/uploads/2026/10/Shakespeare_nomal-scaled.png",
+        "page_url": "https://bungo.dmmgames.com/chara/シェイクスピア/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©EXNOA LLC/文豪とアルケミスト"
+      }
+    },
+    {
+      "id": "kan-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "館長",
+        "translated": {
+          "ko": "관장",
+          "en": "Director"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "nameless": true
+    },
+    {
+      "id": "neko",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネコ",
+        "translated": {
+          "ko": "네코",
+          "en": "Neko"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "image": {
+        "url": "https://www.tv-tokyo.co.jp/anime/bungo-alchemist/images/chara/chara17.png",
+        "page_url": "https://www.tv-tokyo.co.jp/anime/bungo-alchemist/chara/",
+        "source_ref": "s3",
+        "license": "official_promotional",
+        "credit": "©2016 EXNOA LLC/文豪とアルケミスト製作委員会・テレビ東京"
+      }
+    },
+    {
+      "id": "aka",
+      "name": {
+        "original_lang": "ja",
+        "original": "アカ",
+        "translated": {
+          "ko": "아카",
+          "en": "Aka"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      }
+    },
+    {
+      "id": "ao",
+      "name": {
+        "original_lang": "ja",
+        "original": "アオ",
+        "translated": {
+          "ko": "아오",
+          "en": "Ao"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "王",
+        "translated": {
+          "ko": "왕",
+          "en": "King"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "merosuno-mai",
+      "name": {
+        "original_lang": "ja",
+        "original": "メロスの妹",
+        "translated": {
+          "ko": "멜로스의 여동생",
+          "en": "Melos's sister"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tou-zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "盗賊",
+        "translated": {
+          "ko": "도적",
+          "en": "Bandit"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sai",
+      "name": {
+        "original_lang": "ja",
+        "original": "妻",
+        "translated": {
+          "ko": "아내",
+          "en": "Wife"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "on-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "音声",
+        "translated": {
+          "ko": "음성",
+          "en": "Voice"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-tei-tachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "姉弟たち",
+        "translated": {
+          "ko": "남매들",
+          "en": "Siblings"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "女",
+        "translated": {
+          "ko": "여자",
+          "en": "Woman"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jaku-i-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "若い女",
+        "translated": {
+          "ko": "젊은 여자",
+          "en": "Young woman"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "商人",
+        "translated": {
+          "ko": "상인",
+          "en": "Merchant"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "atsushi",
+      "name": {
+        "original_lang": "ja",
+        "original": "アツシ",
+        "translated": {
+          "ko": "아츠시",
+          "en": "Atsushi"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      }
+    },
+    {
+      "id": "satomi",
+      "name": {
+        "original_lang": "ja",
+        "original": "サトミ",
+        "translated": {
+          "ko": "사토미",
+          "en": "Satomi"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      }
+    },
+    {
+      "id": "haruka",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハルカ",
+        "translated": {
+          "ko": "하루카",
+          "en": "Haruka"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      }
+    },
+    {
+      "id": "masa",
+      "name": {
+        "original_lang": "ja",
+        "original": "マサ",
+        "translated": {
+          "ko": "마사",
+          "en": "Masa"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      }
+    },
+    {
+      "id": "yoji",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヨージ",
+        "translated": {
+          "ko": "요지",
+          "en": "Yoji"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      }
+    },
+    {
+      "id": "kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "蛤",
+        "translated": {
+          "ko": "대합",
+          "en": "Clam"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-shoku-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "侵蝕者",
+        "translated": {
+          "ko": "침식자",
+          "en": "Taint"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tai-ten",
+      "name": {
+        "original_lang": "ja",
+        "original": "大殿",
+        "translated": {
+          "ko": "영주",
+          "en": "Lord"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "娘",
+        "translated": {
+          "ko": "딸",
+          "en": "Daughter"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "男",
+        "translated": {
+          "ko": "남자",
+          "en": "Man"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sha-shin-oku",
+      "name": {
+        "original_lang": "ja",
+        "original": "写真屋",
+        "translated": {
+          "ko": "사진사",
+          "en": "Photographer"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "chiku-ichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "竹一",
+        "translated": {
+          "ko": "타케이치",
+          "en": "Takeichi"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      }
+    },
+    {
+      "id": "shi-kyou",
+      "name": {
+        "original_lang": "ja",
+        "original": "子供",
+        "translated": {
+          "ko": "아이",
+          "en": "Child"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "on-sei-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "音声 2",
+        "translated": {
+          "ko": "음성 2",
+          "en": "Voice 2"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "on-sei-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "音声 3",
+        "translated": {
+          "ko": "음성 3",
+          "en": "Voice 3"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "on-sei-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "音声 4",
+        "translated": {
+          "ko": "음성 4",
+          "en": "Voice 4"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "on-sei-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "音声 5",
+        "translated": {
+          "ko": "음성 5",
+          "en": "Voice 5"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shi-tei-tachi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "姉弟たち 2",
+        "translated": {
+          "ko": "남매들 2",
+          "en": "Siblings 2"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "女 2",
+        "translated": {
+          "ko": "여자 2",
+          "en": "Woman 2"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shin-shoku-sha-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "侵蝕者 2",
+        "translated": {
+          "ko": "침식자 2",
+          "en": "Taint 2"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sai-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "妻 2",
+        "translated": {
+          "ko": "아내 2",
+          "en": "Wife 2"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "official": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 3",
+        "official": {
+          "ko": "이름 없는 캐릭터 3",
+          "en": "Unnamed character 3"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 4",
+        "official": {
+          "ko": "이름 없는 캐릭터 4",
+          "en": "Unnamed character 4"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 5",
+        "official": {
+          "ko": "이름 없는 캐릭터 5",
+          "en": "Unnamed character 5"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 6",
+        "official": {
+          "ko": "이름 없는 캐릭터 6",
+          "en": "Unnamed character 6"
+        }
+      },
+      "first_appearance": {
+        "work": "bungo-to-alchemist-shinpan-no-haguruma"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://bungo.dmmgames.com/chara/",
+      "title": "文豪 – 文豪とアルケミスト – 公式 – DMM GAMES",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%87%E8%B1%AA%E3%81%A8%E3%82%A2%E3%83%AB%E3%82%B1%E3%83%9F%E3%82%B9%E3%83%88",
+      "title": "文豪とアルケミスト",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.tv-tokyo.co.jp/anime/bungo-alchemist/chara/",
+      "title": "キャラクター　文豪とアルケミスト ～審判ノ歯車～｜テレビ東京アニメ公式",
+      "publisher": "broadcaster",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23033",
+      "title": "Bungo and Alchemist -Gears of Judgement- (TV)",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

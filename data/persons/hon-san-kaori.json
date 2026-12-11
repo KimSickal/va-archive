@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hon-san-kaori",
+  "slug": "kaori-motoyama",
+  "name": {
+    "original_lang": "ja",
+    "original": "本山かおり",
+    "latin": "Kaori Motoyama",
+    "aliases": {
+      "ja": [
+        "もとやまかおり",
+        "橘か織",
+        "たちばなかおり"
+      ],
+      "ko": [
+        "모토야마 카오리"
+      ]
+    },
+    "translated": {
+      "en": "Kaori Motoyama"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1986-11-12",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%B1%B1%E3%81%8B%E3%81%8A%E3%82%8A"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%B1%B1%E3%81%8B%E3%81%8A%E3%82%8A",
+      "title": "本山かおり",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
