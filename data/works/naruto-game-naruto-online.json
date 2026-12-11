@@ -1,0 +1,152 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "naruto-game-naruto-online",
+  "franchise_id": "naruto",
+  "type": "game",
+  "title": {
+    "original_lang": "zh-Hans",
+    "original": "火影忍者OL",
+    "aliases": {
+      "zh-Hans": [
+        "火影忍者Online"
+      ],
+      "ja": [
+        "NARUTO 火影忍者 ONLINE"
+      ]
+    },
+    "official": {
+      "en": "Naruto Online"
+    },
+    "translated": {
+      "ko": "나루토 온라인"
+    }
+  },
+  "order": 248.5,
+  "status": "live_service",
+  "start_date": "2014-11-10",
+  "platforms": [
+    "web"
+  ],
+  "publishers": [
+    {
+      "original_lang": "zh-Hans",
+      "original": "腾讯游戏",
+      "official": {
+        "en": "Tencent Games"
+      },
+      "aliases": {
+        "ja": [
+          "テンセントゲームス"
+        ]
+      },
+      "translated": {
+        "ko": "텐센트 게임즈"
+      }
+    },
+    {
+      "original_lang": "ja",
+      "original": "バンダイナムコエンターテインメント",
+      "latin": "Bandai Namco Entertainment",
+      "official": {
+        "en": "Bandai Namco Entertainment"
+      }
+    }
+  ],
+  "cast_follows_anime": true,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2014-11-10",
+      "credits": [],
+      "source_refs": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_%28%E3%82%B2%E3%83%BC%E3%83%A0%29",
+      "title": "NARUTO -ナルト- (ゲーム)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://news.17173.com/content/2014-10-29/20141029091452302_7.shtml",
+      "title": "火影忍者OL东京发布会:全新原著剧情视频首曝",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.keengamer.com/articles/news/naruto-online-now-available-for-pc-and-mac/",
+      "title": "Naruto Online now available for PC and Mac",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://news.17173.com/content/2014-10-24/20141024000145132_6.shtml",
+      "title": "火之意志的继承者 《火影忍者OL》大事回顾",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s5",
+      "url": "https://news.17173.com/content/2014-11-10/20141110112249479_1.shtml",
+      "title": "火影忍者OL今日不限号",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s6",
+      "url": "https://news.17173.com/content/2015-03-30/20150330172946542_2.shtml",
+      "title": "《火影忍者OL》5月8日公测",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-11"
+    },
+    "skill_version": "0.10.0"
+  },
+  "note": {
+    "original_lang": "ko",
+    "original": "출시일은 중국의 不限号(인원 제한 없는) 테스트 시작일(2014-11-10). 공개 테스트(公测)는 2015-05-08.",
+    "translations": {
+      "ja": "開始日は中国での不限号（人数制限なし）テスト開始日（2014-11-10）。公開テスト（公測）は2015-05-08。",
+      "en": "The start date is the uncapped (不限号) test launch in China (2014-11-10); open beta (公测) began on 2015-05-08."
+    },
+    "translated": [
+      "ja",
+      "en"
+    ]
+  }
+}
