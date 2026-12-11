@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hen-san-ka-na",
+  "slug": "hen-san-ka-na",
+  "name": {
+    "original_lang": "ja",
+    "original": "片山加奈",
+    "translated": {
+      "ko": "가타야마 가나",
+      "en": "Kana Katayama"
+    },
+    "aliases": {
+      "ja": [
+        "かたやまかな"
+      ]
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1985-07-27",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%89%87%E5%B1%B1%E5%8A%A0%E5%A5%88"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%89%87%E5%B1%B1%E5%8A%A0%E5%A5%88",
+      "title": "片山加奈 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
