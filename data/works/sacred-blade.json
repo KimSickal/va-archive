@@ -1,0 +1,558 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "sacred-blade",
+  "franchise_id": "sacred-blade",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "セイクリッドブレイド",
+    "aliases": {
+      "ja": [
+        "セイクリッドブレイド-破壊神の鎖-",
+        "セイブレ"
+      ],
+      "en": [
+        "Sacred Blade"
+      ]
+    },
+    "translated": {
+      "ko": "세이크리드 블레이드"
+    }
+  },
+  "order": 1,
+  "status": "ended_service",
+  "start_date": "2020-05-19",
+  "end_date": "2022-10-27",
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "グラビティゲームアライズ",
+      "official": {
+        "en": "GRAVITY GAME ARISE"
+      },
+      "translated": {
+        "ko": "그라비티 게임 어라이즈"
+      }
+    }
+  ],
+  "platforms": [
+    "ios",
+    "android"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "グラビティゲームアライズ",
+      "official": {
+        "en": "GRAVITY GAME ARISE"
+      },
+      "translated": {
+        "ko": "그라비티 게임 어라이즈"
+      }
+    }
+  ],
+  "note": {
+    "original_lang": "ja",
+    "original": "2021年12月1日より『セイクリッドブレイド-破壊神の鎖-』として配信。2022年10月27日サービス終了。",
+    "translations": {
+      "ko": "2021년 12월 1일부터 『세이크리드 블레이드 -파괴신의 사슬-』로 서비스. 2022년 10월 27일 서비스 종료.",
+      "en": "Relaunched as \"Sacred Blade -Chain of the Destruction God-\" on December 1, 2021. Service ended on October 27, 2022."
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2020-05-19",
+      "source_refs": [
+        "s11"
+      ],
+      "credits": [
+        {
+          "character": "aresu",
+          "person": "shou-kou-tei-shou",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "shanon",
+          "person": "chiku-tatsu-sai-na",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ria",
+          "person": "den-son-yukari",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "saramanda",
+          "person": "tei-kyuu-ri-kei",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "ben",
+          "person": "boku-son-ryou-hei",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "iraiza",
+          "person": "bou-boku-ri-sa",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "jena",
+          "person": "chou-mu-yuu-you",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "jeiku",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "undine",
+          "person": "i-tou-bi-rai",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "shiruva",
+          "person": "shou-rin-yuu",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "gurenda",
+          "person": "mei-han-sou-bi",
+          "role": "supporting",
+          "source_refs": [
+            "s4"
+          ]
+        },
+        {
+          "character": "niru",
+          "person": "san-kon-ga-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s4"
+          ]
+        },
+        {
+          "character": "shiriru",
+          "person": "shi-gen-tetsu-ya",
+          "role": "supporting",
+          "source_refs": [
+            "s4"
+          ]
+        },
+        {
+          "character": "runaria",
+          "person": "i-tou-sei",
+          "role": "supporting",
+          "source_refs": [
+            "s4"
+          ]
+        },
+        {
+          "character": "kasandora",
+          "person": "jou-den-rei-na",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "surei",
+          "person": "bu-dai-shun-fu",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "shinobu",
+          "person": "shou-sou-ai-bi",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "sofia",
+          "person": "sou-ken-sa-shoku",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "karen",
+          "person": "shaku-sen-yuu-i",
+          "role": "supporting",
+          "source_refs": [
+            "s6"
+          ]
+        },
+        {
+          "character": "urusura",
+          "person": "a-chou-ka-na",
+          "role": "supporting",
+          "source_refs": [
+            "s7"
+          ]
+        },
+        {
+          "character": "uisupu",
+          "person": "mon-kyou-bu-i",
+          "role": "supporting",
+          "source_refs": [
+            "s7"
+          ]
+        },
+        {
+          "character": "reicheru",
+          "person": "jou-han-sumire",
+          "role": "supporting",
+          "source_refs": [
+            "s8"
+          ]
+        },
+        {
+          "character": "roretta",
+          "person": "ka-shu-yumiri",
+          "role": "supporting",
+          "source_refs": [
+            "s8"
+          ]
+        },
+        {
+          "character": "herena",
+          "person": "sa-sou-ryou-on",
+          "role": "supporting",
+          "source_refs": [
+            "s9"
+          ]
+        },
+        {
+          "character": "derikku",
+          "person": "i-rai-matsu-chi-ya",
+          "role": "supporting",
+          "source_refs": [
+            "s9"
+          ]
+        },
+        {
+          "character": "venessa",
+          "person": "ka-wai-a-i",
+          "role": "supporting",
+          "source_refs": [
+            "s9",
+            "s22"
+          ]
+        },
+        {
+          "character": "harorudo",
+          "person": "hou-ei-ri-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s10"
+          ]
+        },
+        {
+          "character": "meberu",
+          "person": "ritsu-ka-ri-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s14"
+          ]
+        },
+        {
+          "character": "diana",
+          "person": "shou-sou-yui",
+          "role": "supporting",
+          "source_refs": [
+            "s15"
+          ]
+        },
+        {
+          "character": "izaberu",
+          "person": "nichi-ryuu-you-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s16"
+          ]
+        },
+        {
+          "character": "harietta",
+          "person": "sai-tou-sen-wa",
+          "role": "supporting",
+          "source_refs": [
+            "s17"
+          ]
+        },
+        {
+          "character": "kuraudia",
+          "person": "kin-tou-rei-na",
+          "role": "supporting",
+          "source_refs": [
+            "s18"
+          ]
+        },
+        {
+          "character": "marutina",
+          "person": "shou-shou-mi-ka-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s19"
+          ]
+        },
+        {
+          "character": "rusha",
+          "person": "kutsu-kou-yuu-i",
+          "role": "supporting",
+          "source_refs": [
+            "s20"
+          ]
+        },
+        {
+          "character": "uoruto",
+          "person": "shin-den-ken-ji-rou",
+          "role": "supporting",
+          "source_refs": [
+            "s21"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.4gamer.net/games/501/G050136/20200406062/",
+      "title": "「セイクリッドブレイド」，世界観やキャラクターの情報が公開。声優サイン色紙プレゼントキャンペーンも開始",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.4gamer.net/games/501/G050136/20200414011/",
+      "title": "「セイクリッドブレイド」に登場するキャラクター3人の情報が追加公開。声優サイン色紙プレゼントキャンペーン第2弾も",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.4gamer.net/games/501/G050136/20200420079/",
+      "title": "「セイクリッドブレイド」声優のサイン色紙プレゼントキャンペーン第3弾が開催",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.4gamer.net/games/501/G050136/20200428042/",
+      "title": "「セイクリッドブレイド」，新PVとキャラクラー続報が公開。声優サイン色紙プレゼントキャンペーン第4弾も開催",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.4gamer.net/games/501/G050136/20200507125/",
+      "title": "「セイクリッドブレイド」のPRを競うYouTuberオーディションが開催。声優サイン色紙が当たるキャンペーン第5弾も",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s6",
+      "url": "https://gravityga.jp/wp-content/uploads/2020/06/pressrelease_0601-1.pdf",
+      "title": "新作スマートフォンゲーム『セイクリッドブレイド』にて、期間限定召喚『闇を穿つ暗殺者』及び、イベント『はらぺこポポと森のチーズ』を開催!",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s7",
+      "url": "https://gravityga.jp/wp-content/uploads/2020/07/press-release_0716.pdf",
+      "title": "スマートフォンゲーム『セイクリッドブレイド』にて、期間限定召喚「ファイティングスター」及び、夏イベント「サマーバケーション」を追加アップデート！",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s8",
+      "url": "https://gravityga.jp/wp-content/uploads/2020/09/press-release_0901.pdf",
+      "title": "スマートデバイスアプリゲーム『セイクリッドブレイド』において「大型アップデート実施！」及び期間限定召喚「フォレストファンタジア」イベント「蒸気の街の暴れん坊」開催！",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s9",
+      "url": "https://gravityga.jp/wp-content/uploads/2020/10/press-release_1015.pdf",
+      "title": "スマートデバイスアプリゲーム『セイクリッドブレイド』期間限定召喚「忠誠を誓う勇士たち」及び、イベント「ハロウィンダンスナイト」更に、「新アイテムセット」が登場！",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s10",
+      "url": "https://www.4gamer.net/games/501/G050136/20201029133/",
+      "title": "「セイクリッドブレイド」新章が追加。期間限定のイベント・召喚も順次開催へ",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s11",
+      "url": "https://www.4gamer.net/games/501/G050136/20200519040/",
+      "title": "「セイクリッドブレイド」，本日サービス開始。記念公式生放送が本日19：00より配信",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s12",
+      "url": "https://www.4gamer.net/games/501/G050136/20220728050/",
+      "title": "「セイクリッドブレイド」，2022年10月27日にサービス終了",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s13",
+      "url": "https://gravityga.jp/wp-content/uploads/2021/12/press-release_20211202.pdf",
+      "title": "世界を救う戦略パズルRPG『セイクリッドブレイド-破壊神の鎖-』2021年12月1日（水）よりスタート！",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s14",
+      "url": "https://web.archive.org/web/20200719232400/https://sacredblade.jp/character/011/",
+      "title": "メーベル | セイクリッドブレイド 公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s15",
+      "url": "https://web.archive.org/web/20200830073912/https://sacredblade.jp/character/014/",
+      "title": "ディアナ | セイクリッドブレイド 公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s16",
+      "url": "https://web.archive.org/web/20200921233147/https://sacredblade.jp/character/017/",
+      "title": "イザベル | セイクリッドブレイド 公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s17",
+      "url": "https://web.archive.org/web/20201127103948/https://sacredblade.jp/character/025/",
+      "title": "ハリエッタ | セイクリッドブレイド 公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s18",
+      "url": "https://web.archive.org/web/20201127112338/https://sacredblade.jp/character/026/",
+      "title": "クラウディア | セイクリッドブレイド 公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s19",
+      "url": "https://web.archive.org/web/20201127111537/https://sacredblade.jp/character/028/",
+      "title": "マルティナ | セイクリッドブレイド 公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s20",
+      "url": "https://web.archive.org/web/20210926114343/https://sacredblade.jp/character/034/",
+      "title": "ルーシャ | セイクリッドブレイド 公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s21",
+      "url": "https://web.archive.org/web/20210926124713/https://sacredblade.jp/character/035/",
+      "title": "ウォルト | セイクリッドブレイド 公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s22",
+      "url": "https://web.archive.org/web/20200919055615/https://sacredblade.jp/character/010/",
+      "title": "ヴェネッサ | セイクリッドブレイド 公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-12"
+    },
+    "skill_version": "0.10.0"
+  }
+}

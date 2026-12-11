@@ -1,0 +1,530 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "sacred-blade",
+  "title": {
+    "original_lang": "ja",
+    "original": "セイクリッドブレイド",
+    "aliases": {
+      "ja": [
+        "セイクリッドブレイド-破壊神の鎖-",
+        "セイブレ"
+      ],
+      "en": [
+        "Sacred Blade"
+      ]
+    },
+    "translated": {
+      "ko": "세이크리드 블레이드"
+    }
+  },
+  "original_media": "game",
+  "characters": [
+    {
+      "id": "aresu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アレス",
+        "translated": {
+          "ko": "아레스",
+          "en": "Ares"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "shanon",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャノン",
+        "translated": {
+          "ko": "섀넌",
+          "en": "Shannon"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "ria",
+      "name": {
+        "original_lang": "ja",
+        "original": "リア",
+        "translated": {
+          "ko": "리아",
+          "en": "Lia"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "saramanda",
+      "name": {
+        "original_lang": "ja",
+        "original": "サラマンダー",
+        "translated": {
+          "ko": "샐러맨더",
+          "en": "Salamander"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "ben",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベン",
+        "translated": {
+          "ko": "벤",
+          "en": "Ben"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "iraiza",
+      "name": {
+        "original_lang": "ja",
+        "original": "イライザ",
+        "translated": {
+          "ko": "일라이자",
+          "en": "Eliza"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "jena",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジェナ",
+        "translated": {
+          "ko": "제나",
+          "en": "Jenna"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "jeiku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジェイク",
+        "translated": {
+          "ko": "제이크",
+          "en": "Jake"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "undine",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウンディーネ",
+        "translated": {
+          "ko": "운디네",
+          "en": "Undine"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "shiruva",
+      "name": {
+        "original_lang": "ja",
+        "original": "シルヴァ",
+        "translated": {
+          "ko": "실바",
+          "en": "Silva"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "gurenda",
+      "name": {
+        "original_lang": "ja",
+        "original": "グレンダ",
+        "translated": {
+          "ko": "글렌다",
+          "en": "Glenda"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "niru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニール",
+        "translated": {
+          "ko": "닐",
+          "en": "Neil"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "shiriru",
+      "name": {
+        "original_lang": "ja",
+        "original": "シリル",
+        "translated": {
+          "ko": "시릴",
+          "en": "Cyril"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "runaria",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルナリア",
+        "translated": {
+          "ko": "루나리아",
+          "en": "Lunaria"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "kasandora",
+      "name": {
+        "original_lang": "ja",
+        "original": "カサンドラ",
+        "translated": {
+          "ko": "카산드라",
+          "en": "Cassandra"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "surei",
+      "name": {
+        "original_lang": "ja",
+        "original": "スレイ",
+        "translated": {
+          "ko": "슬레이",
+          "en": "Slay"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "shinobu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シノブ",
+        "translated": {
+          "ko": "시노부",
+          "en": "Shinobu"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "sofia",
+      "name": {
+        "original_lang": "ja",
+        "original": "ソフィア",
+        "translated": {
+          "ko": "소피아",
+          "en": "Sophia"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "karen",
+      "name": {
+        "original_lang": "ja",
+        "original": "カレン",
+        "translated": {
+          "ko": "카렌",
+          "en": "Karen"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "urusura",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウルスラ",
+        "translated": {
+          "ko": "우르술라",
+          "en": "Ursula"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "uisupu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウィスプ",
+        "translated": {
+          "ko": "위스프",
+          "en": "Wisp"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "reicheru",
+      "name": {
+        "original_lang": "ja",
+        "original": "レイチェル",
+        "translated": {
+          "ko": "레이첼",
+          "en": "Rachel"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "roretta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロレッタ",
+        "translated": {
+          "ko": "로레타",
+          "en": "Loretta"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "herena",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヘレナ",
+        "translated": {
+          "ko": "헬레나",
+          "en": "Helena"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "derikku",
+      "name": {
+        "original_lang": "ja",
+        "original": "デリック",
+        "translated": {
+          "ko": "데릭",
+          "en": "Derrick"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "venessa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴェネッサ",
+        "translated": {
+          "ko": "베네사",
+          "en": "Vanessa"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "harorudo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハロルド",
+        "translated": {
+          "ko": "해럴드",
+          "en": "Harold"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "meberu",
+      "name": {
+        "original_lang": "ja",
+        "original": "メーベル",
+        "translated": {
+          "ko": "메벨",
+          "en": "Mabel"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "diana",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディアナ",
+        "translated": {
+          "ko": "디아나",
+          "en": "Diana"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "izaberu",
+      "name": {
+        "original_lang": "ja",
+        "original": "イザベル",
+        "translated": {
+          "ko": "이자벨",
+          "en": "Isabel"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "harietta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ハリエッタ",
+        "translated": {
+          "ko": "해리엇타",
+          "en": "Harietta"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "kuraudia",
+      "name": {
+        "original_lang": "ja",
+        "original": "クラウディア",
+        "translated": {
+          "ko": "클라우디아",
+          "en": "Claudia"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "marutina",
+      "name": {
+        "original_lang": "ja",
+        "original": "マルティナ",
+        "translated": {
+          "ko": "마르티나",
+          "en": "Martina"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "rusha",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルーシャ",
+        "translated": {
+          "ko": "루샤",
+          "en": "Rusha"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    },
+    {
+      "id": "uoruto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウォルト",
+        "translated": {
+          "ko": "월트",
+          "en": "Walt"
+        }
+      },
+      "first_appearance": {
+        "work": "sacred-blade"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.4gamer.net/games/501/G050136/20200406062/",
+      "title": "「セイクリッドブレイド」，世界観やキャラクターの情報が公開。声優サイン色紙プレゼントキャンペーンも開始",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
