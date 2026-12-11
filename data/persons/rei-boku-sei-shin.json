@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "rei-boku-sei-shin",
+  "slug": "kiyonobu-suzuki",
+  "name": {
+    "original_lang": "ja",
+    "original": "鈴木清信",
+    "latin": "Kiyonobu Suzuki",
+    "aliases": {
+      "ja": [
+        "すずききよのぶ"
+      ]
+    },
+    "translated": {
+      "ko": "스즈키 기요노부",
+      "en": "Kiyonobu Suzuki"
+    }
+  },
+  "gender": "male",
+  "birth": "1950-11-20",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E6%B8%85%E4%BF%A1"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E6%B8%85%E4%BF%A1",
+      "title": "鈴木清信",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/people.php?id=554",
+      "title": "Kiyonobu SUZUKI - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
