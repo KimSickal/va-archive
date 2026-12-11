@@ -1,0 +1,670 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "mars-red-tv",
+  "franchise_id": "mars-red",
+  "type": "anime_tv",
+  "title": {
+    "original_lang": "ja",
+    "original": "MARS RED",
+    "latin": "MARS RED",
+    "official": {
+      "en": "MARS RED"
+    },
+    "aliases": {
+      "ja": [
+        "マーズレッド"
+      ]
+    },
+    "translated": {
+      "ko": "MARS RED"
+    }
+  },
+  "order": 2,
+  "status": "finished",
+  "start_date": "2021-04-06",
+  "end_date": "2021-06-29",
+  "episodes": 13,
+  "studios": [
+    {
+      "original_lang": "en",
+      "original": "SIGNAL.MD",
+      "latin": "SIGNAL.MD",
+      "official": {
+        "ja": "SIGNAL.MD"
+      },
+      "translated": {
+        "ko": "시그널 엠디"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/MARS_RED",
+    "en": "https://en.wikipedia.org/wiki/Mars_Red"
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2021-04-06",
+      "source_refs": [
+        "s1",
+        "s2"
+      ],
+      "credits": [
+        {
+          "character": "ritsu-sei-shuu-ta-rou",
+          "person": "hata-chuu-yuu",
+          "role": "main",
+          "source_refs": [
+            "s2",
+            "s3",
+            "s6"
+          ]
+        },
+        {
+          "character": "zen-den-gi-shin",
+          "person": "shu-hou-bu-jun-ichi",
+          "role": "main",
+          "source_refs": [
+            "s2",
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "character": "san-jou-toku-ichi",
+          "person": "san-ji-kou-ichi",
+          "role": "main",
+          "source_refs": [
+            "s2",
+            "s3",
+            "s8"
+          ]
+        },
+        {
+          "character": "takeuchi",
+          "person": "shaku-den-shou",
+          "role": "main",
+          "source_refs": [
+            "s2",
+            "s3",
+            "s9"
+          ]
+        },
+        {
+          "character": "suwa",
+          "person": "rei-son-ken-ichi",
+          "role": "main",
+          "source_refs": [
+            "s2",
+            "s3",
+            "s10"
+          ]
+        },
+        {
+          "character": "chuu-tou-shuu-shi-jo",
+          "person": "ka-chuu-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s5",
+            "s3",
+            "s11"
+          ]
+        },
+        {
+          "character": "haku-rai-ki",
+          "person": "setsu-ryuu-fu-bi-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s5",
+            "s3",
+            "s12"
+          ]
+        },
+        {
+          "character": "defurotto",
+          "person": "taku-jou-miyuki",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s3",
+            "s13"
+          ]
+        },
+        {
+          "character": "kou",
+          "person": "kou-en-sai-you",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s3",
+            "s14"
+          ]
+        },
+        {
+          "character": "rufasu-guren",
+          "person": "ko-sen-shin",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s5",
+            "s3",
+            "s15"
+          ]
+        },
+        {
+          "character": "ten-man-oku-shin-shi-jo",
+          "person": "koku-ritsu-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s3",
+            "s16"
+          ]
+        },
+        {
+          "character": "sai-ga",
+          "person": "hachi-kan-anna",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s3",
+            "s17"
+          ]
+        },
+        {
+          "character": "shin-san",
+          "person": "rei-boku-ryou-ta",
+          "role": "supporting",
+          "source_refs": [
+            "s18",
+            "s3"
+          ]
+        },
+        {
+          "character": "san-jou-fu-shi",
+          "person": "tai-gen-sayaka",
+          "role": "minor",
+          "source_refs": [
+            "s19"
+          ]
+        },
+        {
+          "character": "ishikawa",
+          "person": "shou-san-you-shi",
+          "role": "minor",
+          "source_refs": [
+            "s20"
+          ]
+        },
+        {
+          "character": "onatsu",
+          "person": "gi-ryou-shi",
+          "role": "minor",
+          "source_refs": [
+            "s21"
+          ]
+        },
+        {
+          "character": "mei-ri",
+          "person": "koku-taku-tomoyo",
+          "role": "minor",
+          "source_refs": [
+            "s22"
+          ]
+        },
+        {
+          "character": "en",
+          "person": "tai-sei-sa-shoku",
+          "role": "minor",
+          "source_refs": [
+            "s23"
+          ]
+        },
+        {
+          "character": "ei-koku-shuku-jo-a",
+          "person": "wa-yuu-ki",
+          "role": "minor",
+          "source_refs": [
+            "s24"
+          ]
+        },
+        {
+          "character": "ei-koku-shuku-jo-b",
+          "person": "ka-son-ri-kei",
+          "role": "minor",
+          "source_refs": [
+            "s25"
+          ]
+        },
+        {
+          "character": "san-ta-rou",
+          "person": "chuu-son-kou-ju",
+          "role": "minor",
+          "source_refs": [
+            "s26"
+          ]
+        },
+        {
+          "character": "kou-den-shou-shou",
+          "person": "zoku-shin-ki-shi",
+          "role": "minor",
+          "source_refs": [
+            "s27"
+          ]
+        },
+        {
+          "character": "shi-min-b",
+          "person": "shitsu-gen-ki",
+          "role": "minor",
+          "source_refs": [
+            "s28"
+          ]
+        },
+        {
+          "character": "shou-sa",
+          "person": "shitsu-gen-ki",
+          "role": "minor",
+          "source_refs": [
+            "s28"
+          ]
+        },
+        {
+          "character": "sei-kichi",
+          "person": "ikki",
+          "role": "minor",
+          "source_refs": [
+            "s29"
+          ]
+        },
+        {
+          "character": "hen-shuu-chou",
+          "person": "gai-ki-yuu-ryou",
+          "role": "minor",
+          "source_refs": [
+            "s30",
+            "s3"
+          ]
+        },
+        {
+          "character": "vanpaiano-dan",
+          "person": "gai-ki-yuu-ryou",
+          "role": "minor",
+          "source_refs": [
+            "s30"
+          ]
+        },
+        {
+          "character": "kin-gou-tetsu-hei",
+          "person": "gai-ki-yuu-ryou",
+          "role": "minor",
+          "source_refs": [
+            "s30"
+          ]
+        },
+        {
+          "character": "shaku-san-chuu-shou",
+          "person": "i-gen-sei-mei",
+          "role": "minor",
+          "source_refs": [
+            "s31"
+          ]
+        },
+        {
+          "character": "chuu-nichi-tai-shi",
+          "person": "i-gen-sei-mei",
+          "role": "minor",
+          "source_refs": [
+            "s31"
+          ]
+        },
+        {
+          "character": "ken-shu-ba",
+          "person": "ka-tou-bi-sa",
+          "role": "minor",
+          "source_refs": [
+            "s32"
+          ]
+        },
+        {
+          "character": "tai-shi-fu-jin",
+          "person": "ka-tou-bi-sa",
+          "role": "minor",
+          "source_refs": [
+            "s32"
+          ]
+        },
+        {
+          "character": "you",
+          "person": "sen-sei-den-ka-kai",
+          "role": "minor",
+          "source_refs": [
+            "s33"
+          ]
+        },
+        {
+          "character": "san-ha-chuu-shou",
+          "person": "tai-ka-shou-shi",
+          "role": "minor",
+          "source_refs": [
+            "s34"
+          ]
+        },
+        {
+          "character": "bo-shin",
+          "person": "wa-yuu-ki",
+          "role": "minor",
+          "source_refs": [
+            "s24"
+          ]
+        },
+        {
+          "character": "okimura",
+          "person": "kazunari-koiso",
+          "role": "minor",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/MARS_RED",
+      "title": "MARS RED",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://marsred.tv/",
+      "title": "MARS RED 公式アニメサイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23889",
+      "title": "MARS RED (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/Mars_Red",
+      "title": "Mars Red",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s5",
+      "url": "https://natalie.mu/comic/news/381039",
+      "title": "「MARS RED」アニメオリジナルキャラに古川慎、折笠富美子・家中宏ら追加キャスト",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s6",
+      "url": "https://ja.wikipedia.org/wiki/%E7%95%A0%E4%B8%AD%E7%A5%90",
+      "title": "畠中祐",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s7",
+      "url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E9%83%A8%E9%A0%86%E4%B8%80",
+      "title": "諏訪部順一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s8",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%AF%BA%E5%AE%8F%E4%B8%80",
+      "title": "山寺宏一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s9",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%94%B0%E5%BD%B0",
+      "title": "石田彰",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s10",
+      "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9D%91%E5%81%A5%E4%B8%80",
+      "title": "鈴村健一",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s11",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%B6%E4%B8%AD%E5%AE%8F",
+      "title": "家中宏",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s12",
+      "url": "https://ja.wikipedia.org/wiki/%E6%8A%98%E7%AC%A0%E5%AF%8C%E7%BE%8E%E5%AD%90",
+      "title": "折笠富美子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s13",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%A2%E5%9F%8E%E3%81%BF%E3%82%86%E3%81%8D",
+      "title": "沢城みゆき",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s14",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%9E%A3%E5%BD%A9%E9%99%BD",
+      "title": "高垣彩陽",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s15",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E5%B7%9D%E6%85%8E",
+      "title": "古川慎",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s16",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9C%8B%E7%AB%8B%E5%B9%B8",
+      "title": "國立幸",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s17",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B7%BB%E3%82%A2%E3%83%B3%E3%83%8A",
+      "title": "八巻アンナ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s18",
+      "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E5%B4%9A%E6%B1%B0",
+      "title": "鈴木崚汰",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s19",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%8E%9F%E3%81%95%E3%82%84%E3%81%8B",
+      "title": "大原さやか",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s20",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E9%B7%B9%E5%BF%97",
+      "title": "松山鷹志",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s21",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AD%8F%E6%B6%BC%E5%AD%90",
+      "title": "魏涼子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s22",
+      "url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E6%B2%A2%E3%81%A8%E3%82%82%E3%82%88",
+      "title": "黒沢ともよ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s23",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%A5%BF%E6%B2%99%E7%B9%94",
+      "title": "大西沙織",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s24",
+      "url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E5%84%AA%E5%B8%8C",
+      "title": "和優希",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s25",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E6%9D%91%E6%A2%A8%E6%81%B5",
+      "title": "河村梨恵",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s26",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9D%91%E5%85%89%E6%A8%B9",
+      "title": "中村光樹",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s27",
+      "url": "https://ja.wikipedia.org/wiki/%E7%B2%9F%E6%B4%A5%E8%B2%B4%E5%97%A3",
+      "title": "粟津貴嗣",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s28",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AE%A4%E5%85%83%E6%B0%97",
+      "title": "室元気",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s29",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%83%E3%82%AD_%28%E5%A3%B0%E5%84%AA%29",
+      "title": "イッキ (声優)",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s30",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E5%B4%8E%E5%8F%8B%E4%BA%AE",
+      "title": "外崎友亮",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s31",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8E%9F%E6%AD%A3%E6%98%8E",
+      "title": "伊原正明",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s32",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E7%BE%8E%E4%BD%90",
+      "title": "加藤美佐",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s33",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E4%BA%95%E7%94%B0%E5%A4%8F%E6%B5%B7",
+      "title": "川井田夏海",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s34",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%B8%8B%E6%98%8C%E4%B9%8B",
+      "title": "大下昌之",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-11"
+    },
+    "skill_version": "0.10.0"
+  }
+}

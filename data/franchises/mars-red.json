@@ -1,0 +1,726 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "mars-red",
+  "title": {
+    "original_lang": "ja",
+    "original": "MARS RED",
+    "latin": "MARS RED",
+    "official": {
+      "en": "MARS RED"
+    },
+    "aliases": {
+      "ja": [
+        "マーズレッド",
+        "マズレ"
+      ]
+    },
+    "translated": {
+      "ko": "MARS RED"
+    }
+  },
+  "original_media": "other",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/MARS_RED",
+    "en": "https://en.wikipedia.org/wiki/Mars_Red"
+  },
+  "characters": [
+    {
+      "id": "ritsu-sei-shuu-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "栗栖秀太郎",
+        "latin": "Shutaro Kurusu",
+        "aliases": {
+          "ja": [
+            "くるすしゅうたろう"
+          ]
+        },
+        "translated": {
+          "ko": "쿠루스 슈타로",
+          "en": "Shutaro Kurusu"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-zerokikan-nippo"
+      },
+      "image": {
+        "url": "https://marsred.tv/assets/img/defaults/character/chara_kurusu.png",
+        "page_url": "https://marsred.tv/#!homeCharacter",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "© 藤沢文翁／SIGNAL.MD／MARS RED製作委員会"
+      }
+    },
+    {
+      "id": "zen-den-gi-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "前田義信",
+        "latin": "Yoshinobu Maeda",
+        "aliases": {
+          "ja": [
+            "まえだよしのぶ"
+          ]
+        },
+        "translated": {
+          "ko": "마에다 요시노부",
+          "en": "Yoshinobu Maeda"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-zerokikan-nippo"
+      },
+      "image": {
+        "url": "https://marsred.tv/assets/img/defaults/character/chara_maeda.png",
+        "page_url": "https://marsred.tv/#!homeCharacter",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "© 藤沢文翁／SIGNAL.MD／MARS RED製作委員会"
+      }
+    },
+    {
+      "id": "san-jou-toku-ichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "山上徳一",
+        "latin": "Tokuichi Yamagami",
+        "aliases": {
+          "ja": [
+            "やまがみとくいち"
+          ]
+        },
+        "translated": {
+          "ko": "야마가미 토쿠이치",
+          "en": "Tokuichi Yamagami"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-zerokikan-nippo"
+      },
+      "image": {
+        "url": "https://marsred.tv/assets/img/defaults/character/chara_yamagami.png",
+        "page_url": "https://marsred.tv/#!homeCharacter",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "© 藤沢文翁／SIGNAL.MD／MARS RED製作委員会"
+      }
+    },
+    {
+      "id": "takeuchi",
+      "name": {
+        "original_lang": "ja",
+        "original": "タケウチ",
+        "latin": "Takeuchi",
+        "translated": {
+          "ko": "타케우치",
+          "en": "Takeuchi"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-zerokikan-nippo"
+      },
+      "image": {
+        "url": "https://marsred.tv/assets/img/defaults/character/chara_takeuchi.png",
+        "page_url": "https://marsred.tv/#!homeCharacter",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "© 藤沢文翁／SIGNAL.MD／MARS RED製作委員会"
+      }
+    },
+    {
+      "id": "suwa",
+      "name": {
+        "original_lang": "ja",
+        "original": "スワ",
+        "latin": "Suwa",
+        "translated": {
+          "ko": "스와",
+          "en": "Suwa"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-zerokikan-nippo"
+      },
+      "image": {
+        "url": "https://marsred.tv/assets/img/defaults/character/chara_suwa.png",
+        "page_url": "https://marsred.tv/#!homeCharacter",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "© 藤沢文翁／SIGNAL.MD／MARS RED製作委員会"
+      }
+    },
+    {
+      "id": "chuu-tou-shuu-shi-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "中島宗之助",
+        "latin": "Sonosuke Nakajima",
+        "aliases": {
+          "ja": [
+            "なかじまそうのすけ"
+          ]
+        },
+        "translated": {
+          "ko": "나카지마 소노스케",
+          "en": "Sonosuke Nakajima"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      },
+      "image": {
+        "url": "https://marsred.tv/assets/img/defaults/character/chara_nakajima.png",
+        "page_url": "https://marsred.tv/#!homeCharacter",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "© 藤沢文翁／SIGNAL.MD／MARS RED製作委員会"
+      }
+    },
+    {
+      "id": "haku-rai-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "白瀬葵",
+        "latin": "Aoi Shirase",
+        "aliases": {
+          "ja": [
+            "しらせあおい"
+          ]
+        },
+        "translated": {
+          "ko": "시라세 아오이",
+          "en": "Aoi Shirase"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      },
+      "image": {
+        "url": "https://marsred.tv/assets/img/defaults/character/chara_shirase.png",
+        "page_url": "https://marsred.tv/#!homeCharacter",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "© 藤沢文翁／SIGNAL.MD／MARS RED製作委員会"
+      }
+    },
+    {
+      "id": "defurotto",
+      "name": {
+        "original_lang": "ja",
+        "original": "デフロット",
+        "latin": "Defrott",
+        "translated": {
+          "ko": "데프롯",
+          "en": "Defrott"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      },
+      "image": {
+        "url": "https://marsred.tv/assets/img/defaults/character/chara_deflot.png",
+        "page_url": "https://marsred.tv/#!homeCharacter",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "© 藤沢文翁／SIGNAL.MD／MARS RED製作委員会"
+      }
+    },
+    {
+      "id": "kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "岬",
+        "latin": "Misaki",
+        "aliases": {
+          "ja": [
+            "中島岬"
+          ]
+        },
+        "translated": {
+          "ko": "미사키",
+          "en": "Misaki"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      },
+      "image": {
+        "url": "https://marsred.tv/assets/img/defaults/character/chara_misaki.png",
+        "page_url": "https://marsred.tv/#!homeCharacter",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "© 藤沢文翁／SIGNAL.MD／MARS RED製作委員会"
+      }
+    },
+    {
+      "id": "rufasu-guren",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルーファス・グレン",
+        "latin": "Rufus Glenn",
+        "translated": {
+          "ko": "루퍼스 글렌",
+          "en": "Rufus Glenn"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      },
+      "image": {
+        "url": "https://marsred.tv/assets/img/defaults/character/chara_rufas.png",
+        "page_url": "https://marsred.tv/#!homeCharacter",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "© 藤沢文翁／SIGNAL.MD／MARS RED製作委員会"
+      }
+    },
+    {
+      "id": "ten-man-oku-shin-shi-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "天満屋慎之助",
+        "latin": "Shinnosuke Tenmanya",
+        "translated": {
+          "ko": "텐마야 신노스케",
+          "en": "Shinnosuke Tenmanya"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      },
+      "image": {
+        "url": "https://marsred.tv/assets/img/defaults/character/chara_tenmaya.png",
+        "page_url": "https://marsred.tv/#!homeCharacter",
+        "source_ref": "s2",
+        "license": "official_promotional",
+        "credit": "© 藤沢文翁／SIGNAL.MD／MARS RED製作委員会"
+      }
+    },
+    {
+      "id": "sai-ga",
+      "name": {
+        "original_lang": "ja",
+        "original": "彩芽",
+        "translated": {
+          "ko": "아야메",
+          "en": "Ayame"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      }
+    },
+    {
+      "id": "shin-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "森山",
+        "latin": "Moriyama",
+        "translated": {
+          "ko": "모리야마",
+          "en": "Moriyama"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      }
+    },
+    {
+      "id": "san-jou-fu-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "山上富子",
+        "translated": {
+          "ko": "야마가미 토미코",
+          "en": "Tomiko Yamagami"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      }
+    },
+    {
+      "id": "ishikawa",
+      "name": {
+        "original_lang": "ja",
+        "original": "イシカワ",
+        "translated": {
+          "ko": "이시카와",
+          "en": "Ishikawa"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      }
+    },
+    {
+      "id": "onatsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "おなつ",
+        "translated": {
+          "ko": "오나츠",
+          "en": "Onatsu"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      }
+    },
+    {
+      "id": "mei-ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "明里",
+        "translated": {
+          "ko": "아케사토",
+          "en": "Akesato"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      }
+    },
+    {
+      "id": "en",
+      "name": {
+        "original_lang": "ja",
+        "original": "苑",
+        "translated": {
+          "ko": "소노",
+          "en": "Sono"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      }
+    },
+    {
+      "id": "ei-koku-shuku-jo-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "英国淑女A",
+        "translated": {
+          "ko": "영국 숙녀 A",
+          "en": "English Lady A"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ei-koku-shuku-jo-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "英国淑女B",
+        "translated": {
+          "ko": "영국 숙녀 B",
+          "en": "English Lady B"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "san-ta-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "三太郎",
+        "translated": {
+          "ko": "산타로",
+          "en": "Santaro"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      }
+    },
+    {
+      "id": "kou-den-shou-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "高田少将",
+        "translated": {
+          "ko": "타카다 소장",
+          "en": "Major General Takada"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      }
+    },
+    {
+      "id": "shi-min-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "市民B",
+        "translated": {
+          "ko": "시민 B",
+          "en": "Citizen B"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "shou-sa",
+      "name": {
+        "original_lang": "ja",
+        "original": "少佐",
+        "translated": {
+          "ko": "소좌",
+          "en": "Major"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "sei-kichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "政吉",
+        "translated": {
+          "ko": "마사키치",
+          "en": "Masakichi"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      }
+    },
+    {
+      "id": "hen-shuu-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "編集長",
+        "translated": {
+          "ko": "편집장",
+          "en": "Chief Editor"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "vanpaiano-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴァンパイアの男",
+        "translated": {
+          "ko": "뱀파이어 남자",
+          "en": "Vampire Man"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kin-gou-tetsu-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "金剛鉄平",
+        "translated": {
+          "ko": "곤고 텟페이",
+          "en": "Teppei Kongo"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      }
+    },
+    {
+      "id": "shaku-san-chuu-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "石山中将",
+        "translated": {
+          "ko": "이시야마 중장",
+          "en": "Lieutenant General Ishiyama"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      }
+    },
+    {
+      "id": "chuu-nichi-tai-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "駐日大使",
+        "translated": {
+          "ko": "주일 대사",
+          "en": "Ambassador to Japan"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "ken-shu-ba",
+      "name": {
+        "original_lang": "ja",
+        "original": "遣手婆",
+        "translated": {
+          "ko": "유곽 관리 노파",
+          "en": "Brothel Madam"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "tai-shi-fu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "大使夫人",
+        "translated": {
+          "ko": "대사 부인",
+          "en": "Ambassador's Wife"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "you",
+      "name": {
+        "original_lang": "ja",
+        "original": "葉",
+        "translated": {
+          "ko": "요",
+          "en": "Yo"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      }
+    },
+    {
+      "id": "san-ha-chuu-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "三波中将",
+        "translated": {
+          "ko": "미나미 중장",
+          "en": "Lieutenant General Minami"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      }
+    },
+    {
+      "id": "bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "母親",
+        "translated": {
+          "ko": "어머니",
+          "en": "Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "okimura",
+      "name": {
+        "original_lang": "en",
+        "original": "Okimura",
+        "latin": "Okimura",
+        "translated": {
+          "ja": "オキムラ",
+          "ko": "오키무라"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-tv"
+      }
+    },
+    {
+      "id": "ketsu-jou-hachi-bou",
+      "name": {
+        "original_lang": "ja",
+        "original": "結城八房",
+        "latin": "Yatsufusa Yuki",
+        "translated": {
+          "ko": "유키 야츠후사",
+          "en": "Yatsufusa Yuki"
+        }
+      },
+      "first_appearance": {
+        "work": "mars-red-kawataredoki-no-uta"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/MARS_RED",
+      "title": "MARS RED",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://marsred.tv/",
+      "title": "MARS RED 公式アニメサイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23889",
+      "title": "MARS RED (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://web.archive.org/web/20220628070504/https://marsred-game.net/",
+      "title": "MARS RED ～彼ハ誰時ノ詩～（マズトキ）：公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s5",
+      "url": "https://en.wikipedia.org/wiki/Mars_Red",
+      "title": "Mars Red",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
