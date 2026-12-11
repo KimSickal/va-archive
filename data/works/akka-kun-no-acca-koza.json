@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "akka-kun-no-acca-koza",
+  "franchise_id": "acca-13-ku-kansatsu-ka",
+  "type": "anime_ona",
+  "title": {
+    "original_lang": "ja",
+    "original": "アッカァくんのACCA講座",
+    "aliases": {
+      "ja": [
+        "あっかぁくんのACCAこうざ"
+      ]
+    },
+    "translated": {
+      "ko": "아카 군의 ACCA 강좌",
+      "en": "Akka-kun's ACCA Lecture"
+    }
+  },
+  "order": 1,
+  "status": "finished",
+  "start_date": "2016-11-11",
+  "end_date": "2016-12-21",
+  "episodes": 10,
+  "studios": [
+    {
+      "original_lang": "ja",
+      "original": "ダブトゥーンスタジオ",
+      "latin": "W-Toon Studio",
+      "aliases": {
+        "en": [
+          "W-Toon Studio"
+        ]
+      },
+      "translated": {
+        "ko": "더블유툰 스튜디오"
+      }
+    }
+  ],
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2016-11-11",
+      "source_refs": [
+        "s1",
+        "s2"
+      ],
+      "credits": [
+        {
+          "character": "akkakun",
+          "person": "son-rai-ho",
+          "role": "supporting",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://web.archive.org/web/20250418235436/https://acca-anime.com/news/archives/348",
+      "title": "オリジナルTwitterアニメ「アッカァくんのACCA講座」連載開始のお知らせ – TVアニメ『ACCA13区監察課』公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://web.archive.org/web/20260707102632/https://acca-anime.com/world/accakun.php",
+      "title": "アッカァくんのACCA講座 | TVアニメ『ACCA13区監察課』公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E7%80%AC%E6%AD%A9",
+      "title": "村瀬歩",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-12"
+    },
+    "skill_version": "0.10.0"
+  }
+}

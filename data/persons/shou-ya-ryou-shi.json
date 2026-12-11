@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-ya-ryou-shi",
+  "slug": "ryoko-ono",
+  "name": {
+    "original_lang": "ja",
+    "original": "小野涼子",
+    "latin": "Ryoko Ono",
+    "aliases": {
+      "ja": [
+        "おのりょうこ"
+      ],
+      "en": [
+        "Ono Ryoko"
+      ]
+    },
+    "translated": {
+      "ko": "오노 료코"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1977-06-22",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E6%B6%BC%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E6%B6%BC%E5%AD%90",
+      "title": "小野涼子",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shin-nichi-sai-shi",
+  "slug": "hinako-mori",
+  "name": {
+    "original_lang": "ja",
+    "original": "森日菜子",
+    "latin": "Hinako Mori",
+    "aliases": {
+      "en": [
+        "Mori Hinako"
+      ]
+    },
+    "translated": {
+      "ko": "모리 히나코"
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%95%B0%E4%B8%96%E7%95%8C%E9%A3%9F%E5%A0%82",
+      "title": "異世界食堂",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/List_of_Restaurant_to_Another_World_characters",
+      "title": "List of Restaurant to Another World characters",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

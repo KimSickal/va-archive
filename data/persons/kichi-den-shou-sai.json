@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kichi-den-shou-sai",
+  "slug": "katsuya-yoshida",
+  "name": {
+    "original_lang": "ja",
+    "original": "吉田勝哉",
+    "latin": "Katsuya Yoshida",
+    "aliases": {
+      "ja": [
+        "よしだかつや"
+      ],
+      "en": [
+        "Yoshida Katsuya"
+      ]
+    },
+    "translated": {
+      "ko": "요시다 카츠야"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E5%8B%9D%E5%93%89"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E5%8B%9D%E5%93%89",
+      "title": "吉田勝哉",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
