@@ -1,0 +1,172 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "solo-leveling-arise",
+  "franchise_id": "solo-leveling",
+  "type": "game",
+  "title": {
+    "original_lang": "ko",
+    "original": "나 혼자만 레벨업:어라이즈",
+    "official": {
+      "ja": "俺だけレベルアップな件：ARISE",
+      "en": "Solo Leveling: Arise"
+    },
+    "aliases": {
+      "ja": [
+        "俺アラ"
+      ]
+    }
+  },
+  "order": 4,
+  "status": "live_service",
+  "start_date": "2024-05-08",
+  "developers": [
+    {
+      "original_lang": "ko",
+      "original": "넷마블네오",
+      "latin": "Netmarble Neo",
+      "official": {
+        "ja": "ネットマーブルネオ",
+        "en": "Netmarble Neo"
+      }
+    }
+  ],
+  "platforms": [
+    "ios",
+    "android",
+    "pc"
+  ],
+  "publishers": [
+    {
+      "original_lang": "ko",
+      "original": "넷마블",
+      "latin": "Netmarble",
+      "official": {
+        "ja": "ネットマーブル",
+        "en": "Netmarble"
+      }
+    }
+  ],
+  "cast_follows_anime": true,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2024-05-08",
+      "credits": [
+        {
+          "character": "ema-roran",
+          "person": "fairuzuai",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ],
+          "verification": "unverified",
+          "note": {
+            "original_lang": "ja",
+            "original": "ゲームオリジナルキャラクター",
+            "translations": {
+              "ko": "게임 오리지널 캐릭터",
+              "en": "Game-original character"
+            },
+            "translated": [
+              "ko",
+              "en"
+            ]
+          }
+        },
+        {
+          "character": "baruka",
+          "person": "shou-rin-sen-kou",
+          "role": "minor",
+          "source_refs": [
+            "s4"
+          ]
+        },
+        {
+          "character": "kana",
+          "person": "shaku-sen-yuu-i",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1",
+        "s2",
+        "s6"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BF%BA%E3%81%A0%E3%81%91%E3%83%AC%E3%83%99%E3%83%AB%E3%82%A2%E3%83%83%E3%83%97%E3%81%AA%E4%BB%B6",
+      "title": "俺だけレベルアップな件 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.famitsu.com/article/202405/4534",
+      "title": "『俺だけレベルアップな件：ARISE』サービス開始。142億PV超の人気ウェブトゥーンがアクションRPGに、事前登録者数は1500万人を突破",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://altema.jp/oreara/seiyuu",
+      "title": "【俺アラ】声優・CV一覧【俺だけレベルアップな件アライズ】 - アルテマ",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E5%8D%83%E6%99%83",
+      "title": "小林千晃 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B7%9D%E7%94%B1%E4%BE%9D",
+      "title": "石川由依 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s6",
+      "url": "https://www.gamedeveloper.com/press-release/netmarble-launches-solo-leveling-arise-worldwide-on-mobile-and-pc",
+      "title": "Netmarble Launches Solo Leveling: ARISE Worldwide on Mobile and PC",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14"
+    },
+    "skill_version": "0.10.0"
+  }
+}

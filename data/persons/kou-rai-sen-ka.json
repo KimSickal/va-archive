@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kou-rai-sen-ka",
+  "slug": "chinatsu-hirose",
+  "name": {
+    "original_lang": "ja",
+    "original": "廣瀬千夏",
+    "latin": "Chinatsu Hirose",
+    "aliases": {
+      "ja": [
+        "ひろせちなつ"
+      ]
+    },
+    "translated": {
+      "ko": "히로세 지나쓰",
+      "en": "Chinatsu Hirose"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "2000-08-25",
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "アトミックモンキー",
+        "latin": "Atomic Monkey"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%BB%A3%E7%80%AC%E5%8D%83%E5%A4%8F"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BB%A3%E7%80%AC%E5%8D%83%E5%A4%8F",
+      "title": "廣瀬千夏 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
