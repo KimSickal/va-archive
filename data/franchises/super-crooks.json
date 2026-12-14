@@ -1,0 +1,451 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "super-crooks",
+  "title": {
+    "original_lang": "ja",
+    "original": "スーパー・クルックス",
+    "latin": "Super Crooks",
+    "official": {
+      "ko": "슈퍼크룩스",
+      "en": "Super Crooks"
+    },
+    "aliases": {
+      "en": [
+        "Supercrooks",
+        "SUPER CROOKS"
+      ]
+    }
+  },
+  "original_media": "other",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%BB%E3%82%AF%E3%83%AB%E3%83%83%E3%82%AF%E3%82%B9",
+    "en": "https://en.wikipedia.org/wiki/Super_Crooks"
+  },
+  "characters": [
+    {
+      "id": "joni-boruto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョニー・ボルト",
+        "latin": "Johnny Bolt",
+        "official": {
+          "ko": "조니 볼트",
+          "en": "Johnny Bolt"
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    },
+    {
+      "id": "keishi-an",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケイシー・アン",
+        "latin": "Kasey Ann",
+        "official": {
+          "ko": "케이시",
+          "en": "Kasey Ann"
+        },
+        "aliases": {
+          "ja": [
+            "ケイシー"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    },
+    {
+      "id": "kamain",
+      "name": {
+        "original_lang": "ja",
+        "original": "カーマイン",
+        "latin": "Carmine",
+        "official": {
+          "ko": "카마인",
+          "en": "Carmine"
+        },
+        "aliases": {
+          "ja": [
+            "ザ・ヒート"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    },
+    {
+      "id": "joshu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョシュ",
+        "latin": "Josh",
+        "official": {
+          "en": "Josh"
+        },
+        "aliases": {
+          "ja": [
+            "ザ・ゴースト"
+          ],
+          "ko": [
+            "조시",
+            "고스트"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    },
+    {
+      "id": "tk-makkeibu",
+      "name": {
+        "original_lang": "ja",
+        "original": "TK・マッケイブ",
+        "latin": "TK McCabe",
+        "official": {
+          "ko": "TK",
+          "en": "TK McCabe"
+        },
+        "aliases": {
+          "ko": [
+            "TK 맥케이브"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    },
+    {
+      "id": "rodi-dizeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロディ・ディーゼル",
+        "latin": "Roddy Diesel",
+        "official": {
+          "en": "Roddy Diesel"
+        },
+        "aliases": {
+          "ko": [
+            "로디 디젤"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    },
+    {
+      "id": "sami-dizeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "サミー・ディーゼル",
+        "latin": "Sammy Diesel",
+        "official": {
+          "en": "Sammy Diesel"
+        },
+        "aliases": {
+          "ko": [
+            "새미 디젤",
+            "셰미 디젤"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    },
+    {
+      "id": "foakyasuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "フォアキャスト",
+        "latin": "Forecast",
+        "official": {
+          "en": "Forecast"
+        },
+        "aliases": {
+          "ko": [
+            "포어캐스트",
+            "폴캐스트"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    },
+    {
+      "id": "puretorian",
+      "name": {
+        "original_lang": "ja",
+        "original": "プレトリアン",
+        "latin": "The Praetorian",
+        "official": {
+          "ko": "프리토리언",
+          "en": "The Praetorian"
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    },
+    {
+      "id": "guradieta",
+      "name": {
+        "original_lang": "ja",
+        "original": "グラディエーター",
+        "latin": "The Gladiator",
+        "official": {
+          "ko": "글래디에이터",
+          "en": "The Gladiator"
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    },
+    {
+      "id": "kurisutofa-mattsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "クリストファー・マッツ",
+        "latin": "Christopher Matts",
+        "official": {
+          "en": "Christopher Matts"
+        },
+        "aliases": {
+          "ja": [
+            "ザ・バスタード"
+          ],
+          "ko": [
+            "크리스토퍼 매츠",
+            "베스터드"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    },
+    {
+      "id": "saramanda",
+      "name": {
+        "original_lang": "ja",
+        "original": "サラマンダー",
+        "latin": "The Salamander",
+        "official": {
+          "en": "The Salamander"
+        },
+        "aliases": {
+          "ko": [
+            "샐러맨더"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    },
+    {
+      "id": "janisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャニス",
+        "translated": {
+          "ko": "재니스",
+          "en": "Janis"
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    },
+    {
+      "id": "jonino-bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョニーの母親",
+        "translated": {
+          "ko": "조니의 어머니",
+          "en": "Johnny's Mother"
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      },
+      "nameless": true
+    },
+    {
+      "id": "deibu",
+      "name": {
+        "original_lang": "ja",
+        "original": "デイブ",
+        "translated": {
+          "ko": "데이브",
+          "en": "Dave"
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    },
+    {
+      "id": "rababoru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラバーボール",
+        "translated": {
+          "ko": "러버볼",
+          "en": "Rubber Ball"
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    },
+    {
+      "id": "kan-kou-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "観光客",
+        "translated": {
+          "ko": "관광객",
+          "en": "Tourist"
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kismet",
+      "name": {
+        "original_lang": "en",
+        "original": "Kismet",
+        "latin": "Kismet",
+        "translated": {
+          "ja": "キスメット",
+          "ko": "키스멧"
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    },
+    {
+      "id": "frostbite",
+      "name": {
+        "original_lang": "en",
+        "original": "Frostbite",
+        "latin": "Frostbite",
+        "translated": {
+          "ja": "フロストバイト",
+          "ko": "프로스트바이트"
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    },
+    {
+      "id": "flare",
+      "name": {
+        "original_lang": "en",
+        "original": "Flare",
+        "latin": "Flare",
+        "translated": {
+          "ja": "フレア",
+          "ko": "플레어"
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    },
+    {
+      "id": "transmit",
+      "name": {
+        "original_lang": "en",
+        "original": "Transmit",
+        "latin": "Transmit",
+        "translated": {
+          "ja": "トランスミット",
+          "ko": "트랜스밋"
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    },
+    {
+      "id": "lady-liberty",
+      "name": {
+        "original_lang": "en",
+        "original": "Lady Liberty",
+        "latin": "Lady Liberty",
+        "translated": {
+          "ja": "レディ・リバティ",
+          "ko": "레이디 리버티"
+        }
+      },
+      "first_appearance": {
+        "work": "super-crooks-ona"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%BB%E3%82%AF%E3%83%AB%E3%83%83%E3%82%AF%E3%82%B9",
+      "title": "スーパー・クルックス",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.netflix.com/kr/title/81034907",
+      "title": "슈퍼크룩스, 지금 시청하세요 | 넷플릭스 공식 사이트",
+      "publisher": "broadcaster",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24454",
+      "title": "Super Crooks (ONA) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://namu.wiki/w/%EC%8A%88%ED%8D%BC%ED%81%AC%EB%A3%A9%EC%8A%A4",
+      "title": "슈퍼크룩스 - 나무위키",
+      "publisher": "namuwiki",
+      "tier": 3,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s5",
+      "url": "https://onnada.com/anime/4846",
+      "title": "슈퍼크룩스 | 애니정보 온나다",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
