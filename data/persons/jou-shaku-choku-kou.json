@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "jou-shaku-choku-kou",
+  "slug": "naoyuki-ageishi",
+  "name": {
+    "original_lang": "ja",
+    "original": "上石直行",
+    "latin": "Naoyuki Ageishi",
+    "aliases": {
+      "ja": [
+        "あげいしなおゆき"
+      ]
+    },
+    "translated": {
+      "ko": "아게이시 나오유키",
+      "en": "Naoyuki Ageishi"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "agencies": [
+    {
+      "name": {
+        "original_lang": "ja",
+        "original": "レオパード・スティール",
+        "latin": "Leopard Steel"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%9F%B3%E7%9B%B4%E8%A1%8C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%9F%B3%E7%9B%B4%E8%A1%8C",
+      "title": "上石直行 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
