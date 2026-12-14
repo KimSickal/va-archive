@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "boku-son-sei-shi",
+  "slug": "yasushi-kimura",
+  "name": {
+    "original_lang": "ja",
+    "original": "木村靖司",
+    "latin": "Yasushi Kimura",
+    "official": {
+      "ko": "키무라 야스시"
+    },
+    "aliases": {
+      "ja": [
+        "きむらやすし"
+      ]
+    },
+    "translated": {
+      "en": "Yasushi Kimura"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1962-04-04",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9D%91%E9%9D%96%E5%8F%B8"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9D%91%E9%9D%96%E5%8F%B8",
+      "title": "木村靖司",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.netflix.com/kr/title/81034907",
+      "title": "슈퍼크룩스, 지금 시청하세요 | 넷플릭스 공식 사이트",
+      "publisher": "broadcaster",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
