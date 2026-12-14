@@ -1,0 +1,542 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "helios-rising-heroes",
+  "title": {
+    "original_lang": "ja",
+    "original": "エリオスライジングヒーローズ",
+    "latin": "HELIOS Rising Heroes",
+    "official": {
+      "en": "HELIOS Rising Heroes"
+    },
+    "aliases": {
+      "ja": [
+        "エリオスR"
+      ]
+    },
+    "translated": {
+      "ko": "엘리오스 라이징 히어로즈"
+    }
+  },
+  "original_media": "game",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AA%E3%82%AA%E3%82%B9%E3%83%A9%E3%82%A4%E3%82%B8%E3%83%B3%E3%82%B0%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%BA"
+  },
+  "characters": [
+    {
+      "id": "hou-akira",
+      "name": {
+        "original_lang": "ja",
+        "original": "鳳アキラ",
+        "latin": "Akira Otori",
+        "official": {
+          "en": "Akira Otori"
+        },
+        "aliases": {
+          "ja": [
+            "おおとりあきら"
+          ]
+        },
+        "translated": {
+          "ko": "오토리 아키라"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "uiru-supurauto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウィル・スプラウト",
+        "latin": "Will Sprout",
+        "official": {
+          "en": "Will Sprout"
+        },
+        "translated": {
+          "ko": "윌 스프라우트"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "jo-getsu-ren",
+      "name": {
+        "original_lang": "ja",
+        "original": "如月レン",
+        "latin": "Ren Kisaragi",
+        "official": {
+          "en": "Ren Kisaragi"
+        },
+        "aliases": {
+          "ja": [
+            "きさらぎれん"
+          ]
+        },
+        "translated": {
+          "ko": "키사라기 렌"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "gasuto-adora",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガスト・アドラー",
+        "latin": "Gast Adler",
+        "official": {
+          "en": "Gast Adler"
+        },
+        "translated": {
+          "ko": "가스트 아들러"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "reonarudo-raito-jr",
+      "name": {
+        "original_lang": "ja",
+        "original": "レオナルド・ライト・Jr",
+        "latin": "Leonard Wright, Jr.",
+        "official": {
+          "en": "Leonard Wright, Jr."
+        },
+        "translated": {
+          "ko": "레오나르도 라이트 주니어"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "feisu-bimusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "フェイス・ビームス",
+        "latin": "Faith Beams",
+        "official": {
+          "en": "Faith Beams"
+        },
+        "translated": {
+          "ko": "페이스 빔스"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "gurei-rivasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "グレイ・リヴァース",
+        "latin": "Gray Reverse",
+        "official": {
+          "en": "Gray Reverse"
+        },
+        "translated": {
+          "ko": "그레이 리버스"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "biri-waizu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ビリー・ワイズ",
+        "latin": "Billy Wise",
+        "official": {
+          "en": "Billy Wise"
+        },
+        "translated": {
+          "ko": "빌리 와이즈"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "buraddo-bimusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブラッド・ビームス",
+        "latin": "Brad Beams",
+        "official": {
+          "en": "Brad Beams"
+        },
+        "translated": {
+          "ko": "브래드 빔스"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "osuka-beiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "オスカー・ベイル",
+        "latin": "Oscar Bale",
+        "official": {
+          "en": "Oscar Bale"
+        },
+        "translated": {
+          "ko": "오스카 베일"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "vikuta-varentain",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴィクター・ヴァレンタイン",
+        "latin": "Victor Valentine",
+        "official": {
+          "en": "Victor Valentine"
+        },
+        "translated": {
+          "ko": "빅터 밸런타인"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "marion-buraisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリオン・ブライス",
+        "latin": "Marion Blythe",
+        "official": {
+          "en": "Marion Blythe"
+        },
+        "translated": {
+          "ko": "매리언 블라이스"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "kisu-makkusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "キース・マックス",
+        "latin": "Keith Max",
+        "official": {
+          "en": "Keith Max"
+        },
+        "translated": {
+          "ko": "키스 맥스"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "dino-arubani",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディノ・アルバーニ",
+        "latin": "Dino Albani",
+        "official": {
+          "en": "Dino Albani"
+        },
+        "translated": {
+          "ko": "디노 알바니"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "asshu-oruburaito",
+      "name": {
+        "original_lang": "ja",
+        "original": "アッシュ・オルブライト",
+        "latin": "Asch Albright",
+        "official": {
+          "en": "Asch Albright"
+        },
+        "translated": {
+          "ko": "애시 올브라이트"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "jei-kiddoman",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジェイ・キッドマン",
+        "latin": "Jay Kidman",
+        "official": {
+          "en": "Jay Kidman"
+        },
+        "translated": {
+          "ko": "제이 키드먼"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "seiji-sukaiforu",
+      "name": {
+        "original_lang": "ja",
+        "original": "セイジ・スカイフォール",
+        "latin": "Sage Skyfall",
+        "official": {
+          "en": "Sage Skyfall"
+        },
+        "translated": {
+          "ko": "세이지 스카이폴"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "niko",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニコ",
+        "latin": "Nico",
+        "official": {
+          "en": "Nico"
+        },
+        "translated": {
+          "ko": "니코"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "judo-aresu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジュード・アレス",
+        "latin": "Jude Ares",
+        "official": {
+          "en": "Jude Ares"
+        },
+        "translated": {
+          "ko": "주드 아레스"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "bianki-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ビアンキ・ロウ",
+        "latin": "Bianchi Law",
+        "official": {
+          "en": "Bianchi Law"
+        },
+        "translated": {
+          "ko": "비앙키 로우"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "robin-guddoueza",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロビン・グッドウェザー",
+        "translated": {
+          "ko": "로빈 굿웨더",
+          "en": "Robin Goodweather"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "nova-samafirudo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ノヴァ・サマーフィールド",
+        "latin": "Nova Summerfield",
+        "official": {
+          "en": "Nova Summerfield"
+        },
+        "translated": {
+          "ko": "노바 서머필드"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "riri-makkuin",
+      "name": {
+        "original_lang": "ja",
+        "original": "リリー・マックイーン",
+        "latin": "Lily McQueen",
+        "official": {
+          "en": "Lily McQueen"
+        },
+        "translated": {
+          "ko": "릴리 매퀸"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "jakku-02",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャック02",
+        "latin": "Jack02",
+        "official": {
+          "en": "Jack02"
+        },
+        "translated": {
+          "ko": "잭 02"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "jakurin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャクリーン",
+        "latin": "Jacqueline",
+        "official": {
+          "en": "Jacqueline"
+        },
+        "translated": {
+          "ko": "재클린"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "shiriusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シリウス",
+        "latin": "Sirius",
+        "official": {
+          "en": "Sirius"
+        },
+        "translated": {
+          "ko": "시리우스"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "シン",
+        "latin": "Shin",
+        "official": {
+          "en": "Shin"
+        },
+        "translated": {
+          "ko": "신"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    },
+    {
+      "id": "shamusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャムス",
+        "latin": "Siams",
+        "official": {
+          "en": "Siams"
+        },
+        "translated": {
+          "ko": "샴스"
+        }
+      },
+      "first_appearance": {
+        "work": "helios-rising-heroes"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://helios-r.jp/characters/",
+      "title": "CHARACTER | エリオスライジングヒーローズ（エリオスR）公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AA%E3%82%AA%E3%82%B9%E3%83%A9%E3%82%A4%E3%82%B8%E3%83%B3%E3%82%B0%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%BA",
+      "title": "エリオスライジングヒーローズ - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s3",
+      "url": "https://x.com/helios_ch/status/1664512468260126720",
+      "title": "エリオスライジングヒーローズ【公式】 on X",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
