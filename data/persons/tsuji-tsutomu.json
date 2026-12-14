@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "tsuji-tsutomu",
+  "slug": "tsutomu-tsuji",
+  "name": {
+    "original_lang": "ja",
+    "original": "辻つとむ",
+    "latin": "Tsutomu Tsuji",
+    "aliases": {
+      "ja": [
+        "つじつとむ"
+      ]
+    },
+    "translated": {
+      "ko": "츠지 츠토무",
+      "en": "Tsutomu Tsuji"
+    }
+  },
+  "gender": "male",
+  "birth": "1956-05-12",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%BE%BB%E3%81%A4%E3%81%A8%E3%82%80"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%BE%BB%E3%81%A4%E3%81%A8%E3%82%80",
+      "title": "辻つとむ - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

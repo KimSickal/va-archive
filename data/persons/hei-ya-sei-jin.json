@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hei-ya-sei-jin",
+  "slug": "masato-hirano",
+  "name": {
+    "original_lang": "ja",
+    "original": "平野正人",
+    "latin": "Masato Hirano",
+    "aliases": {
+      "ja": [
+        "ひらのまさと"
+      ]
+    },
+    "translated": {
+      "ko": "히라노 마사토",
+      "en": "Masato Hirano"
+    }
+  },
+  "birth": "1955-11-16",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E9%87%8E%E6%AD%A3%E4%BA%BA"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E9%87%8E%E6%AD%A3%E4%BA%BA",
+      "title": "平野正人 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

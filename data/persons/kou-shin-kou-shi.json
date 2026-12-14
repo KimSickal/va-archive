@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kou-shin-kou-shi",
+  "slug": "hiroko-emori",
+  "name": {
+    "original_lang": "ja",
+    "original": "江森浩子",
+    "latin": "Hiroko Emori",
+    "aliases": {
+      "ja": [
+        "えもりひろこ"
+      ]
+    },
+    "translated": {
+      "ko": "에모리 히로코",
+      "en": "Hiroko Emori"
+    }
+  },
+  "gender": "female",
+  "birth": "1961-01-27",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%A3%AE%E6%B5%A9%E5%AD%90"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%A3%AE%E6%B5%A9%E5%AD%90",
+      "title": "江森浩子 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

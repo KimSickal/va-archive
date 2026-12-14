@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kou-kyou-kou-ji-rou",
+  "slug": "kojiro-takahashi",
+  "name": {
+    "original_lang": "ja",
+    "original": "髙橋耕次郎",
+    "latin": "Kojiro Takahashi",
+    "aliases": {
+      "ja": [
+        "たかはしこうじろう"
+      ]
+    },
+    "translated": {
+      "ko": "타카하시 코지로",
+      "en": "Kojiro Takahashi"
+    }
+  },
+  "gender": "male",
+  "birth": "1962-05-24",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%AB%99%E6%A9%8B%E8%80%95%E6%AC%A1%E9%83%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%99%E6%A9%8B%E8%80%95%E6%AC%A1%E9%83%8E",
+      "title": "髙橋耕次郎 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

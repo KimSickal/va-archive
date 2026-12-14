@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "kutsu-etsu-shin-ki",
+  "slug": "mami-horikoshi",
+  "name": {
+    "original_lang": "ja",
+    "original": "堀越真己",
+    "latin": "Mami Horikoshi",
+    "aliases": {
+      "ja": [
+        "ほりこしまみ"
+      ]
+    },
+    "translated": {
+      "ko": "호리코시 마미",
+      "en": "Mami Horikoshi"
+    }
+  },
+  "gender": "female",
+  "birth": "1960-06-09",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%A0%80%E8%B6%8A%E7%9C%9F%E5%B7%B1"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E8%B6%8A%E7%9C%9F%E5%B7%B1",
+      "title": "堀越真己 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

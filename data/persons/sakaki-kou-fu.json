@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sakaki-kou-fu",
+  "slug": "kosuke-sakaki",
+  "name": {
+    "original_lang": "ja",
+    "original": "さかき孝輔",
+    "latin": "Kosuke Sakaki",
+    "aliases": {
+      "ja": [
+        "さかきこうすけ"
+      ]
+    },
+    "translated": {
+      "ko": "사카키 코스케",
+      "en": "Kosuke Sakaki"
+    }
+  },
+  "gender": "male",
+  "birth": "1964-05-19",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%8B%E3%81%8D%E5%AD%9D%E8%BC%94"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%8B%E3%81%8D%E5%AD%9D%E8%BC%94",
+      "title": "さかき孝輔 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
