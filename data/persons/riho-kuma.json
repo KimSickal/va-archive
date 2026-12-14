@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "riho-kuma",
+  "slug": "riho-kuma",
+  "name": {
+    "original_lang": "en",
+    "original": "Riho Kuma",
+    "translated": {
+      "ja": "クマ・リホ",
+      "ko": "구마 리호"
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://en.wikipedia.org/wiki/Why_Raeliana_Ended_Up_at_the_Duke%27s_Mansion",
+      "title": "Why Raeliana Ended Up at the Duke's Mansion",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

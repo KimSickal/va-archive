@@ -1,0 +1,844 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "kanojo-ga-koshakutei-ni-itta-riyu",
+  "title": {
+    "original_lang": "ko",
+    "original": "그녀가 공작저로 가야 했던 사정",
+    "official": {
+      "ja": "彼女が公爵邸に行った理由",
+      "en": "Why Raeliana Ended Up at the Duke's Mansion"
+    },
+    "aliases": {
+      "ko": [
+        "그공사"
+      ],
+      "ja": [
+        "かのじょがこうしゃくていにいったりゆう"
+      ],
+      "en": [
+        "The Reason Why Raeliana Ended up at the Duke's Mansion"
+      ]
+    }
+  },
+  "original_media": "web_novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%BD%BC%E5%A5%B3%E3%81%8C%E5%85%AC%E7%88%B5%E9%82%B8%E3%81%AB%E8%A1%8C%E3%81%A3%E3%81%9F%E7%90%86%E7%94%B1",
+    "en": "https://en.wikipedia.org/wiki/Why_Raeliana_Ended_Up_at_the_Duke%27s_Mansion",
+    "ko": "https://ko.wikipedia.org/wiki/%EA%B7%B8%EB%85%80%EA%B0%80_%EA%B3%B5%EC%9E%91%EC%A0%80%EB%A1%9C_%EA%B0%80%EC%95%BC_%ED%96%88%EB%8D%98_%EC%82%AC%EC%A0%95"
+  },
+  "characters": [
+    {
+      "id": "reriana-makumiran",
+      "name": {
+        "original_lang": "ja",
+        "original": "レリアナ・マクミラン",
+        "official": {
+          "ko": "레리아나 맥밀런",
+          "en": "Raeliana McMillan"
+        },
+        "aliases": {
+          "ko": [
+            "박은하"
+          ],
+          "ja": [
+            "花咲凛子"
+          ],
+          "en": [
+            "Eun-ha Park",
+            "Rinko Hanasaki"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-game"
+      }
+    },
+    {
+      "id": "noaborusutea-uinnaito",
+      "name": {
+        "original_lang": "ja",
+        "original": "ノアボルステア・ウィンナイト",
+        "official": {
+          "ko": "노아 벌스테어 윈나이트",
+          "en": "Noah Volstaire Wynknight"
+        },
+        "aliases": {
+          "ko": [
+            "노아 윈나이트"
+          ],
+          "en": [
+            "Noah Wynknight"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-game"
+      }
+    },
+    {
+      "id": "adamu-teira",
+      "name": {
+        "original_lang": "ja",
+        "original": "アダム・テイラー",
+        "official": {
+          "ko": "아담 테일러",
+          "en": "Adam Taylor"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-game"
+      }
+    },
+    {
+      "id": "kisu-uesutanbagu",
+      "name": {
+        "original_lang": "ja",
+        "original": "キース・ウエスタンバーグ",
+        "official": {
+          "ko": "키이스 웨스턴버그",
+          "en": "Keith Westernberg"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "hika-deminto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒーカー・デミント",
+        "official": {
+          "ko": "히이카 데민트",
+          "en": "Heika Demint"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-game-dlc"
+      }
+    },
+    {
+      "id": "jasutin-shamaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャスティン・シャマル",
+        "official": {
+          "ko": "저스틴 샤말",
+          "en": "Justin Shamall"
+        },
+        "aliases": {
+          "en": [
+            "Justin Shamal"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-game"
+      }
+    },
+    {
+      "id": "bibian-shamaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ビビアン・シャマル",
+        "official": {
+          "ko": "비비안 샤말",
+          "en": "Vivian Shamall"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "shiatorihi-nyuriaru-cheimosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シアトリヒ・ニューリアル・チェイモス",
+        "official": {
+          "ko": "시아트리히 뉴리얼 체이머스",
+          "en": "Siathrich Newreal Chamos"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "nikku-madakkusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニック・マダックス",
+        "official": {
+          "ko": "닉 매덕스",
+          "en": "Nick Maddocks"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "beatorisu-toranche",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベアトリス・トランチェ",
+        "official": {
+          "ko": "베아트리스 트란쳇",
+          "en": "Beatrice Tranchett"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "jonden-makumiran",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョンデーン・マクミラン",
+        "official": {
+          "ko": "존데인 맥밀런"
+        },
+        "translated": {
+          "en": "Johndane McMillan"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "rozumari-makumiran",
+      "name": {
+        "original_lang": "ja",
+        "original": "ローズマリー・マクミラン",
+        "official": {
+          "ko": "로즈마리 맥밀런",
+          "en": "Rosemary McMillan"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "keiti-makumiran",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケイティ・マクミラン",
+        "official": {
+          "ko": "케이티 맥밀런"
+        },
+        "translated": {
+          "en": "Katie McMillan"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "furenchi-burukkusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "フレンチ・ブルックス",
+        "official": {
+          "ko": "프렌치 브룩스",
+          "en": "Francis Brooks"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "jeiku-rangusuton",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジェイク・ラングストン",
+        "official": {
+          "ko": "제이크 랭스턴",
+          "en": "Jake Langston"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "kideon-jura",
+      "name": {
+        "original_lang": "ja",
+        "original": "キデオン・ジュラ",
+        "official": {
+          "ko": "기디언 주라",
+          "en": "Gideon Jura"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "uedo-debisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウェード・デービス",
+        "official": {
+          "ko": "웨이드 데이비스",
+          "en": "Wade Davis"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "eritiru-kou-shaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリティール侯爵",
+        "official": {
+          "ko": "에리틸 후작"
+        },
+        "translated": {
+          "en": "Marquis Eriteal"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "jasupa-gurenja",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャスパー・グレンジャー",
+        "official": {
+          "ko": "제스퍼 그래인저"
+        },
+        "translated": {
+          "en": "Jasper Grainger"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "jasutinno-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャスティンの父",
+        "official": {
+          "ko": "저스틴의 아버지"
+        },
+        "translated": {
+          "en": "Justin's father"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "kurisutin-bakuri",
+      "name": {
+        "original_lang": "ja",
+        "original": "クリスティーン・バークリー",
+        "official": {
+          "ko": "크리스틴 바클리",
+          "en": "Christine Barkley"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "ensuri",
+      "name": {
+        "original_lang": "ja",
+        "original": "エンスリー",
+        "official": {
+          "ko": "카타리나 앤슬리",
+          "en": "Ansley"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "yujinia",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユジニア",
+        "official": {
+          "ko": "유지니아"
+        },
+        "aliases": {
+          "en": [
+            "Eugene"
+          ]
+        },
+        "translated": {
+          "en": "Eugenia"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "furisu-eritiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "フリス・エリティール",
+        "official": {
+          "ko": "프리스 에리틸",
+          "en": "Freese Eriteal"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "naomi-oburaian",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナオミ・オブライアン",
+        "official": {
+          "ko": "나오미 오브라이언",
+          "en": "Naomi O'Brian"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "gureisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "グレイス",
+        "official": {
+          "ko": "그레이스"
+        },
+        "translated": {
+          "en": "Grace"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "sutefani-karairu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ステファニー・カーライル",
+        "official": {
+          "ko": "스테파니 칼라일",
+          "en": "Stephanie Carlisle"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "uiton",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウィートン",
+        "official": {
+          "ko": "윌론 휘튼",
+          "en": "Wheaton"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "mari-uein",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリー・ウェイン",
+        "official": {
+          "ko": "마리 웨인"
+        },
+        "translated": {
+          "en": "Marie Wayne"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "em-beo-pe-il-rin",
+      "name": {
+        "original_lang": "ko",
+        "original": "엠버 페일린",
+        "aliases": {
+          "en": [
+            "Lady Baylene"
+          ]
+        },
+        "translated": {
+          "en": "Ember Paylin",
+          "ja": "エンバー・ペイリン"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "he-il-ri",
+      "name": {
+        "original_lang": "ko",
+        "original": "헤일리",
+        "translated": {
+          "en": "Hailey",
+          "ja": "ヘイリー"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "eruma",
+      "name": {
+        "original_lang": "ja",
+        "original": "エルマ",
+        "translated": {
+          "ko": "엘마",
+          "en": "Elma"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "ji-jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "侍女",
+        "translated": {
+          "ko": "시녀",
+          "en": "Maid"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "ji-jo-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "侍女",
+        "translated": {
+          "ko": "시녀",
+          "en": "Maid"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "juu-boku",
+      "name": {
+        "original_lang": "ja",
+        "original": "従僕",
+        "translated": {
+          "ko": "시종",
+          "en": "Footman"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "juu-boku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "従僕",
+        "translated": {
+          "ko": "시종",
+          "en": "Footman"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "juu-boku-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "従僕",
+        "translated": {
+          "ko": "시종",
+          "en": "Footman"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-game"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "official": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-game"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-1-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-2-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "official": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 3",
+        "official": {
+          "ko": "이름 없는 캐릭터 3",
+          "en": "Unnamed character 3"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 4",
+        "official": {
+          "ko": "이름 없는 캐릭터 4",
+          "en": "Unnamed character 4"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 5",
+        "official": {
+          "ko": "이름 없는 캐릭터 5",
+          "en": "Unnamed character 5"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 6",
+        "official": {
+          "ko": "이름 없는 캐릭터 6",
+          "en": "Unnamed character 6"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 7",
+        "official": {
+          "ko": "이름 없는 캐릭터 7",
+          "en": "Unnamed character 7"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-8",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 8",
+        "official": {
+          "ko": "이름 없는 캐릭터 8",
+          "en": "Unnamed character 8"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-9",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 9",
+        "official": {
+          "ko": "이름 없는 캐릭터 9",
+          "en": "Unnamed character 9"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-10",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 10",
+        "official": {
+          "ko": "이름 없는 캐릭터 10",
+          "en": "Unnamed character 10"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-11",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 11",
+        "official": {
+          "ko": "이름 없는 캐릭터 11",
+          "en": "Unnamed character 11"
+        }
+      },
+      "first_appearance": {
+        "work": "kanojo-ga-koshakutei-ni-itta-riyu-tv"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://koshakutei.com/staffcast/",
+      "title": "STAFF&CAST | アニメ「彼女が公爵邸に行った理由」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BD%BC%E5%A5%B3%E3%81%8C%E5%85%AC%E7%88%B5%E9%82%B8%E3%81%AB%E8%A1%8C%E3%81%A3%E3%81%9F%E7%90%86%E7%94%B1",
+      "title": "彼女が公爵邸に行った理由",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/Why_Raeliana_Ended_Up_at_the_Duke%27s_Mansion",
+      "title": "Why Raeliana Ended Up at the Duke's Mansion",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s4",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B7%B8%EB%85%80%EA%B0%80_%EA%B3%B5%EC%9E%91%EC%A0%80%EB%A1%9C_%EA%B0%80%EC%95%BC_%ED%96%88%EB%8D%98_%EC%82%AC%EC%A0%95",
+      "title": "그녀가 공작저로 가야 했던 사정",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s5",
+      "url": "https://store.steampowered.com/app/1564710/",
+      "title": "그녀가 공작저로 가야 했던 사정 on Steam",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

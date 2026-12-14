@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ka-you-kou",
+  "slug": "hikaru-kayo",
+  "name": {
+    "original_lang": "ja",
+    "original": "嘉陽光",
+    "latin": "Hikaru Kayo",
+    "aliases": {
+      "ja": [
+        "かようひかる"
+      ]
+    },
+    "translated": {
+      "ko": "가요 히카루",
+      "en": "Hikaru Kayo"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1999-11-25",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%98%89%E9%99%BD%E5%85%89"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%98%89%E9%99%BD%E5%85%89",
+      "title": "嘉陽光",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

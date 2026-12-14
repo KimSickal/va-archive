@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "maojo-de-oyasumi-comic-cm",
+  "franchise_id": "maojo-de-oyasumi",
+  "type": "anime_ona",
+  "title": {
+    "original_lang": "ja",
+    "original": "魔王城でおやすみ 原作コミックCM",
+    "translated": {
+      "ko": "마왕성에서 잘 자요 원작 코믹스 CM",
+      "en": "Sleepy Princess in the Demon Castle Manga CM"
+    }
+  },
+  "order": 1,
+  "status": "finished",
+  "start_date": "2020-04-16",
+  "note": {
+    "original_lang": "ja",
+    "original": "原作コミックCM。4月16日頃、少年サンデー公式YouTube『週刊少年サンデーTV』にて公開。スヤリス姫・魔王タソガレ・あくましゅうどうしが登場（出典に明記）。声優は魔王タソガレ（松岡禎丞）のみ出典で確認",
+    "translations": {
+      "ko": "원작 코믹스 CM. 4월 16일경 소년 선데이 공식 YouTube 『주간 소년 선데이 TV』에서 공개. 스야리스 공주·마왕 타소가레·악마 수도사가 등장(출처에 명시). 성우는 마왕 타소가레(마츠오카 요시츠구)만 출처로 확인",
+      "en": "CM for the manga, released around April 16 on Shonen Sunday's official YouTube channel. Syalis, Demon King Tasogare and the Demon Cleric appear (stated in the source); only the Demon King's voice actor (Yoshitsugu Matsuoka) is confirmed by a source"
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2020-04-16",
+      "credits": [
+        {
+          "character": "ma-ou-tasogare",
+          "person": "shou-kou-tei-shou",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.animatetimes.com/news/details.php?id=1586830088",
+      "title": "TVアニメ『魔王城でおやすみ』ティザーPV＆追加声優陣などが公開！",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B2%A1%E7%A6%8E%E4%B8%9E",
+      "title": "松岡禎丞",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-12"
+    },
+    {
+      "id": "s3",
+      "url": "https://twitter.com/ShogakukanComic/status/1250623240688435200",
+      "title": "小学館コミック (@ShogakukanComic) 2020年4月16日の投稿",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-12"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-12",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14"
+    },
+    "skill_version": "0.10.0"
+  }
+}
