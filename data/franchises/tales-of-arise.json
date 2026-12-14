@@ -1,0 +1,582 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "tales-of-arise",
+  "title": {
+    "original_lang": "ja",
+    "original": "テイルズ オブ アライズ",
+    "latin": "Tales of Arise",
+    "official": {
+      "en": "Tales of Arise",
+      "ko": "테일즈 오브 어라이즈"
+    },
+    "aliases": {
+      "ja": [
+        "TOARISE",
+        "アライズ"
+      ]
+    }
+  },
+  "original_media": "game",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A4%E3%83%AB%E3%82%BA_%E3%82%AA%E3%83%96_%E3%82%A2%E3%83%A9%E3%82%A4%E3%82%BA",
+    "en": "https://en.wikipedia.org/wiki/Tales_of_Arise",
+    "ko": "https://ko.wikipedia.org/wiki/%ED%85%8C%EC%9D%BC%EC%A6%88_%EC%98%A4%EB%B8%8C_%EC%96%B4%EB%9D%BC%EC%9D%B4%EC%A6%88"
+  },
+  "characters": [
+    {
+      "id": "arufen",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルフェン",
+        "official": {
+          "en": "Alphen",
+          "ko": "알펜"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "shion-aimerisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シオン・アイメリス",
+        "official": {
+          "en": "Shionne Imeris"
+        },
+        "translated": {
+          "ko": "시온 아이메리스"
+        },
+        "aliases": {
+          "ko": [
+            "시온"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "rinueru",
+      "name": {
+        "original_lang": "ja",
+        "original": "リンウェル",
+        "official": {
+          "en": "Rinwell",
+          "ko": "린웰"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "fururu",
+      "name": {
+        "original_lang": "ja",
+        "original": "フルル",
+        "official": {
+          "en": "Hootle"
+        },
+        "translated": {
+          "ko": "후루루"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロウ",
+        "official": {
+          "en": "Law",
+          "ko": "로우"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "kisara",
+      "name": {
+        "original_lang": "ja",
+        "original": "キサラ",
+        "official": {
+          "en": "Kisara",
+          "ko": "키사라"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "teyuoharimu-irurukerisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "テュオハリム・イルルケリス",
+        "official": {
+          "en": "Dohalim Il Qaras"
+        },
+        "translated": {
+          "ko": "듀오할림 일루케리스"
+        },
+        "aliases": {
+          "ko": [
+            "듀오할림"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "jirufa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジルファ",
+        "official": {
+          "en": "Zephyr"
+        },
+        "translated": {
+          "ko": "질파"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "tiruza",
+      "name": {
+        "original_lang": "ja",
+        "original": "ティルザ",
+        "official": {
+          "en": "Tilsa"
+        },
+        "translated": {
+          "ko": "티르자"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "neazu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネアズ",
+        "official": {
+          "en": "Nayth"
+        },
+        "translated": {
+          "ko": "네아즈"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "ganaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガナル",
+        "official": {
+          "en": "Grenar"
+        },
+        "translated": {
+          "ko": "가나루"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "menekku",
+      "name": {
+        "original_lang": "ja",
+        "original": "メネック",
+        "official": {
+          "en": "Meneck"
+        },
+        "translated": {
+          "ko": "메넥"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "buregon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブレゴン",
+        "official": {
+          "en": "Bregon"
+        },
+        "translated": {
+          "ko": "브레곤"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "mikuda",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミキゥダ",
+        "official": {
+          "en": "Migal"
+        },
+        "translated": {
+          "ko": "미큐다"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "ragiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラギル",
+        "official": {
+          "en": "Lagill"
+        },
+        "translated": {
+          "ko": "라길"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "dedaimu",
+      "name": {
+        "original_lang": "ja",
+        "original": "デダイム",
+        "official": {
+          "en": "Dedyme"
+        },
+        "translated": {
+          "ko": "데다임"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "baefon",
+      "name": {
+        "original_lang": "ja",
+        "original": "バエフォン",
+        "official": {
+          "en": "Baephon"
+        },
+        "translated": {
+          "ko": "바에폰"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "biezo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ビエゾ",
+        "official": {
+          "en": "Belseph"
+        },
+        "translated": {
+          "ko": "비에조"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "ganaberuto-farukirisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガナベルト・ファルキリス",
+        "official": {
+          "en": "Ganabelt Valkyris"
+        },
+        "translated": {
+          "ko": "가나베르트 팔키리스"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "aumedora-kainerisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アウメドラ・カイネリス",
+        "official": {
+          "en": "Almeidrea Kaineris"
+        },
+        "translated": {
+          "ko": "아우메드라 카이네리스"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "voruran-angusari",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴォルラーン・アングサリ",
+        "official": {
+          "en": "Vholran Igniseri"
+        },
+        "translated": {
+          "ko": "볼란 앙구사리"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "neuiri-aimerisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネウィリ・アイメリス",
+        "official": {
+          "en": "Naori Imeris"
+        },
+        "translated": {
+          "ko": "네위리 아이메리스"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "kokoru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ココル",
+        "official": {
+          "en": "Kohl"
+        },
+        "translated": {
+          "ko": "코코루"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "doku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドク",
+        "official": {
+          "en": "Doc"
+        },
+        "translated": {
+          "ko": "도쿠"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "keruzareku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケルザレク",
+        "official": {
+          "en": "Kelzalik"
+        },
+        "translated": {
+          "ko": "케루자레쿠"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "dorashin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドラシン",
+        "official": {
+          "en": "Drashin"
+        },
+        "translated": {
+          "ko": "도라신"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "mahabaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "マハバル",
+        "official": {
+          "en": "Mahavar"
+        },
+        "translated": {
+          "ko": "마하바루"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "fiarie",
+      "name": {
+        "original_lang": "ja",
+        "original": "フィアリエ",
+        "official": {
+          "en": "Fahria"
+        },
+        "translated": {
+          "ko": "피아리에"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "abakiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "アバキール",
+        "official": {
+          "en": "Abakhil"
+        },
+        "translated": {
+          "ko": "아바키루"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "tarunigasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "タルニガス",
+        "official": {
+          "en": "Tarnigen"
+        },
+        "translated": {
+          "ko": "타루니가스"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "hevurekutono-35",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヘヴレクトの35",
+        "official": {
+          "en": "Hevrekt-35"
+        },
+        "translated": {
+          "ko": "헤브레쿠토 35"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise"
+      }
+    },
+    {
+      "id": "nazamiru-hirudorisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナザミル・ヒルドリス",
+        "official": {
+          "en": "Nazamil Hildris"
+        },
+        "translated": {
+          "ko": "나자밀 힐드리스"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise-beyond-the-dawn"
+      }
+    },
+    {
+      "id": "uruwagiru-hirudorisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウルワギル・ヒルドリス",
+        "official": {
+          "en": "Urwagil Hildris"
+        },
+        "translated": {
+          "ko": "우루와길 힐드리스"
+        }
+      },
+      "first_appearance": {
+        "work": "tales-of-arise-beyond-the-dawn"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A4%E3%83%AB%E3%82%BA_%E3%82%AA%E3%83%96_%E3%82%A2%E3%83%A9%E3%82%A4%E3%82%BA",
+      "title": "テイルズ オブ アライズ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://m.inven.co.kr/webzine/wznews.php?idx=257375&site=console",
+      "title": "인벤 기사 (자료제공: 반다이남코 엔터테인먼트 코리아)",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

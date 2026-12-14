@@ -1,0 +1,384 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "tales-of-arise",
+  "franchise_id": "tales-of-arise",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "テイルズ オブ アライズ",
+    "latin": "Tales of Arise",
+    "official": {
+      "en": "Tales of Arise",
+      "ko": "테일즈 오브 어라이즈"
+    },
+    "aliases": {
+      "ja": [
+        "TOARISE",
+        "アライズ"
+      ]
+    }
+  },
+  "order": 1,
+  "status": "released",
+  "start_date": "2021-09-09",
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "バンダイナムコスタジオ",
+      "official": {
+        "en": "Bandai Namco Studios",
+        "ko": "반다이남코 스튜디오"
+      }
+    }
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "バンダイナムコエンターテインメント",
+      "official": {
+        "en": "Bandai Namco Entertainment",
+        "ko": "반다이남코 엔터테인먼트"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A4%E3%83%AB%E3%82%BA_%E3%82%AA%E3%83%96_%E3%82%A2%E3%83%A9%E3%82%A4%E3%82%BA",
+    "en": "https://en.wikipedia.org/wiki/Tales_of_Arise",
+    "ko": "https://ko.wikipedia.org/wiki/%ED%85%8C%EC%9D%BC%EC%A6%88_%EC%98%A4%EB%B8%8C_%EC%96%B4%EB%9D%BC%EC%9D%B4%EC%A6%88"
+  },
+  "platforms": [
+    "ps4",
+    "ps5",
+    "xbox_one",
+    "xbox_series",
+    "pc",
+    "switch2"
+  ],
+  "note": {
+    "original_lang": "ko",
+    "original": "Steam판 2021년 9월 10일 배포. Nintendo Switch 2판(Beyond the Dawn Edition, 확장팩 동봉) 2026년 5월 21일 발매",
+    "translations": {
+      "ja": "Steam版は2021年9月10日配信。Nintendo Switch 2版（Beyond the Dawn Edition、拡張コンテンツ同梱）は2026年5月21日発売",
+      "en": "Steam version released September 10, 2021. Nintendo Switch 2 version (Beyond the Dawn Edition, bundled with the expansion) released May 21, 2026"
+    },
+    "translated": [
+      "ja",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2021-09-09",
+      "credits": [
+        {
+          "character": "arufen",
+          "person": "sa-tou-taku-ya",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "shion-aimerisu",
+          "person": "ka-chi-shi-ya",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "rinueru",
+          "person": "gen-sa-yuu-ri",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "fururu",
+          "person": "ya-chuu-ran",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "rou",
+          "person": "shou-kou-tei-shou",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "kisara",
+          "person": "chi-taku-shun-sai",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "teyuoharimu-irurukerisu",
+          "person": "ka-rai-kou-shi",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "jirufa",
+          "person": "san-ya-sei-jin",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "tiruza",
+          "person": "a-bu-ka-rai",
+          "role": "minor",
+          "source_refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "character": "neazu",
+          "person": "shou-jou-yuu-tsuu",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ganaru",
+          "person": "san-ko-kou-san",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "menekku",
+          "person": "sen-hon-koku-gen",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "buregon",
+          "person": "shou-hon-tai",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "mikuda",
+          "person": "hei-sen-tai-fu",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ragiru",
+          "person": "yuu-ki-chi-go",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "dedaimu",
+          "person": "boku-son-ga-shi",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "baefon",
+          "person": "haku-yuu-kan-shi",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "biezo",
+          "person": "ritsu-boku-bun-gen",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "ganaberuto-farukirisu",
+          "person": "chuu-den-jou-ji",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "aumedora-kainerisu",
+          "person": "den-chuu-ton-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "voruran-angusari",
+          "person": "soku-sui-shou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "neuiri-aimerisu",
+          "person": "sen-chou-ryou-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "kokoru",
+          "person": "shichi-sho-haruhi",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "doku",
+          "person": "tsuji-shin-hachi",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "keruzareku",
+          "person": "sei-shin-shin",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "dorashin",
+          "person": "ri-dai-shin-fu",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "mahabaru",
+          "person": "chuu-sei-wa-sai",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "fiarie",
+          "person": "han-jou-yuu-kei",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "abakiru",
+          "person": "gan-ki-ryou",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "tarunigasu",
+          "person": "tou-hon-takahiro",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "hevurekutono-35",
+          "person": "san-ko-kou-san",
+          "role": "minor",
+          "source_refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A4%E3%83%AB%E3%82%BA_%E3%82%AA%E3%83%96_%E3%82%A2%E3%83%A9%E3%82%A4%E3%82%BA",
+      "title": "テイルズ オブ アライズ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://dengekionline.com/articles/3708/",
+      "title": "『テイルズ オブ アライズ』主人公・アルフェンは佐藤拓也さん、ヒロイン・シオンは下地紫野さんが担当",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s3",
+      "url": "https://production.texhnolyze.biz/talents/abe-natsuki",
+      "title": "阿部 夏来 - 声優プロダクション事業部 - テクノライズ合同会社",
+      "publisher": "agency",
+      "tier": 1,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s4",
+      "url": "https://m.inven.co.kr/webzine/wznews.php?idx=257375&site=console",
+      "title": "인벤 기사 (자료제공: 반다이남코 엔터테인먼트 코리아)",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "tales-of-arise-beyond-the-dawn",
+  "franchise_id": "tales-of-arise",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "Tales of ARISE - Beyond the Dawn エキスパンション",
+    "latin": "Tales of ARISE - Beyond the Dawn Expansion",
+    "official": {
+      "en": "Tales of Arise - Beyond the Dawn Expansion"
+    },
+    "translated": {
+      "ko": "테일즈 오브 어라이즈 - 비욘드 더 던 확장팩"
+    },
+    "aliases": {
+      "ja": [
+        "テイルズ オブ アライズ ビヨンド ザ ドーン エキスパンション",
+        "ビヨンド ザ ドーン"
+      ]
+    }
+  },
+  "order": 2,
+  "status": "released",
+  "start_date": "2023-11-09",
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "バンダイナムコスタジオ",
+      "official": {
+        "en": "Bandai Namco Studios",
+        "ko": "반다이남코 스튜디오"
+      }
+    }
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "バンダイナムコエンターテインメント",
+      "official": {
+        "en": "Bandai Namco Entertainment",
+        "ko": "반다이남코 엔터테인먼트"
+      }
+    }
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A4%E3%83%AB%E3%82%BA_%E3%82%AA%E3%83%96_%E3%82%A2%E3%83%A9%E3%82%A4%E3%82%BA"
+  },
+  "platforms": [
+    "ps4",
+    "ps5",
+    "xbox_one",
+    "xbox_series",
+    "pc",
+    "switch2"
+  ],
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2023-11-09",
+      "credits": [
+        {
+          "character": "arufen",
+          "person": "sa-tou-taku-ya",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "shion-aimerisu",
+          "person": "ka-chi-shi-ya",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "rinueru",
+          "person": "gen-sa-yuu-ri",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "fururu",
+          "person": "ya-chuu-ran",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "rou",
+          "person": "shou-kou-tei-shou",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "kisara",
+          "person": "chi-taku-shun-sai",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "teyuoharimu-irurukerisu",
+          "person": "ka-rai-kou-shi",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ],
+          "assumption": "continued_cast"
+        },
+        {
+          "character": "nazamiru-hirudorisu",
+          "person": "shu-ki-ton-bi",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "uruwagiru-hirudorisu",
+          "person": "san-ro-wa-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A4%E3%83%AB%E3%82%BA_%E3%82%AA%E3%83%96_%E3%82%A2%E3%83%A9%E3%82%A4%E3%82%BA",
+      "title": "テイルズ オブ アライズ",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.famitsu.com/news/202309/20315858.html",
+      "title": "『テイルズ オブ アライズ』大型DLC『ビヨンド ザ ドーン』について富澤Pにインタビュー。反響を受けてDLC制作を決意。新キャラクターのナザミルに迫る！",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14"
+    },
+    "skill_version": "0.10.0"
+  }
+}
