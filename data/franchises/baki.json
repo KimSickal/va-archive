@@ -1,0 +1,4693 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "baki",
+  "title": {
+    "original_lang": "ja",
+    "original": "グラップラー刃牙",
+    "latin": "Grappler Baki",
+    "official": {
+      "en": "Baki the Grappler"
+    },
+    "aliases": {
+      "ja": [
+        "刃牙シリーズ",
+        "バキ",
+        "ぐらっぷらーばき"
+      ],
+      "ko": [
+        "그래플러 바키",
+        "격투맨 바키",
+        "바키"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%83%E3%83%97%E3%83%A9%E3%83%BC%E5%88%83%E7%89%99",
+    "en": "https://en.wikipedia.org/wiki/Baki_the_Grappler",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%B0%94%ED%82%A4"
+  },
+  "characters": [
+    {
+      "id": "han-ba-jin-ga",
+      "name": {
+        "original_lang": "ja",
+        "original": "範馬刃牙",
+        "latin": "Baki Hanma",
+        "official": {
+          "en": "Baki Hanma"
+        },
+        "aliases": {
+          "ja": [
+            "はんまばき"
+          ],
+          "ko": [
+            "한마 바키",
+            "한마(유) 바키"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "baki-ova-1994"
+      }
+    },
+    {
+      "id": "han-ba-yuu-ji-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "範馬勇次郎",
+        "latin": "Yujiro Hanma",
+        "official": {
+          "en": "Yujiro Hanma"
+        },
+        "aliases": {
+          "ja": [
+            "はんまゆうじろう"
+          ],
+          "ko": [
+            "한마 유지로",
+            "류진호"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "baki-saikyo-retsuden-game"
+      }
+    },
+    {
+      "id": "gu-chi-doku-ho",
+      "name": {
+        "original_lang": "ja",
+        "original": "愚地独歩",
+        "latin": "Doppo Orochi",
+        "official": {
+          "en": "Doppo Orochi"
+        },
+        "aliases": {
+          "ja": [
+            "おろちどっぽ"
+          ],
+          "ko": [
+            "오로치 돗포",
+            "김대산"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "baki-ova-1994"
+      }
+    },
+    {
+      "id": "ka-san-kun",
+      "name": {
+        "original_lang": "ja",
+        "original": "花山薫",
+        "latin": "Kaoru Hanayama",
+        "official": {
+          "en": "Kaoru Hanayama"
+        },
+        "aliases": {
+          "ja": [
+            "はなやまかおる"
+          ],
+          "ko": [
+            "하나야마 카오루",
+            "마혁수"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "baki-saikyo-retsuden-game"
+      }
+    },
+    {
+      "id": "retsu-kai-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "烈海王",
+        "latin": "Retsu Kaioh",
+        "official": {
+          "en": "Retsu Kaioh"
+        },
+        "aliases": {
+          "ja": [
+            "れつかいおう"
+          ],
+          "ko": [
+            "레츠 카이오"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "baki-saikyo-retsuden-game"
+      }
+    },
+    {
+      "id": "gu-chi-koku-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "愚地克巳",
+        "latin": "Katsumi Orochi",
+        "official": {
+          "en": "Katsumi Orochi"
+        },
+        "aliases": {
+          "ja": [
+            "おろちかつみ"
+          ],
+          "ko": [
+            "오로치 카츠미",
+            "김장규"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "baki-saikyo-retsuden-game"
+      }
+    },
+    {
+      "id": "bisuketto-oriba",
+      "name": {
+        "original_lang": "ja",
+        "original": "ビスケット・オリバ",
+        "latin": "Biscuit Oliva",
+        "official": {
+          "en": "Biscuit Oliva"
+        },
+        "aliases": {
+          "ko": [
+            "비스켓 올리버"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "hon-bu-i-zou",
+      "name": {
+        "original_lang": "ja",
+        "original": "本部以蔵",
+        "latin": "Izo Motobe",
+        "aliases": {
+          "ja": [
+            "もとべいぞう"
+          ],
+          "ko": [
+            "모토베 이조",
+            "이세광"
+          ]
+        },
+        "translated": {
+          "en": "Izo Motobe"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "juu-sen-gou-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "渋川剛気",
+        "latin": "Goki Shibukawa",
+        "official": {
+          "en": "Goki Shibukawa"
+        },
+        "aliases": {
+          "ja": [
+            "しぶかわごうき"
+          ],
+          "ko": [
+            "시부카와 고키",
+            "이우일"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "baki-saikyo-retsuden-game"
+      }
+    },
+    {
+      "id": "jakku-hanma",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャック・ハンマー",
+        "latin": "Jack Hammer",
+        "official": {
+          "en": "Jack Hammer"
+        },
+        "aliases": {
+          "ja": [
+            "ジャック範馬"
+          ],
+          "ko": [
+            "잭 해머"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "baki-saikyo-retsuden-game"
+      }
+    },
+    {
+      "id": "toku-sen-kou-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "徳川光成",
+        "latin": "Mitsunari Tokugawa",
+        "official": {
+          "en": "Mitsunari Tokugawa"
+        },
+        "aliases": {
+          "ja": [
+            "とくがわみつなり"
+          ],
+          "ko": [
+            "도쿠가와 미츠나리",
+            "남상현"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "baki-ova-1994"
+      }
+    },
+    {
+      "id": "gu-chi-ka-kei",
+      "name": {
+        "original_lang": "ja",
+        "original": "愚地夏恵",
+        "latin": "Natsue Orochi",
+        "aliases": {
+          "ja": [
+            "おろちなつえ",
+            "愚地夏江"
+          ]
+        },
+        "translated": {
+          "ko": "오로치 나츠에",
+          "en": "Natsue Orochi"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "ka-tou-sei-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "加藤清澄",
+        "latin": "Kiyosumi Kato",
+        "aliases": {
+          "ja": [
+            "かとうきよすみ"
+          ]
+        },
+        "translated": {
+          "ko": "카토 키요스미",
+          "en": "Kiyosumi Kato"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-ova-1994"
+      }
+    },
+    {
+      "id": "matsu-dou-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "末堂厚",
+        "latin": "Atsushi Suedo",
+        "aliases": {
+          "ja": [
+            "すえどうあつし"
+          ]
+        },
+        "translated": {
+          "ko": "스에도 아츠시",
+          "en": "Atsushi Suedo"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-ova-1994"
+      }
+    },
+    {
+      "id": "dokuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドクター",
+        "translated": {
+          "ko": "닥터",
+          "en": "Doctor"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "shou-bi",
+      "name": {
+        "original_lang": "ja",
+        "original": "松尾",
+        "latin": "Matsuo",
+        "aliases": {
+          "ja": [
+            "まつお"
+          ]
+        },
+        "translated": {
+          "ko": "마츠오",
+          "en": "Matsuo"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "kou-kou-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "鎬昂昇",
+        "latin": "Kosho Shinogi",
+        "official": {
+          "en": "Kosho Shinogi"
+        },
+        "aliases": {
+          "ja": [
+            "しのぎこうしょう",
+            "鎬昴昇"
+          ],
+          "ko": [
+            "시노기 코쇼",
+            "백성호"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "baki-ova-1994"
+      }
+    },
+    {
+      "id": "kou-ku-you",
+      "name": {
+        "original_lang": "ja",
+        "original": "鎬紅葉",
+        "latin": "Kureha Shinogi",
+        "official": {
+          "en": "Kureha Shinogi"
+        },
+        "aliases": {
+          "ja": [
+            "しのぎくれは"
+          ],
+          "ko": [
+            "시노기 쿠레하",
+            "백성민"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "baki-saikyo-retsuden-game"
+      }
+    },
+    {
+      "id": "maunto-to-u",
+      "name": {
+        "original_lang": "ja",
+        "original": "マウント斗羽",
+        "aliases": {
+          "ja": [
+            "まうんととば"
+          ]
+        },
+        "translated": {
+          "ko": "마운트 토바",
+          "en": "Mount Toba"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-saikyo-retsuden-game"
+      }
+    },
+    {
+      "id": "geri-sutoraidamu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲリー・ストライダム",
+        "latin": "Gerry Strydum",
+        "official": {
+          "en": "Gerry Strydum"
+        },
+        "aliases": {
+          "ja": [
+            "ストライダム"
+          ],
+          "ko": [
+            "게리 스트라이덤"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "shou-hon-shou-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "松本梢江",
+        "latin": "Kozue Matsumoto",
+        "official": {
+          "en": "Kozue Matsumoto"
+        },
+        "aliases": {
+          "ja": [
+            "まつもとこずえ"
+          ],
+          "ko": [
+            "마츠모토 코즈에",
+            "이소희"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "baki-ova-1994"
+      }
+    },
+    {
+      "id": "shou-hon-ken-dai",
+      "name": {
+        "original_lang": "ja",
+        "original": "松本絹代",
+        "latin": "Kinuyo Matsumoto",
+        "aliases": {
+          "ja": [
+            "まつもときぬよ"
+          ]
+        },
+        "translated": {
+          "ko": "마츠모토 키누요",
+          "en": "Kinuyo Matsumoto"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-ova-1994"
+      }
+    },
+    {
+      "id": "musashi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ムサシ",
+        "translated": {
+          "ko": "무사시",
+          "en": "Musashi"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "ka-den-shun-ichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "花田純一",
+        "latin": "Junichi Hanada",
+        "aliases": {
+          "ja": [
+            "はなだじゅんいち"
+          ]
+        },
+        "translated": {
+          "ko": "하나다 준이치",
+          "en": "Junichi Hanada"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "kyuu-guu-kou-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "久隅公平",
+        "latin": "Kohei Kuzumi",
+        "aliases": {
+          "ja": [
+            "くずみこうへい"
+          ]
+        },
+        "translated": {
+          "ko": "쿠즈미 코헤이",
+          "en": "Kohei Kuzumi"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-ova-1994"
+      }
+    },
+    {
+      "id": "ryuu-kin-gou",
+      "name": {
+        "original_lang": "ja",
+        "original": "龍金剛",
+        "latin": "Kongo Ryu",
+        "aliases": {
+          "ja": [
+            "りゅうこんごう"
+          ]
+        },
+        "translated": {
+          "ko": "류 콘고",
+          "en": "Kongo Ryu"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-ova-1994"
+      }
+    },
+    {
+      "id": "shu-taku-kou-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "朱沢江珠",
+        "latin": "Emi Akezawa",
+        "official": {
+          "en": "Emi Akezawa"
+        },
+        "aliases": {
+          "ja": [
+            "あけざわえみ"
+          ],
+          "ko": [
+            "아케자와 에미",
+            "나수진"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "ritsu-koku-sen-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "栗谷川等",
+        "latin": "Hitoshi Kuriyagawa",
+        "aliases": {
+          "ja": [
+            "くりやがわひとし"
+          ]
+        },
+        "translated": {
+          "ko": "쿠리야가와 히토시",
+          "en": "Hitoshi Kuriyagawa"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "boku-ko",
+      "name": {
+        "original_lang": "ja",
+        "original": "木戸",
+        "latin": "Kido",
+        "aliases": {
+          "ja": [
+            "きど"
+          ]
+        },
+        "translated": {
+          "ko": "키도",
+          "en": "Kido"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "ryuu-rai",
+      "name": {
+        "original_lang": "ja",
+        "original": "柳瀬",
+        "latin": "Yanase",
+        "aliases": {
+          "ja": [
+            "やなせ"
+          ]
+        },
+        "translated": {
+          "ko": "야나세",
+          "en": "Yanase"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "hoku-taku",
+      "name": {
+        "original_lang": "ja",
+        "original": "北沢",
+        "latin": "Kitazawa",
+        "aliases": {
+          "ja": [
+            "きたざわ"
+          ]
+        },
+        "translated": {
+          "ko": "키타자와",
+          "en": "Kitazawa"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "sei-sui-ji-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "清水治郎",
+        "latin": "Jiro Shimizu",
+        "aliases": {
+          "ja": [
+            "しみずじろう"
+          ]
+        },
+        "translated": {
+          "ko": "시미즈 지로",
+          "en": "Jiro Shimizu"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "ka-san-no-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "花山の母",
+        "translated": {
+          "ko": "하나야마의 어머니",
+          "en": "Hanayama's mother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "boku-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "木崎",
+        "latin": "Kizaki",
+        "aliases": {
+          "ja": [
+            "きざき"
+          ]
+        },
+        "translated": {
+          "ko": "키자키",
+          "en": "Kizaki"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "yuri-chakofusuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユリー・チャコフスキー",
+        "aliases": {
+          "ko": [
+            "유리 차이코프스키"
+          ]
+        },
+        "translated": {
+          "en": "Yuri Chakovsky"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "an-tou-rei-ichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "安藤玲一",
+        "latin": "Reiichi Ando",
+        "aliases": {
+          "ja": [
+            "あんどうれいいち"
+          ]
+        },
+        "translated": {
+          "ko": "안도 레이이치",
+          "en": "Reiichi Ando"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "ya-sha-en",
+      "name": {
+        "original_lang": "ja",
+        "original": "夜叉猿",
+        "latin": "Yashazaru",
+        "aliases": {
+          "ja": [
+            "やしゃざる"
+          ]
+        },
+        "translated": {
+          "ko": "야샤자루",
+          "en": "Yashazaru"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "shu-taku-ei-ichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "朱沢鋭一",
+        "latin": "Eiichi Akezawa",
+        "aliases": {
+          "ja": [
+            "あけざわえいいち"
+          ]
+        },
+        "translated": {
+          "ko": "아케자와 에이이치",
+          "en": "Eiichi Akezawa"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "sa",
+      "name": {
+        "original_lang": "ja",
+        "original": "サー",
+        "aliases": {
+          "ja": [
+            "Sir"
+          ]
+        },
+        "translated": {
+          "ko": "서",
+          "en": "Sir"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "gaia",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガイア",
+        "latin": "Gaia",
+        "official": {
+          "en": "Gaia"
+        },
+        "aliases": {
+          "ja": [
+            "ノムラ",
+            "野村"
+          ],
+          "ko": [
+            "가이아"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "shin-den",
+      "name": {
+        "original_lang": "ja",
+        "original": "真田",
+        "latin": "Sanada",
+        "aliases": {
+          "ja": [
+            "さなだ",
+            "ナイフ使い"
+          ]
+        },
+        "translated": {
+          "ko": "사나다",
+          "en": "Sanada"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "sou-shaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "倉石",
+        "translated": {
+          "ko": "쿠라이시",
+          "en": "Kuraishi"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "sen-you-kei",
+      "name": {
+        "original_lang": "ja",
+        "original": "千葉・兄",
+        "translated": {
+          "ko": "치바 형",
+          "en": "Chiba (elder brother)"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "sen-you-tei",
+      "name": {
+        "original_lang": "ja",
+        "original": "千葉・弟",
+        "translated": {
+          "ko": "치바 동생",
+          "en": "Chiba (younger brother)"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "kin-hon",
+      "name": {
+        "original_lang": "ja",
+        "original": "金本",
+        "translated": {
+          "ko": "카네모토",
+          "en": "Kanemoto"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "koku-sen",
+      "name": {
+        "original_lang": "ja",
+        "original": "黒川",
+        "translated": {
+          "ko": "쿠로카와",
+          "en": "Kurokawa"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "dikuson",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディクソン",
+        "aliases": {
+          "ja": [
+            "デックソン"
+          ]
+        },
+        "translated": {
+          "ko": "딕슨",
+          "en": "Dickson"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "cho-shu-kan-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "猪狩完至",
+        "latin": "Kanji Igari",
+        "aliases": {
+          "ja": [
+            "いがりかんじ",
+            "アントニオ猪狩"
+          ],
+          "en": [
+            "Antonio Kanji Igari"
+          ],
+          "ko": [
+            "이가리 칸지",
+            "안토니오"
+          ]
+        },
+        "translated": {
+          "en": "Kanji Igari"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-saikyo-retsuden-game"
+      }
+    },
+    {
+      "id": "ka-tou-shuu-mei",
+      "name": {
+        "original_lang": "ja",
+        "original": "加納秀明",
+        "latin": "Shumei Kano",
+        "aliases": {
+          "ja": [
+            "かのうしゅうめい"
+          ]
+        },
+        "translated": {
+          "ko": "카노 슈메이",
+          "en": "Shumei Kano"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "andoreasu-rigan",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンドレアス・リーガン",
+        "aliases": {
+          "ja": [
+            "アルテミス・リーガン"
+          ]
+        },
+        "translated": {
+          "ko": "안드레아스 리건",
+          "en": "Andreas Reagan"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "zuru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ズール",
+        "translated": {
+          "ko": "줄",
+          "en": "Zul"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "robu-robinson",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロブ・ロビンソン",
+        "translated": {
+          "ko": "롭 로빈슨",
+          "en": "Rob Robinson"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "kin-ryuu-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "金竜山",
+        "latin": "Kinryuzan",
+        "aliases": {
+          "ja": [
+            "きんりゅうざん"
+          ],
+          "ko": [
+            "킨류잔",
+            "유잔"
+          ]
+        },
+        "translated": {
+          "en": "Kinryuzan"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "tou-jou-bun-shi-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "稲城文之信",
+        "latin": "Bunnoshin Inagi",
+        "aliases": {
+          "ja": [
+            "いなぎぶんのしん"
+          ]
+        },
+        "translated": {
+          "ko": "이나기 분노신",
+          "en": "Bunnoshin Inagi"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "rorando-isutasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ローランド・イスタス",
+        "aliases": {
+          "ja": [
+            "ローランド・グスタフ"
+          ]
+        },
+        "translated": {
+          "ko": "롤랜드 이스타스",
+          "en": "Roland Istas"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "ri-mou-ko",
+      "name": {
+        "original_lang": "ja",
+        "original": "李猛虎",
+        "latin": "Ri Moko",
+        "aliases": {
+          "ja": [
+            "りもうこ"
+          ]
+        },
+        "translated": {
+          "ko": "리 모코",
+          "en": "Ri Moko"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "aian-maikeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "アイアン・マイケル",
+        "latin": "Iron Michael",
+        "official": {
+          "en": "Iron Michael"
+        },
+        "aliases": {
+          "ja": [
+            "イアン・マクレガー"
+          ],
+          "en": [
+            "Ian McGregor"
+          ]
+        },
+        "translated": {
+          "ko": "아이언 마이클"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "sai-sen-shun",
+      "name": {
+        "original_lang": "ja",
+        "original": "柴千春",
+        "latin": "Chiharu Shiba",
+        "official": {
+          "en": "Chiharu Shiba"
+        },
+        "aliases": {
+          "ja": [
+            "しばちはる"
+          ]
+        },
+        "translated": {
+          "ko": "시바 치하루"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "hata-chuu-kou-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "畑中公平",
+        "latin": "Kohei Hatanaka",
+        "aliases": {
+          "ja": [
+            "はたなかこうへい"
+          ]
+        },
+        "translated": {
+          "ko": "하타나카 코헤이",
+          "en": "Kohei Hatanaka"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "san-ki-ken-go",
+      "name": {
+        "original_lang": "ja",
+        "original": "三崎健吾",
+        "latin": "Kengo Misaki",
+        "aliases": {
+          "ja": [
+            "みさきけんご"
+          ]
+        },
+        "translated": {
+          "ko": "미사키 켄고",
+          "en": "Kengo Misaki"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "maiku-kuin",
+      "name": {
+        "original_lang": "ja",
+        "original": "マイク・クイン",
+        "translated": {
+          "ko": "마이크 퀸",
+          "en": "Mike Quinn"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "serujio-shiruba",
+      "name": {
+        "original_lang": "ja",
+        "original": "セルジオ・シルバ",
+        "translated": {
+          "ko": "세르지오 실바",
+          "en": "Sergio Silva"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "san-hon-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "山本稔",
+        "latin": "Minoru Yamamoto",
+        "aliases": {
+          "ja": [
+            "やまもとみのる"
+          ]
+        },
+        "translated": {
+          "ko": "야마모토 미노루",
+          "en": "Minoru Yamamoto"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "richado-firusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "リチャード・フィルス",
+        "translated": {
+          "ko": "리처드 필스",
+          "en": "Richard Phils"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "roja-haron",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロジャー・ハーロン",
+        "translated": {
+          "ko": "로저 할런",
+          "en": "Roger Harlon"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "ya-sha-en-jr",
+      "name": {
+        "original_lang": "ja",
+        "original": "夜叉猿Jr.",
+        "aliases": {
+          "ja": [
+            "やしゃざるじゅにあ"
+          ]
+        },
+        "translated": {
+          "ko": "야샤자루 주니어",
+          "en": "Yashazaru Jr."
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "ten-dai-yuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "天内悠",
+        "latin": "Yu Amanai",
+        "aliases": {
+          "ja": [
+            "あまないゆう"
+          ]
+        },
+        "translated": {
+          "ko": "아마나이 유",
+          "en": "Yu Amanai"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "arekusanda-garen",
+      "name": {
+        "original_lang": "ja",
+        "original": "アレクサンダー・ガーレン",
+        "aliases": {
+          "ja": [
+            "アンドレアノフ・ガーランド"
+          ],
+          "ko": [
+            "안드레아노트 카랜드",
+            "가렌"
+          ]
+        },
+        "translated": {
+          "en": "Alexander Gallen"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "gyo-yo-shi-ki-hei",
+      "name": {
+        "original_lang": "ja",
+        "original": "御輿芝喜平",
+        "latin": "Kihei Mikoshiba",
+        "aliases": {
+          "ja": [
+            "みこしばきへい"
+          ]
+        },
+        "translated": {
+          "ko": "미코시바 키헤이",
+          "en": "Kihei Mikoshiba"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "jen",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジェーン",
+        "translated": {
+          "ko": "제인",
+          "en": "Jane"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "jon-haku-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョン博士",
+        "translated": {
+          "ko": "존 박사",
+          "en": "Dr. John"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "dinoi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ディーノイ",
+        "translated": {
+          "ko": "디노이",
+          "en": "Dinoi"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "furio-zeru-kebasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "フリオ・ゼール・ケバス",
+        "translated": {
+          "ko": "훌리오 젤 케바스",
+          "en": "Julio Zeel Kebas"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "geri",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲーリー",
+        "translated": {
+          "ko": "게리",
+          "en": "Gary"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "shin-hou",
+      "name": {
+        "original_lang": "ja",
+        "original": "親方",
+        "translated": {
+          "ko": "오야카타",
+          "en": "Boss"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "shaku-gan-kochi",
+      "name": {
+        "original_lang": "ja",
+        "original": "石丸コーチ",
+        "translated": {
+          "ko": "이시마루 코치",
+          "en": "Coach Ishimaru"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "shi-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "矢島",
+        "translated": {
+          "ko": "야지마",
+          "en": "Yajima"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "sou-ri",
+      "name": {
+        "original_lang": "ja",
+        "original": "総理",
+        "translated": {
+          "ko": "총리",
+          "en": "Prime Minister"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "rorion-toreshi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロリオン・トレーシー",
+        "translated": {
+          "ko": "로리온 트레이시",
+          "en": "Rorion Tracy"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "dai-tou",
+      "name": {
+        "original_lang": "ja",
+        "original": "内藤",
+        "translated": {
+          "ko": "나이토",
+          "en": "Naito"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "sutoritofaitono-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ストリートファイトの男",
+        "translated": {
+          "ko": "길거리 싸움꾼",
+          "en": "Street fighter"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "kou-boku",
+      "name": {
+        "original_lang": "ja",
+        "original": "高木",
+        "translated": {
+          "ko": "타카기",
+          "en": "Takagi"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "beiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベイル",
+        "translated": {
+          "ko": "베일",
+          "en": "Bail"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "derutafosu-tai-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "デルタフォース隊長",
+        "translated": {
+          "ko": "델타포스 대장",
+          "en": "Delta Force captain"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "kou-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "高官",
+        "translated": {
+          "ko": "고관",
+          "en": "High official"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "kan-go-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "看護婦",
+        "translated": {
+          "ko": "간호사",
+          "en": "Nurse"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "cia-kyoku-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "CIA局員",
+        "translated": {
+          "ko": "CIA 요원",
+          "en": "CIA agent"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "chou-tatsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "彫達",
+        "translated": {
+          "ko": "호리타츠",
+          "en": "Horitatsu"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "toreningukochi",
+      "name": {
+        "original_lang": "ja",
+        "original": "トレーニングコーチ",
+        "translated": {
+          "ko": "트레이닝 코치",
+          "en": "Training coach"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "fu-ryou-shou-nen",
+      "name": {
+        "original_lang": "ja",
+        "original": "不良少年",
+        "translated": {
+          "ko": "불량소년",
+          "en": "Delinquent"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "fu-ryou-shou-nen-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "不良少年B",
+        "translated": {
+          "ko": "불량소년 B",
+          "en": "Delinquent B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "bei-taku-ka-meido",
+      "name": {
+        "original_lang": "ja",
+        "original": "米沢家メイド",
+        "translated": {
+          "ko": "요네자와 가문 메이드",
+          "en": "Yonezawa family maid"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "nina",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニーナ",
+        "translated": {
+          "ko": "니나",
+          "en": "Nina"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "shi-ya-sha-en",
+      "name": {
+        "original_lang": "ja",
+        "original": "子夜叉猿",
+        "translated": {
+          "ko": "새끼 야샤자루",
+          "en": "Young Yashazaru"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "kou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "康子",
+        "translated": {
+          "ko": "야스코",
+          "en": "Yasuko"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "gurinbere-tai-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "グリーンベレー隊長",
+        "translated": {
+          "ko": "그린베레 대장",
+          "en": "Green Beret captain"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "gurinbere-hei-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "グリーンベレー兵士",
+        "translated": {
+          "ko": "그린베레 병사",
+          "en": "Green Beret soldier"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "gusutafuno-bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "グスタフの母親",
+        "translated": {
+          "ko": "구스타프의 어머니",
+          "en": "Gustav's mother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "shin-han",
+      "name": {
+        "original_lang": "ja",
+        "original": "審判",
+        "translated": {
+          "ko": "심판",
+          "en": "Referee"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "tai-tou-ryou",
+      "name": {
+        "original_lang": "ja",
+        "original": "大統領",
+        "translated": {
+          "ko": "대통령",
+          "en": "President"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "ma-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "麻衣",
+        "translated": {
+          "ko": "마이",
+          "en": "Mai"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "urajimiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウラジミール",
+        "aliases": {
+          "ja": [
+            "ウラジーミル"
+          ]
+        },
+        "translated": {
+          "ko": "블라디미르",
+          "en": "Vladimir"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "tai-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "隊長",
+        "translated": {
+          "ko": "대장",
+          "en": "Captain"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "kojushakin",
+      "name": {
+        "original_lang": "ja",
+        "original": "コジュシャーキン",
+        "translated": {
+          "ko": "코주샤킨",
+          "en": "Kojushakin"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-ova-1994"
+      }
+    },
+    {
+      "id": "anaunsa",
+      "name": {
+        "original_lang": "ja",
+        "original": "アナウンサー",
+        "translated": {
+          "ko": "아나운서",
+          "en": "Announcer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "ringuana",
+      "name": {
+        "original_lang": "ja",
+        "original": "リングアナ",
+        "translated": {
+          "ko": "링 아나운서",
+          "en": "Ring announcer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-ova-1994"
+      }
+    },
+    {
+      "id": "fu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "付人",
+        "translated": {
+          "ko": "수행원",
+          "en": "Attendant"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-ova-1994"
+      }
+    },
+    {
+      "id": "go-ei",
+      "name": {
+        "original_lang": "ja",
+        "original": "護衛",
+        "translated": {
+          "ko": "호위",
+          "en": "Bodyguard"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-ova-1994"
+      }
+    },
+    {
+      "id": "bu-tou-ka",
+      "name": {
+        "original_lang": "ja",
+        "original": "武闘家",
+        "translated": {
+          "ko": "무투가",
+          "en": "Martial artist"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-ova-1994"
+      }
+    },
+    {
+      "id": "shi-han",
+      "name": {
+        "original_lang": "ja",
+        "original": "師範",
+        "translated": {
+          "ko": "사범",
+          "en": "Master instructor"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-ova-1994"
+      }
+    },
+    {
+      "id": "shin-han-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "審判 2",
+        "translated": {
+          "ko": "심판 2",
+          "en": "Referee 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-ova-1994"
+      }
+    },
+    {
+      "id": "sen-shu-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "選手A",
+        "translated": {
+          "ko": "선수 A",
+          "en": "Fighter A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-ova-1994"
+      }
+    },
+    {
+      "id": "han-ma-yu-ka-jip-sa",
+      "name": {
+        "original_lang": "ko",
+        "original": "한마(유)家 집사",
+        "translated": {
+          "ja": "範馬家の執事",
+          "en": "Hanma family butler"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "ji-ha-gyeok-tu-jang-a-na-un-seo",
+      "name": {
+        "original_lang": "ko",
+        "original": "지하격투장 아나운서",
+        "translated": {
+          "ja": "地下闘技場アナウンサー",
+          "en": "Underground arena announcer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "hae-seol",
+      "name": {
+        "original_lang": "ko",
+        "original": "해설",
+        "translated": {
+          "ja": "解説",
+          "en": "Commentator"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "jitsu-kyou-anaunsa",
+      "name": {
+        "original_lang": "ja",
+        "original": "実況アナウンサー",
+        "translated": {
+          "ko": "실황 아나운서",
+          "en": "Play-by-play announcer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-beetv-motion-comic"
+      }
+    },
+    {
+      "id": "son-jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "村上",
+        "translated": {
+          "ko": "무라카미",
+          "en": "Murakami"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-beetv-motion-comic"
+      }
+    },
+    {
+      "id": "tomi",
+      "name": {
+        "original_lang": "ja",
+        "original": "トミー",
+        "translated": {
+          "ko": "토미",
+          "en": "Tommy"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-beetv-motion-comic"
+      }
+    },
+    {
+      "id": "fu-ryou",
+      "name": {
+        "original_lang": "ja",
+        "original": "不良",
+        "translated": {
+          "ko": "불량배",
+          "en": "Delinquent (BeeTV)"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-beetv-motion-comic"
+      }
+    },
+    {
+      "id": "jimu-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジム生",
+        "translated": {
+          "ko": "체육관 회원",
+          "en": "Gym member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-beetv-motion-comic"
+      }
+    },
+    {
+      "id": "tai-in-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "隊員B",
+        "translated": {
+          "ko": "대원 B",
+          "en": "Squad member B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-beetv-motion-comic"
+      }
+    },
+    {
+      "id": "supekku",
+      "name": {
+        "original_lang": "ja",
+        "original": "スペック",
+        "translated": {
+          "ko": "스펙",
+          "en": "Speck"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-saikyo-shikeishu-hen-sp-oad"
+      }
+    },
+    {
+      "id": "dorian",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドリアン",
+        "aliases": {
+          "ja": [
+            "怒李庵海王",
+            "ドリアン海王"
+          ]
+        },
+        "translated": {
+          "ko": "도리안",
+          "en": "Dorian"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-saikyo-shikeishu-hen-sp-oad"
+      }
+    },
+    {
+      "id": "hekuta-doiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヘクター・ドイル",
+        "aliases": {
+          "ja": [
+            "ドイル"
+          ]
+        },
+        "translated": {
+          "ko": "헥터 도일",
+          "en": "Hector Doyle"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-saikyo-shikeishu-hen-sp-oad"
+      }
+    },
+    {
+      "id": "shikorusuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "シコルスキー",
+        "translated": {
+          "ko": "시코르스키",
+          "en": "Sikorsky"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-saikyo-shikeishu-hen-sp-oad"
+      }
+    },
+    {
+      "id": "ryuu-ryuu-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "柳龍光",
+        "latin": "Ryuko Yanagi",
+        "aliases": {
+          "ja": [
+            "やなぎりゅうこう"
+          ]
+        },
+        "translated": {
+          "ko": "야나기 류코",
+          "en": "Ryuko Yanagi"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-saikyo-shikeishu-hen-sp-oad"
+      }
+    },
+    {
+      "id": "en-den-sei-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "園田盛男",
+        "latin": "Morio Sonoda",
+        "aliases": {
+          "ja": [
+            "そのだもりお"
+          ]
+        },
+        "translated": {
+          "ko": "소노다 모리오",
+          "en": "Morio Sonoda"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "hen-hei-kou-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "片平恒夫",
+        "translated": {
+          "ko": "카타히라 츠네오",
+          "en": "Tsuneo Katahira"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "bai-taku",
+      "name": {
+        "original_lang": "ja",
+        "original": "梅沢",
+        "translated": {
+          "ko": "우메자와",
+          "en": "Umezawa"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "maikeru-horuzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "マイケル・ホールズ",
+        "aliases": {
+          "ja": [
+            "刑務所所長"
+          ],
+          "en": [
+            "Warden"
+          ]
+        },
+        "translated": {
+          "ko": "마이클 홀즈",
+          "en": "Michael Halls"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "jefu-makuson",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジェフ・マークソン",
+        "translated": {
+          "ko": "제프 마크슨",
+          "en": "Jeff Markson"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "koku-shou",
+      "name": {
+        "original_lang": "ja",
+        "original": "国松",
+        "latin": "Kunimatsu",
+        "aliases": {
+          "ja": [
+            "くにまつ"
+          ]
+        },
+        "translated": {
+          "ko": "쿠니마츠",
+          "en": "Kunimatsu"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "rou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "老師",
+        "translated": {
+          "ko": "노사",
+          "en": "Old master"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "kou-chou",
+      "name": {
+        "original_lang": "ja",
+        "original": "校長",
+        "translated": {
+          "ko": "교장",
+          "en": "Principal"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "kei-shi-sou-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "警視総監",
+        "translated": {
+          "ko": "경시총감",
+          "en": "Superintendent General"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "shi-ki-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "指揮官",
+        "translated": {
+          "ko": "지휘관",
+          "en": "Commander"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "i-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "医師",
+        "translated": {
+          "ko": "의사",
+          "en": "Doctor (2018)"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "i-shi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "医師 2",
+        "translated": {
+          "ko": "의사 2",
+          "en": "Doctor 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "maneja",
+      "name": {
+        "original_lang": "ja",
+        "original": "マネージャー",
+        "translated": {
+          "ko": "매니저",
+          "en": "Manager"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "kyou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "教師",
+        "translated": {
+          "ko": "교사",
+          "en": "Teacher"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "juu-gyou-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "従業員",
+        "translated": {
+          "ko": "종업원",
+          "en": "Employee"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "fu-ryou-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "不良A",
+        "translated": {
+          "ko": "불량배 A",
+          "en": "Delinquent A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "fu-ryou-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "不良B",
+        "translated": {
+          "ko": "불량배 B",
+          "en": "Delinquent B (2018)"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "fu-ryou-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "不良C",
+        "translated": {
+          "ko": "불량배 C",
+          "en": "Delinquent C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "kei-mu-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "刑務官",
+        "translated": {
+          "ko": "교도관",
+          "en": "Prison officer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "kei-mu-kan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "刑務官 2",
+        "translated": {
+          "ko": "교도관 2",
+          "en": "Prison officer 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "kei-mu-kan-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "刑務官 3",
+        "translated": {
+          "ko": "교도관 3",
+          "en": "Prison officer 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "shuuchan",
+      "name": {
+        "original_lang": "ja",
+        "original": "シュウちゃん",
+        "translated": {
+          "ko": "슈짱",
+          "en": "Shu-chan"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "ji-den",
+      "name": {
+        "original_lang": "ja",
+        "original": "寺田",
+        "translated": {
+          "ko": "테라다",
+          "en": "Terada"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "un-ten-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "運転手",
+        "translated": {
+          "ko": "운전사",
+          "en": "Driver"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "un-ten-shu-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "運転手 2",
+        "translated": {
+          "ko": "운전사 2",
+          "en": "Driver 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "sou-sa-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "捜査員",
+        "translated": {
+          "ko": "수사관",
+          "en": "Investigator"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "sen-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "選手",
+        "translated": {
+          "ko": "선수",
+          "en": "Fighter"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "kou-tei",
+      "name": {
+        "original_lang": "ja",
+        "original": "高弟",
+        "translated": {
+          "ko": "고제",
+          "en": "Senior disciple"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "kai-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "会員",
+        "translated": {
+          "ko": "회원",
+          "en": "Member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "sui-futsu-i",
+      "name": {
+        "original_lang": "ja",
+        "original": "酔っ払い",
+        "translated": {
+          "ko": "취객",
+          "en": "Drunk"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "kei-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官",
+        "translated": {
+          "ko": "경찰관",
+          "en": "Police officer"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "kei-kan-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "警官 2",
+        "translated": {
+          "ko": "경찰관 2",
+          "en": "Police officer 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "ren-shuu-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "練習生",
+        "translated": {
+          "ko": "연습생",
+          "en": "Trainee"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "sou",
+      "name": {
+        "original_lang": "ja",
+        "original": "僧",
+        "translated": {
+          "ko": "승려",
+          "en": "Monk"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "tei-iku-kyou-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "体育教師",
+        "translated": {
+          "ko": "체육 교사",
+          "en": "PE teacher"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "aren",
+      "name": {
+        "original_lang": "ja",
+        "original": "アレン",
+        "translated": {
+          "ko": "앨런",
+          "en": "Allen"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "kaku-kai-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "郭海皇",
+        "latin": "Kaku Kaioh",
+        "official": {
+          "en": "Kaku Kaioh"
+        },
+        "aliases": {
+          "ja": [
+            "かくかいおう"
+          ]
+        },
+        "translated": {
+          "ko": "카쿠 카이오"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "ru-kai-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "劉海王",
+        "latin": "Ryu Kaio",
+        "aliases": {
+          "ja": [
+            "りゅうかいおう"
+          ],
+          "ko": [
+            "류 카이오"
+          ]
+        },
+        "translated": {
+          "en": "Ryu Kaioh"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2001-saidai-tournament"
+      }
+    },
+    {
+      "id": "ryuu-sho-bun",
+      "name": {
+        "original_lang": "ja",
+        "original": "龍書文",
+        "latin": "Ron Shobun",
+        "aliases": {
+          "ja": [
+            "ろんしょぶん"
+          ]
+        },
+        "translated": {
+          "ko": "론 쇼분",
+          "en": "Ron Shobun"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "kaku-shun-sei",
+      "name": {
+        "original_lang": "ja",
+        "original": "郭春成",
+        "latin": "Shunsei Kaku",
+        "aliases": {
+          "ja": [
+            "かくしゅんせい"
+          ]
+        },
+        "translated": {
+          "ko": "카쿠 슌세이",
+          "en": "Shunsei Kaku"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "han-kai-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "範海王",
+        "latin": "Han Kaio",
+        "aliases": {
+          "ja": [
+            "はんかいおう"
+          ]
+        },
+        "translated": {
+          "ko": "한 카이오",
+          "en": "Han Kaioh"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "ri-kai-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "李海王",
+        "latin": "Ri Kaio",
+        "aliases": {
+          "ja": [
+            "りかいおう"
+          ]
+        },
+        "translated": {
+          "ko": "리 카이오",
+          "en": "Ri Kaioh"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "samuwan-kai-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "サムワン海王",
+        "aliases": {
+          "ja": [
+            "さむわんかいおう"
+          ]
+        },
+        "translated": {
+          "ko": "삼완 카이오",
+          "en": "Samwan Kaioh"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "you-kai-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "楊海王",
+        "latin": "Yo Kaio",
+        "aliases": {
+          "ja": [
+            "ようかいおう"
+          ]
+        },
+        "translated": {
+          "ko": "요 카이오",
+          "en": "Yo Kaioh"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "jaku-kai-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "寂海王",
+        "latin": "Jaku Kaioh",
+        "official": {
+          "en": "Jaku Kaioh"
+        },
+        "aliases": {
+          "ja": [
+            "じゃくかいおう"
+          ]
+        },
+        "translated": {
+          "ko": "자쿠 카이오"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "jo-kai-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "除海王",
+        "latin": "Jo Kaio",
+        "aliases": {
+          "ja": [
+            "じょかいおう"
+          ]
+        },
+        "translated": {
+          "ko": "조 카이오",
+          "en": "Jo Kaioh"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "son-kai-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "孫海王",
+        "latin": "Son Kaio",
+        "aliases": {
+          "ja": [
+            "そんかいおう"
+          ]
+        },
+        "translated": {
+          "ko": "손 카이오",
+          "en": "Son Kaioh"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "chin-kai-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "陳海王",
+        "latin": "Chin Kaio",
+        "aliases": {
+          "ja": [
+            "ちんかいおう"
+          ]
+        },
+        "translated": {
+          "ko": "친 카이오",
+          "en": "Chin Kaioh"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "mou-kai-ou",
+      "name": {
+        "original_lang": "ja",
+        "original": "毛海王",
+        "latin": "Mo Kaio",
+        "aliases": {
+          "ja": [
+            "もうかいおう"
+          ]
+        },
+        "translated": {
+          "ko": "모 카이오",
+          "en": "Mo Kaioh"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "mahomedo-arai",
+      "name": {
+        "original_lang": "ja",
+        "original": "マホメド・アライ",
+        "translated": {
+          "ko": "마호메드 아라이",
+          "en": "Muhammad Alai"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "mahomedo-arai-jr",
+      "name": {
+        "original_lang": "ja",
+        "original": "マホメド・アライJr.",
+        "official": {
+          "ko": "마호메드 아라이 주니어"
+        },
+        "translated": {
+          "en": "Muhammad Alai Jr."
+        }
+      },
+      "first_appearance": {
+        "work": "baki-tv-2018"
+      }
+    },
+    {
+      "id": "kou-sou",
+      "name": {
+        "original_lang": "ja",
+        "original": "高僧",
+        "translated": {
+          "ko": "고승",
+          "en": "High priest"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "kan-kyaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客",
+        "translated": {
+          "ko": "관객",
+          "en": "Spectator"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "kan-kyaku-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "観客 2",
+        "translated": {
+          "ko": "관객 2",
+          "en": "Spectator 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "kyasuta",
+      "name": {
+        "original_lang": "ja",
+        "original": "キャスター",
+        "translated": {
+          "ko": "캐스터",
+          "en": "Newscaster"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "shoku-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "職員",
+        "translated": {
+          "ko": "직원",
+          "en": "Staff member"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "jemuzu-fuku-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジェームズ副官",
+        "translated": {
+          "ko": "제임스 부관",
+          "en": "Adjutant James"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "ritchi-kokkusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "リッチ・コックス",
+        "translated": {
+          "ko": "리치 콕스",
+          "en": "Rich Cox"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "shin-han-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "審判 3",
+        "translated": {
+          "ko": "심판 3",
+          "en": "Referee 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-dai-raitaisai-hen"
+      }
+    },
+    {
+      "id": "saman",
+      "name": {
+        "original_lang": "ja",
+        "original": "サマン",
+        "latin": "Saman",
+        "official": {
+          "en": "Saman"
+        },
+        "translated": {
+          "ko": "사만"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "nen-sen-rumina",
+      "name": {
+        "original_lang": "ja",
+        "original": "鮎川ルミナ",
+        "latin": "Rumina Ayukawa",
+        "official": {
+          "en": "Rumina Ayukawa"
+        },
+        "aliases": {
+          "ja": [
+            "あゆかわるみな"
+          ]
+        },
+        "translated": {
+          "ko": "아유카와 루미나"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "joji-bosshu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョージ・ボッシュ",
+        "aliases": {
+          "en": [
+            "President George Bosch"
+          ]
+        },
+        "translated": {
+          "ko": "조지 보쉬",
+          "en": "George Bosch"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "jun-gebaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジュン・ゲバル",
+        "latin": "Jun Guevara",
+        "official": {
+          "en": "Jun Guevara"
+        },
+        "aliases": {
+          "ja": [
+            "J・ゲバル",
+            "純・ゲバル"
+          ]
+        },
+        "translated": {
+          "ko": "준 게바루"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "rou-jin-ju-kei-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "老人受刑者",
+        "official": {
+          "en": "Old prisoner"
+        },
+        "aliases": {
+          "en": [
+            "Old Prisoner"
+          ]
+        },
+        "translated": {
+          "ko": "노인 수형자"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "kento",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケント",
+        "aliases": {
+          "ja": [
+            "巨漢受刑者"
+          ]
+        },
+        "translated": {
+          "ko": "켄트",
+          "en": "Kent"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "fasuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ファースト",
+        "aliases": {
+          "ja": [
+            "自称ファースト"
+          ]
+        },
+        "translated": {
+          "ko": "퍼스트",
+          "en": "First"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "kamomiru-ressen",
+      "name": {
+        "original_lang": "ja",
+        "original": "カモミール・レッセン",
+        "latin": "Chamomile Lessen",
+        "official": {
+          "en": "Chamomile Lessen"
+        },
+        "translated": {
+          "ko": "캐모마일 레센"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "samyueru",
+      "name": {
+        "original_lang": "ja",
+        "original": "サミュエル",
+        "aliases": {
+          "ja": [
+            "サミュエル副所長"
+          ],
+          "en": [
+            "Vice-warden Samuel"
+          ]
+        },
+        "translated": {
+          "ko": "새뮤얼",
+          "en": "Samuel"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "rippu",
+      "name": {
+        "original_lang": "ja",
+        "original": "リップ",
+        "latin": "Lips",
+        "official": {
+          "en": "Lips"
+        },
+        "aliases": {
+          "ja": [
+            "唇"
+          ]
+        },
+        "translated": {
+          "ko": "립"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "tusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "トゥース",
+        "latin": "Teeth",
+        "official": {
+          "en": "Teeth"
+        },
+        "aliases": {
+          "ja": [
+            "歯"
+          ]
+        },
+        "translated": {
+          "ko": "투스"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "tangu",
+      "name": {
+        "original_lang": "ja",
+        "original": "タング",
+        "latin": "Tongue",
+        "official": {
+          "en": "Tongue"
+        },
+        "aliases": {
+          "ja": [
+            "舌"
+          ]
+        },
+        "translated": {
+          "ko": "텅"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "maria",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリア",
+        "latin": "Maria",
+        "official": {
+          "en": "Maria"
+        },
+        "translated": {
+          "ko": "마리아"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "bobu-makkashi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ボブ・マッカーシー",
+        "latin": "Bob McCarthy",
+        "official": {
+          "en": "Bob McCarthy"
+        },
+        "translated": {
+          "ko": "밥 매카시"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "dou-kyuu-sei-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "同級生A",
+        "translated": {
+          "ko": "동급생 A",
+          "en": "Classmate A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "dou-kyuu-sei-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "同級生B",
+        "translated": {
+          "ko": "동급생 B",
+          "en": "Classmate B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "dou-kyuu-sei-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "同級生C",
+        "translated": {
+          "ko": "동급생 C",
+          "en": "Classmate C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "shuu-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "囚人",
+        "translated": {
+          "ko": "죄수",
+          "en": "Prisoner"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "shuu-jin-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "囚人A",
+        "translated": {
+          "ko": "죄수 A",
+          "en": "Prisoner A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "shuu-jin-a-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "囚人A 2",
+        "translated": {
+          "ko": "죄수 A 2",
+          "en": "Prisoner A 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "shuu-jin-a-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "囚人A 3",
+        "translated": {
+          "ko": "죄수 A 3",
+          "en": "Prisoner A 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "shuu-jin-a-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "囚人A 4",
+        "translated": {
+          "ko": "죄수 A 4",
+          "en": "Prisoner A 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "shuu-jin-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "囚人B",
+        "translated": {
+          "ko": "죄수 B",
+          "en": "Prisoner B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "shuu-jin-b-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "囚人B 2",
+        "translated": {
+          "ko": "죄수 B 2",
+          "en": "Prisoner B 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "shuu-jin-b-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "囚人B 3",
+        "translated": {
+          "ko": "죄수 B 3",
+          "en": "Prisoner B 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "shuu-jin-b-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "囚人B 4",
+        "translated": {
+          "ko": "죄수 B 4",
+          "en": "Prisoner B 4"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "shuu-jin-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "囚人C",
+        "translated": {
+          "ko": "죄수 C",
+          "en": "Prisoner C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "shuu-jin-c-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "囚人C 2",
+        "translated": {
+          "ko": "죄수 C 2",
+          "en": "Prisoner C 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "shuu-jin-c-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "囚人C 3",
+        "translated": {
+          "ko": "죄수 C 3",
+          "en": "Prisoner C 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "shuu-jin-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "囚人D",
+        "translated": {
+          "ko": "죄수 D",
+          "en": "Prisoner D"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "shuu-jin-d-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "囚人D 2",
+        "translated": {
+          "ko": "죄수 D 2",
+          "en": "Prisoner D 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "shuu-jin-e",
+      "name": {
+        "original_lang": "ja",
+        "original": "囚人E",
+        "translated": {
+          "ko": "죄수 E",
+          "en": "Prisoner E"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "kan-shu",
+      "name": {
+        "original_lang": "ja",
+        "original": "看守",
+        "translated": {
+          "ko": "간수",
+          "en": "Guard"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "kan-shu-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "看守 2",
+        "translated": {
+          "ko": "간수 2",
+          "en": "Guard 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "kan-shu-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "看守 3",
+        "translated": {
+          "ko": "간수 3",
+          "en": "Guard 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "kan-shu-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "看守A",
+        "translated": {
+          "ko": "간수 A",
+          "en": "Guard A"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "kan-shu-a-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "看守A 2",
+        "translated": {
+          "ko": "간수 A 2",
+          "en": "Guard A 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "kan-shu-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "看守B",
+        "translated": {
+          "ko": "간수 B",
+          "en": "Guard B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "kan-shu-b-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "看守B 2",
+        "translated": {
+          "ko": "간수 B 2",
+          "en": "Guard B 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "kan-shu-c",
+      "name": {
+        "original_lang": "ja",
+        "original": "看守C",
+        "translated": {
+          "ko": "간수 C",
+          "en": "Guard C"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "kan-shu-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "看守D",
+        "translated": {
+          "ko": "간수 D",
+          "en": "Guard D"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "furio",
+      "name": {
+        "original_lang": "ja",
+        "original": "フリオ",
+        "translated": {
+          "ko": "훌리오",
+          "en": "Julio"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "tai-tou-ryou-no-soku-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "大統領の息子",
+        "translated": {
+          "ko": "대통령의 아들",
+          "en": "President's son"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "tou-min",
+      "name": {
+        "original_lang": "ja",
+        "original": "島民",
+        "translated": {
+          "ko": "섬 주민",
+          "en": "Islander"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "san-hon-ki-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "山本記者",
+        "translated": {
+          "ko": "야마모토 기자",
+          "en": "Reporter Yamamoto"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "edowado-bakara",
+      "name": {
+        "original_lang": "ja",
+        "original": "エドワード・バカラ",
+        "translated": {
+          "ko": "에드워드 바카라",
+          "en": "Edward Bacarra"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "rei-chou-kan",
+      "name": {
+        "original_lang": "ja",
+        "original": "レイ長官",
+        "translated": {
+          "ko": "레이 장관",
+          "en": "Director Ray"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "ashisutanto",
+      "name": {
+        "original_lang": "ja",
+        "original": "アシスタント",
+        "translated": {
+          "ko": "어시스턴트",
+          "en": "Assistant"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "saku-gyou-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "作業員",
+        "translated": {
+          "ko": "작업원",
+          "en": "Worker"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-1"
+      }
+    },
+    {
+      "id": "pikuru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ピクル",
+        "latin": "Pickle",
+        "official": {
+          "en": "Pickle"
+        },
+        "translated": {
+          "ko": "피클"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "arubato-pein",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルバート・ペイン",
+        "latin": "Albert Payne",
+        "official": {
+          "en": "Albert Payne"
+        },
+        "translated": {
+          "ko": "앨버트 페인"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "gu-chi-koku-shi-no-bo-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "愚地克巳の母親",
+        "translated": {
+          "ko": "오로치 카츠미의 어머니",
+          "en": "Katsumi Orochi's mother"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "baraku-ozuma",
+      "name": {
+        "original_lang": "ja",
+        "original": "バラク・オズマ",
+        "translated": {
+          "ko": "버락 오즈마",
+          "en": "Barack Ozma"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "ha-to-san-sei-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "波斗山征夫",
+        "latin": "Yukio Hatoyama",
+        "aliases": {
+          "ja": [
+            "はとやまゆきお"
+          ]
+        },
+        "translated": {
+          "ko": "하토야마 유키오",
+          "en": "Yukio Hatoyama"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "hoku-taku-shun-dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "北澤俊男",
+        "latin": "Toshio Kitazawa",
+        "aliases": {
+          "ja": [
+            "きたざわとしお"
+          ]
+        },
+        "translated": {
+          "ko": "키타자와 토시오",
+          "en": "Toshio Kitazawa"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "sen-tan-tatsu-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "川端達己",
+        "latin": "Tatsumi Kawabata",
+        "aliases": {
+          "ja": [
+            "かわばたたつみ"
+          ]
+        },
+        "translated": {
+          "ko": "카와바타 타츠미",
+          "en": "Tatsumi Kawabata"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "tai-taku-ichi-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "大沢一朗",
+        "latin": "Ichiro Osawa",
+        "aliases": {
+          "ja": [
+            "おおさわいちろう"
+          ]
+        },
+        "translated": {
+          "ko": "오사와 이치로",
+          "en": "Ichiro Osawa"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "sou-boku-ken-ichi-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "藻木研一郎",
+        "latin": "Kenichiro Mogi",
+        "aliases": {
+          "ja": [
+            "もぎけんいちろう",
+            "藻木研二郎"
+          ]
+        },
+        "translated": {
+          "ko": "모기 켄이치로",
+          "en": "Kenichiro Mogi"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "ken-ji-bu-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "剣持武志",
+        "translated": {
+          "ko": "켄모치 타케시",
+          "en": "Takeshi Kenmochi"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "doraiba",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドライバー",
+        "translated": {
+          "ko": "드라이버",
+          "en": "Driver (2023)"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "shin-chou-gen-ichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "深町元一",
+        "latin": "Genichi Fukamachi",
+        "aliases": {
+          "ja": [
+            "ふかまちげんいち"
+          ]
+        },
+        "translated": {
+          "ko": "후카마치 겐이치",
+          "en": "Genichi Fukamachi"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "ma-jin-akio",
+      "name": {
+        "original_lang": "ja",
+        "original": "麻仁アキオ",
+        "aliases": {
+          "ja": [
+            "まにあきお"
+          ]
+        },
+        "translated": {
+          "ko": "마니 아키오",
+          "en": "Akio Mani"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "gyari",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギャリー",
+        "translated": {
+          "ko": "개리",
+          "en": "Garry"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "kaiza",
+      "name": {
+        "original_lang": "ja",
+        "original": "カイザー",
+        "latin": "Kaiser",
+        "official": {
+          "en": "Kaiser"
+        },
+        "translated": {
+          "ko": "카이저"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "andorei-warefu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンドレイ・ワーレフ",
+        "translated": {
+          "ko": "안드레이 와레프",
+          "en": "Andrei Warev"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "san-son-yuu-ki",
+      "name": {
+        "original_lang": "ja",
+        "original": "三村雄稀",
+        "latin": "Yuki Mimura",
+        "aliases": {
+          "ja": [
+            "みむらゆうき"
+          ]
+        },
+        "translated": {
+          "ko": "미무라 유키",
+          "en": "Yuki Mimura"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "jo-kureza",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョー・クレーザー",
+        "translated": {
+          "ko": "조 크레이저",
+          "en": "Joe Cruiser"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "kin-kou-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "金光高",
+        "translated": {
+          "ko": "카네미츠 타카시",
+          "en": "Takashi Kanemitsu"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "han-ba-yuu-ichi-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "範馬勇一郎",
+        "latin": "Yuichiro Hanma",
+        "official": {
+          "en": "Yuichiro Hanma"
+        },
+        "aliases": {
+          "ja": [
+            "はんまゆういちろう"
+          ]
+        },
+        "translated": {
+          "ko": "한마 유이치로"
+        }
+      },
+      "first_appearance": {
+        "work": "hanma-baki-2"
+      }
+    },
+    {
+      "id": "kyuu-hon-bu-zou",
+      "name": {
+        "original_lang": "ja",
+        "original": "宮本武蔵",
+        "latin": "Musashi Miyamoto",
+        "aliases": {
+          "ja": [
+            "みやもとむさし"
+          ]
+        },
+        "translated": {
+          "ko": "미야모토 무사시",
+          "en": "Musashi Miyamoto"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dou"
+      }
+    },
+    {
+      "id": "a-bu-shin-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "阿部心三",
+        "latin": "Shinzo Abe",
+        "aliases": {
+          "ja": [
+            "あべしんぞう"
+          ]
+        },
+        "translated": {
+          "ko": "아베 신조",
+          "en": "Shinzo Abe"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dou"
+      }
+    },
+    {
+      "id": "samu-atorasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "サム・アトラス",
+        "translated": {
+          "ko": "샘 아틀라스",
+          "en": "Sam Atlas"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dou"
+      }
+    },
+    {
+      "id": "ya-son-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "野々村仁",
+        "latin": "Hitoshi Nonomura",
+        "aliases": {
+          "ja": [
+            "ののむらひとし"
+          ]
+        },
+        "translated": {
+          "ko": "노노무라 히토시",
+          "en": "Hitoshi Nonomura"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dou"
+      }
+    },
+    {
+      "id": "jon-hona",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョン・ホナー",
+        "translated": {
+          "ko": "존 호너",
+          "en": "John Honer"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dou"
+      }
+    },
+    {
+      "id": "toku-sen-kan-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "徳川寒子",
+        "latin": "Sabuko Tokugawa",
+        "aliases": {
+          "ja": [
+            "とくがわさぶこ"
+          ]
+        },
+        "translated": {
+          "ko": "토쿠가와 사부코",
+          "en": "Sabuko Tokugawa"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dou"
+      }
+    },
+    {
+      "id": "den-chuu-gon-ichi",
+      "name": {
+        "original_lang": "ja",
+        "original": "田中欣一",
+        "latin": "Kinichi Tanaka",
+        "aliases": {
+          "ja": [
+            "たなかきんいち"
+          ]
+        },
+        "translated": {
+          "ko": "타나카 킨이치",
+          "en": "Kinichi Tanaka"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dou"
+      }
+    },
+    {
+      "id": "sa-bu-kyou-ichi-rou",
+      "name": {
+        "original_lang": "ja",
+        "original": "佐部京一郎",
+        "latin": "Kyoichiro Sabu",
+        "aliases": {
+          "ja": [
+            "さぶきょういちろう"
+          ]
+        },
+        "translated": {
+          "ko": "사부 쿄이치로",
+          "en": "Kyoichiro Sabu"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dou"
+      }
+    },
+    {
+      "id": "dai-kai-jun-san",
+      "name": {
+        "original_lang": "ja",
+        "original": "内海旬三",
+        "latin": "Shunzo Utsumi",
+        "aliases": {
+          "ja": [
+            "うつみしゅんぞう"
+          ]
+        },
+        "translated": {
+          "ko": "우츠미 슌조",
+          "en": "Shunzo Utsumi"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dou"
+      }
+    },
+    {
+      "id": "san-rin-mou-jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "三輪猛丈",
+        "latin": "Takejo Miwa",
+        "aliases": {
+          "ja": [
+            "みわたけじょう"
+          ]
+        },
+        "translated": {
+          "ko": "미와 타케조",
+          "en": "Takejo Miwa"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dou"
+      }
+    },
+    {
+      "id": "tai-chou-hei-hei-ei",
+      "name": {
+        "original_lang": "ja",
+        "original": "大塚平兵衛",
+        "translated": {
+          "ko": "오츠카 헤이베에",
+          "en": "Heibei Otsuka"
+        }
+      },
+      "first_appearance": {
+        "work": "baki-dou"
+      }
+    },
+    {
+      "id": "tsuu-kou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "通行人",
+        "translated": {
+          "ko": "행인",
+          "en": "Passerby"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-dou"
+      }
+    },
+    {
+      "id": "tei-shi-b",
+      "name": {
+        "original_lang": "ja",
+        "original": "弟子B",
+        "translated": {
+          "ko": "제자 B",
+          "en": "Disciple B"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-dou"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "en": "Unnamed character 1",
+          "ko": "이름 없는 캐릭터 1"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 3",
+        "official": {
+          "en": "Unnamed character 3",
+          "ko": "이름 없는 캐릭터 3"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "official": {
+          "en": "Unnamed character 2",
+          "ko": "이름 없는 캐릭터 2"
+        }
+      },
+      "nameless": true,
+      "first_appearance": {
+        "work": "baki-tv-2001"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%83%E3%83%97%E3%83%A9%E3%83%BC%E5%88%83%E7%89%99",
+      "title": "グラップラー刃牙 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E5%88%83%E7%89%99%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9",
+      "title": "刃牙シリーズの登場人物 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/Baki_the_Grappler",
+      "title": "Baki the Grappler - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%ED%82%A4",
+      "title": "바키 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s5",
+      "url": "https://baki-anime.jp/hb/cast-staff",
+      "title": "CAST&STAFF | アニメ「範馬刃牙」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

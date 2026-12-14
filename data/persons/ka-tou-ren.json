@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ka-tou-ren",
+  "slug": "ren-kato",
+  "name": {
+    "original_lang": "ja",
+    "original": "花藤蓮",
+    "latin": "Ren Kato",
+    "aliases": {
+      "ja": [
+        "かとうれん"
+      ]
+    },
+    "translated": {
+      "ko": "카토 렌",
+      "en": "Ren Kato"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E8%97%A4%E8%93%AE"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E8%97%A4%E8%93%AE",
+      "title": "花藤蓮 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

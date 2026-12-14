@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shou-den-yuu-kai",
+  "slug": "yusuke-numata",
+  "name": {
+    "original_lang": "ja",
+    "original": "沼田祐介",
+    "latin": "Yusuke Numata",
+    "aliases": {
+      "ja": [
+        "ぬまたゆうすけ"
+      ]
+    },
+    "translated": {
+      "ko": "누마타 유스케",
+      "en": "Yusuke Numata"
+    }
+  },
+  "gender": "male",
+  "birth": "1968-06-10",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E7%94%B0%E7%A5%90%E4%BB%8B"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E7%94%B0%E7%A5%90%E4%BB%8B",
+      "title": "沼田祐介 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

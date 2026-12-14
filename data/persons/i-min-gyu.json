@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "i-min-gyu",
+  "slug": "i-min-gyu",
+  "name": {
+    "original_lang": "ko",
+    "original": "이민규",
+    "translated": {
+      "en": "Min-gyu Lee",
+      "ja": "イ・ミンギュ"
+    }
+  },
+  "birth": "1982-05-14",
+  "nationality": [
+    "KR"
+  ],
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%AF%BC%EA%B7%9C_%28%EC%84%B1%EC%9A%B0%29"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%AF%BC%EA%B7%9C_%28%EC%84%B1%EC%9A%B0%29",
+      "title": "이민규 (성우) - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  },
+  "gender": "male"
+}

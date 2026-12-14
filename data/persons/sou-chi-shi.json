@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sou-chi-shi",
+  "slug": "satoshi-taki",
+  "name": {
+    "original_lang": "ja",
+    "original": "滝知史",
+    "latin": "Satoshi Taki",
+    "aliases": {
+      "ja": [
+        "たきさとし"
+      ]
+    },
+    "translated": {
+      "ko": "타키 사토시",
+      "en": "Satoshi Taki"
+    }
+  },
+  "gender": "male",
+  "birth": "1964-03-05",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%BB%9D%E7%9F%A5%E5%8F%B2"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%BB%9D%E7%9F%A5%E5%8F%B2",
+      "title": "滝知史 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

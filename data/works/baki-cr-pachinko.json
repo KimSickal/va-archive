@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "baki-cr-pachinko",
+  "franchise_id": "baki",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "CRグラップラー刃牙",
+    "aliases": {
+      "ja": [
+        "CRグラップラー刃牙 刃牙ver",
+        "CRグラップラー刃牙 オーガver",
+        "CRグラップラー刃牙 99ver."
+      ]
+    },
+    "translated": {
+      "ko": "CR 그래플러 바키",
+      "en": "CR Grappler Baki"
+    }
+  },
+  "order": 13,
+  "status": "released",
+  "start_date": "2015-10-05",
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "ニューギン",
+      "official": {
+        "en": "Newgin"
+      },
+      "translated": {
+        "ko": "뉴긴"
+      }
+    }
+  ],
+  "platforms": [
+    "other"
+  ],
+  "note": {
+    "original_lang": "ja",
+    "original": "パチンコ機（刃牙ver・オーガverは2015年10月5日、99ver.は2016年5月30日導入）",
+    "translations": {
+      "ko": "파친코 기기 (바키 ver·오거 ver는 2015년 10월 5일, 99ver.는 2016년 5월 30일 도입)",
+      "en": "Pachinko machine (Baki ver. and Ogre ver. introduced Oct 5, 2015; 99ver. on May 30, 2016)"
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "cast_follows_anime": true,
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2015-10-05",
+      "credits": [
+        {
+          "character": "gu-chi-doku-ho",
+          "person": "baku-jin",
+          "role": "supporting",
+          "source_refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "character": "kou-kou-shou",
+          "person": "shi-an-bu-jin",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "character": "jakku-hanma",
+          "person": "gen-den-tetsu-shou",
+          "role": "supporting",
+          "source_refs": [
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "character": "nareshon",
+          "person": "gen-den-tetsu-shou",
+          "role": "minor",
+          "source_refs": [
+            "s5"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%83%E3%83%97%E3%83%A9%E3%83%BC%E5%88%83%E7%89%99",
+      "title": "グラップラー刃牙 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E9%BA%A6%E4%BA%BA",
+      "title": "麦人 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E5%88%83%E7%89%99%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9",
+      "title": "刃牙シリーズの登場人物 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AD%90%E5%AE%89%E6%AD%A6%E4%BA%BA",
+      "title": "子安武人 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E7%8E%84%E7%94%B0%E5%93%B2%E7%AB%A0",
+      "title": "玄田哲章 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "gim-gwan-cheol",
+  "slug": "gim-gwan-cheol",
+  "name": {
+    "original_lang": "ko",
+    "original": "김관철",
+    "translated": {
+      "en": "Gwan-cheol Kim",
+      "ja": "キム・グァンチョル"
+    }
+  },
+  "birth": "1956-03-31",
+  "nationality": [
+    "KR"
+  ],
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EA%B9%80%EA%B4%80%EC%B2%A0"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EA%B4%80%EC%B2%A0",
+      "title": "김관철 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  },
+  "gender": "male"
+}

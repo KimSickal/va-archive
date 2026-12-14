@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "den-chuu-ryou-ichi",
+  "slug": "ryoichi-tanaka",
+  "name": {
+    "original_lang": "ja",
+    "original": "田中亮一",
+    "latin": "Ryoichi Tanaka",
+    "aliases": {
+      "ja": [
+        "たなかりょういち"
+      ]
+    },
+    "translated": {
+      "ko": "타나카 료이치",
+      "en": "Ryoichi Tanaka"
+    }
+  },
+  "birth": "1947-01-26",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E4%BA%AE%E4%B8%80"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E4%BA%AE%E4%B8%80",
+      "title": "田中亮一 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "sou-sen-ei-ji",
+  "slug": "eiji-takigawa",
+  "name": {
+    "original_lang": "ja",
+    "original": "瀧川英次",
+    "latin": "Eiji Takigawa",
+    "aliases": {
+      "ja": [
+        "たきがわえいじ",
+        "赤ペン瀧川"
+      ]
+    },
+    "translated": {
+      "ko": "타키가와 에이지",
+      "en": "Eiji Takigawa"
+    }
+  },
+  "birth": "1977-12-27",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E3%83%9A%E3%83%B3%E7%80%A7%E5%B7%9D"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E3%83%9A%E3%83%B3%E7%80%A7%E5%B7%9D",
+      "title": "赤ペン瀧川 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

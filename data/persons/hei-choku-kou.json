@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "hei-choku-kou",
+  "slug": "naoyuki-taira",
+  "name": {
+    "original_lang": "ja",
+    "original": "平直行",
+    "latin": "Naoyuki Taira",
+    "aliases": {
+      "ja": [
+        "たいらなおゆき"
+      ]
+    },
+    "translated": {
+      "ko": "타이라 나오유키",
+      "en": "Naoyuki Taira"
+    }
+  },
+  "birth": "1963-12-15",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E7%9B%B4%E8%A1%8C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E7%9B%B4%E8%A1%8C",
+      "title": "平直行 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-11",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
