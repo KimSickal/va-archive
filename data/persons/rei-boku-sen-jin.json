@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "rei-boku-sen-jin",
+  "slug": "rei-boku-sen-jin",
+  "name": {
+    "original_lang": "ja",
+    "original": "鈴木千尋",
+    "aliases": {
+      "ja": [
+        "すずきちひろ"
+      ]
+    },
+    "translated": {
+      "ko": "스즈키 지히로",
+      "en": "Chihiro Suzuki"
+    }
+  },
+  "gender": "male",
+  "birth": "1977-02-17",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E5%8D%83%E5%B0%8B_%28%E5%A3%B0%E5%84%AA%29"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E5%8D%83%E5%B0%8B_%28%E5%A3%B0%E5%84%AA%29",
+      "title": "鈴木千尋 (声優) - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
