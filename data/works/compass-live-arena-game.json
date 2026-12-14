@@ -1,0 +1,451 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "compass-live-arena-game",
+  "franchise_id": "compass",
+  "type": "game",
+  "title": {
+    "original_lang": "ja",
+    "original": "#コンパス ライブアリーナ",
+    "aliases": {
+      "ja": [
+        "こんぱすらいぶありーな"
+      ]
+    },
+    "translated": {
+      "ko": "#컴파스 라이브 아레나",
+      "en": "#COMPASS Live Arena"
+    }
+  },
+  "order": 2,
+  "status": "ended_service",
+  "start_date": "2022-07-22",
+  "end_date": "2023-07-31",
+  "developers": [
+    {
+      "original_lang": "ja",
+      "original": "NHN PlayArt",
+      "latin": "NHN PlayArt",
+      "translated": {
+        "ko": "NHN 플레이아트",
+        "en": "NHN PlayArt"
+      }
+    }
+  ],
+  "publishers": [
+    {
+      "original_lang": "ja",
+      "original": "NHN PlayArt",
+      "latin": "NHN PlayArt",
+      "translated": {
+        "ko": "NHN 플레이아트",
+        "en": "NHN PlayArt"
+      }
+    },
+    {
+      "original_lang": "ja",
+      "original": "ドワンゴ",
+      "latin": "Dwango",
+      "official": {
+        "en": "Dwango"
+      },
+      "translated": {
+        "ko": "드왕고"
+      }
+    }
+  ],
+  "platforms": [
+    "ios",
+    "android"
+  ],
+  "note": {
+    "original_lang": "ja",
+    "original": "『#コンパス』のヒーローが登場するリズムゲーム。2023年7月31日にオンラインサービスを終了し、オフライン版に移行",
+    "translations": {
+      "ko": "『#컴파스』의 히어로가 등장하는 리듬 게임. 2023년 7월 31일 온라인 서비스를 종료하고 오프라인판으로 이행",
+      "en": "Rhythm game featuring the #COMPASS heroes. Online service ended on 2023-07-31 and moved to an offline version."
+    },
+    "translated": [
+      "ko",
+      "en"
+    ]
+  },
+  "versions": [
+    {
+      "id": "ja",
+      "language": "ja",
+      "kind": "original",
+      "label": {
+        "original_lang": "ja",
+        "original": "日本語オリジナル",
+        "translations": {
+          "ko": "일본어 원판",
+          "en": "Japanese original"
+        },
+        "translated": [
+          "ko",
+          "en"
+        ]
+      },
+      "release_date": "2022-07-22",
+      "credits": [
+        {
+          "character": "marukosu-55",
+          "person": "ka-ya-kou",
+          "role": "supporting",
+          "source_refs": [
+            "s2"
+          ]
+        },
+        {
+          "character": "hen-shi-ino-mu-ma",
+          "person": "chuu-bi-ryuu-sei",
+          "role": "supporting",
+          "source_refs": [
+            "s3"
+          ]
+        },
+        {
+          "character": "voidoll",
+          "person": "tan-ka-ou",
+          "role": "supporting",
+          "source_refs": [
+            "s4"
+          ]
+        },
+        {
+          "character": "shin-sen-matoi",
+          "person": "sei-jou-ma-ri-na",
+          "role": "supporting",
+          "source_refs": [
+            "s5"
+          ]
+        },
+        {
+          "character": "megumegu",
+          "person": "sa-sou-ryou-on",
+          "role": "supporting",
+          "source_refs": [
+            "s6"
+          ]
+        },
+        {
+          "character": "ki-ryuu-in-kirara",
+          "person": "ki-ta-son-ei-ri",
+          "role": "supporting",
+          "source_refs": [
+            "s7"
+          ]
+        },
+        {
+          "character": "kokurikotto-buranshu",
+          "person": "ten-ya-shin-ai",
+          "role": "supporting",
+          "source_refs": [
+            "s8"
+          ]
+        },
+        {
+          "character": "son-yuriefu",
+          "person": "ten-ki-kou-hei",
+          "role": "supporting",
+          "source_refs": [
+            "s9"
+          ]
+        },
+        {
+          "character": "ruchiano",
+          "person": "shou-san-ryoku-ya",
+          "role": "supporting",
+          "source_refs": [
+            "s10"
+          ]
+        },
+        {
+          "character": "juu-bun-ji-atari",
+          "person": "san-koku-shou-sei",
+          "role": "supporting",
+          "source_refs": [
+            "s11"
+          ]
+        },
+        {
+          "character": "maria-s-reonburuku",
+          "person": "tou-son-yuu",
+          "role": "supporting",
+          "source_refs": [
+            "s12"
+          ]
+        },
+        {
+          "character": "ma-hou-shou-jo-ruruka",
+          "person": "shi-no-rai-ka-da",
+          "role": "supporting",
+          "source_refs": [
+            "s13"
+          ]
+        },
+        {
+          "character": "rei-ya",
+          "person": "sei-tou-sou-ba",
+          "role": "supporting",
+          "source_refs": [
+            "s14"
+          ]
+        },
+        {
+          "character": "nikora-tesura",
+          "person": "son-rai-ho",
+          "role": "supporting",
+          "source_refs": [
+            "s15"
+          ]
+        },
+        {
+          "character": "adamu-yuriefu",
+          "person": "shou-kou-tei-shou",
+          "role": "supporting",
+          "source_refs": [
+            "s16"
+          ]
+        },
+        {
+          "character": "vioretta-nowaru",
+          "person": "den-chuu-ton-shi",
+          "role": "supporting",
+          "source_refs": [
+            "s17"
+          ]
+        },
+        {
+          "character": "isutaka",
+          "person": "shin-na-en-nen",
+          "role": "supporting",
+          "source_refs": [
+            "s18"
+          ]
+        },
+        {
+          "character": "vinasu-pororotcho",
+          "person": "fuku-san-jun",
+          "role": "supporting",
+          "source_refs": [
+            "s19"
+          ]
+        },
+        {
+          "character": "sou-ban-dai-ho",
+          "person": "kin-tou-rei-na",
+          "role": "supporting",
+          "source_refs": [
+            "s20"
+          ]
+        },
+        {
+          "character": "jannu-daruku",
+          "person": "u-kyuu-ten",
+          "role": "supporting",
+          "source_refs": [
+            "s21"
+          ]
+        },
+        {
+          "character": "ma-hou-shou-jo-ririka",
+          "person": "sei-boku-shi-ki",
+          "role": "supporting",
+          "source_refs": [
+            "s22"
+          ]
+        }
+      ],
+      "source_refs": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%EF%BC%83%E3%82%B3%E3%83%B3%E3%83%91%E3%82%B9_%E6%88%A6%E9%97%98%E6%91%82%E7%90%86%E8%A7%A3%E6%9E%90%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0",
+      "title": "＃コンパス 戦闘摂理解析システム - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E9%87%8E%E7%B4%98",
+      "title": "下野紘 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B0%BE%E9%9A%86%E8%81%96",
+      "title": "中尾隆聖 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s4",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E4%B8%8B%E6%A1%9C",
+      "title": "丹下桜 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s5",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E4%B8%8A%E9%BA%BB%E9%87%8C%E5%A5%88",
+      "title": "井上麻里奈 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s6",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%80%89%E7%B6%BE%E9%9F%B3",
+      "title": "佐倉綾音 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s7",
+      "url": "https://ja.wikipedia.org/wiki/%E5%96%9C%E5%A4%9A%E6%9D%91%E8%8B%B1%E6%A2%A8",
+      "title": "喜多村英梨 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s8",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E9%87%8E%E5%BF%83%E6%84%9B",
+      "title": "天野心愛 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s9",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%EF%A8%91%E6%BB%89%E5%B9%B3",
+      "title": "天﨑滉平 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s10",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B1%B1%E5%8A%9B%E4%B9%9F",
+      "title": "小山力也 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s11",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E8%B0%B7%E7%A5%A5%E7%94%9F",
+      "title": "山谷祥生 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s12",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B6%8B%E6%9D%91%E4%BE%91",
+      "title": "嶋村侑 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s13",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B8%82%E3%83%8E%E7%80%AC%E5%8A%A0%E9%82%A3",
+      "title": "市ノ瀬加那 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s14",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%89%E8%97%A4%E5%A3%AE%E9%A6%AC",
+      "title": "斉藤壮馬 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s15",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E7%80%AC%E6%AD%A9",
+      "title": "村瀬歩 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s16",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B2%A1%E7%A6%8E%E4%B8%9E",
+      "title": "松岡禎丞 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s17",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E6%95%A6%E5%AD%90_%28%E5%A3%B0%E5%84%AA%29",
+      "title": "田中敦子 (声優) - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s18",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%A5%88%E5%BB%B6%E5%B9%B4",
+      "title": "神奈延年 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s19",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B1%B1%E6%BD%A4",
+      "title": "福山潤 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s20",
+      "url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E8%97%A4%E7%8E%B2%E5%A5%88",
+      "title": "近藤玲奈 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s21",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9B%A8%E5%AE%AE%E5%A4%A9",
+      "title": "雨宮天 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s22",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%9C%A8%E5%BF%97%E8%B2%B4",
+      "title": "青木志貴 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,1343 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "compass",
+  "title": {
+    "original_lang": "ja",
+    "original": "#コンパス 戦闘摂理解析システム",
+    "official": {
+      "en": "#COMPASS"
+    },
+    "aliases": {
+      "ja": [
+        "こんぱすせんとうせつりかいせきしすてむ",
+        "#コンパス【戦闘摂理解析システム】",
+        "#コンパス〜戦闘摂理解析システム〜"
+      ],
+      "en": [
+        "#Compass: Combat Providence Analysis System"
+      ]
+    },
+    "translated": {
+      "ko": "#컴파스 전투섭리분석시스템"
+    }
+  },
+  "original_media": "game",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%EF%BC%83%E3%82%B3%E3%83%B3%E3%83%91%E3%82%B9_%E6%88%A6%E9%97%98%E6%91%82%E7%90%86%E8%A7%A3%E6%9E%90%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0",
+    "en": "https://en.wikipedia.org/wiki/Compass_(video_game)"
+  },
+  "characters": [
+    {
+      "id": "sou-ban-dai-ho",
+      "name": {
+        "original_lang": "ja",
+        "original": "双挽乃保",
+        "aliases": {
+          "ja": [
+            "そうびきのほ"
+          ]
+        },
+        "translated": {
+          "ko": "소비키 노호",
+          "en": "Noho Sobiki"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "ou-ka-chuu-shin",
+      "name": {
+        "original_lang": "ja",
+        "original": "桜華忠臣",
+        "aliases": {
+          "ja": [
+            "おうかただおみ"
+          ]
+        },
+        "translated": {
+          "ko": "오카 다다오미",
+          "en": "Tadaomi Oka"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "marukosu-55",
+      "name": {
+        "original_lang": "ja",
+        "original": "マルコス'55",
+        "translated": {
+          "ko": "마르코스 '55",
+          "en": "Marcos '55"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "maria-s-reonburuku",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリア＝S＝レオンブルク",
+        "translated": {
+          "ko": "마리아 S 레온부르크",
+          "en": "Maria S. Leonburg"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "adamu-yuriefu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アダム＝ユーリエフ",
+        "translated": {
+          "ko": "아담 유리예프",
+          "en": "Adam Yuriev"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "vinasu-pororotcho",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴィーナス ポロロッチョ",
+        "translated": {
+          "ko": "비너스 포롤로초",
+          "en": "Venus Pololocho"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "ma-hou-shou-jo-ruruka",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔法少女ルルカ",
+        "aliases": {
+          "ja": [
+            "ルルカ"
+          ]
+        },
+        "translated": {
+          "ko": "마법소녀 루루카",
+          "en": "Magical Girl Luluca"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "ko-shou-kan-shoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "狐ヶ咲甘色",
+        "aliases": {
+          "ja": [
+            "きつねがさきあまいろ"
+          ]
+        },
+        "translated": {
+          "ko": "기쓰네가사키 아마이로",
+          "en": "Amairo Kitsunegasaki"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "igunisu-uiru-uisupu",
+      "name": {
+        "original_lang": "ja",
+        "original": "イグニス＝ウィル＝ウィスプ",
+        "translated": {
+          "ko": "이그니스 윌 위스프",
+          "en": "Ignis Will Wisp"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "suteria-rara-shiruwa",
+      "name": {
+        "original_lang": "ja",
+        "original": "ステリア・ララ・シルワ",
+        "translated": {
+          "ko": "스테리아 라라 실와",
+          "en": "Steria Lala Silva"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "ku-shi",
+      "name": {
+        "original_lang": "ja",
+        "original": "クー・シー",
+        "translated": {
+          "ko": "쿠 시",
+          "en": "Cu Sith"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "debiruminto-ki-ryuu-derumin",
+      "name": {
+        "original_lang": "ja",
+        "original": "デビルミント鬼龍・デルミン",
+        "aliases": {
+          "ja": [
+            "でびるみんときりゅう・でるみん"
+          ]
+        },
+        "translated": {
+          "ko": "데빌민트 기류 델민",
+          "en": "Devilmint Kiryu Delmin"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "korapusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "コラプス",
+        "translated": {
+          "ko": "콜랩스",
+          "en": "Collapse"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "sharuru-rihita",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャルル・リヒター",
+        "translated": {
+          "ko": "샤를 리히터",
+          "en": "Charles Richter"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "ma-hou-shou-jo-ririka",
+      "name": {
+        "original_lang": "ja",
+        "original": "魔法少女リリカ",
+        "aliases": {
+          "ja": [
+            "リリカ"
+          ]
+        },
+        "translated": {
+          "ko": "마법소녀 리리카",
+          "en": "Magical Girl Lyrica"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "ruchiano",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルチアーノ",
+        "translated": {
+          "ko": "루치아노",
+          "en": "Luciano"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "shin-sen-matoi",
+      "name": {
+        "original_lang": "ja",
+        "original": "深川まとい",
+        "aliases": {
+          "ja": [
+            "ふかがわまとい"
+          ]
+        },
+        "translated": {
+          "ko": "후카가와 마토이",
+          "en": "Matoi Fukagawa"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "13-satin",
+      "name": {
+        "original_lang": "ja",
+        "original": "13†サーティーン†",
+        "aliases": {
+          "ja": [
+            "13",
+            "サーティーン"
+          ]
+        },
+        "translated": {
+          "ko": "13 서틴",
+          "en": "13 (Thirteen)"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "megumegu",
+      "name": {
+        "original_lang": "ja",
+        "original": "メグメグ",
+        "translated": {
+          "ko": "메그메그",
+          "en": "Meg Meg"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "isutaka",
+      "name": {
+        "original_lang": "ja",
+        "original": "イスタカ",
+        "translated": {
+          "ko": "이스타카",
+          "en": "Istaqa"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "son-yuriefu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ソーン＝ユーリエフ",
+        "translated": {
+          "ko": "손 유리예프",
+          "en": "Thorn Yuriev"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "hm-wa100-nizuheggu",
+      "name": {
+        "original_lang": "ja",
+        "original": "HM-WA100 ニーズヘッグ",
+        "translated": {
+          "ko": "HM-WA100 니드호그",
+          "en": "HM-WA100 Nidhogg"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "gemubazukagaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲームバズーカガール",
+        "translated": {
+          "ko": "게임 바주카 걸",
+          "en": "Game Bazooka Girl"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "shi-kai-rin-kai",
+      "name": {
+        "original_lang": "ja",
+        "original": "糸廻輪廻",
+        "aliases": {
+          "ja": [
+            "いとめぐりりんね"
+          ]
+        },
+        "translated": {
+          "ko": "이토메구리 린네",
+          "en": "Rinne Itomeguri"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "bugdoll",
+      "name": {
+        "original_lang": "ja",
+        "original": "Bugdoll",
+        "aliases": {
+          "ja": [
+            "ばぐどーる"
+          ]
+        },
+        "translated": {
+          "ko": "버그돌",
+          "en": "Bugdoll"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "ten-kuu-ou-bureizudoragon",
+      "name": {
+        "original_lang": "ja",
+        "original": "天空王 ぶれいずどらごん",
+        "aliases": {
+          "ja": [
+            "てんくうおうぶれいずどらごん"
+          ]
+        },
+        "translated": {
+          "ko": "천공왕 블레이즈 드래곤",
+          "en": "Sky King Blaze Dragon"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "miripoyu",
+      "name": {
+        "original_lang": "ja",
+        "original": "みりぽゆ",
+        "translated": {
+          "ko": "미리포유",
+          "en": "Miripoyu"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "jasutisu-hankokku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャスティス・ハンコック",
+        "translated": {
+          "ko": "저스티스 핸콕",
+          "en": "Justice Hancock"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "jannu-daruku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャンヌ・ダルク",
+        "translated": {
+          "ko": "잔 다르크",
+          "en": "Jeanne d'Arc"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "gusutafu-haidorihi",
+      "name": {
+        "original_lang": "ja",
+        "original": "グスタフ・ハイドリヒ",
+        "translated": {
+          "ko": "구스타프 하이드리히",
+          "en": "Gustav Heydrich"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "vioretta-nowaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴィオレッタ・ノワール",
+        "translated": {
+          "ko": "비올레타 누아르",
+          "en": "Violetta Noire"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "tomasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "トマス",
+        "translated": {
+          "ko": "토마스",
+          "en": "Thomas"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "sei-shun-arisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "青春アリス",
+        "aliases": {
+          "ja": [
+            "あおはるありす"
+          ]
+        },
+        "translated": {
+          "ko": "아오하루 앨리스",
+          "en": "Aoharu Alice"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "ravi-shushumarushu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラヴィ・シュシュマルシュ",
+        "translated": {
+          "ko": "라비 슈슈마르슈",
+          "en": "Lavie Chouchou-Marche"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "amisuta-barandin",
+      "name": {
+        "original_lang": "ja",
+        "original": "アミスター＝バランディン",
+        "translated": {
+          "ko": "아미스타 발란딘",
+          "en": "Amistar Balandin"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "ki-shiki-ura",
+      "name": {
+        "original_lang": "ja",
+        "original": "鬼ヶ式うら",
+        "aliases": {
+          "ja": [
+            "おにがしきうら"
+          ]
+        },
+        "translated": {
+          "ko": "오니가시키 우라",
+          "en": "Ura Onigashiki"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "fasuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "†ファースト†",
+        "translated": {
+          "ko": "퍼스트",
+          "en": "First"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "juu-bun-ji-atari",
+      "name": {
+        "original_lang": "ja",
+        "original": "十文字アタリ",
+        "aliases": {
+          "ja": [
+            "じゅうもんじあたり"
+          ]
+        },
+        "translated": {
+          "ko": "주몬지 아타리",
+          "en": "Atari Jumonji"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "voidoll",
+      "name": {
+        "original_lang": "ja",
+        "original": "Voidoll",
+        "aliases": {
+          "ja": [
+            "ぼいどーる"
+          ]
+        },
+        "translated": {
+          "ko": "보이돌",
+          "en": "Voidoll"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "nikora-tesura",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニコラ・テスラ",
+        "translated": {
+          "ko": "니콜라 테슬라",
+          "en": "Nikola Tesla"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "kokurikotto-buranshu",
+      "name": {
+        "original_lang": "ja",
+        "original": "コクリコット・ブランシュ",
+        "aliases": {
+          "ja": [
+            "コクリコ"
+          ]
+        },
+        "translated": {
+          "ko": "코쿠리코트 블랑슈",
+          "en": "Coquelicot Blanche"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "hen-shi-ino-mu-ma",
+      "name": {
+        "original_lang": "ja",
+        "original": "片思いの夢魔",
+        "aliases": {
+          "ja": [
+            "片思いの悪魔"
+          ]
+        },
+        "translated": {
+          "ko": "짝사랑의 몽마",
+          "en": "Incubus of Unrequited Love"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "ki-ryuu-in-kirara",
+      "name": {
+        "original_lang": "ja",
+        "original": "輝龍院きらら",
+        "aliases": {
+          "ja": [
+            "きりゅういんきらら"
+          ]
+        },
+        "translated": {
+          "ko": "기류인 키라라",
+          "en": "Kirara Kiryuin"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "rei-ya",
+      "name": {
+        "original_lang": "ja",
+        "original": "零夜",
+        "aliases": {
+          "ja": [
+            "れいや"
+          ]
+        },
+        "translated": {
+          "ko": "레이야",
+          "en": "Reiya"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "pieru-77-se",
+      "name": {
+        "original_lang": "ja",
+        "original": "ピエール77世",
+        "aliases": {
+          "ja": [
+            "ぴえーるななじゅうななせい",
+            "ピエール・ダ・イカッサマニャーギ・ファッキネッティ・ラッラ・ラ・ラブリオーラ・ドラゴナクター・ヒデヨシ・マクシミリアン・スキーヨカローリ・ビョルルンド・モッチモーチ・マリオージェ・マルーゲリータ・ウィルフレッド・プニット・プニャトフスキ77世"
+          ]
+        },
+        "translated": {
+          "ko": "피에르 77세",
+          "en": "Pierre the 77th"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "aru-dahabu-arukatia",
+      "name": {
+        "original_lang": "ja",
+        "original": "アル・ダハブ＝アルカティア",
+        "translated": {
+          "ko": "알 다하브 알카티아",
+          "en": "Al Dhahab Alcatia"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "bou",
+      "name": {
+        "original_lang": "ja",
+        "original": "某",
+        "aliases": {
+          "ja": [
+            "なにがし"
+          ]
+        },
+        "translated": {
+          "ko": "나니가시",
+          "en": "Nanigashi"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "chichan",
+      "name": {
+        "original_lang": "ja",
+        "original": "チーちゃん",
+        "translated": {
+          "ko": "치짱",
+          "en": "Chii-chan"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "perurinie",
+      "name": {
+        "original_lang": "ja",
+        "original": "ーペルリニエ",
+        "translated": {
+          "ko": "페를리니에",
+          "en": "Perlinie"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "ruchianono-sai",
+      "name": {
+        "original_lang": "ja",
+        "original": "ルチアーノの妻",
+        "translated": {
+          "ko": "루치아노의 아내",
+          "en": "Luciano's wife"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-game"
+      }
+    },
+    {
+      "id": "jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "塵",
+        "aliases": {
+          "ja": [
+            "じん"
+          ]
+        },
+        "translated": {
+          "ko": "진",
+          "en": "Jin"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      }
+    },
+    {
+      "id": "shin-den",
+      "name": {
+        "original_lang": "ja",
+        "original": "森田",
+        "translated": {
+          "ko": "모리타",
+          "en": "Morita"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      }
+    },
+    {
+      "id": "aojiru",
+      "name": {
+        "original_lang": "ja",
+        "original": "アオジル",
+        "translated": {
+          "ko": "아오지루",
+          "en": "Aojiru"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      }
+    },
+    {
+      "id": "gun-sou",
+      "name": {
+        "original_lang": "ja",
+        "original": "軍曹",
+        "translated": {
+          "ko": "군조",
+          "en": "Sergeant"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      }
+    },
+    {
+      "id": "roki",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロキ",
+        "translated": {
+          "ko": "로키",
+          "en": "Loki"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      }
+    },
+    {
+      "id": "jin-no-kei",
+      "name": {
+        "original_lang": "ja",
+        "original": "塵の兄",
+        "translated": {
+          "ko": "진의 형",
+          "en": "Jin's older brother"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "mam",
+      "name": {
+        "original_lang": "ja",
+        "original": "MAM",
+        "translated": {
+          "ko": "MAM",
+          "en": "MAM"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      }
+    },
+    {
+      "id": "abatatachi",
+      "name": {
+        "original_lang": "ja",
+        "original": "アバターたち",
+        "translated": {
+          "ko": "아바타들",
+          "en": "Avatars"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "abatatachi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "アバターたち 2",
+        "translated": {
+          "ko": "아바타들 2",
+          "en": "Avatars 2"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan",
+      "name": {
+        "original_lang": "ja",
+        "original": "男",
+        "translated": {
+          "ko": "남자",
+          "en": "Man"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gyaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギャル",
+        "translated": {
+          "ko": "갸루",
+          "en": "Gyaru"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gyaru-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギャル 2",
+        "translated": {
+          "ko": "갸루 2",
+          "en": "Gyaru 2"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "gyaru-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギャル 3",
+        "translated": {
+          "ko": "갸루 3",
+          "en": "Gyaru 3"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "jo",
+      "name": {
+        "original_lang": "ja",
+        "original": "女",
+        "translated": {
+          "ko": "여자",
+          "en": "Woman"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "dan-in",
+      "name": {
+        "original_lang": "ja",
+        "original": "団員",
+        "translated": {
+          "ko": "단원",
+          "en": "Member"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "cheering",
+      "name": {
+        "original_lang": "en",
+        "original": "Cheering",
+        "translated": {
+          "ja": "声援",
+          "ko": "응원"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "cheering-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Cheering 2",
+        "translated": {
+          "ja": "声援 2",
+          "ko": "응원 2"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "cheering-3",
+      "name": {
+        "original_lang": "en",
+        "original": "Cheering 3",
+        "translated": {
+          "ja": "声援 3",
+          "ko": "응원 3"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "cheering-4",
+      "name": {
+        "original_lang": "en",
+        "original": "Cheering 4",
+        "translated": {
+          "ja": "声援 4",
+          "ko": "응원 4"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "cheering-5",
+      "name": {
+        "original_lang": "en",
+        "original": "Cheering 5",
+        "translated": {
+          "ja": "声援 5",
+          "ko": "응원 5"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "cheering-6",
+      "name": {
+        "original_lang": "en",
+        "original": "Cheering 6",
+        "translated": {
+          "ja": "声援 6",
+          "ko": "응원 6"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "cheering-7",
+      "name": {
+        "original_lang": "en",
+        "original": "Cheering 7",
+        "translated": {
+          "ja": "声援 7",
+          "ko": "응원 7"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "cheering-8",
+      "name": {
+        "original_lang": "en",
+        "original": "Cheering 8",
+        "translated": {
+          "ja": "声援 8",
+          "ko": "응원 8"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "member",
+      "name": {
+        "original_lang": "en",
+        "original": "Member",
+        "translated": {
+          "ja": "メンバー",
+          "ko": "멤버"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "member-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Member 2",
+        "translated": {
+          "ja": "メンバー 2",
+          "ko": "멤버 2"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "member-3",
+      "name": {
+        "original_lang": "en",
+        "original": "Member 3",
+        "translated": {
+          "ja": "メンバー 3",
+          "ko": "멤버 3"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "member-4",
+      "name": {
+        "original_lang": "en",
+        "original": "Member 4",
+        "translated": {
+          "ja": "メンバー 4",
+          "ko": "멤버 4"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "man",
+      "name": {
+        "original_lang": "en",
+        "original": "Man",
+        "translated": {
+          "ja": "男性",
+          "ko": "남성"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "man-2",
+      "name": {
+        "original_lang": "en",
+        "original": "Man 2",
+        "translated": {
+          "ja": "男性 2",
+          "ko": "남성 2"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "friend",
+      "name": {
+        "original_lang": "en",
+        "original": "Friend",
+        "translated": {
+          "ja": "友人",
+          "ko": "친구"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    },
+    {
+      "id": "avatar",
+      "name": {
+        "original_lang": "en",
+        "original": "Avatar",
+        "translated": {
+          "ja": "アバター",
+          "ko": "아바타"
+        }
+      },
+      "first_appearance": {
+        "work": "compass-2-0-tv"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%EF%BC%83%E3%82%B3%E3%83%B3%E3%83%91%E3%82%B9_%E6%88%A6%E9%97%98%E6%91%82%E7%90%86%E8%A7%A3%E6%9E%90%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0",
+      "title": "＃コンパス 戦闘摂理解析システム - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.compass-anime.com/staff-cast/",
+      "title": "STAFF & CAST | TVアニメ『＃コンパス2.0 戦闘摂理解析システム』公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26687",
+      "title": "#COMPASS2.0 ANIMATION PROJECT (TV) - Anime News Network",
+      "publisher": "ann",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s4",
+      "url": "https://kai-you.net/article/91897",
+      "title": "内田雄馬×バルーンが明かす“黒歴史”──アニメ『#コンパス2.0』ED主題歌対談 - KAI-YOU",
+      "publisher": "other",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shuu-na",
+  "slug": "akina",
+  "name": {
+    "original_lang": "ja",
+    "original": "秋奈",
+    "latin": "Akina",
+    "aliases": {
+      "ja": [
+        "あきな",
+        "ちゅな"
+      ]
+    },
+    "translated": {
+      "ko": "아키나",
+      "en": "Akina"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1995-11-02",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E5%A5%88"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E5%A5%88",
+      "title": "秋奈 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
