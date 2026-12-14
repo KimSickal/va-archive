@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "chi-taku-shun-sai",
+  "slug": "chi-taku-shun-sai",
+  "name": {
+    "original_lang": "ja",
+    "original": "池澤春菜",
+    "aliases": {
+      "ja": [
+        "いけざわはるな"
+      ]
+    },
+    "translated": {
+      "ko": "이케자와 하루나",
+      "en": "Haruna Ikezawa"
+    }
+  },
+  "gender": "female",
+  "birth": "1975-12-15",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E6%BE%A4%E6%98%A5%E8%8F%9C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E6%BE%A4%E6%98%A5%E8%8F%9C",
+      "title": "池澤春菜 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
