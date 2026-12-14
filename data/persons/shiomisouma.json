@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shiomisouma",
+  "slug": "soma-shiomi",
+  "name": {
+    "original_lang": "ja",
+    "original": "しおみそうま",
+    "latin": "Soma Shiomi",
+    "aliases": {
+      "ja": [
+        "塩見宗真"
+      ]
+    },
+    "translated": {
+      "ko": "시오미 소마",
+      "en": "Soma Shiomi"
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1989-12-31",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E3%81%97%E3%81%8A%E3%81%BF%E3%81%9D%E3%81%86%E3%81%BE"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%97%E3%81%8A%E3%81%BF%E3%81%9D%E3%81%86%E3%81%BE",
+      "title": "しおみそうま",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

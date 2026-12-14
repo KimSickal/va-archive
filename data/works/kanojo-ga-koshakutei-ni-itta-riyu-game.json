@@ -1,0 +1,194 @@
+{
+  "$schema": "../schema/work.schema.json",
+  "id": "kanojo-ga-koshakutei-ni-itta-riyu-game",
+  "franchise_id": "kanojo-ga-koshakutei-ni-itta-riyu",
+  "type": "game",
+  "title": {
+    "original_lang": "ko",
+    "original": "그녀가 공작저로 가야 했던 사정",
+    "official": {
+      "ja": "彼女が公爵邸に行った理由",
+      "en": "The Reason Why Raeliana Ended up at the Duke's Mansion"
+    },
+    "aliases": {
+      "ko": [
+        "그공사"
+      ]
+    }
+  },
+  "order": 1,
+  "status": "released",
+  "start_date": "2021-05-27",
+  "developers": [
+    {
+      "original_lang": "ko",
+      "original": "시프트업",
+      "official": {
+        "en": "SHIFT UP",
+        "ja": "SHIFT UP"
+      }
+    }
+  ],
+  "publishers": [
+    {
+      "original_lang": "ko",
+      "original": "시프트업",
+      "official": {
+        "en": "SHIFT UP",
+        "ja": "SHIFT UP"
+      }
+    }
+  ],
+  "platforms": [
+    "pc",
+    "ios",
+    "android"
+  ],
+  "versions": [
+    {
+      "id": "ko",
+      "language": "ko",
+      "kind": "original",
+      "label": {
+        "original_lang": "ko",
+        "original": "한국어 오리지널",
+        "translations": {
+          "ja": "韓国語オリジナル",
+          "en": "Korean original"
+        },
+        "translated": [
+          "ja",
+          "en"
+        ]
+      },
+      "release_date": "2021-05-27",
+      "credits": [
+        {
+          "character": "reriana-makumiran",
+          "person": "i-gye-yun",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "noaborusutea-uinnaito",
+          "person": "ryu-seung-gon",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "jasutin-shamaru",
+          "person": "min-seung-u",
+          "role": "main",
+          "source_refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "character": "adamu-teira",
+          "person": "gim-hyeon-uk",
+          "role": "main",
+          "source_refs": [
+            "s1"
+          ]
+        },
+        {
+          "character": "yaku-mei-nashi-1",
+          "person": "gim-ha-ru",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "note": {
+            "original_lang": "ko",
+            "original": "배역 미상",
+            "translations": {
+              "ja": "役名不明",
+              "en": "Role unknown"
+            },
+            "translated": [
+              "ja",
+              "en"
+            ]
+          }
+        },
+        {
+          "character": "yaku-mei-nashi-2",
+          "person": "gim-ga-ryeong",
+          "role": "minor",
+          "source_refs": [
+            "s2"
+          ],
+          "note": {
+            "original_lang": "ko",
+            "original": "배역 미상",
+            "translations": {
+              "ja": "役名不明",
+              "en": "Role unknown"
+            },
+            "translated": [
+              "ja",
+              "en"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://store.steampowered.com/app/1564710/",
+      "title": "그녀가 공작저로 가야 했던 사정 on Steam",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s2",
+      "url": "https://bbs.ruliweb.com/news/read/151758",
+      "title": "‘그공사’ 발랄한 레리아나 이계윤, 달달한 저스틴 민승우를 만나다",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BD%BC%E5%A5%B3%E3%81%8C%E5%85%AC%E7%88%B5%E9%82%B8%E3%81%AB%E8%A1%8C%E3%81%A3%E3%81%9F%E7%90%86%E7%94%B1",
+      "title": "彼女が公爵邸に行った理由",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.4gamer.net/games/573/G057326/20210601018/",
+      "title": "SHIFT UPがインタラクティブストーリーゲーム「彼女が公爵邸に行った理由」をSteam/iOS/Android向けに配信",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.gamemeca.com/view.php?gid=1660712",
+      "title": "원작에 없는 스토리 포함, 그공사 게임 모바일·스팀 출시",
+      "publisher": "news",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14"
+    },
+    "skill_version": "0.10.0"
+  }
+}

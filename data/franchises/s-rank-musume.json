@@ -1,0 +1,1331 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "s-rank-musume",
+  "title": {
+    "original_lang": "ja",
+    "original": "冒険者になりたいと都に出て行った娘がSランクになってた",
+    "official": {
+      "en": "My Daughter Left the Nest and Returned an S-Rank Adventurer",
+      "ko": "모험가가 되고 싶다며 도시로 떠났던 딸이 S랭크가 되었다"
+    },
+    "aliases": {
+      "ja": [
+        "ぼうけんしゃになりたいとみやこにでていったむすめがえすらんくになってた",
+        "Sランク娘",
+        "むすえす"
+      ]
+    }
+  },
+  "original_media": "web_novel",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%86%92%E9%99%BA%E8%80%85%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84%E3%81%A8%E9%83%BD%E3%81%AB%E5%87%BA%E3%81%A6%E8%A1%8C%E3%81%A3%E3%81%9F%E5%A8%98%E3%81%8CS%E3%83%A9%E3%83%B3%E3%82%AF%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%9F",
+    "en": "https://en.wikipedia.org/wiki/My_Daughter_Left_the_Nest_and_Returned_an_S-Rank_Adventurer"
+  },
+  "characters": [
+    {
+      "id": "anjerin",
+      "name": {
+        "original_lang": "ja",
+        "original": "アンジェリン",
+        "latin": "Angeline",
+        "official": {
+          "en": "Angeline"
+        },
+        "translated": {
+          "ko": "안젤린"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/06/chara1_stand.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "berugurifu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベルグリフ",
+        "latin": "Belgrieve",
+        "official": {
+          "en": "Belgrieve"
+        },
+        "translated": {
+          "ko": "벨그리프"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/06/chara2_stand-716x1024.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "anessa",
+      "name": {
+        "original_lang": "ja",
+        "original": "アネッサ",
+        "latin": "Anessa",
+        "official": {
+          "en": "Anessa"
+        },
+        "translated": {
+          "ko": "아네사"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "miriamu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミリアム",
+        "latin": "Miriam",
+        "official": {
+          "en": "Miriam"
+        },
+        "translated": {
+          "ko": "미리암"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "herubechika-borudo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヘルベチカ・ボルドー",
+        "latin": "Helvetica Bordeaux",
+        "official": {
+          "en": "Helvetica Bordeaux"
+        },
+        "translated": {
+          "ko": "헬베티카 보르도"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/08/chara5_stand-min.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "sasha-borudo",
+      "name": {
+        "original_lang": "ja",
+        "original": "サーシャ・ボルドー",
+        "latin": "Sasha Bordeaux",
+        "official": {
+          "en": "Sasha Bordeaux"
+        },
+        "translated": {
+          "ko": "사샤 보르도"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/08/chara6_stand.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "seren-borudo",
+      "name": {
+        "original_lang": "ja",
+        "original": "セレン・ボルドー",
+        "latin": "Seren Bordeaux",
+        "official": {
+          "en": "Seren Bordeaux"
+        },
+        "translated": {
+          "ko": "세렌 보르도"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/08/chara7_stand.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "ashukurofuto",
+      "name": {
+        "original_lang": "ja",
+        "original": "アシュクロフト",
+        "latin": "Ashcroft",
+        "official": {
+          "en": "Ashcroft"
+        },
+        "translated": {
+          "ko": "애시크로프트"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/09/chara12_stand.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "sharurotte",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャルロッテ",
+        "latin": "Charlotte",
+        "official": {
+          "en": "Charlotte"
+        },
+        "translated": {
+          "ko": "샤를로테"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/08/chara10_stand.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "byaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ビャク",
+        "latin": "Byaku",
+        "official": {
+          "en": "Byaku"
+        },
+        "translated": {
+          "ko": "뱌쿠"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/08/chara11_stand.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "gurahamu",
+      "name": {
+        "original_lang": "ja",
+        "original": "グラハム",
+        "latin": "Graham",
+        "official": {
+          "en": "Graham"
+        },
+        "translated": {
+          "ko": "그레이엄"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/08/chara8_stand.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "maruguritto",
+      "name": {
+        "original_lang": "ja",
+        "original": "マルグリット",
+        "latin": "Marguerite",
+        "official": {
+          "en": "Marguerite"
+        },
+        "translated": {
+          "ko": "마르그리트"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/08/chara9_stand.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "mito",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミト",
+        "latin": "Mit",
+        "official": {
+          "en": "Mit"
+        },
+        "translated": {
+          "ko": "미토"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/11/chara21_stand.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "raioneru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ライオネル",
+        "latin": "Lionel",
+        "official": {
+          "en": "Lionel"
+        },
+        "translated": {
+          "ko": "라이오넬"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/09/chara13_stand.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "cheborugu",
+      "name": {
+        "original_lang": "ja",
+        "original": "チェボルグ",
+        "latin": "Cheborg",
+        "official": {
+          "en": "Cheborg"
+        },
+        "translated": {
+          "ko": "체보르그"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/09/chara14_stand.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "dorutosu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドルトス",
+        "latin": "Dortos",
+        "official": {
+          "en": "Dortos"
+        },
+        "translated": {
+          "ko": "도르토스"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/09/chara15_stand-648x1024.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "maria",
+      "name": {
+        "original_lang": "ja",
+        "original": "マリア",
+        "latin": "Maria",
+        "official": {
+          "en": "Maria"
+        },
+        "translated": {
+          "ko": "마리아"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/09/chara16_stand.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "dankan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダンカン",
+        "latin": "Duncan",
+        "official": {
+          "en": "Duncan"
+        },
+        "translated": {
+          "ko": "덩컨"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/11/chara20_stand-1-733x1024.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "shubaitsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シュバイツ",
+        "latin": "Schwartz",
+        "official": {
+          "en": "Schwartz"
+        },
+        "translated": {
+          "ko": "슈바이츠"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/10/chara17_stand.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "yuri",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユーリ",
+        "latin": "Yuri",
+        "official": {
+          "en": "Yuri"
+        },
+        "translated": {
+          "ko": "유리"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/11/chara18_stand.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "rozetta",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロゼッタ",
+        "latin": "Rosetta",
+        "official": {
+          "en": "Rosetta"
+        },
+        "translated": {
+          "ko": "로제타"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/11/chara19_stand-741x1024.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "girumenya",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギルメーニャ",
+        "latin": "Gilmenja",
+        "official": {
+          "en": "Gilmenja"
+        },
+        "translated": {
+          "ko": "길메냐"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/12/chara22_stand.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "rizerotte",
+      "name": {
+        "original_lang": "ja",
+        "original": "リーゼロッテ",
+        "latin": "Liselotte",
+        "official": {
+          "en": "Liselotte"
+        },
+        "translated": {
+          "ko": "리젤로테"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/12/chara23_stand.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "kashimu",
+      "name": {
+        "original_lang": "ja",
+        "original": "カシム",
+        "latin": "Kasim",
+        "official": {
+          "en": "Kasim"
+        },
+        "translated": {
+          "ko": "카심"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/12/chara24_stand-718x1024.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "ferunando",
+      "name": {
+        "original_lang": "ja",
+        "original": "フェルナンド",
+        "latin": "Fernand",
+        "official": {
+          "en": "Fernand"
+        },
+        "translated": {
+          "ko": "페르낭"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/12/chara25_stand-719x1024.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "viraru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヴィラール",
+        "latin": "Villard",
+        "official": {
+          "en": "Villard"
+        },
+        "translated": {
+          "ko": "빌라르"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/12/chara26_stand-749x1024.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "furansowa",
+      "name": {
+        "original_lang": "ja",
+        "original": "フランソワ",
+        "latin": "Francois",
+        "official": {
+          "en": "Francois"
+        },
+        "translated": {
+          "ko": "프랑수아"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "image": {
+        "url": "https://s-rank-musume.com/wordpress/wp-content/uploads/2023/12/chara27_stand-722x1024.png",
+        "page_url": "https://s-rank-musume.com/character/",
+        "source_ref": "s1",
+        "license": "official_promotional",
+        "credit": "©門司柿家/アース・スター エンターテイメント/Sランク娘製作委員会"
+      }
+    },
+    {
+      "id": "keri",
+      "name": {
+        "original_lang": "ja",
+        "original": "ケリー",
+        "translated": {
+          "ko": "케리",
+          "en": "Kerry"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "banzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "バーンズ",
+        "translated": {
+          "ko": "반즈",
+          "en": "Barnes"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "hofuman",
+      "name": {
+        "original_lang": "ja",
+        "original": "ホフマン",
+        "translated": {
+          "ko": "호프만",
+          "en": "Hoffman"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "maruta-haku-shaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "マルタ伯爵",
+        "translated": {
+          "ko": "마르타 백작",
+          "en": "Count Malta"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "goto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴート",
+        "translated": {
+          "ko": "고트",
+          "en": "Goat"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "pashivaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "パーシヴァル",
+        "translated": {
+          "ko": "퍼시벌",
+          "en": "Percival"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "sati",
+      "name": {
+        "original_lang": "ja",
+        "original": "サティ",
+        "translated": {
+          "ko": "사티",
+          "en": "Satie"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "benjamin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベンジャミン",
+        "translated": {
+          "ko": "벤저민",
+          "en": "Benjamin"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "esutogaru-tai-kou",
+      "name": {
+        "original_lang": "ja",
+        "original": "エストガル大公",
+        "translated": {
+          "ko": "에스트갈 대공",
+          "en": "Grand Duke Estogal"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "sharurotte-bo",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャルロッテ母",
+        "translated": {
+          "ko": "샤를로테의 어머니",
+          "en": "Charlotte's mother"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "sharurotte-fu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャルロッテ父",
+        "translated": {
+          "ko": "샤를로테의 아버지",
+          "en": "Charlotte's father"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "shitsu-ji",
+      "name": {
+        "original_lang": "ja",
+        "original": "執事",
+        "translated": {
+          "ko": "집사",
+          "en": "Butler"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "shitsu-ji-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "執事",
+        "translated": {
+          "ko": "집사",
+          "en": "Butler"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "shitsu-ji-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "執事",
+        "translated": {
+          "ko": "집사",
+          "en": "Butler"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "rainasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ライナス",
+        "translated": {
+          "ko": "라이너스",
+          "en": "Linus"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "girudo-ju-fu-jou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギルド受付嬢",
+        "translated": {
+          "ko": "길드 접수원",
+          "en": "Guild receptionist"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "shou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "商人",
+        "translated": {
+          "ko": "상인",
+          "en": "Merchant"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "bou-ken-sha",
+      "name": {
+        "original_lang": "ja",
+        "original": "冒険者",
+        "translated": {
+          "ko": "모험가",
+          "en": "Adventurer"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "bou-ken-sha-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "冒険者",
+        "translated": {
+          "ko": "모험가",
+          "en": "Adventurer"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "erumoa",
+      "name": {
+        "original_lang": "ja",
+        "original": "エルモア",
+        "translated": {
+          "ko": "엘모어",
+          "en": "Elmore"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "sei-hatsu-no-kou-shou-jin",
+      "name": {
+        "original_lang": "ja",
+        "original": "青髪の行商人",
+        "translated": {
+          "ko": "파란 머리 행상인",
+          "en": "Blue-haired peddler"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "tou-zoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "盗賊",
+        "translated": {
+          "ko": "도적",
+          "en": "Bandit"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "pito",
+      "name": {
+        "original_lang": "ja",
+        "original": "ピート",
+        "translated": {
+          "ko": "피트",
+          "en": "Pete"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      }
+    },
+    {
+      "id": "yaku-mei-nashi-1",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 1",
+        "official": {
+          "ko": "이름 없는 캐릭터 1",
+          "en": "Unnamed character 1"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-2",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 2",
+        "official": {
+          "ko": "이름 없는 캐릭터 2",
+          "en": "Unnamed character 2"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 3",
+        "official": {
+          "ko": "이름 없는 캐릭터 3",
+          "en": "Unnamed character 3"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-4",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 4",
+        "official": {
+          "ko": "이름 없는 캐릭터 4",
+          "en": "Unnamed character 4"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 5",
+        "official": {
+          "ko": "이름 없는 캐릭터 5",
+          "en": "Unnamed character 5"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-6",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 6",
+        "official": {
+          "ko": "이름 없는 캐릭터 6",
+          "en": "Unnamed character 6"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-7",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 7",
+        "official": {
+          "ko": "이름 없는 캐릭터 7",
+          "en": "Unnamed character 7"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-8",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 8",
+        "official": {
+          "ko": "이름 없는 캐릭터 8",
+          "en": "Unnamed character 8"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-9",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 9",
+        "official": {
+          "ko": "이름 없는 캐릭터 9",
+          "en": "Unnamed character 9"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-10",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 10",
+        "official": {
+          "ko": "이름 없는 캐릭터 10",
+          "en": "Unnamed character 10"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-11",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 11",
+        "official": {
+          "ko": "이름 없는 캐릭터 11",
+          "en": "Unnamed character 11"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-12",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 12",
+        "official": {
+          "ko": "이름 없는 캐릭터 12",
+          "en": "Unnamed character 12"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-13",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 13",
+        "official": {
+          "ko": "이름 없는 캐릭터 13",
+          "en": "Unnamed character 13"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-14",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 14",
+        "official": {
+          "ko": "이름 없는 캐릭터 14",
+          "en": "Unnamed character 14"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-15",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 15",
+        "official": {
+          "ko": "이름 없는 캐릭터 15",
+          "en": "Unnamed character 15"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-16",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 16",
+        "official": {
+          "ko": "이름 없는 캐릭터 16",
+          "en": "Unnamed character 16"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-17",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 17",
+        "official": {
+          "ko": "이름 없는 캐릭터 17",
+          "en": "Unnamed character 17"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-18",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 18",
+        "official": {
+          "ko": "이름 없는 캐릭터 18",
+          "en": "Unnamed character 18"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-19",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 19",
+        "official": {
+          "ko": "이름 없는 캐릭터 19",
+          "en": "Unnamed character 19"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    },
+    {
+      "id": "yaku-mei-nashi-20",
+      "name": {
+        "original_lang": "ja",
+        "original": "役名なし 20",
+        "official": {
+          "ko": "이름 없는 캐릭터 20",
+          "en": "Unnamed character 20"
+        }
+      },
+      "first_appearance": {
+        "work": "s-rank-musume"
+      },
+      "nameless": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://s-rank-musume.com/character/",
+      "title": "CHARACTER｜TVアニメ「冒険者になりたいと都に出て行った娘がSランクになってた」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s2",
+      "url": "https://s-rank-musume.com/",
+      "title": "TVアニメ「冒険者になりたいと都に出て行った娘がSランクになってた」公式サイト",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/%E5%86%92%E9%99%BA%E8%80%85%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84%E3%81%A8%E9%83%BD%E3%81%AB%E5%87%BA%E3%81%A6%E8%A1%8C%E3%81%A3%E3%81%9F%E5%A8%98%E3%81%8CS%E3%83%A9%E3%83%B3%E3%82%AF%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%9F",
+      "title": "冒険者になりたいと都に出て行った娘がSランクになってた",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/My_Daughter_Left_the_Nest_and_Returned_an_S-Rank_Adventurer",
+      "title": "My Daughter Left the Nest and Returned an S-Rank Adventurer",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "s5",
+      "url": "https://watcha.com/contents/tlLrMGK",
+      "title": "모험가가 되고 싶다며 도시로 떠났던 딸이 S랭크가 되었다 | 왓챠",
+      "publisher": "official",
+      "tier": 1,
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-09",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
