@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "tan-ka-ou",
+  "slug": "sakura-tange",
+  "name": {
+    "original_lang": "ja",
+    "original": "丹下桜",
+    "latin": "Sakura Tange",
+    "aliases": {
+      "ja": [
+        "たんげさくら"
+      ]
+    },
+    "translated": {
+      "ko": "탄게 사쿠라",
+      "en": "Sakura Tange"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1973-03-24",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E4%B8%8B%E6%A1%9C"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E4%B8%8B%E6%A1%9C",
+      "title": "丹下桜 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

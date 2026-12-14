@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "son-jou-manatsu",
+  "slug": "manatsu-murakami",
+  "name": {
+    "original_lang": "ja",
+    "original": "村上まなつ",
+    "latin": "Manatsu Murakami",
+    "aliases": {
+      "ja": [
+        "むらかみまなつ"
+      ]
+    },
+    "translated": {
+      "ko": "무라카미 마나쓰",
+      "en": "Manatsu Murakami"
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1999-08-24",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%9D%91%E4%B8%8A%E3%81%BE%E3%81%AA%E3%81%A4"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E4%B8%8A%E3%81%BE%E3%81%AA%E3%81%A4",
+      "title": "村上まなつ - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
