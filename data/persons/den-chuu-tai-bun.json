@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "den-chuu-tai-bun",
+  "slug": "hirofumi-tanaka",
+  "name": {
+    "original_lang": "ja",
+    "original": "田中大文",
+    "latin": "Hirofumi Tanaka",
+    "translated": {
+      "ko": "다나카 히로후미",
+      "en": "Hirofumi Tanaka"
+    },
+    "aliases": {
+      "ja": [
+        "たなかひろふみ"
+      ]
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E5%A4%A7%E6%96%87"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E5%A4%A7%E6%96%87",
+      "title": "田中大文 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

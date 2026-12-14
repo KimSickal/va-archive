@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "gim-sun-yeong",
+  "slug": "gim-sun-yeong",
+  "name": {
+    "original_lang": "ko",
+    "original": "김순영",
+    "translated": {
+      "ja": "キム・スンヨン",
+      "en": "Gim Sun-yeong"
+    }
+  },
+  "nationality": [
+    "KR"
+  ],
+  "birth": "1965-11-02",
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%88%9C%EC%98%81_%28%EC%84%B1%EC%9A%B0%29"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%A1%9C%ED%81%AC_%EC%9B%8C%ED%81%AC%EC%8A%A4",
+      "title": "바로크 워크스 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%88%9C%EC%98%81_%28%EC%84%B1%EC%9A%B0%29",
+      "title": "김순영 (성우) - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

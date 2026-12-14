@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "bak-yeong-nam",
+  "slug": "bak-yeong-nam",
+  "name": {
+    "original_lang": "ko",
+    "original": "박영남",
+    "translated": {
+      "ja": "パク・ヨンナム",
+      "en": "Bak Yeong-nam"
+    }
+  },
+  "nationality": [
+    "KR"
+  ],
+  "birth": "1946-10-08",
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%98%81%EB%82%A8"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EB%B0%80%EC%A7%9A%EB%AA%A8%EC%9E%90_%ED%95%B4%EC%A0%81%EB%8B%A8",
+      "title": "밀짚모자 일당 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%98%81%EB%82%A8",
+      "title": "박영남 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

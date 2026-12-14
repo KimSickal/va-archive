@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "toku-san-sei-gen",
+  "slug": "yasuhiko-tokuyama",
+  "name": {
+    "original_lang": "ja",
+    "original": "徳山靖彦",
+    "latin": "Yasuhiko Tokuyama",
+    "translated": {
+      "ko": "도쿠야마 야스히코",
+      "en": "Yasuhiko Tokuyama"
+    },
+    "aliases": {
+      "ja": [
+        "とくやまやすひこ"
+      ]
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1972-10-26",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B1%B1%E9%9D%96%E5%BD%A6"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B1%B1%E9%9D%96%E5%BD%A6",
+      "title": "徳山靖彦 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

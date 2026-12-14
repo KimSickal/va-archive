@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "chuu-son-kou-ta-rou",
+  "slug": "kotaro-nakamura",
+  "name": {
+    "original_lang": "ja",
+    "original": "中村浩太郎",
+    "latin": "Kotaro Nakamura",
+    "translated": {
+      "ko": "나카무라 고타로",
+      "en": "Kotaro Nakamura"
+    },
+    "aliases": {
+      "ja": [
+        "なかむらこうたろう"
+      ]
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1963-05-24",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9D%91%E6%B5%A9%E5%A4%AA%E9%83%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9D%91%E6%B5%A9%E5%A4%AA%E9%83%8E",
+      "title": "中村浩太郎 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

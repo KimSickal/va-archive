@@ -1,0 +1,2443 @@
+{
+  "$schema": "../schema/franchise.schema.json",
+  "id": "one-piece",
+  "title": {
+    "original_lang": "ja",
+    "original": "ONE PIECE",
+    "latin": "ONE PIECE",
+    "official": {
+      "ko": "원피스",
+      "en": "One Piece"
+    },
+    "aliases": {
+      "ja": [
+        "ワンピース"
+      ]
+    }
+  },
+  "original_media": "manga",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/ONE_PIECE",
+    "ko": "https://ko.wikipedia.org/wiki/%EC%9B%90%ED%94%BC%EC%8A%A4_%28%EB%A7%8C%ED%99%94%29",
+    "en": "https://en.wikipedia.org/wiki/One_Piece"
+  },
+  "characters": [
+    {
+      "id": "monki-d-rufi",
+      "name": {
+        "original_lang": "ja",
+        "original": "モンキー・D・ルフィ",
+        "official": {
+          "ko": "몽키 D. 루피"
+        },
+        "aliases": {
+          "en": [
+            "Monkey D. Luffy"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "roronoa-zoro",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロロノア・ゾロ",
+        "official": {
+          "ko": "롤로노아 조로"
+        },
+        "aliases": {
+          "en": [
+            "Roronoa Zoro"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "nami",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナミ",
+        "official": {
+          "ko": "나미"
+        },
+        "aliases": {
+          "en": [
+            "Nami"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "usoppu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウソップ",
+        "official": {
+          "ko": "우솝"
+        },
+        "aliases": {
+          "en": [
+            "Usopp"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "sanji",
+      "name": {
+        "original_lang": "ja",
+        "original": "サンジ",
+        "official": {
+          "ko": "상디"
+        },
+        "aliases": {
+          "en": [
+            "Sanji"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "nareshon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ナレーション",
+        "translated": {
+          "ko": "내레이션",
+          "en": "Narration"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kobi",
+      "name": {
+        "original_lang": "ja",
+        "original": "コビー",
+        "official": {
+          "ko": "코비"
+        },
+        "aliases": {
+          "en": [
+            "Koby"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "arubida",
+      "name": {
+        "original_lang": "ja",
+        "original": "アルビダ",
+        "official": {
+          "ko": "알비다"
+        },
+        "aliases": {
+          "en": [
+            "Alvida"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "kai-zoku-a",
+      "name": {
+        "original_lang": "ja",
+        "original": "海賊A",
+        "translated": {
+          "ko": "해적 A",
+          "en": "Pirate A"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      },
+      "nameless": true
+    },
+    {
+      "id": "kai-zoku-d",
+      "name": {
+        "original_lang": "ja",
+        "original": "海賊D",
+        "translated": {
+          "ko": "해적 D",
+          "en": "Pirate D"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      },
+      "nameless": true
+    },
+    {
+      "id": "herumeppo",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヘルメッポ",
+        "official": {
+          "ko": "헤르메포"
+        },
+        "aliases": {
+          "en": [
+            "Helmeppo"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "rika",
+      "name": {
+        "original_lang": "ja",
+        "original": "リカ",
+        "official": {
+          "ko": "리카"
+        },
+        "aliases": {
+          "en": [
+            "Rika"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "mogan",
+      "name": {
+        "original_lang": "ja",
+        "original": "モーガン",
+        "official": {
+          "ko": "모건"
+        },
+        "aliases": {
+          "en": [
+            "Morgan"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "ririka",
+      "name": {
+        "original_lang": "ja",
+        "original": "リリカ",
+        "official": {
+          "ko": "리리카"
+        },
+        "aliases": {
+          "en": [
+            "Ririka"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "kuina",
+      "name": {
+        "original_lang": "ja",
+        "original": "くいな",
+        "official": {
+          "ko": "쿠이나"
+        },
+        "aliases": {
+          "en": [
+            "Kuina"
+          ],
+          "ja": [
+            "霜月くいな",
+            "しもつきくいな"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "rokkaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロッカク",
+        "aliases": {
+          "en": [
+            "Rokkaku"
+          ]
+        },
+        "translated": {
+          "ko": "롯카쿠"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "rippa",
+      "name": {
+        "original_lang": "ja",
+        "original": "リッパー",
+        "aliases": {
+          "en": [
+            "Ripper"
+          ]
+        },
+        "translated": {
+          "ko": "리퍼"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "bagi",
+      "name": {
+        "original_lang": "ja",
+        "original": "バギー",
+        "official": {
+          "ko": "버기"
+        },
+        "aliases": {
+          "en": [
+            "Buggy"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "shankusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャンクス",
+        "official": {
+          "ko": "샹크스"
+        },
+        "aliases": {
+          "en": [
+            "Shanks"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "makino",
+      "name": {
+        "original_lang": "ja",
+        "original": "マキノ",
+        "official": {
+          "ko": "마키노"
+        },
+        "aliases": {
+          "en": [
+            "Makino"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "ben-bekkuman",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベン・ベックマン",
+        "official": {
+          "ko": "벤 베크만"
+        },
+        "aliases": {
+          "en": [
+            "Benn Beckman"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "rakki-ruu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラッキー・ルウ",
+        "official": {
+          "ko": "럭키 루"
+        },
+        "aliases": {
+          "en": [
+            "Lucky Roux"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "yasoppu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヤソップ",
+        "official": {
+          "ko": "야솝"
+        },
+        "aliases": {
+          "en": [
+            "Yasopp"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "upu-surappu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ウープ・スラップ",
+        "official": {
+          "ko": "우프 슬랩"
+        },
+        "aliases": {
+          "en": [
+            "Woop Slap"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "birudingu-suneiku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ビルディング・スネイク",
+        "aliases": {
+          "en": [
+            "Building Snake"
+          ]
+        },
+        "translated": {
+          "ko": "빌딩 스네이크"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "raimujusu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ライムジュース",
+        "aliases": {
+          "en": [
+            "Limejuice"
+          ]
+        },
+        "translated": {
+          "ko": "라임주스"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "bonku-panchi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ボンク・パンチ",
+        "aliases": {
+          "en": [
+            "Bonk Punch"
+          ]
+        },
+        "translated": {
+          "ko": "봉크 펀치"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "higuma",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヒグマ",
+        "official": {
+          "ko": "히그마"
+        },
+        "aliases": {
+          "en": [
+            "Higuma"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "shirubazu-reiri",
+      "name": {
+        "original_lang": "ja",
+        "original": "シルバーズ・レイリー",
+        "aliases": {
+          "en": [
+            "Silvers Rayleigh"
+          ]
+        },
+        "translated": {
+          "ko": "실버즈 레일리"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "moji",
+      "name": {
+        "original_lang": "ja",
+        "original": "モージ",
+        "official": {
+          "ko": "모디"
+        },
+        "aliases": {
+          "en": [
+            "Mohji"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "ritchi",
+      "name": {
+        "original_lang": "ja",
+        "original": "リッチー",
+        "official": {
+          "ko": "리치"
+        },
+        "aliases": {
+          "en": [
+            "Richie"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "budoru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブードル",
+        "official": {
+          "ko": "부들"
+        },
+        "aliases": {
+          "en": [
+            "Boodle"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "shushu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シュシュ",
+        "official": {
+          "ko": "슈슈"
+        },
+        "aliases": {
+          "en": [
+            "Chouchou"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "hokka",
+      "name": {
+        "original_lang": "ja",
+        "original": "ホッカー",
+        "official": {
+          "ko": "호커"
+        },
+        "aliases": {
+          "en": [
+            "Hocker"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "kabaji",
+      "name": {
+        "original_lang": "ja",
+        "original": "カバジ",
+        "official": {
+          "ko": "캐버디"
+        },
+        "aliases": {
+          "en": [
+            "Cabaji"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "jango",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジャンゴ",
+        "official": {
+          "ko": "쟝고"
+        },
+        "aliases": {
+          "en": [
+            "Jango"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "tamanegi",
+      "name": {
+        "original_lang": "ja",
+        "original": "たまねぎ",
+        "official": {
+          "ko": "양파"
+        },
+        "aliases": {
+          "en": [
+            "Tamanegi"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "piman",
+      "name": {
+        "original_lang": "ja",
+        "original": "ピーマン",
+        "official": {
+          "ko": "피망"
+        },
+        "aliases": {
+          "en": [
+            "Piiman"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "ninjin",
+      "name": {
+        "original_lang": "ja",
+        "original": "にんじん",
+        "official": {
+          "ko": "당근"
+        },
+        "aliases": {
+          "en": [
+            "Ninjin"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "kaya",
+      "name": {
+        "original_lang": "ja",
+        "original": "カヤ",
+        "official": {
+          "ko": "카야"
+        },
+        "aliases": {
+          "en": [
+            "Kaya"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "kuro",
+      "name": {
+        "original_lang": "ja",
+        "original": "クロ",
+        "official": {
+          "ko": "크로"
+        },
+        "aliases": {
+          "en": [
+            "Kuro"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "nugire-yainu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヌギレ・ヤイヌ",
+        "aliases": {
+          "en": [
+            "Nugire Yainu"
+          ]
+        },
+        "translated": {
+          "ko": "누기레 야이누"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "meri",
+      "name": {
+        "original_lang": "ja",
+        "original": "メリー",
+        "official": {
+          "ko": "메리"
+        },
+        "aliases": {
+          "en": [
+            "Merry"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "shamu",
+      "name": {
+        "original_lang": "ja",
+        "original": "シャム",
+        "official": {
+          "ko": "샴"
+        },
+        "aliases": {
+          "en": [
+            "Sham"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "buchi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブチ",
+        "official": {
+          "ko": "뿌찌"
+        },
+        "aliases": {
+          "en": [
+            "Buchi"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "gaimon",
+      "name": {
+        "original_lang": "ja",
+        "original": "ガイモン",
+        "official": {
+          "ko": "가이몬"
+        },
+        "aliases": {
+          "en": [
+            "Gaimon"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "joni",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョニー",
+        "official": {
+          "ko": "조니"
+        },
+        "aliases": {
+          "en": [
+            "Johnny"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "koushirou",
+      "name": {
+        "original_lang": "ja",
+        "original": "コウシロウ",
+        "official": {
+          "ko": "코시로"
+        },
+        "aliases": {
+          "en": [
+            "Koshiro"
+          ],
+          "ja": [
+            "霜月コウシロウ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "yosaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヨサク",
+        "official": {
+          "ko": "요삭"
+        },
+        "aliases": {
+          "en": [
+            "Yosaku"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "zefu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゼフ",
+        "official": {
+          "ko": "제프"
+        },
+        "aliases": {
+          "en": [
+            "Zeff"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "furubodi",
+      "name": {
+        "original_lang": "ja",
+        "original": "フルボディ",
+        "official": {
+          "ko": "풀보디"
+        },
+        "aliases": {
+          "en": [
+            "Fullbody"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "mudi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ムーディ",
+        "aliases": {
+          "en": [
+            "Moodie"
+          ]
+        },
+        "translated": {
+          "ko": "무디"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "pati",
+      "name": {
+        "original_lang": "ja",
+        "original": "パティ",
+        "official": {
+          "ko": "파티"
+        },
+        "aliases": {
+          "en": [
+            "Patty"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "karune",
+      "name": {
+        "original_lang": "ja",
+        "original": "カルネ",
+        "official": {
+          "ko": "카르네"
+        },
+        "aliases": {
+          "en": [
+            "Carne"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "kuriku",
+      "name": {
+        "original_lang": "ja",
+        "original": "クリーク",
+        "official": {
+          "ko": "돈 클리크"
+        },
+        "aliases": {
+          "en": [
+            "Don Krieg"
+          ],
+          "ja": [
+            "ドン・クリーク"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "gin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギン",
+        "official": {
+          "ko": "깅"
+        },
+        "aliases": {
+          "en": [
+            "Gin"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "rainzu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラインズ",
+        "official": {
+          "ko": "라인스"
+        },
+        "aliases": {
+          "en": [
+            "Lines"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "jurakyuru-mihoku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジュラキュール・ミホーク",
+        "official": {
+          "ko": "쥬라큘 미호크"
+        },
+        "aliases": {
+          "en": [
+            "Dracule Mihawk"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "paru",
+      "name": {
+        "original_lang": "ja",
+        "original": "パール",
+        "official": {
+          "ko": "파알"
+        },
+        "aliases": {
+          "en": [
+            "Pearl"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "hatchan",
+      "name": {
+        "original_lang": "ja",
+        "original": "はっちゃん",
+        "aliases": {
+          "en": [
+            "Hatchan"
+          ],
+          "ja": [
+            "ハチ"
+          ]
+        },
+        "translated": {
+          "ko": "하치"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "aron",
+      "name": {
+        "original_lang": "ja",
+        "original": "アーロン",
+        "official": {
+          "ko": "아론"
+        },
+        "aliases": {
+          "en": [
+            "Arlong"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "nojiko",
+      "name": {
+        "original_lang": "ja",
+        "original": "ノジコ",
+        "official": {
+          "ko": "노지코"
+        },
+        "aliases": {
+          "en": [
+            "Nojiko"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "kuroobi",
+      "name": {
+        "original_lang": "ja",
+        "original": "クロオビ",
+        "aliases": {
+          "en": [
+            "Kuroobi"
+          ]
+        },
+        "translated": {
+          "ko": "쿠로오비"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "chuu",
+      "name": {
+        "original_lang": "ja",
+        "original": "チュウ",
+        "official": {
+          "ko": "츄"
+        },
+        "aliases": {
+          "en": [
+            "Chew"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "momu",
+      "name": {
+        "original_lang": "ja",
+        "original": "モーム",
+        "aliases": {
+          "en": [
+            "Momoo"
+          ]
+        },
+        "translated": {
+          "ko": "모무"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "nezumi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネズミ",
+        "official": {
+          "ko": "네즈미"
+        },
+        "aliases": {
+          "en": [
+            "Nezumi"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "chabo",
+      "name": {
+        "original_lang": "ja",
+        "original": "チャボ",
+        "aliases": {
+          "en": [
+            "Chabo"
+          ]
+        },
+        "translated": {
+          "ko": "챠보"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "genzou",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゲンゾウ",
+        "official": {
+          "ko": "겐조"
+        },
+        "aliases": {
+          "en": [
+            "Genzo"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "dr-nako",
+      "name": {
+        "original_lang": "ja",
+        "original": "Dr.ナコー",
+        "official": {
+          "ko": "Dr.나코"
+        },
+        "aliases": {
+          "en": [
+            "Dr. Nako"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "pisaro",
+      "name": {
+        "original_lang": "ja",
+        "original": "ピサロ",
+        "aliases": {
+          "en": [
+            "Pisaro"
+          ]
+        },
+        "translated": {
+          "ko": "피사로"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "berumeru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ベルメール",
+        "official": {
+          "ko": "벨메일"
+        },
+        "aliases": {
+          "en": [
+            "Bell-mère"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "purinpurin",
+      "name": {
+        "original_lang": "ja",
+        "original": "プリンプリン",
+        "aliases": {
+          "en": [
+            "Pudding Pudding"
+          ]
+        },
+        "translated": {
+          "ko": "푸린푸린"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "burannyu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブランニュー",
+        "aliases": {
+          "en": [
+            "Brannew"
+          ]
+        },
+        "translated": {
+          "ko": "브랜뉴"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "jon-jaianto",
+      "name": {
+        "original_lang": "ja",
+        "original": "ジョン・ジャイアント",
+        "aliases": {
+          "en": [
+            "John Giant"
+          ]
+        },
+        "translated": {
+          "ko": "존 자이언트"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "tashigi",
+      "name": {
+        "original_lang": "ja",
+        "original": "たしぎ",
+        "official": {
+          "ko": "타시기"
+        },
+        "aliases": {
+          "en": [
+            "Tashigi"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "sumoka",
+      "name": {
+        "original_lang": "ja",
+        "original": "スモーカー",
+        "official": {
+          "ko": "스모커"
+        },
+        "aliases": {
+          "en": [
+            "Smoker"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "goru-d-roja",
+      "name": {
+        "original_lang": "ja",
+        "original": "ゴール・D・ロジャー",
+        "aliases": {
+          "en": [
+            "Gol D. Roger"
+          ]
+        },
+        "translated": {
+          "ko": "골 D. 로저"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "mashikaku",
+      "name": {
+        "original_lang": "ja",
+        "original": "マシカク",
+        "official": {
+          "ko": "마시카쿠"
+        },
+        "aliases": {
+          "en": [
+            "Mashikaku"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "gyari",
+      "name": {
+        "original_lang": "ja",
+        "original": "ギャリー",
+        "aliases": {
+          "en": [
+            "Gally"
+          ]
+        },
+        "translated": {
+          "ko": "갸리"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "rauru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラウル",
+        "aliases": {
+          "en": [
+            "Raoul"
+          ]
+        },
+        "translated": {
+          "ko": "라울"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "edo",
+      "name": {
+        "original_lang": "ja",
+        "original": "エド",
+        "aliases": {
+          "en": [
+            "Ed"
+          ]
+        },
+        "translated": {
+          "ko": "에드"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "ipponmatsu",
+      "name": {
+        "original_lang": "ja",
+        "original": "いっぽんマツ",
+        "aliases": {
+          "en": [
+            "Ipponmatsu"
+          ]
+        },
+        "translated": {
+          "ko": "잇폰마츠"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "kyaroru",
+      "name": {
+        "original_lang": "ja",
+        "original": "キャロル",
+        "aliases": {
+          "en": [
+            "Carol"
+          ]
+        },
+        "translated": {
+          "ko": "캐럴"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "dadi-masutason",
+      "name": {
+        "original_lang": "ja",
+        "original": "ダディ・マスターソン",
+        "aliases": {
+          "en": [
+            "Daddy Masterson"
+          ]
+        },
+        "translated": {
+          "ko": "대디 마스터슨"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "reo",
+      "name": {
+        "original_lang": "ja",
+        "original": "レオ",
+        "aliases": {
+          "en": [
+            "Leo"
+          ]
+        },
+        "translated": {
+          "ko": "레오"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "hose",
+      "name": {
+        "original_lang": "ja",
+        "original": "ホセ",
+        "aliases": {
+          "en": [
+            "Jose"
+          ]
+        },
+        "translated": {
+          "ko": "호세"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "nesu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネス",
+        "aliases": {
+          "en": [
+            "Ness"
+          ]
+        },
+        "translated": {
+          "ko": "네스"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "karumen",
+      "name": {
+        "original_lang": "ja",
+        "original": "カルメン",
+        "aliases": {
+          "en": [
+            "Carmen"
+          ]
+        },
+        "translated": {
+          "ko": "카르멘"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "monki-d-doragon",
+      "name": {
+        "original_lang": "ja",
+        "original": "モンキー・D・ドラゴン",
+        "official": {
+          "ko": "몽키 D. 드래곤"
+        },
+        "aliases": {
+          "en": [
+            "Monkey D. Dragon"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "erikku",
+      "name": {
+        "original_lang": "ja",
+        "original": "エリック",
+        "aliases": {
+          "en": [
+            "Eric"
+          ]
+        },
+        "translated": {
+          "ko": "에릭"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "apisu",
+      "name": {
+        "original_lang": "ja",
+        "original": "アピス",
+        "aliases": {
+          "en": [
+            "Apis"
+          ]
+        },
+        "translated": {
+          "ko": "아피스"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "neruson-roiyaru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネルソン・ロイヤル",
+        "official": {
+          "ko": "넬슨 로얄"
+        },
+        "aliases": {
+          "en": [
+            "Nelson Royale"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "bokuden",
+      "name": {
+        "original_lang": "ja",
+        "original": "ボクデン",
+        "aliases": {
+          "en": [
+            "Bokuden"
+          ]
+        },
+        "translated": {
+          "ko": "보쿠덴"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-east-blue"
+      }
+    },
+    {
+      "id": "neferutari-bibi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネフェルタリ・ビビ",
+        "official": {
+          "ko": "네펠타리 비비"
+        },
+        "aliases": {
+          "en": [
+            "Nefertari Vivi"
+          ],
+          "ja": [
+            "ミス・ウェンズデー"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-grand-line"
+      }
+    },
+    {
+      "id": "kurokkasu",
+      "name": {
+        "original_lang": "ja",
+        "original": "クロッカス",
+        "aliases": {
+          "en": [
+            "Crocus"
+          ]
+        },
+        "translated": {
+          "ko": "크로커스"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-grand-line"
+      }
+    },
+    {
+      "id": "mr-9",
+      "name": {
+        "original_lang": "ja",
+        "original": "Mr.9",
+        "official": {
+          "ko": "Mr.9"
+        },
+        "aliases": {
+          "en": [
+            "Mr. 9"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-grand-line"
+      }
+    },
+    {
+      "id": "yoki",
+      "name": {
+        "original_lang": "ja",
+        "original": "ヨーキ",
+        "aliases": {
+          "en": [
+            "Yorki"
+          ]
+        },
+        "translated": {
+          "ko": "요키"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-grand-line"
+      }
+    },
+    {
+      "id": "igaramu",
+      "name": {
+        "original_lang": "ja",
+        "original": "イガラム",
+        "official": {
+          "ko": "이가람"
+        },
+        "aliases": {
+          "en": [
+            "Igaram"
+          ],
+          "ja": [
+            "Mr.8"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-grand-line"
+      }
+    },
+    {
+      "id": "misu-mande",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミス・マンデー",
+        "official": {
+          "ko": "미스 먼데이"
+        },
+        "aliases": {
+          "en": [
+            "Miss Monday"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-grand-line"
+      }
+    },
+    {
+      "id": "karu",
+      "name": {
+        "original_lang": "ja",
+        "original": "カルー",
+        "aliases": {
+          "en": [
+            "Karoo"
+          ]
+        },
+        "translated": {
+          "ko": "카루"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-grand-line"
+      }
+    },
+    {
+      "id": "mr-5",
+      "name": {
+        "original_lang": "ja",
+        "original": "Mr.5",
+        "official": {
+          "ko": "Mr.5"
+        },
+        "aliases": {
+          "en": [
+            "Mr. 5"
+          ],
+          "ja": [
+            "ジェム"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-grand-line"
+      }
+    },
+    {
+      "id": "misu-barentain",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミス・バレンタイン",
+        "aliases": {
+          "en": [
+            "Miss Valentine"
+          ],
+          "ja": [
+            "ミキータ"
+          ]
+        },
+        "translated": {
+          "ko": "미스 발렌타인"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-grand-line"
+      }
+    },
+    {
+      "id": "monki-d-gapu",
+      "name": {
+        "original_lang": "ja",
+        "original": "モンキー・D・ガープ",
+        "official": {
+          "ko": "몽키 D. 가프"
+        },
+        "aliases": {
+          "en": [
+            "Monkey D. Garp"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-grand-line"
+      }
+    },
+    {
+      "id": "bogado",
+      "name": {
+        "original_lang": "ja",
+        "original": "ボガード",
+        "official": {
+          "ko": "보가드"
+        },
+        "aliases": {
+          "en": [
+            "Bogard"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-grand-line"
+      }
+    },
+    {
+      "id": "mr-3",
+      "name": {
+        "original_lang": "ja",
+        "original": "Mr.3",
+        "aliases": {
+          "en": [
+            "Mr. 3"
+          ],
+          "ja": [
+            "ギャルディーノ"
+          ]
+        },
+        "translated": {
+          "ko": "Mr.3"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-grand-line"
+      }
+    },
+    {
+      "id": "misu-gorudenuiku",
+      "name": {
+        "original_lang": "ja",
+        "original": "ミス・ゴールデンウィーク",
+        "official": {
+          "ko": "미스 골든위크"
+        },
+        "aliases": {
+          "en": [
+            "Miss Goldenweek"
+          ],
+          "ja": [
+            "マリアンヌ"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-grand-line"
+      }
+    },
+    {
+      "id": "burogi",
+      "name": {
+        "original_lang": "ja",
+        "original": "ブロギー",
+        "official": {
+          "ko": "브로기"
+        },
+        "aliases": {
+          "en": [
+            "Brogy"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-grand-line"
+      }
+    },
+    {
+      "id": "dori",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドリー",
+        "official": {
+          "ko": "도리"
+        },
+        "aliases": {
+          "en": [
+            "Dorry"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-grand-line"
+      }
+    },
+    {
+      "id": "niko-robin",
+      "name": {
+        "original_lang": "ja",
+        "original": "ニコ・ロビン",
+        "official": {
+          "ko": "니코 로빈"
+        },
+        "aliases": {
+          "en": [
+            "Nico Robin"
+          ],
+          "ja": [
+            "ミス・オールサンデー"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-grand-line"
+      }
+    },
+    {
+      "id": "kurokodairu",
+      "name": {
+        "original_lang": "ja",
+        "original": "クロコダイル",
+        "aliases": {
+          "en": [
+            "Crocodile"
+          ]
+        },
+        "translated": {
+          "ko": "크로커다일"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-grand-line"
+      }
+    },
+    {
+      "id": "tonitoni-choppa",
+      "name": {
+        "original_lang": "ja",
+        "original": "トニートニー・チョッパー",
+        "official": {
+          "ko": "토니토니 쵸파"
+        },
+        "aliases": {
+          "en": [
+            "Tony Tony Chopper"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    },
+    {
+      "id": "yuki",
+      "name": {
+        "original_lang": "ja",
+        "original": "ユキ",
+        "aliases": {
+          "en": [
+            "Yuki"
+          ]
+        },
+        "translated": {
+          "ko": "유키"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    },
+    {
+      "id": "mr-2-bon-kure",
+      "name": {
+        "original_lang": "ja",
+        "original": "Mr.2・ボン・クレー",
+        "official": {
+          "ko": "Mr.2 봉쿠레"
+        },
+        "aliases": {
+          "en": [
+            "Mr. 2 Bon Clay"
+          ],
+          "ja": [
+            "ベンサム"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    },
+    {
+      "id": "chesu",
+      "name": {
+        "original_lang": "ja",
+        "original": "チェス",
+        "official": {
+          "ko": "체스"
+        },
+        "aliases": {
+          "en": [
+            "Chess"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    },
+    {
+      "id": "waporu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ワポル",
+        "official": {
+          "ko": "와포루"
+        },
+        "aliases": {
+          "en": [
+            "Wapol"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    },
+    {
+      "id": "doruton",
+      "name": {
+        "original_lang": "ja",
+        "original": "ドルトン",
+        "official": {
+          "ko": "도르돈"
+        },
+        "aliases": {
+          "en": [
+            "Dalton"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    },
+    {
+      "id": "kuromarimo",
+      "name": {
+        "original_lang": "ja",
+        "original": "クロマーリモ",
+        "official": {
+          "ko": "쿠로마리모"
+        },
+        "aliases": {
+          "en": [
+            "Kuromarimo"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    },
+    {
+      "id": "mr-11",
+      "name": {
+        "original_lang": "ja",
+        "original": "Mr.11",
+        "official": {
+          "ko": "Mr.11"
+        },
+        "aliases": {
+          "en": [
+            "Mr. 11"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    },
+    {
+      "id": "dr-kureha",
+      "name": {
+        "original_lang": "ja",
+        "original": "Dr.くれは",
+        "official": {
+          "ko": "Dr. 쿠레하"
+        },
+        "aliases": {
+          "en": [
+            "Dr. Kureha"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    },
+    {
+      "id": "negi-yuu-maria",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネギ熊まりあ",
+        "aliases": {
+          "en": [
+            "Negikuma Maria"
+          ]
+        },
+        "translated": {
+          "ko": "네기쿠마 마리아"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    },
+    {
+      "id": "robuson",
+      "name": {
+        "original_lang": "ja",
+        "original": "ロブソン",
+        "aliases": {
+          "en": [
+            "Robson"
+          ]
+        },
+        "translated": {
+          "ko": "롭슨"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    },
+    {
+      "id": "tamachibi",
+      "name": {
+        "original_lang": "ja",
+        "original": "タマチビ",
+        "aliases": {
+          "en": [
+            "Tamachibi"
+          ]
+        },
+        "translated": {
+          "ko": "타마치비"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    },
+    {
+      "id": "dr-hiruruku",
+      "name": {
+        "original_lang": "ja",
+        "original": "Dr.ヒルルク",
+        "official": {
+          "ko": "Dr. 히루루크"
+        },
+        "aliases": {
+          "en": [
+            "Dr. Hiriluk"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    },
+    {
+      "id": "isshi-20",
+      "name": {
+        "original_lang": "ja",
+        "original": "イッシー20",
+        "aliases": {
+          "en": [
+            "Isshi-20"
+          ]
+        },
+        "translated": {
+          "ko": "잇시 20"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    },
+    {
+      "id": "rapan",
+      "name": {
+        "original_lang": "ja",
+        "original": "ラパーン",
+        "aliases": {
+          "en": [
+            "Lapahn"
+          ]
+        },
+        "translated": {
+          "ko": "라판"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    },
+    {
+      "id": "potogasu-d-esu",
+      "name": {
+        "original_lang": "ja",
+        "original": "ポートガス・D・エース",
+        "official": {
+          "ko": "포트거스 D. 에이스"
+        },
+        "aliases": {
+          "en": [
+            "Portgas D. Ace"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    },
+    {
+      "id": "chaka",
+      "name": {
+        "original_lang": "ja",
+        "original": "チャカ",
+        "official": {
+          "ko": "챠카"
+        },
+        "aliases": {
+          "en": [
+            "Chaka"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    },
+    {
+      "id": "neferutari-kobura",
+      "name": {
+        "original_lang": "ja",
+        "original": "ネフェルタリ・コブラ",
+        "official": {
+          "ko": "네펠타리 코브라"
+        },
+        "aliases": {
+          "en": [
+            "Nefertari Cobra"
+          ]
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    },
+    {
+      "id": "peru",
+      "name": {
+        "original_lang": "ja",
+        "original": "ペル",
+        "aliases": {
+          "en": [
+            "Pell"
+          ]
+        },
+        "translated": {
+          "ko": "펠"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    },
+    {
+      "id": "puppu",
+      "name": {
+        "original_lang": "ja",
+        "original": "プップー",
+        "aliases": {
+          "en": [
+            "Puppu"
+          ]
+        },
+        "translated": {
+          "ko": "풋푸"
+        }
+      },
+      "first_appearance": {
+        "work": "one-piece-chopper-winter-island"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/ONE_PIECE%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9%E4%B8%80%E8%A6%A7",
+      "title": "ONE PIECEの登場人物一覧 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E8%B3%8A_%28ONE_PIECE%29",
+      "title": "海賊 (ONE PIECE) - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s3",
+      "url": "https://ja.wikipedia.org/wiki/ONE_PIECE_%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
+      "title": "ONE PIECE (アニメ) - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s4",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9B%90%ED%94%BC%EC%8A%A4%EC%9D%98_%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC_%EB%AA%A9%EB%A1%9D",
+      "title": "원피스의 등장인물 목록 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.tvmaze.com/shows/1505/one-piece",
+      "title": "One Piece | TVmaze",
+      "publisher": "other",
+      "tier": 3,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

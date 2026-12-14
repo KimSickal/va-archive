@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "o-su-gyeong",
+  "slug": "o-su-gyeong",
+  "name": {
+    "original_lang": "ko",
+    "original": "오수경",
+    "translated": {
+      "ja": "オ・スギョン",
+      "en": "O Su-gyeong"
+    }
+  },
+  "nationality": [
+    "KR"
+  ],
+  "birth": "1968-10-19",
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%88%98%EA%B2%BD"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EB%A1%A4%EB%A1%9C%EB%85%B8%EC%95%84_%EC%A1%B0%EB%A1%9C",
+      "title": "롤로노아 조로 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%88%98%EA%B2%BD",
+      "title": "오수경 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
