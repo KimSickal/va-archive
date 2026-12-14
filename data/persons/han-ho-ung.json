@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "han-ho-ung",
+  "slug": "han-ho-ung",
+  "name": {
+    "original_lang": "ko",
+    "original": "한호웅",
+    "translated": {
+      "ja": "ハン・ホウン",
+      "en": "Han Ho-ung"
+    }
+  },
+  "nationality": [
+    "KR"
+  ],
+  "birth": "1968-10-21",
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%ED%95%9C%ED%98%B8%EC%9B%85"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9B%90%ED%94%BC%EC%8A%A4%EC%9D%98_%ED%95%B4%EA%B5%B0_%EB%AA%A9%EB%A1%9D",
+      "title": "원피스의 해군 목록 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%ED%98%B8%EC%9B%85",
+      "title": "한호웅 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

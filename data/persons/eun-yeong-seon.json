@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "eun-yeong-seon",
+  "slug": "eun-yeong-seon",
+  "name": {
+    "original_lang": "ko",
+    "original": "은영선",
+    "translated": {
+      "ja": "ウン・ヨンソン",
+      "en": "Eun Yeong-seon"
+    }
+  },
+  "nationality": [
+    "KR"
+  ],
+  "birth": "1971-05-10",
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EC%9D%80%EC%98%81%EC%84%A0"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EB%84%A4%ED%8E%A0%ED%83%80%EB%A6%AC_%EB%B9%84%EB%B9%84",
+      "title": "네펠타리 비비 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%80%EC%98%81%EC%84%A0",
+      "title": "은영선 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

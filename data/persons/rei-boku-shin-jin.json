@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "rei-boku-shin-jin",
+  "slug": "masami-suzuki",
+  "name": {
+    "original_lang": "ja",
+    "original": "鈴木真仁",
+    "latin": "Masami Suzuki",
+    "translated": {
+      "ko": "스즈키 마사미",
+      "en": "Masami Suzuki"
+    },
+    "aliases": {
+      "ja": [
+        "すずきまさみ"
+      ]
+    }
+  },
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1972-07-14",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E7%9C%9F%E4%BB%81"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E7%9C%9F%E4%BB%81",
+      "title": "鈴木真仁 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

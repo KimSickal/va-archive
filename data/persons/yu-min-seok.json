@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "yu-min-seok",
+  "slug": "yu-min-seok",
+  "name": {
+    "original_lang": "ko",
+    "original": "유민석",
+    "translated": {
+      "ja": "ユ・ミンソク",
+      "en": "Yu Min-seok"
+    }
+  },
+  "nationality": [
+    "KR"
+  ],
+  "birth": "1944-01-22",
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EC%9C%A0%EB%AF%BC%EC%84%9D"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9B%90%ED%94%BC%EC%8A%A4%EC%9D%98_%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC_%EB%AA%A9%EB%A1%9D",
+      "title": "원피스의 등장인물 목록 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9C%A0%EB%AF%BC%EC%84%9D",
+      "title": "유민석 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

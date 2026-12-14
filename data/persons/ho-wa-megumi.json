@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ho-wa-megumi",
+  "slug": "megumi-urawa",
+  "name": {
+    "original_lang": "ja",
+    "original": "浦和めぐみ",
+    "latin": "Megumi Urawa",
+    "translated": {
+      "ko": "우라와 메구미",
+      "en": "Megumi Urawa"
+    },
+    "aliases": {
+      "ja": [
+        "うらわめぐみ"
+      ]
+    }
+  },
+  "gender": "female",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1965-11-30",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%92%8C%E3%82%81%E3%81%90%E3%81%BF"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%92%8C%E3%82%81%E3%81%90%E3%81%BF",
+      "title": "浦和めぐみ - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

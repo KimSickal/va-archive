@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "ri-dai-shin-fu",
+  "slug": "shinobu-satouchi",
+  "name": {
+    "original_lang": "ja",
+    "original": "里内信夫",
+    "latin": "Shinobu Satouchi",
+    "translated": {
+      "ko": "사토우치 시노부",
+      "en": "Shinobu Satouchi"
+    },
+    "aliases": {
+      "ja": [
+        "さとうちしのぶ"
+      ]
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1958-02-11",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E9%87%8C%E5%86%85%E4%BF%A1%E5%A4%AB"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%8C%E5%86%85%E4%BF%A1%E5%A4%AB",
+      "title": "里内信夫 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

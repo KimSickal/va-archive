@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "shoku-son-ki-hachi-rou",
+  "slug": "kihachiro-uemura",
+  "name": {
+    "original_lang": "ja",
+    "original": "植村喜八郎",
+    "latin": "Kihachiro Uemura",
+    "translated": {
+      "ko": "우에무라 기하치로",
+      "en": "Kihachiro Uemura"
+    },
+    "aliases": {
+      "ja": [
+        "うえむらきはちろう"
+      ]
+    }
+  },
+  "gender": "male",
+  "nationality": [
+    "JP"
+  ],
+  "birth": "1960-09-05",
+  "wikipedia": {
+    "ja": "https://ja.wikipedia.org/wiki/%E6%A4%8D%E6%9D%91%E5%96%9C%E5%85%AB%E9%83%8E"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A4%8D%E6%9D%91%E5%96%9C%E5%85%AB%E9%83%8E",
+      "title": "植村喜八郎 - Wikipedia",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/person.schema.json",
+  "id": "jang-jeong-jin",
+  "slug": "jang-jeong-jin",
+  "name": {
+    "original_lang": "ko",
+    "original": "장정진",
+    "translated": {
+      "ja": "チャン・ジョンジン",
+      "en": "Jang Jeong-jin"
+    }
+  },
+  "nationality": [
+    "KR"
+  ],
+  "birth": "1953-01-24",
+  "death": "2004-10-11",
+  "wikipedia": {
+    "ko": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%A0%95%EC%A7%84"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ko.wikipedia.org/wiki/%EC%B9%A0%EB%AC%B4%ED%95%B4",
+      "title": "칠무해 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "s2",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%A0%95%EC%A7%84",
+      "title": "장정진 - 위키백과, 우리 모두의 백과사전",
+      "publisher": "wikipedia",
+      "tier": 2,
+      "accessed_at": "2026-12-14"
+    }
+  ],
+  "meta": {
+    "researched_at": "2026-12-14",
+    "verification": {
+      "status": "unverified"
+    },
+    "skill_version": "0.10.0"
+  }
+}
